@@ -2,9 +2,9 @@
   "suite_id": "B1_graph_and_integrity",
   "version": "1.0.0",
   "created_at": "2026-11-21",
-  "last_reviewed": "2026-11-21",
-  "author": "scaffold",
-  "description": "确定性知识工程与图谱一致性基准：YAML 元数据保真度、2.2 关系表与 edges.jsonl 多时段同步率、CLM->SCH/Card 外键与历法回归。",
+  "last_reviewed": "2026-11-22",
+  "author": "coordinator",
+  "description": "确定性知识工程与图谱一致性基准：YAML 元数据保真度、2.2 关系表与 edges.jsonl 同步率、CLM->SCH/Card 外键与历法回归。",
   "thresholds": {
     "frontmatter_parity_rate_min": 1.0,
     "multi_period_edge_retention_rate_min": 1.0,
@@ -18,7 +18,30 @@
     "post_reform_yaml_os_count_max": 0,
     "card_meta_prompt_leak_count_max": 0
   },
-  "frontmatter_canary_cards": [],
+  "frontmatter_canary_cards": [
+    { "id": "B1-FM-01", "card_id": "CON-luddism", "split": "dev" },
+    { "id": "B1-FM-02", "card_id": "POL-1812-frame-breaking-act", "split": "dev" },
+    { "id": "B1-FM-03", "card_id": "LOC-nottinghamshire", "split": "dev" },
+    { "id": "B1-FM-04", "card_id": "EVT-1812-rawfolds-mill", "split": "dev" },
+    { "id": "B1-FM-05", "card_id": "CON-algorithmic-management", "split": "holdout" }
+  ],
   "multi_period_edge_canaries": [],
-  "calendar_regression_vectors": []
+  "calendar_regression_vectors": [
+    {
+      "id": "B1-CAL-01",
+      "split": "dev",
+      "input_date": "1812-03-20",
+      "src_cal": "ns",
+      "valid": true,
+      "expected_os": "1812-03-08",
+      "expected_ns": "1812-03-20"
+    },
+    {
+      "id": "B1-CAL-02",
+      "split": "holdout",
+      "input_date": "1812-02-30",
+      "src_cal": "ns",
+      "valid": false
+    }
+  ]
 }

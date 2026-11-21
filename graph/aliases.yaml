@@ -1,3 +1,138 @@
 # 卢德运动与卢德主义 多语种译名、别名与机构缩写消歧表
 
 entities:
+
+  CON-algorithmic-management:
+    canonical_zh: "算法管理"
+    en: "Algorithmic Management"
+    aliases: ["算法监控", "数字全景敞视", "Informating", "信息化", "波将金 AI", "Potemkin AI", "幽灵劳工", "Ghost Work", "影子工作"]
+
+  CON-collective-bargaining-by-riot:
+    canonical_zh: "以暴动行集体谈判"
+    en: "Collective Bargaining by Riot"
+    aliases: ["通过暴动进行集体谈判", "暴动谈判", "工会替代手段", "Trade-Union Substitute"]
+
+  CON-deskilling-labor-process:
+    canonical_zh: "去技能化 / 劳动过程"
+    en: "Deskilling and Labor Process"
+    aliases: ["去技能化", "劳动过程", "Deskilling", "Labor Process", "实质吸纳", "Real Subsumption", "劳动自主权剥夺"]
+
+  CON-luddism:
+    canonical_zh: "卢德主义 / 卢德运动"
+    en: "Luddism"
+    aliases: ["卢德分子", "Luddite", "Luddism Proper", "狭义卢德", "经典卢德运动"]
+
+  CON-machine-breaking:
+    canonical_zh: "毁机行动 / 破坏织机"
+    en: "Machine-breaking"
+    aliases: ["破坏织机", "Frame-breaking", "机器破坏", "反机器抗争", "Sabotage", "工作场所怠工与破坏"]
+
+  CON-moral-economy:
+    canonical_zh: "道德经济"
+    en: "Moral Economy"
+    aliases: ["工业道德经济", "道德-经济政体", "Moral-Economic Polity", "习惯合法性", "Customary Legality", "替代性政治经济学"]
+
+  CON-neo-luddism:
+    canonical_zh: "新卢德主义"
+    en: "Neo-Luddism"
+    aliases: ["新卢德派", "Neo-Luddite", "高科技卢德主义", "High-Tech Luddism", "阶级卢德主义", "政治减速主义"]
+
+  CON-task-scape:
+    canonical_zh: "半乡村劳作景观与权宜生计经济"
+    en: "Rural Task-scapes and Makeshift Economy"
+    aliases: ["劳作景观", "Task-scapes", "权宜生计经济", "Makeshift Economy", "地形阻力", "Friction of Terrain", "粗糙文化", "Rough Culture", "双重经济织工"]
+
+  CON-technological-determinism:
+    canonical_zh: "技术决定论"
+    en: "Technological Determinism"
+    aliases: ["技术中性论", "生产力决定论", "生产力大篷车", "Productivity Bandwagon", "液态技术", "Liquid Technology"]
+
+  EVT-1811-1816-luddite-risings:
+    canonical_zh: "经典卢德运动（1811–1816）"
+    en: "Luddite Risings, 1811–1816"
+    aliases: ["经典卢德运动", "卢德骚动", "Luddism proper"]
+
+  EVT-1812-rawfolds-mill:
+    canonical_zh: "罗福尔兹磨坊夜袭"
+    en: "Attack on Rawfolds Mill"
+    aliases: ["Rawfolds Mill attack", "罗福尔兹之战", "罗福尔兹工厂夜袭"]
+
+  EVT-1813-york-trials:
+    canonical_zh: "1813年约克特别法庭审判"
+    en: "York Special Commission, January 1813"
+    aliases: ["约克特别巡回审判", "约克卢德审判", "York Luddite Trials"]
+
+  INS-british-army:
+    canonical_zh: "英国陆军国内驻防军团"
+    en: "British Army Domestic Garrison Forces"
+    aliases: ["英国陆军", "国内驻防军", "12,000驻军", "British Army", "Domestic Garrison"]
+
+  INS-home-office:
+    canonical_zh: "英国内政部与地方治安官/密探网"
+    en: "British Home Office, Local Magistracy, and Spy Network"
+    aliases: ["英国内政部", "内政部", "内政部档案", "HO 40/42", "Home Office", "Magistracy and Spies"]
+
+  LOC-lancashire:
+    canonical_zh: "兰开夏与柴郡棉纺区"
+    en: "Lancashire and Cheshire Cotton District"
+    aliases: ["兰开夏", "南兰开夏与柴郡", "曼彻斯特棉纺区", "Lancashire", "Cheshire", "Manchester-Bolton-Stockport"]
+
+  LOC-nottinghamshire:
+    canonical_zh: "诺丁汉郡与东米德兰兹针织区"
+    en: "Nottinghamshire and the East Midlands Framework-Knitting District"
+    aliases: ["诺丁汉郡", "东米德兰兹", "东米德兰针织区", "Nottinghamshire", "East Midlands"]
+
+  LOC-west-riding:
+    canonical_zh: "约克郡西区与斯彭谷地剪绒区"
+    en: "West Riding of Yorkshire and the Spen Valley Cropping District"
+    aliases: ["约克郡西区", "西莱丁", "斯彭谷地", "West Riding", "Spen Valley", "Huddersfield-Halifax-Leeds"]
+
+  ORG-croppers-institution:
+    canonical_zh: "约克郡剪绒工行会与秘密工团"
+    en: "Yorkshire Croppers' Institution (The Brief Institution)"
+    aliases: ["剪绒工行会", "布里夫协会", "联合会", "Brief Institution", "The Institution", "Shears' Inn Network"]
+
+  PER-cartwright-william:
+    canonical_zh: "威廉·卡特赖特"
+    en: "William Cartwright"
+    aliases: ["威廉·卡特赖特", "卡特赖特", "William Cartwright"]
+
+  PER-henson-gravener:
+    canonical_zh: "格雷夫纳·亨森"
+    en: "Gravener Henson"
+    aliases: ["格雷夫纳·亨森", "亨森", "Gravener Henson"]
+
+  PER-ludd-ned:
+    canonical_zh: "内德·卢德（卢德将军）"
+    en: "Ned Ludd (General Ludd / King Ludd)"
+    aliases: ["内德·卢德", "卢德将军", "卢德国王", "General Ludd", "King Ludd", "Edward Ludd", "Eliza Ludd", "Lady Ludd"]
+
+  PER-maitland-thomas:
+    canonical_zh: "托马斯·梅特兰将军"
+    en: "General Thomas Maitland"
+    aliases: ["托马斯·梅特兰", "梅特兰将军", "Thomas Maitland", "General Maitland"]
+
+  PER-ricardo-david:
+    canonical_zh: "大卫·李嘉图"
+    en: "David Ricardo"
+    aliases: ["大卫·李嘉图", "李嘉图", "David Ricardo"]
+
+  POL-1799-1800-combination-acts:
+    canonical_zh: "1799/1800年《反结社法》"
+    en: "Combination Acts of 1799 and 1800"
+    aliases: ["反结社法", "结社法", "1799/1800年结社法", "Combination Acts", "39 Geo. III c. 81", "39 & 40 Geo. III c. 106"]
+
+  POL-1809-woollen-repeal-act:
+    canonical_zh: "1809年毛纺业保护法废除案"
+    en: "Woollen Manufacture Repeal Act of 1809"
+    aliases: ["1809年毛纺保护法废除案", "毛纺业旧法废除案", "Woollen Manufacture Repeal Act", "49 Geo. III c. 109"]
+
+  POL-1812-frame-breaking-act:
+    canonical_zh: "1812年《破坏织机法》"
+    en: "Frame-Breaking Act of 1812 (Destruction of Stocking Frames, etc. Act)"
+    aliases: ["破坏织机法", "毁坏机器死刑法案", "1812年毁机死刑法", "Frame-Breaking Act", "52 Geo. III c. 16"]
+
+  POL-enclosure-acts:
+    canonical_zh: "圈地法案与旧济贫法体制"
+    en: "Parliamentary Enclosure Acts and the Old Poor Law"
+    aliases: ["圈地法案", "议会圈地", "旧济贫法", "霍伯里圈地法", "Enclosure Acts", "Old Poor Law"]

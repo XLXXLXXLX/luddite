@@ -1,7 +1,7 @@
 {
   "benchmark_system_version": "1.0.0",
   "created_at": "2026-11-21",
-  "last_maintained_at": "2026-11-21",
+  "last_maintained_at": "2026-11-22",
   "maintenance_policy": {
     "review_sla_days": 14,
     "min_holdout_ratio": 0.2,
@@ -16,8 +16,8 @@
       "path": "benchmarks/suites/b1_graph_and_integrity_cases.json",
       "format": "json",
       "mode": "deterministic",
-      "author": "scaffold",
-      "last_reviewed": "2026-11-21"
+      "author": "coordinator",
+      "last_reviewed": "2026-11-22"
     },
     {
       "id": "B2",
@@ -25,8 +25,8 @@
       "path": "benchmarks/suites/b2_context_budget_bundles.json",
       "format": "json",
       "mode": "deterministic",
-      "author": "scaffold",
-      "last_reviewed": "2026-11-21"
+      "author": "coordinator",
+      "last_reviewed": "2026-11-22"
     },
     {
       "id": "B3",
@@ -34,8 +34,8 @@
       "path": "benchmarks/suites/b3_chapter_radar_queries.jsonl",
       "format": "jsonl",
       "mode": "deterministic",
-      "author": "scaffold",
-      "last_reviewed": "2026-11-21"
+      "author": "coordinator",
+      "last_reviewed": "2026-11-22"
     },
     {
       "id": "B4",
@@ -43,8 +43,8 @@
       "path": "benchmarks/suites/b4_domain_canaries.jsonl",
       "format": "jsonl",
       "mode": "hybrid_canary_and_qa",
-      "author": "scaffold",
-      "last_reviewed": "2026-11-21"
+      "author": "coordinator",
+      "last_reviewed": "2026-11-22"
     },
     {
       "id": "B5",
@@ -52,8 +52,8 @@
       "path": "benchmarks/suites/b5_mode_a_prompts.jsonl",
       "format": "jsonl",
       "mode": "two_stage_hygiene_and_blind_judge",
-      "author": "scaffold",
-      "last_reviewed": "2026-11-21"
+      "author": "coordinator",
+      "last_reviewed": "2026-11-22"
     }
   ]
 }
