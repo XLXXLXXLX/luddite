@@ -13,64 +13,65 @@ coverage_status: multi-perspective
 perspectives_present: ["institutional", "conflict-critical", "archival-micro", "rhetorical-cultural"]
 perspectives_missing: ["defendant-complete-case-matrix", "verdict-transcript-comparison"]
 related_debates: ["DEB-luddism-economic-vs-political", "DEB-luddite-ideology-and-rhetoric", "DEB-rural-vs-industrial-luddism"]
-updated_at: "2026-11-21"
+updated_at: "2026-11-22"
 ---
 
 ## [T1] 60秒定性微摘要
 
-1813年1月，约克特别法庭审理西莱丁骚乱相关案件并处决17人，涉及霍斯福尔谋杀、罗福尔兹攻厂及夺枪抢劫等不同罪类。司法处置削弱地方行动核心；定罪、供述与密探材料的形成条件，限制了由审判重建卢德组织和政治目标的推断。
+1813年1月，约克特别法庭审理西莱丁骚乱案并分两批处决17人：1月8日处决谋杀霍斯福尔案3人，1月16日处决攻厂与夺枪劫掠案14人。司法处置削弱地方核心；王座供词、狱中信函与密探形成条件均限制了对卢德组织的单向推论。
 
 ## [T2] 核心脉络、时效关系边表与学术争鸣光谱
 
 ### 2.1 核心演化脉络 / 结构特征
 
-- **案件前史**：1812年西莱丁攻厂、Horsfall遇袭及夺枪行动形成不同案件；10月Mellor被捕，11月狱中通信仍涉及亲属作证与改革请愿。
-- **1813年1月特别法庭**：处决17人；Thomis分为谋杀Horsfall案3人、Rawfolds案5人、夺枪抢劫等9人。Thompson的3加14为较粗分组，不构成另一处决总数。
+- **案件前史与档案校准**：1812年西莱丁攻厂、Horsfall遇袭及夺枪行动形成不同案件；`PRO KB 8/91` 王座法庭连番供词显示 Benjamin Walker 在 10 月 12 日受讯时仍撒谎掩护，十日后因法网收紧惧死方崩溃供出 Mellor，而非口述传奇中单纯贪图 £2,000 赏金的脸谱化犹大，且证实二人系高薪精英工匠（Walker 周薪 24–25s，Mellor 35s）；`Radcliffe MSS 126/127A` 留存 11 月 Mellor 狱中致 Thomas Ellis 亲笔信抄件，附 39 名同囚签名支持议会改革请愿（`CLM-thompson-1968-peel-oral-tradition-historiography`）。
+- **1813年1月特别法庭与精确处决分解**：共处决 **17 人**——其中 **3 人**（George Mellor, Thomas Smith, William Thorpe）因谋杀霍斯福尔案于 **`1813-01-08`** 处决；另 **14 人**于 **`1813-01-16`** 处决（Thomis 细分为 Rawfolds 攻厂案 5 人、夺枪抢劫等 9 人）。Thompson 的 3 加 14 与 Thomis 的 3 加 5 加 9 总数一致，不构成另一处决总数。
 - **司法与行动后果**：处决及经济恢复共同影响行动衰退。审后恐吓信仍出现，不能把法庭闭庭写成所有抗议终止。
-- **材料形成**：供述、转为控方证人和密探报告均受追诉、报酬及减刑条件影响；法庭能裁决法律责任，但不直接提供无偏的运动社会学全貌。
+- **材料形成与口述分层**：供述、转为控方证人和密探报告均受追诉、报酬及减刑条件影响；Peel（1880，`B级`）忠实录存 1813 庭审公开实录（如 William Hall 证词印证《圣经》宣誓与 Mellor 绞架拒认罪），但在首尾套入虚构旁听人物 Rayner 与 Mary，使用时须严格分层剥离（`CLM-peel-1880-west-riding-luddite-memory-and-oath`）。
 
 ### 2.2 时效关系摘要边表（Typed & Temporalized Edges）
 
 | 关联节点 ID | 关系类型 | 有效时段 / 情境 | 一句话关系实质摘要（防 N+1 盲跳） | 核心依据/争鸣 |
 | :--- | :--- | :--- | :--- | :--- |
 | `EVT-1811-1816-luddite-risings` | judicial-suppression-of | 1813-01 | 追诉削弱西莱丁行动核心，但涉及罪类与运动成员身份不能直接等同。 | `CLM-thomis-1970-law-order-and-suppression-limits` |
-| `EVT-1812-rawfolds-mill` | tried-attack-cases | 1813-01 | Rawfolds为特别法庭所审案件之一，不能把全部17人处决计入此役。 | `CLM-thompson-1963-spies-archives-york-trials` |
-| `LOC-west-riding` | defendants-and-case-origins | 1812–1813 | 主要案情来自西莱丁，受审者职业跨剪绒、农业、织布和煤矿等群体。 | `CLM-thompson-1963-spies-archives-york-trials` |
-| `INS-home-office` | prosecution-coordination-context | 1812–1813 | 内政部情报与国家追诉资源参与案件形成，须审查证言激励与取证条件。 | `CLM-thompson-1963-spies-archives-york-trials` |
+| `EVT-1812-rawfolds-mill` | tried-attack-cases | 1813-01 | Rawfolds为特别法庭所审案件之一（Thomis 分类 5 人），不能把全部 17 人处决计入此役。 | `CLM-thompson-1963-spies-archives-york-trials` |
+| `LOC-west-riding` | defendants-and-case-origins | 1812–1813 | 主要案情来自西莱丁，受审者职业跨剪绒、农业、织布和煤矿等群体，且核心剪绒工属高薪精英。 | `CLM-thompson-1963-spies-archives-york-trials`, `CLM-thompson-1968-peel-oral-tradition-historiography` |
+| `INS-home-office` | prosecution-coordination-context | 1812–1813 | 内政部、财政部律师与地方治安官 Radcliffe 协同取证（`PRO KB 8/91`, `Radcliffe MSS 126`），须审查证言激励条件。 | `CLM-thompson-1963-spies-archives-york-trials`, `CLM-thompson-1968-peel-oral-tradition-historiography` |
 | `INS-british-army` | enforcement-background | 1812–1813 | 驻军与巡防构成抓捕和压制背景，军事存在本身不是革命计划的证据。 | `CLM-thomis-1970-law-order-and-suppression-limits` |
 | `PER-maitland-thomas` | official-assessment-context | 1812 | Maitland的地方治安判断被Thomis用于检验起义恐慌，与最终司法裁决须分别阅读。 | `CLM-thomis-1970-no-revolutionary-conspiracy` |
-| `CON-luddism` | boundary-dispute | 1813审判及后世分类 | 被告和处决者是否属于狭义卢德，取决于行为、案情及定义，不能由检控标签一概判定。 | `CLM-thomis-1970-no-revolutionary-conspiracy` |
+| `CON-luddism` | boundary-dispute | 1813审判及后世分类 | 被告和处决者是否属于狭义卢德，取决于行为、案情及定义，不能由检控标签一概判定。 | `CLM-thomis-1970-no-revolutionary-conspiracy`, `CLM-peel-1880-west-riding-luddite-memory-and-oath` |
 | `PER-ludd-ned` | post-trial-rhetorical-continuation | 1813-01之后 | 报复性文告延续卢德署名，文本持续存在不等于原组织完整延续。 | `CLM-binfield-2004-discursive-continuity-eponym` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 
-- **经验共识**：特别法庭处理多类案件，处决总量17人；不能将谋杀、攻厂与夺枪抢劫合为单一事件。
-- **Thompson**：把司法镇压、秘密文化和官方情报失真相连，强调在强制情境下形成的“可见材料”不能代表全部工人经验（`CLM-thompson-1963-spies-archives-york-trials`）。
-- **Thomis**：强调精准捕杀核心与经济复苏共同使运动衰退，并据案件行为区别毁机者与普通劫匪；这种分类也依赖其狭义卢德定义（`CLM-thomis-1970-law-order-and-suppression-limits`、`CLM-thomis-1970-historical-efficacy-and-class-realignment`）。
-- **Binfield**：指出当局可将绞刑架上的沉默解释为认罪，后世亦可据材料稀缺制造“卢德沉默”。文本批评要求分辨行动者文字、当局归因与编者阐释（`CLM-binfield-2004-discursive-continuity-eponym`）。
+- **经验共识**：特别法庭处理多类案件，处决总量 **17 人**（3 人因谋杀霍斯福尔于 `1813-01-08` 处决，另 14 人因毁机/劫掠于 `1813-01-16` 处决）；不能将谋杀、攻厂与夺枪抢劫合为单一事件。
+- **Thompson（1963, 1968）**：把司法镇压、秘密文化和官方情报失真相连，并借 `PRO KB 8/91` 与 `Radcliffe MSS 126/127A` 既实证 Mellor 等人的高薪工匠身份与狱中 39 人议会改革请愿政治信仰，又纠正民间将 Walker 脸谱化为“£2,000 犹大”的口述失真（`CLM-thompson-1963-spies-archives-york-trials`, `CLM-thompson-1968-peel-oral-tradition-historiography`）。
+- **Thomis**：强调精准捕杀核心与经济复苏共同使运动衰退，并据案件行为区别毁机者（Rawfolds 5 人）与普通劫匪（夺枪抢劫等 9 人）；这种分类也依赖其狭义卢德定义（`CLM-thomis-1970-law-order-and-suppression-limits`、`CLM-thomis-1970-historical-efficacy-and-class-realignment`）。
+- **Peel（1880，`B级`）与 Binfield（2004）**：Peel 录存公开庭审中 William Hall 关于宣誓的证词与 Mellor 至死拒以告密换取自由和 £2,000 的绞架表态，但嵌套了小说化旁听者（`CLM-peel-1880-west-riding-luddite-memory-and-oath`）；Binfield 则指出当局可将绞刑架上的沉默曲解为认罪，文本批评须分辨行动者文字、当局归因与编者阐释（`CLM-binfield-2004-discursive-continuity-eponym`）。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
 
 ### 时间边界与前置日期
 
-元数据1813-01-01至1813-01-31是月精度包络，不声称法庭正好在首日开庭或末日结束。本轮札记不足以独立复核每名被告逐日庭审、宣判和行刑，故不补造日级记录。
+元数据1813-01-01至1813-01-31是月精度包络，核心行刑日期分为 **`1813-01-08`**（谋杀霍斯福尔案 3 人）与 **`1813-01-16`**（毁机/攻厂与夺枪劫掠等 14 人）两批。
 
-Horsfall受袭采用1812-04-28，依据Binfield Y13编者说明及Navickas引《Complete Collection of State Trials》注36；1812-04-27为Ottiwells夜袭未遂。Thompson中文文本与Thomis附录中的27日保留为异文，不进入主日期。受袭日不自动等于死亡日。[Binfield，ch14#L853–L915；Navickas，ch00#L283–L285、L484，末章实际文件ch01_pages_26-30.md#L54附近]
+Horsfall受袭采用1812-04-28（4 月 30 日伤重去世），依据Binfield Y13编者说明及Navickas引《Complete Collection of State Trials》注36；1812-04-27为Ottiwells夜袭未遂。Thompson中文文本与Thomis附录中的27日保留为异文，不进入主日期。受袭日不自动等于死亡日。[Binfield，ch14#L853–L915；Navickas，ch00#L283–L285、L484，末章实际文件ch01_pages_26-30.md#L54附近]
 
-### 分类、分母与证言
+### 分类、分母与证言校准（`PRO KB 8/91` & `Radcliffe MSS 126`）
 
 | 统计项目 | 可采用的数值 | 不可推出的结论 |
 | :--- | :--- | :--- |
-| 处决总数 | 17人；Thompson为3＋14，Thomis细分3＋5＋9。 | 17人均参加Rawfolds，或均属一个职业、一个组织。 |
-| Horsfall谋杀案 | Mellor等3人因该案处决。 | 其余14人也对该谋杀承担同一法律责任。 |
-| Rawfolds相关 | Thomis分类5人。 | 5人为全部袭击者、全部被捕者或全部死伤者。 |
-| 夺枪抢劫等 | Thomis分类9人，Norton据行为称为普通劫匪。 | 官方或史家的分类本身已证明他们完全不受社区网络影响。 |
+| 处决总数 | 17人；Thompson为 3（`1813-01-08`）＋14（`1813-01-16`），Thomis细分 3＋5＋9。 | 17人均参加Rawfolds，或均属一个职业、一个组织。 |
+| Horsfall谋杀案 | Mellor、Thorpe、Smith 3 人于 `1813-01-08` 处决。 | 其余14人也对该谋杀承担同一法律责任。 |
+| Rawfolds相关 | Thomis分类5人（于 `1813-01-16` 处决的 14 人之内）。 | 5人为全部袭击者、全部被捕者或全部死伤者。 |
+| 夺枪抢劫等 | Thomis分类9人（于 `1813-01-16` 处决的 14 人之内），Norton据行为称为普通劫匪。 | 官方或史家的分类本身已证明他们完全不受社区网络影响。 |
 | 非法宣誓流放 | Thompson记6人判7年流放。 | 将流放人数再加进17人的处决数，或据宣誓罪直接认定毁机参与。 |
 
 依据Thomis原书pp. 19、180–186及Thompson本地ch20#L615、L647、L668、L685–L710。受审者含剪绒工、农工、织工、鞋匠、矿工等；职业表不是处决者名册，也不是运动全体人口抽样。
 
-Mellor在1812-11-30狱中致Ellis信中安排亲属作证，并附同狱者加入改革请愿的名单，能说明其狱中政治表达，不能替代对每个案情的审查。Y24等审后恐吓文本可证明报复性修辞继续存在，不足以单独确认原行动网络规模。[Binfield，Y22，ch14#L1267、L1326–L1358；Y24，ch14#L1475–L1515]
+- **王座法庭供词校准（`PRO KB 8/91`，Thompson 1968 `ch05#L342-L370`）**：Justice Radcliffe 录存的 Benjamin Walker 连番供词表明，Walker 在案发一周内即遭怀疑，1812-10-12 仍编造“Mellor 用俄国手枪换鸽子”谎言，十日后因法网收紧惧死才崩溃供认，并借口 Mellor 系雇主继子、高人一等以推责；供词同时证实 Walker 周薪 24–25 先令、Mellor 周薪 35 先令且传闻积蓄 £100，打破“饥寒流氓”刻板印象。
+- **狱中改革请愿信（`Radcliffe MSS 126/127A` & Binfield Y22）**：Mellor 1812-11-30 狱中致 Thomas Ellis 信抄件附 39 名同囚签名并呼应议会改革请愿（`"Remember a Soul is of more value than Work or Gold. I have heard you are a Petitioning for a Parliamentary Reform..."`），佐证其狱中政治表达，但不能替代对每个案情的审查。Y24等审后恐吓文本可证明报复性修辞继续存在，不足以单独确认原行动网络规模。[Binfield，Y22，ch14#L1267、L1326–L1358；Y24，ch14#L1475–L1515；Thompson 1968 `ch05#L261-L429`]
 
 ### 来源与未决核验
 
-主要依据[Thompson札记](../../reading-notes/RN-thompson-1963-making-working-class-luddism.md)、[Thomis札记](../../reading-notes/RN-thomis-1970-the-luddites.md)、[Binfield札记](../../reading-notes/RN-binfield-2004-writings-of-the-luddites.md)与[Navickas札记](../../reading-notes/RN-navickas-2011-luddism-taskscapes.md)。下一层证据应为逐被告起诉书、证言、判决和行刑记录的对照；本轮不宣称已建立完整被告矩阵，也不将死囚沉默解释为心理状态或政治承认。
+主要依据[Thompson札记](../../reading-notes/RN-thompson-1963-making-working-class-luddism.md)、[Thomis札记](../../reading-notes/RN-thomis-1970-the-luddites.md)、[Binfield札记](../../reading-notes/RN-binfield-2004-writings-of-the-luddites.md)、[Navickas札记](../../reading-notes/RN-navickas-2011-luddism-taskscapes.md)，以及 `CLM-thompson-1968-peel-oral-tradition-historiography` 与 `CLM-peel-1880-west-riding-luddite-memory-and-oath`（`B级`）。下一层证据应为逐被告起诉书、证言与判决原录的完整对照，并严守不得将死囚沉默解释为心理状态或政治承认。

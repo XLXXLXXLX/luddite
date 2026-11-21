@@ -12,7 +12,7 @@ coverage_status: multi-perspective
 perspectives_present: ["moral-economy-labor-history", "contentious-politics", "ethnographic-micro", "historical-comparative", "marxist-labor-process"]
 perspectives_missing: ["quantitative-cliometric", "bourdieusian-field", "structural-functionalist"]
 related_debates: ["DEB-luddism-economic-vs-political", "DEB-rural-vs-industrial-luddism", "DEB-luddite-ideology-and-rhetoric"]
-updated_at: "2026-11-21"
+updated_at: "2026-11-22"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -21,9 +21,9 @@ updated_at: "2026-11-21"
 ## [T2] 核心脉络、时效关系边表与学术争鸣光谱
 
 ### 2.1 核心演化脉络 / 结构特征
-- **毛呢业工序结构与机械替代**：西莱丁毛呢业前端（分拣至织布）以小业主家庭作坊制（Kaufsystem）为主，机械引入阻力较弱；但后端整理工序由 3,000–5,000 名高薪剪绒工（全职周薪高达 30 先令）掌控，手持 40–50 磅手工大剪。据 Thomis 转引，1806–1817 年约克郡起绒机由 5 台增至 72 台，机械驱动的剪由 100 把增至 1,462 把。域内存在显著空间分化：工会极强的利兹以和平威慑挡住机器，几乎未爆发卢德暴力；冲突集中于工会薄弱、工厂分散的哈德斯菲尔德与斯彭谷地。
-- **从保护法废除到暴力升级（1809–1813）**：1809 年议会废除逾 70 项毛纺旧法后，合法抵制渠道关闭。1812 年 1 月 19 日 Oatlands 厂纵火拉开序幕；3 月袭击 Vickerman 工场；4 月 9 日约 300 人袭击霍伯里 Foster 厂，毁坏部分生产设备和布匹；4 月 11 日约 150 人夜袭罗福尔兹厂失败致 2 死，彻底逆转战局；4 月 28 日工厂主霍斯福尔遭枪击，4 月 30 日伤重去世，5–6 月滑向夺枪潮，最终在 1813 年 1 月约克特别法庭绞死 17 人后瓦解。
-- **半乡村荒原地形与圈地张力**：斯彭谷地、霍伯里与苏特希尔（Soothill）交织着奔宁荒原、林地与驮马古道。拿破仑战争期间高地圈地达峰（如 1809 年《霍伯里圈地法》令 Foster 家族封堵习惯小径，1811 年 7 月引发拆墙抗争），1812 年春同步出现针对脱粒机与谷堆的纵火与谣言恐慌（Carlton 4 月 17 日、Soothill 5 月 10 日）。
+- **毛呢业 *Kaufsystem* 区域结构与前卢德延续性（1776–1817）**：Randall（1991）对比证明，与西英格兰绅士呢商垄断的包买外包制（*Verlagsystem*，1760 年农织已基本分离、入行门槛 £200–£500）相反，西莱丁前端（分拣至织布）由逾 3,500 名兼拥土地的独立小作坊主（*Kaufsystem*）自购羊毛、带 2–7 名帮工生产并经利兹等公共织布厅向商人“当场付现”出售，得以将 1776 年起的早期预备/纺纱机械吸纳进既有作坊而高速扩张（直接反驳原工业化线性预设）；同时该独立小生产文化与潘恩式反国家干预激进主义高度契合，促成 1790s–1807 年深刻政治化（`CLM-randall-1991-regional-structure-divergence`）。但后端整理工序由 3,000–5,000 名高薪剪绒工（全职周薪高达 30 先令）掌控，手持 40–50 磅手工大剪，其自 1776–1809 年起即通过修剪工行会（Brief Institution）与西英格兰互通资金、综合运用请愿、诉讼、罢工与威慑抵抗机械（`CLM-randall-1991-pre-luddite-continuity`）。据 Thomis 转引，1806–1817 年约克郡起绒机由 5 台增至 72 台，机械驱动的剪由 100 把增至 1,462 把。域内存在显著空间分化：工会极强的利兹以和平威慑挡住机器，几乎未爆发卢德暴力；冲突集中于工会薄弱、工厂分散的哈德斯菲尔德与斯彭谷地。
+- **从保护法废除到暴力升级（1809–1813）**：1809 年议会废除逾 70 项毛纺旧法后，合法抵制渠道关闭，利兹以外迅速推广起绒机与剪毛架，叠加 1811 年末《枢密院令》出口危机形成火药桶。1812 年 1 月 19 日 Oatlands 厂纵火拉开序幕；3 月袭击 Vickerman 工场；4 月 9 日约 300 人袭击霍伯里 Foster 厂，毁坏部分生产设备和布匹；4 月 11 日约 150 人夜袭罗福尔兹厂失败致 2 死，彻底逆转战局；4 月 28 日工厂主霍斯福尔遭枪击，4 月 30 日伤重去世，5–6 月滑向夺枪潮，最终在 1813 年 1 月约克特别法庭绞死 17 人后瓦解（Randall 指出被毁机器在数年内仍未获替换，为手工业者赢得短暂喘息期）。
+- **半乡村荒原地形、圈地张力与 1842 拔塞宪章化延续**：斯彭谷地、霍伯里与苏特希尔（Soothill）交织着奔宁荒原、林地与驮马古道。拿破仑战争期间高地圈地达峰（如 1809 年《霍伯里圈地法》令 Foster 家族封堵习惯小径，1811 年 7 月引发拆墙抗争），1812 年春同步出现针对脱粒机与谷堆的纵火与谣言恐慌（Carlton 4 月 17 日、Soothill 5 月 10 日）。此外，Thompson 从 `PRO TS 11/813/2673` 中 Baines 案控方材料讨论哈利法克斯帽商 John Baines 的政治背景。同一档号下另一案保存卢德战歌（`CLM-thompson-1968-peel-oral-tradition-historiography`）。向后延伸三十年，Frank Peel（1888/1895 `ch50`，`B级`）记录了 **1842 年 8 月拔塞暴动**由兰开夏滚动涌入西莱丁后的高度宪章政治化：8 月 14 日 Bradford Moor 万人誓言“人民宪章不成法绝不罢休”、25,000 人会师 Halifax Range Bank、赤脚女工立于军警前锋高唱《工会赞美诗》、Salterhebble 伏击押囚轻骑兵，以及 8 月 16 日 Cleckheaton 的 George Anderton 厂在职厂工联手乡邻投石驱逐外来拔塞队，对 Reid & Reid（1979）斯托克波特去政治化图景构成鲜明区域限定（`CLM-peel-1880-plug-riots-continuity`）。
 
 ### 2.2 时效关系摘要边表（Typed & Temporalized Edges）
 | 关联节点 ID | 关系类型 | 有效时段 / 情境 | 一句话关系实质摘要（防 N+1 盲跳） | 核心依据/争鸣 |
@@ -31,8 +31,8 @@ updated_at: "2026-11-21"
 | `EVT-1811-1816-luddite-risings` | `theater-of` | 1812-01 至 1813-01 | 1812年卢德运动技术替代特征最鲜明且武装冲突最烈的核心战区 | `DEB-luddism-economic-vs-political`, `CLM-thompson-1963-quasi-insurrectionary-luddism`, `CLM-thomis-1970-regional-fragmentation-war-crisis` |
 | `EVT-1812-rawfolds-mill` | `site-of` | 1812-04-11 | 斯彭谷地罗福尔兹攻厂失败导致流血转向、厂主与托利当局和解并触发暗杀与夺枪 | `DEB-luddism-economic-vs-political`, `CLM-thompson-1963-spies-archives-york-trials`, `CLM-thomis-1970-historical-efficacy-and-class-realignment` |
 | `EVT-1813-york-trials` | `adjudicated-at` | 1813-01 | 约克特别法庭集中审结西莱丁案件，绞死17人（含梅勒等）并流放6名宣誓者 | `DEB-luddism-economic-vs-political`, `CLM-thompson-1963-spies-archives-york-trials` |
-| `ORG-croppers-institution` | `regional-asymmetry` | 1796–1812 | 利兹剪绒工行会强盛足以无暴力挡机，哈德斯菲尔德与斯彭谷地工会薄弱遂转向毁机 | `DEB-luddism-economic-vs-political`, `CLM-thomis-1970-trade-union-substitute-and-henson`, `CLM-randall-1995-work-structure-and-community-tradition` |
-| `POL-1809-woollen-repeal-act` | `triggered-by` | 1809 起 | 议会一次性废除逾70项毛纺保护法，迫使西莱丁剪绒工在耗资请愿失败后转入直接行动 | `DEB-luddism-economic-vs-political`, `CLM-randall-1995-state-shift-1809-defeat`, `CLM-binfield-2004-yorkshire-nottingham-trope-expansion` |
+| `ORG-croppers-institution` | `regional-asymmetry` | 1776–1812 | 利兹剪绒工行会强盛足以无暴力挡机，1806 账簿证实其跨业跨郡互助；哈德斯菲尔德与斯彭谷地工会薄弱遂转向毁机 | `DEB-luddism-economic-vs-political`, `CLM-randall-1991-pre-luddite-continuity`, `CLM-thomis-1970-trade-union-substitute-and-henson`, `CLM-randall-1995-work-structure-and-community-tradition` |
+| `POL-1809-woollen-repeal-act` | `triggered-by` | 1809 起 | 议会一次性废除逾 70 项毛纺保护法，除利兹外迅速引发装机潮，迫使西莱丁剪绒工在耗资请愿破产后转入军事化直接行动 | `DEB-luddism-economic-vs-political`, `CLM-randall-1991-pre-luddite-continuity`, `CLM-randall-1991-regional-structure-divergence`, `CLM-randall-1995-state-shift-1809-defeat`, `CLM-binfield-2004-yorkshire-nottingham-trope-expansion` |
 | `POL-enclosure-acts` | `spatial-conflict` | 1809–1812 | 1809年《霍伯里圈地法》封堵习惯小径，夜间荒原操练构成对私有化空间的象征重夺 | `DEB-rural-vs-industrial-luddism`, `CLM-navickas-2011-moorland-topography-and-enclosure-reclamation` |
 | `PER-cartwright-william` | `flashpoint-actor` | 1812-02 至 1812-04 | 罗福尔兹厂主以武装守厂硬抗斯彭谷地剪绒工，成为约克郡强硬资方与当局合流枢纽 | `DEB-luddism-economic-vs-political`, `CLM-thomis-1970-historical-efficacy-and-class-realignment` |
 | `PER-ludd-ned` | `rhetorical-adoption` | 1812-03 至 1812-05 | 丧失成文法保护的约克郡剪绒工借用“诺丁汉修辞”，诉诸“诺丁汉卢德法庭”衡平法权 | `DEB-luddite-ideology-and-rhetoric`, `CLM-binfield-2004-yorkshire-nottingham-trope-expansion`, `CLM-binfield-2004-textual-emendation-mr-smith-letter` |
@@ -41,8 +41,10 @@ updated_at: "2026-11-21"
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：约克郡西区的许多毁机行动集中于剪绒工反对特定毛呢整理机械；西北棉织区也发生针对动力织机的行动；袭击高度精准（如 4 月 9 日霍伯里 Foster 厂绕过粗纺机专毁整理机），且自 1812 年 4 月罗福尔兹挫败后明显向人身暗杀与夺枪升级。
 - **主要解释分歧**（详参 `DEB-luddism-economic-vs-political`、`DEB-rural-vs-industrial-luddism`、`DEB-luddite-ideology-and-rhetoric`）：
-  - **[准起义与地下政治连续论 / E. P. Thompson]**：强调西莱丁承续 1800–1802 年“黑灯照（Black Lamp）”与联合不列颠人地下宣誓传统，霍伯里路边发现德斯帕德式章程、4 月后夺枪与多行业受审者构成表明运动从产业目标向半造反政治目标摆动（参见 `CLM-thompson-1963-quasi-insurrectionary-luddism`, `CLM-thompson-1963-illegal-underground-oathing-tradition`）。
+  - **[准起义、地下政治与档案口述互勘派 / E. P. Thompson (1963, 1968)]**：强调西莱丁承续 1800–1802 年“黑灯照”与联合不列颠人地下宣誓传统；1968 导言更以 `PRO TS 11/813/2673` 铁证哈利法克斯老帽商 John Baines 的潘恩派雅各宾背景与卢德战歌、以 `Radcliffe MSS 126` 印证 Mellor 狱中 39 人改革请愿，同时坦承斯彭谷地因 Rawfolds 与 Peel 钩沉而存在“史料幸存偏差”（利兹与哈德斯菲尔德秘密仍远未揭开）（参见 `CLM-thompson-1963-quasi-insurrectionary-luddism`, `CLM-thompson-1963-illegal-underground-oathing-tradition`, `CLM-thompson-1968-peel-oral-tradition-historiography`）。
   - **[实证修正与去革命化派 / Malcolm I. Thomis]**：指出 1812 年 2 月哈德斯菲尔德仅 2 起夜袭、斯彭谷地 0 起，利兹因强工会而几乎平静；5–6 月夺枪系罗福尔兹流血后自卫与后期滑向普通劫掠（约克处决 17 人中 9 人属抢枪劫财），不存在全国革命阴谋（参见 `CLM-thomis-1970-no-revolutionary-conspiracy`, `CLM-thomis-1970-decentralized-local-organization`）。
+  - **[比较工业史与前卢德延续派 / Adrian Randall]**：将约克郡 1812 卢德置于 1776–1809 三十余年毛纺反机器延续谱中，证伪“工会谈判—毁机暴力分块论”，并借约克郡 *Kaufsystem*（吸纳前期机械、契合潘恩式反干预激进主义，促成 1806/07 击败 Lascelles）与西英格兰 *Verlagsystem*（1802 威尔特郡骚动震慑延缓装机、排斥潘恩而后期接纳科贝特）的结构对照解释区域抗争分岔（参见 `CLM-randall-1991-pre-luddite-continuity`, `CLM-randall-1991-regional-structure-divergence`）。
+  - **[地方口述记忆与 1842 宪章拔塞延续派 / Frank Peel (`B级`)]**：保存 1812 年 Longroyd Bridge 作坊周六合资共读 *Leeds Mercury*、持《新约》宣誓的社区伦理记忆（须剥离维多利亚方言润色与欧文主义错置，`CLM-peel-1880-west-riding-luddite-memory-and-oath`）；并以 1842 年西莱丁拔塞暴动的高度宪章化、赤脚女工前锋及在职厂工分化限定了斯托克波特的去政治化叙事（`CLM-peel-1880-plug-riots-continuity`）。
   - **[空间劳作景观与修辞文本派 / Katrina Navickas, Kevin Binfield]**：Navickas 借 Matthew Tomlinson 日记证明西莱丁冲突跨越城乡与工农界限，将霍伯里圈地拆墙、夜间荒原操练与 Carlton/Soothill 脱粒机纵火纳入半乡村“劳作景观”保卫战（参见 `CLM-navickas-2011-semi-rural-taskscapes-defence`, `CLM-navickas-2011-agricultural-machinery-and-rumour-panic`）；Binfield 通过校勘 Mr. Smith 信（Y5）纠偏汤普森补字 `[till]`，指出原稿拉开了信中行动者与下院行动的距离，作者是否仍期待议会介入尚未判定（参见 `CLM-binfield-2004-textual-emendation-mr-smith-letter`）。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
@@ -53,6 +55,9 @@ updated_at: "2026-11-21"
 - **乡村脱粒机纵火与圈地案卷**（Navickas 2011 `[PDF pp. 8–20]`）：
   - 1809 年《霍伯里圈地法》将沿 Lupset 收费公路大片公地划归工厂主 Josiah Foster，1810 年封堵习惯小径，1811 年 7 月 4 名劳工拆毁堵路石墙被捕并于 10 月韦克菲尔德季审受审。
   - 1812 年 4 月 17 日巴恩斯利附近 Carlton（托利议员 James Stuart Wortley 庄园）及 5 月 10 日 Soothill/Birstall（粮商 Robert Wooler）先后发生脱粒机谷仓纵火，4 月 21 日副郡长 Sir Francis Lindley Wood 印发防脱粒机被毁与巡夜传单；农场主 Matthew Tomlinson 日记（4 月 26 日）直言邻居恐慌性自拆脱粒机适得其反。
+- **John Baines 档案与 1842 西莱丁拔塞暴动记录**（Thompson 1968 `ch05#L261-L320`; Peel 1895 `ch50#L95-L290`, `B级`）：
+  - 国库律师档案 `PRO TS 11/813/2673`（*Rex v. C. Milnes & W. Blakeborough*）证实哈利法克斯老帽商 John Baines 系“臭名昭著反政府”的潘恩派雅各宾，并留存与 Peel 所录同风格的卢德战歌；
+  - 1842 年 8 月 14–18 日拔塞潮涌入 Halifax/Huddersfield/Dewsbury（一日放掉 36 座锅炉，矿井先撤出井下工人与矿马再拔塞）及 Cleckheaton（8 月 16 日 George Anderton 厂工投石驱逐外来拔塞队，8 月 18 日军警鸣枪冲散 5,000–6,000 人并捕 19 人，年龄 14–39 岁、横跨织工/矿工/呢布匠/机械工/染工/起绒工）。
 - **核心档案直引**：
   - 1812 年 3 月 20 日致哈德斯菲尔德治安官 Joseph Radcliffe 信（Y7，Binfield 2004 `[PDF pp. 243–244]`）：“Take notice that a Declaration was this Day filed against you in Ludds Court at Nottingham, and unless you remain* neutral judgment will immediately be signd against you for Default... for our Court is not Governd by Terms But Equity.”
   - 1812 年 3 月 9/10 日致希尔恩德史密斯先生信（Y5，Binfield 2004 `[PDF pp. 88–89]`）：“The House of Commons passes an Act to put down all Machinery hurtful to Commonality, and repeal that to hang Frame Breakers. But We. We petition no more that won’t do fighting must.”

@@ -20,7 +20,7 @@ perspectives_missing:
   - quantitative-cliometric
   - structural-functionalist
   - bourdieusian-field
-updated_at: "2026-11-21"
+updated_at: "2026-11-22"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -29,25 +29,25 @@ E. P. 汤普森（1971）由 18 世纪粮食暴动提炼的群众经济正当性
 ## [T2] 核心脉络、时效关系边表与学术争鸣光谱
 
 ### 2.1 核心演化脉络 / 结构特征
-- **起源：18 世纪粮食市场与家长制法权（Thompson 1963/1971）**：民众抗争并非饥饿驱动的本能痉挛，而是立足于传统社会规范、公平价格共识与都铎/斯图亚特家长制保护法的正当性行动；1811–1813 年恰是旧家长制立法骤然废弛、自由放任政治经济学被强加于工人的历史分水岭。
-- **拓展：工业道德经济与“道德-经济政体”（Randall 1995 / Binfield 2004）**：Randall 将道德经济系统延伸至毛纺与针织业，工匠把创新机器资本家比作粮市“囤积倒爷（forestaller and regrater）”，提出“技艺即财产”并主张对机器征税与分阶段管制；Binfield 则进一步指出东米德兰针织工并非诉诸抽象习俗，而是直接援引 1663 年查理二世《针织工公司皇家特许状》将道德经济转化为自治的“道德-经济政体”。
+- **起源、操作化定义与“习惯抗争场域”（Thompson 1963/1971/1991）**：在《共有的习惯》第四章（原刊 1971），汤普森破除经济史“阵发论（spasmodic view）”与罗斯托“社会张力图”，将道德经济操作化为 18 世纪粮食骚乱中受**“合法化倾向（legitimising notion）”**指引的有纪律直接行动（如 `taxation populaire` 限价行动），即民众对 1580–1630《政令汇编》等家长制市场规制实施“有选择的重建”，使当局在一定程度上成为人民诉求的“囚徒”（`CLM-thompson-1991-moral-economy-legitimation`）；第一章更指出“习惯（custom）”绝非静态“古俗遗存”，而是对立利益集团激烈竞逐的**动态抗争场域（arena of contestation）**，构成形式保守、内容反叛的“难以控制的传统文化”悖论（`CLM-thompson-1991-custom-arena-of-contestation`）。1811–1813 年恰是旧家长制立法骤然废弛、自由放任政治经济学被强加于工人的历史分水岭。
+- **第五章防泛化红线与工业“三方契约”拓展（Thompson 1991 / Randall 1991, 1995 / Binfield 2004）**：汤普森在 1991 年新撰的第五章严厉划界：自身原初用法严格限于缺粮危机中围绕必需品市场获取权的对抗、制度规范与特定阶层力量均衡，批驳 Keith Snell 把抽象“价值观”抽离历史架构泛化为道德经济，但点名肯定 Randall 经严谨再定义后的工业拓展（`CLM-thompson-1991-moral-economy-boundaries`）。Randall（1991, 1995）遂将其机制化为由 70 余项毛纺法规加固的**“劳—资—国家裁判”三方契约（industrial moral economy）**——工匠并非否定资本主义雇佣本身，而是反对越轨的“不体面雇主（dishonourable men）”、主张“技艺即财产”与机器分阶段管制，同时也清醒揭示其双刃剑效应：既赋予强悍抗争合法性，又因对“体面呢商”与官方仲裁的残余期待延缓了清晰阶级对立意识的成型（`CLM-randall-1991-industrial-moral-economy`）。Binfield（2004）进一步指出东米德兰针织工直接援引 1663 年皇家特许状将其转化为自治的“道德-经济政体”。
 - **空间与日常延展（Navickas 2011）**：奔宁山区农场主（如 Matthew Tomlinson 1812 年坚持平价售粮平息民怨）与双重经济织工对土地“使用价值”的捍卫，显示道德经济同时贯穿市集、工坊与公地劳作景观。
 
 ### 2.2 时效关系摘要边表（Typed & Temporalized Edges）
 | 关联节点 ID | 关系类型 | 有效时段 / 情境 | 一句话关系实质摘要（防 N+1 盲跳） | 核心依据/争鸣 |
 | :--- | :--- | :--- | :--- | :--- |
-| `CON-luddism` | `legitimacy-core` | 1811–1817 价值正当性 | 构成经典卢德抗争对抗自由放任市场的核心伦理与法权话语框架，并衍生出替代性政治经济学 | `DEB-luddite-ideology-and-rhetoric`, `CLM-thompson-1963-paternalism-vs-laissez-faire`, `CLM-randall-1995-selective-restraint-and-moral-economy` |
-| `CON-machine-breaking` | `normative-restraint` | 1776–1817 分级升级逻辑 | Randall的若干行业案例显示有选择、分阶段的毁机和地方同情；Roberts同时记录东米德兰乡村纵火及针对个人的暴力 | `DEB-luddism-economic-vs-political`, `CLM-randall-1995-selective-restraint-and-moral-economy` |
-| `CON-collective-bargaining-by-riot` | `theoretical-tension` | 1952–1995 史学范式演进 | 超越霍布斯鲍姆工具理性式的“暴动谈判”，强调工匠不仅讨价还价，更在捍卫习惯法权与生活方式 | `DEB-luddism-economic-vs-political`, `CLM-randall-1995-selective-restraint-and-moral-economy`, `CLM-thomis-1970-historical-efficacy-and-class-realignment` |
-| `CON-task-scape` | `spatial-counterpart` | 1809–1817 城乡公地防卫 | 奔宁山区双重经济织工对土地与公地使用价值的执念，构成道德经济在半乡村地理空间中的物质延展 | `DEB-rural-vs-industrial-luddism`, `CLM-navickas-2011-semi-rural-taskscapes-defence` |
-| `POL-1809-woollen-repeal-act` | `institutional-rupture` | 1809 立法骤转 | 议会一次性废除逾 70 项毛纺管制法（含《爱德华六世法》），标志着国家彻底抛弃家长制仲裁而倒向资本 | `DEB-luddism-economic-vs-political`, `CLM-randall-1995-state-shift-1809-defeat` |
+| `CON-luddism` | `legitimacy-core` | 1811–1817 价值正当性 | 构成经典卢德抗争对抗自由放任市场的核心“合法化倾向”与习惯抗争场域，并衍生出替代性政治经济学 | `DEB-luddite-ideology-and-rhetoric`, `CLM-thompson-1963-paternalism-vs-laissez-faire`, `CLM-thompson-1991-custom-arena-of-contestation`, `CLM-randall-1995-selective-restraint-and-moral-economy` |
+| `CON-machine-breaking` | `normative-restraint` | 1776–1817 分级升级逻辑 | Randall 的毛纺案例显示在工业道德经济三方契约下呈选择性、分级毁机与地方同情；Roberts 同时记录东米德兰乡村纵火及针对个人的暴力 | `DEB-luddism-economic-vs-political`, `CLM-randall-1991-industrial-moral-economy`, `CLM-randall-1995-selective-restraint-and-moral-economy` |
+| `CON-collective-bargaining-by-riot` | `theoretical-tension` | 1952–1995 史学范式演进 | 超越霍布斯鲍姆工具理性式的“暴动谈判”，强调工匠不仅讨价还价，更在捍卫习惯法权与生活方式，但须受 Thompson 第五章防泛化边界约束 | `DEB-luddism-economic-vs-political`, `CLM-thompson-1991-moral-economy-legitimation`, `CLM-thompson-1991-moral-economy-boundaries`, `CLM-randall-1995-selective-restraint-and-moral-economy` |
+| `CON-task-scape` | `spatial-counterpart` | 1809–1817 城乡公地防卫 | 奔宁山区双重经济织工对土地与公地使用价值的执念，构成习惯抗争场域与道德经济在半乡村空间的物质延展 | `DEB-rural-vs-industrial-luddism`, `CLM-navickas-2011-semi-rural-taskscapes-defence`, `CLM-thompson-1991-custom-arena-of-contestation` |
+| `POL-1809-woollen-repeal-act` | `institutional-rupture` | 1809 立法骤转 | 议会一次性废除逾 70 项毛纺管制法（含《爱德华六世法》），宣告“劳—资—国家裁判”三方契约崩解、国家公然抛弃仲裁倒向资本 | `DEB-luddism-economic-vs-political`, `CLM-randall-1991-industrial-moral-economy`, `CLM-randall-1995-state-shift-1809-defeat` |
 | `POL-1812-frame-breaking-act` | `legal-collision` | 1812 法权正面冲突 | 国家以死刑法强力保护机器私产，而拉德福德 M10 宣言援引 1663 特许状反宣称旧毁机重罪法无效 | `DEB-luddite-ideology-and-rhetoric`, `CLM-binfield-2004-midlands-charter-legality`, `CLM-thompson-1963-paternalism-vs-laissez-faire` |
 | `LOC-nottinghamshire` | `charter-anchor` | 1663–1812 东米德兰 | 依托 1663 特许状（及 1808 王座法庭胜诉）将道德经济具象化为法律政体，但 Roberts 提示其覆盖范围偏重城市工匠 | `DEB-luddite-ideology-and-rhetoric`, `CLM-binfield-2004-midlands-charter-legality`, `CLM-roberts-2017-violent-rural-notts-vs-constitutional-myth` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：18 世纪末至 19 世纪初英国工匠绝非缺乏经济逻辑的原始暴徒，其诉求普遍援引具体旧法（如 1551–52 爱德华六世法、1563 伊丽莎白工匠法令、1663 查理二世特许状、1773 斯皮特菲尔兹法）与行业定价先例。
 - **主要解释分歧**（详参 `DEB-luddism-economic-vs-political`、`DEB-luddite-ideology-and-rhetoric`、`DEB-rural-vs-industrial-luddism`）：
-  - **[道德经济主流派 / E. P. Thompson, Adrian Randall]**：主张道德经济并非保守怀旧，而是既向后援引旧法又向前开启最低工资、十小时法案与分阶段机器管制的“替代性政治经济学”（`CLM-thompson-1963-paternalism-vs-laissez-faire`, `CLM-randall-1995-selective-restraint-and-moral-economy`）。
+  - **[道德经济原典划界与工业三方契约派 / E. P. Thompson, Adrian Randall]**：Thompson（1991）在奠定“合法化倾向”与“习惯抗争场域”的同时，在第五章明确画下防泛化红线——拒绝 Keith Snell 把抽象“价值观”稀释为道德经济，指出非货币准则往往是在抵制自由市场合理化时才自觉为道德经济，同时点名肯定 Randall 的工业再定义（`CLM-thompson-1991-moral-economy-legitimation`, `CLM-thompson-1991-moral-economy-boundaries`, `CLM-thompson-1991-custom-arena-of-contestation`）；Randall（1991, 1995）则揭示毛纺业“劳—资—国家裁判”三方契约在赋予替代性政治经济学合法性的同时，也带有延缓阶级意识清醒的双刃剑边界（`CLM-randall-1991-industrial-moral-economy`, `CLM-randall-1995-selective-restraint-and-moral-economy`）。
   - **[法权修辞具象化派 / Kevin Binfield]**：提示在东米德兰不应把道德经济泛化为模糊“习俗”，其核心支点是成文特许状所赋能的“道德-经济政体”；而约克郡在 1809 年丧失成文法后则面临习惯合法性危机（`CLM-binfield-2004-midlands-charter-legality`, `CLM-binfield-2004-yorkshire-nottingham-trope-expansion`）。
   - **[实证修正与乡村粗糙文化批评派 / Malcolm Thomis, Matthew Roberts]**：Thomis 质疑将三大异质战区统一归入“家长制 vs 自由放任危机点”，指出战争封锁与饥荒粮价才是共同主因，且残余手工业的替代性政治经济学无力主导工业化大势（`CLM-thomis-1970-regional-fragmentation-war-crisis`, `CLM-thomis-1970-historical-efficacy-and-class-realignment`）；Roberts 进一步指出诺丁汉乡村针织工的纵火、白昼暴动与粗糙文化远超克制守法的道德经济宪政图景（`CLM-roberts-2017-violent-rural-notts-vs-constitutional-myth`）。
 
@@ -58,5 +58,7 @@ E. P. 汤普森（1971）由 18 世纪粮食暴动提炼的群众经济正当性
    - **1663 查理二世《针织工公司皇家特许状》**：授权稽查并销毁欺诈劣质织机与成品；1808 年公司在王座法庭诉 William Payne 胜诉，使其在 1811–1812 年仍具鲜活法权效力（Binfield 2004, `pp. 21-32, 90-91`）。
 2. **关键原典直引**：
    - Thompson (1963): “人们争执的是资本家有没有破坏行业习俗的‘自由’，而不管他用什么方法——是新机器、工厂制，还是靠无约束的竞争、降低工资、低价出售打倒对手和降低工艺水平等等。” (`第十四章《替天行道》`, `ch20#L474`)
+   - Thompson (1991): “18世纪，习惯是赋予几乎任何请求权、习惯做法和惯例的合法性的修辞……‘传统’一词使人联想到的是稳定持久，而与此截然相反，习惯是一个变动的充满争论的领域，对立的利益集团在此提出冲突的要求。” (`第一章`, `p. 6`)；“如果这个术语延伸应用于其他相关内容，那么，它必须重新定义或它将在某种意义上失去中心。阿德里安·兰德尔（Adrian Randall）在18世纪把它应用于《格洛斯特郡织工的工业道德经济学》一文时，就曾这样重新给它下过定义。” (`第五章`, `p. 337`)
+   - Randall (1991): `"The moral economy was an economy of free men, not slaves, but also of men who accepted a subordinate relationship within a capitalist system."` (`Ch. 8`, `p. 256`)
    - Randall (1995): `"Besides, they argued that the labourer's skills were his property and as such merited every bit as much protection and regard as the innovator's property in the machine."` (`p. 71`)
    - Binfield (2004): `"Luddite declarations are especially good examples of the Luddites’ appropriation of official discourse, repeated in the course of transforming the moral economy into a moral-economic polity."` (`p. 25`)

@@ -21,7 +21,7 @@ perspectives_missing:
   - structural-functionalist
   - bourdieusian-field
   - neo-luddite-ecological
-updated_at: "2026-11-21"
+updated_at: "2026-11-22"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -30,39 +30,42 @@ updated_at: "2026-11-21"
 ## [T2] 核心脉络、时效关系边表与学术争鸣光谱
 
 ### 2.1 核心演化脉络 / 结构特征
-- **第一期：历史原初形态（1811–1817）**：发端于诺丁汉郡针织工反降薪与反劣质裁片袜（`cut-ups`），迅速扩展至约克郡西区剪绒工抗击起绒机/剪切机及兰开夏棉织工抗议动力织机与粮价危机；三大战区产业结构与法权传统迥异，而以自我命名“Ned Ludd”构成跨区话语连续体。
-- **第二期：维多利亚小说化与污名定型（1830s–1959）**：保密誓言造成的档案空白被《雪莉》（1849）等中产文学填充，“Luddite”经 1959 年 C. P. Snow“两种文化”演讲最终固化为“愚昧反技术者”贬义词。
-- **第三期：史学重估、空间转向与劳动过程再激活（1952–2030）**：经 Hobsbawm 与 Thompson 翻转污名后，经历 Thomis 实证修正、Randall 道德经济扩展、Binfield 文本校勘、Navickas/Roberts 乡村空间重塑，直至当代 Mueller 与 Acemoglu/Johnson 重启关于自动化与劳工权力的跨世纪对话。
+- **第一期：历史原初形态与一手档案定性（1811–1817）**：发端于诺丁汉郡针织工反降薪与反劣质裁片袜（`cut-ups`），迅速扩展至约克郡西区剪绒工抗击起绒机/剪切机及兰开夏棉织工抗议动力织机与粮价危机；英国国家档案馆 `HO 40/1/1` 与 `HO 42/119, 120, 95`（`S级`）铁证了约克精准毁机、诺丁汉“足价”道德经济标尺（迫使受害袜商附表自证足价）与 Clifton 送还错拿布匹的克制，同时记录了 1812 年 2 月初查无外地组织唆使及 1808 Royton 织工合宪反战分化（`CLM-tna-ho42-luddite-primary-demands-and-surveillance`）。从宏观比较史看，1811–1816 恰落于“工作与社区尚未彻底割裂 + 国家禁社且拒扩选举权”（Katznelson 1986）以及 1791–1816 新旧抗争剧目并存的夹层（Tilly 2004）。
+- **第二期：维多利亚小说化与污名定型（1830s–1959）**：保密誓言造成的档案空白被《雪莉》（1849）等中产文学与企业主进步意识形态填充，“Luddite”经 1959 年 C. P. Snow“两种文化”演讲最终固化为“愚昧反技术者”贬义词。
+- **第三期：史学重估、比较社会学重绘与当代再激活（1952–2030）**：经 Hobsbawm（1952, 1959, 1962）与 Thompson（1963, 1968）翻转污名后，历经 Perry Anderson（1964, 1987）贵族霸权与“早熟无产阶级/法团意识”结构挑战、Thomis（1970）实证修正、Katznelson & Zolberg（1986）阶级形成四层次与反例外论、Tilly（1995, 2004）国家能力/信任网络/WUNC 剧目定标、Randall 道德经济扩展、Binfield 文本校勘、Navickas/Roberts 乡村空间重塑、Efstathiou（2014）史学反思，直至当代 Mueller、Acemoglu/Johnson 与 Merchant（2023，`B级`）重启跨世纪对话。
 
 ### 2.2 时效关系摘要边表（Typed & Temporalized Edges）
 | 关联节点 ID | 关系类型 | 有效时段 / 情境 | 一句话关系实质摘要（防 N+1 盲跳） | 核心依据/争鸣 |
 | :--- | :--- | :--- | :--- | :--- |
-| `EVT-1811-1816-luddite-risings` | `manifested-in` | 1811–1817 经典爆发期 | 卢德主义历史原型的集中经验载体，横跨东米德兰、约克西区与兰开夏三战区 | `DEB-luddism-economic-vs-political`, `CLM-thompson-1963-quasi-insurrectionary-luddism` |
+| `EVT-1811-1816-luddite-risings` | `manifested-in` | 1811–1817 经典爆发期 | 卢德主义历史原型的集中经验载体，横跨东米德兰、约克西区与兰开夏三战区，处于新旧剧目过渡夹层 | `DEB-luddism-economic-vs-political`, `CLM-thompson-1963-quasi-insurrectionary-luddism`, `CLM-tilly-2004-sm-inventions-1768-1834-vs-direct-action`, `CLM-tna-ho42-luddite-primary-demands-and-surveillance` |
 | `PER-ludd-ned` | `eponym-symbol` | 1811–1817 自我命名期 | 作为有机同名化词（中部）与外来转喻（西北），贯通三大战区话语连续体与亚文化威慑 | `DEB-luddite-ideology-and-rhetoric`, `CLM-binfield-2004-discursive-continuity-eponym`, `CLM-jones-2006-mythmaking-carnival-subculture` |
-| `CON-machine-breaking` | `core-tactic` | 1811–1817 核心策略 | 选择性破坏特定降薪/去技能化机器是其标志战术，但并存请愿、罢工与乡村纵火连续谱 | `DEB-luddism-economic-vs-political`, `CLM-randall-1995-selective-restraint-and-moral-economy`, `CLM-navickas-2011-incendiarism-ancillary-continuum` |
-| `CON-moral-economy` | `normative-frame` | 1776–1817 家长制解体关头 | 以“技艺即财产”与 1663 特许状等习惯合法性对抗自由放任政治经济学，形成道德-经济政体 | `DEB-luddite-ideology-and-rhetoric`, `CLM-thompson-1963-paternalism-vs-laissez-faire`, `CLM-binfield-2004-midlands-charter-legality` |
-| `CON-task-scape` | `spatial-grounding` | 1811–1817 半乡村抗争 | 扎根奔宁山区双重经济织工劳作景观与诺丁汉乡村权宜生计收缩，借地形阻力对抗国家镇压 | `DEB-rural-vs-industrial-luddism`, `CLM-navickas-2011-semi-rural-taskscapes-defence`, `CLM-roberts-2017-rural-geography-and-terrain-friction` |
-| `CON-neo-luddism` | `reception-divergence` | 1960s–2030 现代再挪用 | 经冷战液态技术与 1990s 逆向构词演变为新卢德主义，学界就其属文化断裂抑或阶级连续谱激烈交锋 | `DEB-luddism-to-neo-luddism-continuity`, `CLM-jones-2006-luddite-to-neo-luddism-discontinuity`, `CLM-mueller-2021-high-tech-luddism-and-decelerationist-politics` |
-| `POL-1799-1800-combination-acts` | `institutional-catalyst` | 1799–1824 禁社期 | 压制合法结社，在汤普森看来促成雅各宾地下传统与非法工会合流，在托米斯看来迫使工人转向毁机替代 | `DEB-luddism-economic-vs-political`, `CLM-thompson-1963-illegal-underground-oathing-tradition`, `CLM-thomis-1970-trade-union-substitute-and-henson` |
+| `CON-machine-breaking` | `core-tactic` | 1811–1817 核心策略 | 选择性破坏特定降薪/去技能化机器是其标志战术，区别于 1818–34 公开 WUNC 社会运动剧目，亦并存请愿与乡村纵火 | `DEB-luddism-economic-vs-political`, `CLM-randall-1995-selective-restraint-and-moral-economy`, `CLM-tilly-2004-sm-wunc-and-campaign-repertoire`, `CLM-hobsbawm-1962-labouring-poor-three-paths-and-labour-movement` |
+| `CON-moral-economy` | `normative-frame` | 1776–1817 家长制解体关头 | 以“足价”、“技艺即财产”与 1663 特许状等习惯合法性对抗自由放任政治经济学，形成道德-经济政体 | `DEB-luddite-ideology-and-rhetoric`, `CLM-tna-ho42-luddite-primary-demands-and-surveillance`, `CLM-thompson-1963-paternalism-vs-laissez-faire`, `CLM-binfield-2004-midlands-charter-legality` |
+| `CON-task-scape` | `spatial-grounding` | 1811–1817 半乡村抗争 | 扎根工作与社区尚未彻底割裂的奔宁劳作景观与诺丁汉乡村权宜生计收缩，借地形阻力对抗镇压 | `DEB-rural-vs-industrial-luddism`, `CLM-navickas-2011-semi-rural-taskscapes-defence`, `CLM-roberts-2017-rural-geography-and-terrain-friction`, `CLM-katznelson-1986-state-regime-and-work-community-split` |
+| `CON-neo-luddism` | `reception-divergence` | 1960s–2030 现代再挪用 | 经冷战液态技术与 1990s 逆向构词演变为新卢德主义，当代在阶级连续谱、公共史反转与市场派偏见重译间激烈交锋 | `DEB-luddism-to-neo-luddism-continuity`, `CLM-jones-2006-luddite-to-neo-luddism-discontinuity`, `CLM-mueller-2021-high-tech-luddism-and-decelerationist-politics`, `CLM-donovan-2020-modern-luddites-as-prejudice-against-human-capital` |
+| `POL-1799-1800-combination-acts` | `institutional-catalyst` | 1799–1824 禁社期 | 国家排斥诱发工人“信任网络屏蔽”与传统行会盟誓转向保密，在汤普森看来促成雅各宾合流，至 1824 废法始解锁公开社团 | `DEB-luddism-economic-vs-political`, `CLM-thompson-1963-illegal-underground-oathing-tradition`, `CLM-hobsbawm-1959-ritual-and-secret-oaths`, `CLM-tilly-2004-trust-networks-and-public-politics` |
 | `POL-1809-woollen-repeal-act` | `institutional-catalyst` | 1809 后约克西区 | 一次性废除逾 70 项毛纺管制法规，堵死剪绒工合法申诉渠道并直接催生约克郡卢德转向暴力与“诺丁汉修辞” | `DEB-luddism-economic-vs-political`, `CLM-randall-1995-state-shift-1809-defeat`, `CLM-binfield-2004-yorkshire-nottingham-trope-expansion` |
-| `POL-1812-frame-breaking-act` | `state-repression` | 1812-03-20 至 1813-12-20 | 将特定针织、织袜和蕾丝业毁坏行为定为死罪以威慑抗争，但 Thomis 指出严刑反阻塞线人情报，真正终结运动依赖经济回暖与精准缉捕 | `DEB-luddism-economic-vs-political`, `CLM-thomis-1970-law-order-and-suppression-limits` |
+| `POL-1812-frame-breaking-act` | `state-repression` | 1812-03-20 至 1813-12-20 | 将特定针织、织袜和蕾丝业毁坏行为定为死罪以威慑抗争，折射拿破仑战期“高国家能力—低受保护协商”的镇压底色 | `DEB-luddism-economic-vs-political`, `CLM-thomis-1970-law-order-and-suppression-limits`, `CLM-tilly-2004-british-state-capacity-and-contention` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
-- **经验共识**：原初卢德分子并非盲目反一切技术的愚昧暴民，本身多为熟练技术从业者（`technologists`），攻击目标高度选择性；三大战区（诺丁汉针织、约克郡剪绒、兰开夏棉织）在产业结构、机器性质与暴力烈度上存在显著区域差异；1812 年夏当局调动约 12,000 名正规军驻防骚乱地区。
+- **经验共识**：原初卢德分子并非盲目反一切技术的愚昧暴民，本身多为熟练技术从业者（`technologists`），攻击目标高度选择性（获 `HO 40/1/1` 与 `HO 42/119, 120` `S级` 一手证实）；三大战区产业结构与暴力烈度显著分化；1812 年夏当局调动约 12,000 名正规军驻防骚乱地区。
 - **主要解释分歧**（详参 `DEB-luddism-economic-vs-political`、`DEB-rural-vs-industrial-luddism`、`DEB-luddite-ideology-and-rhetoric`、`DEB-luddism-to-neo-luddism-continuity`）：
-  - **[马克思主义社会史 / E. P. Thompson]**：定性为家长制解体关头、与地下雅各宾宣誓传统合流的“半造反/准起义运动”及“人民自己的运动”（`CLM-thompson-1963-quasi-insurrectionary-luddism`）。
-  - **[实证修正派 / Malcolm Thomis]**：严格界定“狭义卢德”为 1811–1816 刻意毁机政策，否定全国革命阴谋与跨郡组织，归因于拿破仑战争封锁与行业衰退，视毁机为工会替代品（`CLM-thomis-1970-no-revolutionary-conspiracy`, `CLM-thomis-1970-regional-fragmentation-war-crisis`）。
-  - **[工业道德经济与文本修辞派 / Adrian Randall, Kevin Binfield]**：强调劳动组织与社区抗争传统决定抵抗强度（`CLM-randall-1995-work-structure-and-community-tradition`），将卢德界定为借“Ned Ludd”命名贯通的区域差异化“话语连续体”（`CLM-binfield-2004-discursive-continuity-eponym`）。
-  - **[空间与乡村史派 / Katrina Navickas, Matthew Roberts]**：颠覆城市工业/温和宪政共识，指出卢德深嵌于半乡村劳作景观、84,475 英亩圈地后的权宜生计收缩与高频纵火的乡村“粗糙文化”（`CLM-navickas-2011-semi-rural-taskscapes-defence`, `CLM-roberts-2017-violent-rural-notts-vs-constitutional-myth`）。
-  - **[当代文化接受史 vs 阶级构成派 / Steven Jones vs Gavin Mueller]**：前者强调历史卢德与 1990s 消费型新卢德的根本断裂（`CLM-jones-2006-luddite-to-neo-luddism-discontinuity`）；后者将毁机重释为克服物理分散的“政治阶级构成”实践，重建两百年反自动化阶级连续谱（`CLM-mueller-2021-luddism-as-class-composition`）。
+  - **[马克思主义社会史 / E. P. Thompson & Eric Hobsbawm]**：Thompson 定性为“半造反/准起义”政治文化实践（`CLM-thompson-1963-quasi-insurrectionary-luddism`）；Hobsbawm 则既首倡“暴动谈判”，又在（1959/1962）将其嵌入“前政治”暴民过渡期（1850 游戏规则分水岭）、行会保密仪式祛魅（政府误读盟誓）与熟练工匠先锋三层复合工运之中（`CLM-hobsbawm-1959-prepolitical-mob-and-transition`, `CLM-hobsbawm-1959-ritual-and-secret-oaths`, `CLM-hobsbawm-1962-labouring-poor-three-paths-and-labour-movement`）。
+  - **[西方马克思主义结构史 / Perry Anderson]**：反驳汤普森，认为工业资产阶级自始向贵族霸权靠拢，1811–1848 早期无产阶级因“早熟”撞上理论匮乏而于 1848 留下“伟大记忆却无组织遗产”，英国工运随后长期深陷“法团阶级意识”（`CLM-anderson-1964-early-industrialization-aristocratic-hegemony`, `CLM-anderson-1964-premature-proletariat-corporate-consciousness`, `CLM-anderson-1987-thompson-debate-and-corporate-labour-limits`）。
+  - **[比较历史社会学与史学反思派 / Ira Katznelson, Charles Tilly & Christos Efstathiou]**：Katznelson 拆解阶级形成四层次、反对英国“例外论”并凸显国家政体与工作—社区耦合（`CLM-katznelson-1986-four-levels-of-class-formation`, `CLM-katznelson-1986-critique-of-english-model-and-exceptionalism`, `CLM-katznelson-1986-state-regime-and-work-community-split`）；Tilly（2004a/b）以“高能力—低协商”国家、信任网络屏蔽与 WUNC/社会运动三要素精准区分卢德直接行动与 1818–34 现代社会运动（`CLM-tilly-2004-british-state-capacity-and-contention`, `CLM-tilly-2004-trust-networks-and-public-politics`, `CLM-tilly-2004-sm-wunc-and-campaign-repertoire`, `CLM-tilly-2004-sm-inventions-1768-1834-vs-direct-action`）；Efstathiou 剖析汤普森人民阵线政治底色及其性别、帝国盲区（`CLM-efstathiou-thompson-agency-consciousness-and-blindspots`, `CLM-efstathiou-thompson-popular-front-and-new-left-politics`）。
+  - **[实证修正、工业道德经济与文本/空间史派 / Thomis, Randall, Binfield, Navickas, Roberts]**：Thomis 界定“狭义卢德”为战时衰退下的工会替代品（`CLM-thomis-1970-no-revolutionary-conspiracy`）；Randall 与 Binfield 凸显劳动组织结构与“Ned Ludd”话语连续体；Navickas 与 Roberts 重塑半乡村劳作景观、权宜生计收缩与高频纵火的乡村“粗糙文化”。
+  - **[当代接受史、阶级连续谱与公共话语派 / Jones, Mueller, Merchant (`B级`), Donovan (`B级`)]**：Jones 强调 1990s 新卢德的文化断裂；Mueller 将毁机重释为“政治阶级构成”实践；Merchant（`B级`）反转“企业主胜利 vs 卢德失败”公共史神话（`CLM-merchant-2023-entrepreneurs-vs-luddites-legacy`）；Donovan（`B级`）则将当代卢德贬为排斥人力资本的非理性偏见（`CLM-donovan-2020-modern-luddites-as-prejudice-against-human-capital`）。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
-1. **词源与首发锚点**：据 *Nottingham Review* 记载，“Luddites”一词于 1811 年 11–12 月诺丁汉郡布尔韦尔森林集会前后首见报端；1811 年 11 月 8 日致布尔韦尔袜商 Mr H 的恐吓信（M2）是 Binfield 所编诺丁汉一带最早的一批卢德文献之一；1813 年 George Beaumont 传单则记录了莱斯特郡拉夫伯勒织袜工 Edward/Ned Ludd 怒毁袜机的民间口头禅（`"Ned Ludd it"`）（Binfield 2004, `pp. 6-9`; Jones 2006, `pp. 47, 54-55`）。
+1. **词源、一手内政部档案（`S级`）与跨学派定标**：
+   - **词源与首发锚点**：据 *Nottingham Review*，“Luddites”一词于 1811 年 11–12 月布尔韦尔森林集会前后首见报端；1811-11-08 致 Mr H 恐吓信（M2）属最早文献之一（Binfield 2004, `pp. 6-9`; Jones 2006, `pp. 47, 54-55`）。
+   - **TNA `HO 42` 一手定性（`S级`）**：`HO 42/119 f.135`（1812-01-25）中受害袜商 Braithwaite 与市政委员会不得不刊登 3 名在职工匠具名认证的“足价”明细表以自证清白；`HO 42/120 f.3-4`（1812-02-06）治安官 Baker 确认“对低价袜商的怨恨”为核心动因、Clifton 毁机者次日送还错拿布匹，且严查外地组织唆使未获证据（`CLM-tna-ho42-luddite-primary-demands-and-surveillance`）。
+   - **与现代社会运动（WUNC）及四层次阶级形成的界线**：Tilly（2004）强调 1811–1816 夜间毁机缺乏持续公开运动+社团剧目+WUNC 三要素合体，属 1791–1816 新旧剧目并存期；Katznelson（1986）提醒不可从无产阶级化（C1）自动推导集体革命行动（C4），须考察工作—社区格局（C2）与国家政体中介。
 2. **概念排雷（严禁跨期倒推）**：
-   - 严禁把 19 世纪中叶后自由派与 1959 年 C. P. Snow 固化的“愚昧恐技者”含义倒推给 1811–1817 年熟练工匠；
-   - 亦须警惕 Thomis 所警示的“泛卢德化”——在分析具体史实时应区分 1811–1816 狭义毁机与同步发生的粮食暴动、议会改革及 1817 年彭特里奇起义，同时兼顾 Navickas/Roberts 对乡村辅助性抗议连续谱的实证发现。
+   - 严禁把 19 世纪中叶后自由派与 1959 年 C. P. Snow 固化的“愚昧恐技者”含义（或 Donovan 2020 的“反人力资本偏见”比喻）倒推给 1811–1817 年熟练工匠；
+   - 亦须警惕将 1811–1816 狭义毁机与现代 WUNC 社会运动或 1848 后“法团工党主义”混为一谈，并严守 Anderson 所注葛兰西式 `corporate`（行会防御意识）与国家 `corporatism` 的界线。
 3. **关键原典直引**：
    - Thompson (1963): “尽管工业中的特殊疾苦是它的原因，卢德运动却是个半造反运动，它一直摆动在未来的革命目标的边缘上。” (`第十四章《替天行道》`, `ch20#L493`)
+   - Perry Anderson (1964): `"The tragedy of the first proletariat was not, as has so often been said, that it was immature; it was rather that it was in a crucial sense premature."` (`p. 33`)
    - Thomis (1970): `"They were rather the people who broke machinery as a deliberate, calculated policy in a particular historical period, the years 1811-16."` (`pp. 27–28`)
    - Binfield (2004): `"Despite the variety, Luddite discourse can be understood as a more or less continuous practice deriving from one forceful exercise of naming—the creation of the eponym 'Ned Ludd.'"` (`p. 6`)
-   - Jones (2006): `"the historical Luddites were themselves technologists — that is, they were skilled machinists and masters of certain specialized technes"` (`p. 9`)

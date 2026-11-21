@@ -18,7 +18,7 @@ perspectives_missing:
   - ethnographic-micro
   - bourdieusian-field
   - structural-functionalist
-updated_at: "2026-11-21"
+updated_at: "2026-11-22"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -27,31 +27,32 @@ updated_at: "2026-11-21"
 ## [T2] 核心脉络、时效关系边表与学术争鸣光谱
 
 ### 2.1 核心演化脉络 / 结构特征
-- **思想与技术前史：从工厂铃声到“信息化（Informating）”（1800s–1988）**：早期工业革命工厂制以铃声、汽笛与监工剥夺手织工自主工时（Thompson 1963）；20 世纪后期计算机进入办公室后，Shoshana Zuboff（1988）提出“信息化”概念，指出数字系统在自动化劳动的同时将一切操作转为实时可见数据流，构建起福柯式“数字全景敞视监狱”。
-- **当代形态：分钟级监控与“假自动化”生态（2010s–2030）**：在仓储物流（亚马逊扫码器）、零工平台、客服与白领办公场景中，AI 与算法实施分钟级甚至秒级追踪（Acemoglu & Johnson 2024）；与此同时，大量标榜全自动的 AI 实为“波将金 AI（Potemkin AI）”或“假自动化（fauxtomation）”，背后依赖全球计件微任务“幽灵劳工（ghost work，如肯尼亚基贝拉标注员）”以及转嫁给消费者与留任员工的“影子工作（shadow work）”（Mueller 2021）。
-- **分配后果与职场反制**：Acemoglu 与 Johnson 认为，若监控广泛用于约束劳动且工人缺少协商渠道，谈判优势及更多准租金可能流向雇主；相应激发出仓储一线扫码规避、开源隐私工具、维修权及科技员工集体拒绝（`#TechWontBuildIt`）等当代数字卢德抗争。
+- **思想与技术前史：从工厂铃声、多维控制组合到“信息化”（1800s–1989）**：早期工业革命工厂制以铃声、汽笛与监工剥夺手织工自主工时（Thompson 1963）；Shoshana Zuboff（1988）提出“信息化（Informating）”，指出数字系统在自动化劳动的同时将一切操作转为实时数据流；Paul Thompson（1989）揭示现代职场并非单一控制阶段替代，而是技术控制、官僚职级、游戏化同意与市场强制的**多维控制维度组合**（`CLM-thompson-paul-1989-control-dimensions-and-consent`）。
+- **当代形态：现代全景敞视、“假自动化”与平台零工/生成式 AI 降级（2010s–2030）**：Acemoglu & Johnson（2023）指出，图灵“人类等价”范式诱发 **AI 幻觉**，令投资集中于**一般自动化（so-so automation）**与**现代全景敞视租金转移**——亚马逊仓储实时追踪（2020 OSHA 每 20 万工时约 6 起严重工伤，近均值两倍）、配送员“Mentor”应用及 Kronos 弹性排班“连轴闭开班（clopening）”几乎不提升生产率却单向压薪（`CLM-acemoglu-johnson-2023-ai-illusion-and-machine-usefulness`）。Mueller（2021）进一步揭示“波将金 AI（Potemkin AI）”“幽灵劳工”与“影子工作”生态；Brian Merchant（2023，`B级`）则以一线采访记录 Uber/Lyft 借不透明算法削薪、向司机租车“双向收费”（类比诺丁汉租袜机）及斥资 **2 亿美元**借加州 **Prop 22** 推翻 AB5 禁建工会，亚马逊仓库工伤率高于行业均值 80% 催生 JFK8 首个工会 **ALU**，且 DALL-E/ChatGPT 等生成式 AI 正以廉价“凑合够用”作品向创意与白领计件蔓延（`CLM-merchant-2023-platform-algorithmic-control-analogy`, `CLM-merchant-2023-generative-ai-and-new-luddite-repoliticization`）。
+- **分配后果与治理反制**：Acemoglu & Johnson（2023/2024）主张借“机器有用性（MU）”四路径（任务增效、新任务、决策过滤、新平台）、OSHA 规制与拒认监控专利、数据工会及重定向税制改变技术轨迹（`CLM-acemoglu-johnson-2023-redirecting-technology-agenda`）；职场一线则激发出扫码规避、草根建会、开源反制与 `#TechWontBuildIt` 集体拒绝。
 
 ### 2.2 时效关系摘要边表（Typed & Temporalized Edges）
 | 关联节点 ID | 关系类型 | 有效时段 / 情境 | 一句话关系实质摘要（防 N+1 盲跳） | 核心依据/争鸣 |
 | :--- | :--- | :--- | :--- | :--- |
-| `CON-deskilling-labor-process` | `structural-continuity` | 1980s–2030 劳动过程演进 | 把工业时代的去技能化、泰勒制与工厂纪律数字化为分秒级算法控制与准租金攫取机制 | `DEB-automation-productivity-bandwagon`, `CLM-acemoglu-johnson-2024-ricardo-thompson-synthesis`, `CLM-mueller-2021-actually-existing-automation-and-control` |
-| `CON-neo-luddism` | `resistance-catalyst` | 2010s–2030 数字卢德靶点 | 算法监控与假自动化直接催生了聚焦工作场所自主权的高科技卢德主义与政治减速主义 | `DEB-luddism-to-neo-luddism-continuity`, `CLM-mueller-2021-high-tech-luddism-and-decelerationist-politics` |
-| `CON-technological-determinism` | `ideological-mask` | 2010s–2030 权力中性化伪装 | 借助客观数据与“AI 自动进步”修辞掩盖管理控制意图，制度派与批判派均驳斥其不可避免性 | `DEB-automation-productivity-bandwagon`, `CLM-acemoglu-johnson-2024-endogenous-direction-ai-choice`, `CLM-mueller-2021-actually-existing-automation-and-control` |
-| `CON-luddism` | `historical-analogy` | 1811 vs 2020s 跨世纪对照 | 在去权化与剥夺职场发声权上与 1811–1817 早期工厂体制形成结构呼应，促使学者重访汤普森 | `DEB-automation-productivity-bandwagon`, `CLM-acemoglu-johnson-2024-ricardo-thompson-synthesis` |
-| `CON-machine-breaking` | `tactical-counterpart` | 2010s–2030 数字怠工 | 引发一线员工算法规避、微破坏与科技从业者拒绝构建监控/军用 AI 等新型“扔扳手”实践 | `DEB-luddism-to-neo-luddism-continuity`, `CLM-mueller-2021-high-tech-luddism-and-decelerationist-politics` |
+| `CON-deskilling-labor-process` | `structural-continuity` | 1980s–2030 劳动过程演进 | 把泰罗制与多维控制组合数字化为分秒级全景敞视监控、平台计件与准租金攫取机制 | `DEB-automation-productivity-bandwagon`, `CLM-thompson-paul-1989-control-dimensions-and-consent`, `CLM-acemoglu-johnson-2023-ai-illusion-and-machine-usefulness`, `CLM-mueller-2021-actually-existing-automation-and-control` |
+| `CON-neo-luddism` | `resistance-catalyst` | 2010s–2030 数字卢德靶点 | 算法监控、Prop 22 封堵工会、假自动化与“凑合够用”生成式 AI 催生高科技卢德与创意劳工再政治化 | `DEB-luddism-to-neo-luddism-continuity`, `CLM-mueller-2021-high-tech-luddism-and-decelerationist-politics`, `CLM-merchant-2023-generative-ai-and-new-luddite-repoliticization` |
+| `CON-technological-determinism` | `ideological-mask` | 2010s–2030 权力中性化伪装 | 借“AI 幻觉”与“科技公司非交通公司”去监管修辞掩盖控制意图，制度派与批判派均证伪其宿命性 | `DEB-automation-productivity-bandwagon`, `CLM-acemoglu-johnson-2023-ai-illusion-and-machine-usefulness`, `CLM-acemoglu-johnson-2023-redirecting-technology-agenda`, `CLM-merchant-2023-platform-algorithmic-control-analogy` |
+| `CON-luddism` | `historical-analogy` | 1811 vs 2020s 跨世纪对照 | 平台租车双向收费、Prop 22 禁工会与剥夺职场发声权在公共史与制度分析中同 1811 工厂/租机体制形成结构呼应 | `DEB-automation-productivity-bandwagon`, `CLM-acemoglu-johnson-2024-ricardo-thompson-synthesis`, `CLM-merchant-2023-platform-algorithmic-control-analogy` |
+| `CON-machine-breaking` | `tactical-counterpart` | 2010s–2030 数字怠工 | 引发一线员工算法规避、微破坏、草根建会（ALU）与科技从业者拒绝构建监控/军用 AI 等新型抗争 | `DEB-luddism-to-neo-luddism-continuity`, `CLM-mueller-2021-high-tech-luddism-and-decelerationist-politics`, `CLM-merchant-2023-platform-algorithmic-control-analogy` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
-- **经验共识与观察范围**：已有案例记录算法辅助派单、绩效评估和劳动监控。部署范围与工资、健康后果须按行业及制度检验。Pew 2018 年调查显示，美国多数受访者认为四个指定情境中的用法不可接受，其中包括用风险评分辅助假释决策。
+- **经验共识与观察范围**：已有案例记录算法辅助派单、弹性排班、绩效评估和分秒级监控；部署范围与工资、工伤后果须按行业及制度检验。Pew 2018 年调查显示美国多数受访者认为四个指定情境中的用法不可接受；2020 年 OSHA 报告亚马逊仓库每 20 万工时约 6 起严重工伤。
 - **主要解释分歧**（详参 `DEB-automation-productivity-bandwagon`、`DEB-luddism-to-neo-luddism-continuity`）：
-  - **[任务模型制度经济学派 / Daron Acemoglu & Simon Johnson]**：援引 Acemoglu & Newman（2002）与 Acemoglu & Wolitzky（2011）博弈模型，指出算法监控通过向雇主转移准租金重演“汤普森式反乌托邦”，但主张通过民主治理、重振工会与公共研发激励扭转 AI 研发方向，使之服务于“赋能人类解决复杂问题的新任务”（`CLM-acemoglu-johnson-2024-ricardo-thompson-synthesis`, `CLM-acemoglu-johnson-2024-endogenous-direction-ai-choice`）。
-  - **[马克思主义劳动过程与减速派 / Gavin Mueller]**：揭示算法管理背后存在庞大的“波将金 AI / 幽灵劳工 / 影子工作”，认为资本通过“数字漩涡”不断打散工人组织能力，连“Time Well Spent”也仅是从绝对剩余价值转向相对剩余价值的数据榨取，因而必须以自由软件、维修权与政治减速主义对抗资本主义控制本身（`CLM-mueller-2021-actually-existing-automation-and-control`, `CLM-mueller-2021-high-tech-luddism-and-decelerationist-politics`）。
+  - **[任务模型制度经济学派 / Daron Acemoglu & Simon Johnson]**：将侵入式算法监控定性为不提生产率却单向压薪的“租金转移活动”，批判“AI 幻觉”与“一般自动化”，主张转向维纳—利克莱德—恩格尔巴特式**“机器有用性（MU）”**，通过 OSHA 规制、拒认监控专利、数据工会、废除第 230 条推流免责与消除资本/劳动 20 pp 税率差重定向 AI（`CLM-acemoglu-johnson-2023-ai-illusion-and-machine-usefulness`, `CLM-acemoglu-johnson-2023-redirecting-technology-agenda`, `CLM-acemoglu-johnson-2024-endogenous-direction-ai-choice`）。
+  - **[马克思主义劳动过程与减速派 / Gavin Mueller, Paul Thompson]**：Mueller 揭示算法管理背后存在“波将金 AI / 幽灵劳工 / 影子工作”，认为资本借“数字漩涡”打散组织，主张以自由软件、维修权与政治减速主义对抗控制本身（`CLM-mueller-2021-actually-existing-automation-and-control`, `CLM-mueller-2021-high-tech-luddism-and-decelerationist-politics`）；Paul Thompson 的“多维控制组合”则为理解平台同步混合技术计时、官僚评分与市场强制提供分析骨架（`CLM-thompson-paul-1989-control-dimensions-and-consent`）。
+  - **[当代平台与 AI 纪实类比派 / Brian Merchant（`B级`）]**：借加州 Prop 22、Uber 租车双向收费、亚马逊 JFK8 建成 ALU 工会及 DALL-E/ChatGPT“凑合够用”压低插画师与 2023 好莱坞编剧报酬的一线采访，推动算法管理批判进入公共政治（须标注 `B级` 新闻纪实与 2023 年 9 月截稿边界）（`CLM-merchant-2023-platform-algorithmic-control-analogy`, `CLM-merchant-2023-generative-ai-and-new-luddite-repoliticization`）。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
-1. **当代算法管理与假自动化核心概念拆解（Mueller 2021, `Ch. 4, ch10#L66-L278`）**：
-   - **信息化（Informating，Zuboff 1988）**：数字系统执行操作时同时生成有关过程的信息，管理监控是可能的用途之一。
-   - **波将金 AI（Potemkin AI，Sadowski）与假自动化（Fauxtomation，Astra Taylor）**：号称全自动的软件服务背后由大量廉价人工充当“肉身机器人”。
-   - **幽灵劳工（Ghost Work，Gray & Suri）**：位于全球南方与零工平台的“自动化最后一英里”微任务标注与审核工人（如 Samasource 雇佣肯尼亚基贝拉贫民窟工人）。
-   - **影子工作（Shadow Work，Illich / Lambert / Palm）**：将原属受薪员工的工作无偿转嫁给顾客（自助结账台）或迫使留任专业人员承担海量电子病历录入。
+1. **当代算法管理、AI 幻觉与平台控制核心口径拆解**：
+   - **信息化与假自动化（Mueller 2021, `Ch. 4`）**：信息化（Informating，Zuboff 1988）、波将金 AI / 假自动化（Sadowski / Astra Taylor）、幽灵劳工（Gray & Suri，如 Samasource 肯尼亚基贝拉标注员）与影子工作（Illich / Lambert / Palm，自助结账与电子病历转嫁）。
+   - **AI 幻觉、租金转移与机器有用性四路径（Acemoglu & Johnson 2023, `Ch. 9 & 11`）**：亚马逊 2020 OSHA 报告每 20 万工时约 6 起严重工伤（近行业均值两倍）、配送员“Mentor”应用与 Kronos 弹性排班“clopening”；MU 四路径为既有任务增效（AR/VR）、创造新任务（实时教学/基层护理）、决策过滤（万维网）与新平台（印度喀拉拉渔市手机、肯尼亚 M-Pesa）；美国 2016 全球 AI 投资 260–390 亿美元中 200–300 亿集中于中美巨头，沦为全球南方“一切不适当技术之母”。
+   - **平台零工与生成式 AI 纪实（Merchant 2023, `B级`, `ch99–ch104`）**：Uber/Lyft/DoorDash/Instacart 斥资 2 亿美元（对比劳工 1,200 万）通过 Prop 22 推翻 AB5 并禁建工会、设 7/8 修法门槛；2022 年 JFK8 亚马逊仓库以 2,654 票对 2,131 票建成美国首个亚马逊工会 ALU；2022–2023 DALL-E 与生成式 AI 以“凑合够用”廉价替代冲击插画师与好莱坞编剧。
 2. **关键原典直引**：
-   - Acemoglu & Johnson (2024): “在当代的语境下，汤普森描绘的反乌托邦悲剧（dystopia）之现代变体将涉及对几乎所有类型的劳动者在工作日和工作场所以‘分秒’级为尺度的极其严密的、分钟级的控制监控。……如果人工智能技术在实践中被广泛充当监控和控制工人的工具，它将导致劳资之间的力量平衡彻底向厂方倾斜，从而阻碍劳动者分得他们应享有的生产力红利。” (`PDF p. 10`, `ch07#L55-L65`)
+   - Acemoglu & Johnson (2023): `"Monitoring enables employers to cut wages and get more work out of the workers. In this way, monitoring is a 'rent-shifting activity,' meaning that it can be used to prevent sharing of productivity gains and to shift rents away from workers, without improving their productivity much or at all."` (`Ch. 9, ch14#L165`)
+   - Merchant (2023, `B级`): `"With app-based work, jobs are precarious, are subject to sudden changes in workload and pay rates, come with few to no benefits and protections, place the worker under intense, nonstop surveillance, and are highly volatile and unpredictable. And the boss is the algorithm; HR consists of a text box..."` (`ch100#L31`)
    - Mueller (2021): `"much of what is hyped as a system of autonomous machines is actually 'Potemkin AI': 'services that purport to be powered by sophisticated software, but actually rely on humans acting like robots.'"` (`Ch. 4, ch10#L231-L234`)
