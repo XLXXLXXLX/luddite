@@ -1,0 +1,89 @@
+framework_version: "1.0.0"
+
+project:
+  name: "卢德运动与卢德主义"
+  slug: "luddite"
+  discipline: "sociology"
+  time_span: "1750-2030"
+  primary_languages: ["zh", "en"]
+  default_period_fallback: "1750-2030"
+
+calendar:
+  mode: "gregorian"  # gregorian (default for sociology) | dual_julian_gregorian
+  reform_date_ns: null
+  reform_label: ""
+  post_reform_whitelist: []
+
+entities:
+  prefixes: ["PER", "ORG", "INS", "EVT", "MTG", "POL", "CON", "LOC", "CAS", "THE"]
+  evidence_prefixes: ["CLM", "DEB", "DATA", "RN", "MTG", "EVT", "POL", "CON", "ORG", "INS", "PER", "LOC", "CAS", "THE"]
+  any_id_prefixes: ["PER", "ORG", "INS", "EVT", "MTG", "POL", "CON", "LOC", "CAS", "THE", "DOC", "WORK", "DEB", "CLM", "SCH", "RN", "DATA"]
+  id_remap: {}
+  alias_language_fields: ["en"]
+
+epistemology:
+  t1_max_non_ws_chars: 150
+  require_sec22_for_entity_cards: true
+  require_scholar_fk_for_claims: true
+  perspectives_taxonomy:
+    - "marxist-labor-process"
+    - "moral-economy-labor-history"
+    - "weberian-institutional"
+    - "contentious-politics"
+    - "sts-technopolitics"
+    - "neo-luddite-ecological"
+    - "structural-functionalist"
+    - "bourdieusian-field"
+    - "ethnographic-micro"
+    - "quantitative-cliometric"
+    - "historical-comparative"
+
+pack_budget:
+  small_bundle_max_chars: 53500
+  large_bundle_max_chars: 63500
+  small_bundle_card_limit: 3
+  default_max_tl_level: 2
+
+sources:
+  categories: ["monographs", "primary", "fieldwork", "articles"]
+  primary_tier_categories: ["primary", "fieldwork"]
+  web_archive_dir: "sources/web-archive"
+  inbox_dir: "inbox"
+  known_corrupted_files: {}
+
+benchmarks:
+  b4_suites:
+    - tag: "B4"
+      path: "benchmarks/suites/b4_domain_canaries.jsonl"
+  b2_featured_bundle_id: "B2-01"
+  b5_holdout_min_samples: 0
+  b5_require_blind_judge: false
+  judge_domain_label: "社会学研究"
+  melodrama_cliches:
+    - "字字带血"
+    - "催命符"
+    - "惊险赌局"
+    - "万劫不复"
+    - "怒火中烧"
+    - "彻底坐不住了"
+  meta_prompt_leak_patterns:
+    - "任务示例所称"
+    - "按本任务要求"
+    - "提示词要求"
+    - "待子代理补齐"
+  forbid_scaffolding_tokens:
+    - "[T1]"
+    - "[T2]"
+    - "[T3]"
+    - "CLM-"
+    - "PER-"
+    - "EVT-"
+    - "ORG-"
+    - "DEB-"
+    - "CAS-"
+    - "LOC-"
+    - "THE-"
+    - "1-Hop"
+    - "start_ns"
+    - "coverage_status"
+  audit_report_globs: ["AUD-*.md"]

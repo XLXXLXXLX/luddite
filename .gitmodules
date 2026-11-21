@@ -1,0 +1,3 @@
+[submodule "framework"]
+	path = framework
+	url = https://github.com/XLXXLXXLX/social-science-knowledge-base-framework.git

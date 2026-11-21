@@ -1,0 +1,268 @@
+{
+  "updated_at": "2026-11-21",
+  "description": "面向卢德运动与卢德主义知识库的三层跨 Provider 模型路由配置（已按当前 T3 Code 环境可用 Provider 校准）",
+  "routing_policy": {
+    "1_subscription_workhorse": {
+      "summary": "日常默认优先消耗订阅池常规主力模型，保护稀缺旗舰配额。"
+    },
+    "2_apex_ultra_complex": {
+      "summary": "仅在理论极度艰深、多源冲突考证、核心概念系谱或枢纽大卡终审时启用旗舰模型。"
+    },
+    "3_quota_exhausted_fallback": {
+      "summary": "订阅额度耗尽时按任务复杂度平滑降级至备用 OpenCode 槽位。"
+    }
+  },
+  "agents": {
+    "source-extractor": {
+      "title": "原文提取与规整官",
+      "t3_role": "implementation",
+      "opencode_native_model": "deepseek/deepseek-flash#high",
+      "bindings": [
+        {
+          "slot": "sub-primary",
+          "tier": "subscription",
+          "family": "openai",
+          "dispatch": "delegate_task",
+          "target": {
+            "providerInstanceId": "codex",
+            "driverKind": "codex",
+            "model": "gpt-6-luna",
+            "options": { "reasoningEffort": "medium" }
+          },
+          "use_when": "常规 PDF/EPUB/DOCX/DjVu 分章提取、页码锚点植入与 toc.md 生成"
+        },
+        {
+          "slot": "fallback-simple",
+          "tier": "fallback-simple",
+          "family": "deepseek",
+          "dispatch": "delegate_task",
+          "target": {
+            "providerInstanceId": "opencode",
+            "driverKind": "opencode",
+            "model": "deepseek/deepseek-flash",
+            "options": { "variant": "high" }
+          },
+          "use_when": "额度耗尽时的常规提取与目录规整兜底"
+        }
+      ]
+    },
+    "close-reader": {
+      "title": "全文精读与论断提炼官",
+      "t3_role": "research",
+      "opencode_native_model": "google/gemini-4-neon#high",
+      "bindings": [
+        {
+          "slot": "sub-primary-gemini",
+          "tier": "subscription",
+          "family": "google",
+          "dispatch": "delegate_task",
+          "target": {
+            "providerInstanceId": "antigravity_2",
+            "driverKind": "antigravity",
+            "model": "gemini-4-neon",
+            "options": { "thought_level": "high" }
+          },
+          "use_when": "整章连续顺读学术专著、期刊论文与档案/田野文本，提炼札记与 CLM-*"
+        },
+        {
+          "slot": "apex-anthropic",
+          "tier": "apex",
+          "family": "anthropic",
+          "dispatch": "delegate_task",
+          "target": {
+            "providerInstanceId": "cursor",
+            "driverKind": "cursor",
+            "model": "claude-opus-5-5",
+            "options": { "effort": "high", "contextWindow": "1m" }
+          },
+          "use_when": "理论极度艰深的核心原著、高密度史料考辨与长篇争鸣精读"
+        },
+        {
+          "slot": "fallback-complex",
+          "tier": "fallback-complex",
+          "family": "google",
+          "dispatch": "delegate_task",
+          "target": {
+            "providerInstanceId": "opencode",
+            "driverKind": "opencode",
+            "model": "google/gemini-4-neon",
+            "options": { "variant": "high" }
+          },
+          "use_when": "额度耗尽时的整章精读与论断提炼兜底"
+        }
+      ]
+    },
+    "web-scout": {
+      "title": "外网文献与学术侦察官",
+      "t3_role": "research",
+      "opencode_native_model": "deepseek/deepseek-flash#high",
+      "bindings": [
+        {
+          "slot": "sub-primary-grok",
+          "tier": "subscription",
+          "family": "xai",
+          "dispatch": "delegate_task",
+          "target": {
+            "providerInstanceId": "grok",
+            "driverKind": "grok",
+            "model": "grok-4.7",
+            "options": { "reasoningEffort": "high" }
+          },
+          "use_when": "检索英国国家档案馆(TNA)/开放档案站、OA 期刊、学术书评与书目线索"
+        },
+        {
+          "slot": "fallback-simple",
+          "tier": "fallback-simple",
+          "family": "deepseek",
+          "dispatch": "delegate_task",
+          "target": {
+            "providerInstanceId": "opencode",
+            "driverKind": "opencode",
+            "model": "deepseek/deepseek-flash",
+            "options": { "variant": "high" }
+          },
+          "use_when": "额度耗尽时的常规检索与链接核验"
+        }
+      ]
+    },
+    "chronicle-weaver": {
+      "title": "多尺度编年史官",
+      "t3_role": "implementation",
+      "opencode_native_model": "google/gemini-4-neon#high",
+      "bindings": [
+        {
+          "slot": "sub-primary-sol",
+          "tier": "subscription",
+          "family": "openai",
+          "dispatch": "delegate_task",
+          "target": {
+            "providerInstanceId": "codex",
+            "driverKind": "codex",
+            "model": "gpt-6.1-sol",
+            "options": { "reasoningEffort": "high" }
+          },
+          "use_when": "L0–L3 多尺度时间线编织、日期核验与 events_ledger.jsonl 维护"
+        },
+        {
+          "slot": "fallback-complex",
+          "tier": "fallback-complex",
+          "family": "google",
+          "dispatch": "delegate_task",
+          "target": {
+            "providerInstanceId": "opencode",
+            "driverKind": "opencode",
+            "model": "google/gemini-4-neon",
+            "options": { "variant": "high" }
+          },
+          "use_when": "额度耗尽时的多源编年整合"
+        }
+      ]
+    },
+    "graph-curator": {
+      "title": "知识图谱与卡片策展官",
+      "t3_role": "design",
+      "opencode_native_model": "google/gemini-4-neon#high",
+      "bindings": [
+        {
+          "slot": "sub-primary-gemini",
+          "tier": "subscription",
+          "family": "google",
+          "dispatch": "delegate_task",
+          "target": {
+            "providerInstanceId": "antigravity_2",
+            "driverKind": "antigravity",
+            "model": "gemini-4-neon",
+            "options": { "thought_level": "high" }
+          },
+          "use_when": "编纂 [T1]/[T2]/[T3] 卡片、### 2.2 时效边表、DEB-* 争鸣卡与概念系谱"
+        },
+        {
+          "slot": "apex-anthropic",
+          "tier": "apex",
+          "family": "anthropic",
+          "dispatch": "delegate_task",
+          "target": {
+            "providerInstanceId": "cursor",
+            "driverKind": "cursor",
+            "model": "claude-opus-5-5",
+            "options": { "effort": "high", "contextWindow": "1m" }
+          },
+          "use_when": "高冲突枢纽概念卡与多学派争鸣母题卡终审编纂"
+        },
+        {
+          "slot": "fallback-complex",
+          "tier": "fallback-complex",
+          "family": "deepseek",
+          "dispatch": "delegate_task",
+          "target": {
+            "providerInstanceId": "opencode",
+            "driverKind": "opencode",
+            "model": "deepseek/deepseek-v4-pro",
+            "options": { "variant": "high" }
+          },
+          "use_when": "额度耗尽时的深度卡片与图谱编纂"
+        }
+      ]
+    },
+    "dialectic-auditor": {
+      "title": "学术对勘与反偏见审计官",
+      "t3_role": "review",
+      "opencode_native_model": "deepseek/deepseek-v4-pro#high",
+      "cross_family_rule": "必须选用与主撰写模型不同家族（Family）的模型执行 Defect-Only 交叉审计。",
+      "bindings": [
+        {
+          "slot": "sub-audit-openai",
+          "tier": "subscription",
+          "family": "openai",
+          "dispatch": "delegate_task",
+          "target": {
+            "providerInstanceId": "codex",
+            "driverKind": "codex",
+            "model": "gpt-6.2-sol",
+            "options": { "reasoningEffort": "xhigh" }
+          },
+          "use_when": "异源审计 Gemini/Claude 撰写的卡片，严查逻辑跳跃、统计口径与引文页码硬伤"
+        },
+        {
+          "slot": "sub-audit-grok",
+          "tier": "subscription",
+          "family": "xai",
+          "dispatch": "delegate_task",
+          "target": {
+            "providerInstanceId": "grok",
+            "driverKind": "grok",
+            "model": "grok-4.7",
+            "options": { "reasoningEffort": "xhigh" }
+          },
+          "use_when": "异源挑战主流定见，核查引文底本与边缘案例/行动者盲区"
+        },
+        {
+          "slot": "apex-audit-anthropic",
+          "tier": "apex",
+          "family": "anthropic",
+          "dispatch": "delegate_task",
+          "target": {
+            "providerInstanceId": "cursor",
+            "driverKind": "cursor",
+            "model": "claude-opus-5-5",
+            "options": { "effort": "xhigh", "contextWindow": "1m" }
+          },
+          "use_when": "对 OpenAI/Gemini 主写的高争议核心争鸣卡执行深度异源终审"
+        },
+        {
+          "slot": "fallback-complex",
+          "tier": "fallback-complex",
+          "family": "deepseek",
+          "dispatch": "delegate_task",
+          "target": {
+            "providerInstanceId": "opencode",
+            "driverKind": "opencode",
+            "model": "deepseek/deepseek-v4-pro",
+            "options": { "variant": "high" }
+          },
+          "use_when": "额度耗尽时的多学派对勘审计"
+        }
+      ]
+    }
+  }
+}
