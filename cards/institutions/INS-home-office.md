@@ -21,12 +21,12 @@ updated_at: "2026-11-22"
 ## [T2] 核心脉络、时效关系边表与学术争鸣光谱
 
 ### 2.1 核心演化脉络 / 结构特征
-- **“高国家能力—间接统治—低受保护协商”下的高层务实运作**：Tilly（2004a）指出，1689 至拿破仑战期英国呈“中央财政军事能力攀升、受保护协商收缩”的剪刀差，同时广泛依赖无薪乡绅治安官（JPs）与教士实行**间接统治**，而对大众的类别排斥反诱发民众将互助信任网络屏蔽在官府之外（`CLM-tilly-2004-british-state-capacity-and-contention`, `CLM-tilly-2004-trust-networks-and-public-politics`）。在现代警政建立前，内政部（1811–1812 年 6 月 Richard Ryder、此后强硬派 Lord Sidmouth）在财政部律师 Henry Hobhouse 协调下奉行“杀鸡儆猴、恢复常态”：急派伦敦鲍街警官 Conant 与 Baker 赴诺丁汉实查，1813 年 1 月约克特别法庭避控叛逆罪而专攻谋杀与抢枪重罪，立威后即令约克郡停止过度追捕。
+- **“高国家能力—间接统治—低受保护协商”下的高层务实运作**：Tilly 指出 1689 至拿破仑战期英国中央能力攀升、受保护协商收缩，并依赖无薪乡绅治安官与教士间接统治，类别排斥则把信任网络屏蔽在官府之外（`CLM-tilly-2004-british-state-capacity-and-contention`, `CLM-tilly-2004-trust-networks-and-public-politics`）。现代警政前的人事与约克特别法庭见 [T3]。
 - **地方治安官的严重分化与失职**：
   - **谨慎/辉格自治派**：约克郡西区郡守菲茨威廉伯爵（Earl Fitzwilliam）排斥中央过度干预，与梅特兰共同否定全国起义阴谋；诺丁汉治安官 Robert Baker 致内政部原函（`HO 42/120 f.3-4`，1812-02-06，`S级`）冷静剖析五分之一针织工失业与低价袜商压价成因、记述 Clifton 被带走的布匹次日获送还，并郑重汇报严查曼彻斯特/伯明翰外地组织唆使却**查无实据**（`CLM-tna-ho42-luddite-primary-demands-and-surveillance`）；乡村治安官则因惧怕农田纵火与割伤牛马报复几近瘫痪（Thomas Boosey 密函，1812-01-14）。
   - **强硬实干派**：哈德斯菲尔德治安官 Joseph Radcliffe 全力追查卢德（录存 John Sykes 宣誓证词 `HO 40/1/1 pt.2 f.6` 及 Walker 连番供词 `PRO KB 8/91`），承受死亡威胁（Y7、Y13、Y21）。
   - **狂热构陷/挑唆派**：兰开夏博尔顿治安官 Ralph Fletcher、曼彻斯特副警监 Joseph Nadin 与斯托克波特律师 John Lloyd 大规模雇佣计件密探（Bent、“B”、John Stones），炮制“全国总起义”警报，甚至由 Stones 挑唆焚毁威斯特霍顿厂，“曼彻斯特 38 人案”最终全判无罪。
-- **对工人秘密盟誓的政治误读与 `HO 40/42` 档案双重属性**：Hobsbawm（1959）尖锐指出，**19 世纪初英国政府将工匠行会/互助会入会仪式与秘密盟誓一概视为政治颠覆阴谋实属根本误解**——其保密原为防外人冒领公款与同行竞争，仅因《反结社法》查禁才被迫转为防备官府（`CLM-hobsbawm-1959-ritual-and-secret-oaths`）。同时，内政部骚乱档案（`HO 40`、`HO 42`）与国库律师档案（`TS`）虽受按件取酬密探偏斜扭曲，却原样保存了极珍贵的 `S级` 一手文书：既有精准毁机证词（`HO 40/1/1 pt.2 f.6`）、足价悬赏自辩表（`HO 42/119 f.135`）与 1808 Royton 合宪反战传单（`HO 42/95 f.375`），也存留了 1812 年 3 月曼彻斯特“An Old Weaver”机器辩护反宣传传单（`HO 40/1/1 f.108`）（`CLM-tna-ho42-luddite-primary-demands-and-surveillance`, `CLM-tna-ho40-1812-old-weaver-machinery-apologetics`）。
+- **盟誓误读与 `HO 40/42` 双重属性**：政府把入会仪式当成颠覆，释义见 2.3（`CLM-hobsbawm-1959-ritual-and-secret-oaths`）。`HO 40`、`HO 42` 与 `TS` 虽有密探偏斜，仍存精准毁机与足价自辩（卷宗号见 [T3]，`CLM-tna-ho42-luddite-primary-demands-and-surveillance`, `CLM-tna-ho40-1812-old-weaver-machinery-apologetics`）。
 
 ### 2.2 时效关系摘要边表（Typed & Temporalized Edges）
 | 关联节点 ID | 关系类型 | 有效时段 / 情境 | 一句话关系实质摘要（防 N+1 盲跳） | 核心依据/争鸣 |
@@ -43,10 +43,11 @@ updated_at: "2026-11-22"
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：`HO 40/42` 档案既不可照单全收（存在密探计件夸大与地方派系偏见），亦不可全盘抛弃；必须结合地方手稿（Radcliffe、Fitzwilliam、Gott Papers）、`PRO KB 8/91`、`PRO TS 11/813/2673`、季审法庭案卷与私人日记交叉核验。
 - **主要解释分歧**（详参 `DEB-luddism-economic-vs-political`、`DEB-rural-vs-industrial-luddism`）：
-  - **[“哈哈镜”批判读法与档案互勘派 / E. P. Thompson (1963, 1968)]**：系统剖析内政部档案五重失真，反对先验否定一切革命线索，并在 1968 导言以 `PRO TS 11/813/2673`（John Baines）、`Radcliffe MSS 126` 与 `PRO KB 8/91` 示范新开司法档案与口述史互勘（`CLM-thompson-1963-spies-archives-york-trials`, `CLM-thompson-1968-peel-oral-tradition-historiography`）。
-  - **[仪式误读与信任网络机制派 / Eric Hobsbawm (1959) & Charles Tilly (2004)]**：Hobsbawm 揭露政府将行会互助秘密盟誓误读为政治颠覆阴谋（`CLM-hobsbawm-1959-ritual-and-secret-oaths`）；Tilly 则揭示 1689–1815 高国家能力、间接统治与类别排斥如何迫使民众屏蔽信任网络（`CLM-tilly-2004-british-state-capacity-and-contention`, `CLM-tilly-2004-trust-networks-and-public-politics`）。
-  - **[务实平叛与拆解阴谋论派 / Malcolm I. Thomis]**：以 Conant/Baker（呼应 `HO 42/120` 1812-02-06 查无外地组织证据）、菲茨威廉与梅特兰冷静报告为基准，彻底拆解博尔顿 Fletcher 及密探炮制的全国起义神话（`CLM-thomis-1970-no-revolutionary-conspiracy`, `CLM-thomis-1970-law-order-and-suppression-limits`）。
-  - **[文本复原与乡村失控补盲派 / Kevin Binfield, Matthew Roberts]**：Binfield 指出 `HO 40/42` 无意保存大量卢德原信；Roberts 援引 Thomas Boosey 密函与 George Sculthorpe 来信证实诺丁汉城外乡村陷于“不可治理状态”，校准 Baker/Conant 市区视角（`CLM-binfield-2004-discursive-continuity-eponym`, `CLM-roberts-2017-rural-geography-and-terrain-friction`）。
+  - **[档案互勘 / E. P. Thompson]**：内政部档案有失真，但不能先验否定一切革命线索（`CLM-thompson-1963-spies-archives-york-trials`, `CLM-thompson-1968-peel-oral-tradition-historiography`）。
+  - **[仪式误读与信任网络 / Hobsbawm & Tilly]**：行会盟誓不是政治颠覆（`CLM-hobsbawm-1959-ritual-and-secret-oaths`）。高国家能力与类别排斥把信任网络屏蔽在官府之外（`CLM-tilly-2004-british-state-capacity-and-contention`, `CLM-tilly-2004-trust-networks-and-public-politics`）。
+  - **[拆解阴谋论 / Malcolm I. Thomis]**：以 Baker、菲茨威廉与梅特兰的冷静报告拆解全国起义神话（`CLM-thomis-1970-no-revolutionary-conspiracy`, `CLM-thomis-1970-law-order-and-suppression-limits`）。
+  - **[文本与乡村补盲 / Binfield, Roberts]**：`HO 40/42` 无意保存原信；乡村一度不可治理，须校准市区视角（`CLM-binfield-2004-discursive-continuity-eponym`, `CLM-roberts-2017-rural-geography-and-terrain-friction`）。
+  - **[三郡叙事通史 / Brian Bailey (1998，`B级`)]**：以内政部卷宗与地方手稿写东米德兰毁机持续约五年半、北方约五个月，并把约克特别法庭写成预谋定罪。这是大众历史综合，不是新的一线档案研究；结语滑向“青年人群本能”时须停用（`CLM-bailey-1998-regional-luddism-repression-and-legacy`）。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
 - **本库已直接精读的 TNA `HO 40 / HO 42` 一手原件（`S级`）**：
@@ -56,6 +57,7 @@ updated_at: "2026-11-22"
   - **`HO 40/1/1, f.108`（1812-03）**：曼彻斯特铅印传单《致织工同胞！》（署“An Old Weaver”），以泰晤士新桥和渡船夫为喻，借儿童可以工作和扩大就业的主张为机械化辩护；
   - **`HO 42/95 f.375`（1808-05-30）**：曼彻斯特近郊 Royton 织工与镇民合宪反战传单，宣告拒入非法行动、促同行复工。
 - **其他关键档案记录与运作细节**：
+  - **杀鸡儆猴**：现代警政前，内政部于 1811–1812 年 6 月由 Richard Ryder 主持，此后为 Lord Sidmouth，财政部律师 Henry Hobhouse 协调；派鲍街警官 Conant 与 Baker 赴诺丁汉。1813 年 1 月约克特别法庭避控叛逆、专攻谋杀与抢枪，立威后停止过度追捕。
   - **诺丁汉乡村治安官瘫痪实证**（Roberts 2017 `[PDF pp. 2–4]`）：1811-11-13 George Sculthorpe 致信称乡村人口分散难守；1812-01-14 Thomas Boosey 密函警告治安官介入将招致毁林、焚谷堆与割伤牛马脚筋报复。
   - **拉德福德宣言批注**：1812-01-01 M10《针织工宣言》（`H.O. 42/119`）卷面批注：“This letter cannot be answered”（Binfield 2004 `[PDF p. 62]`）。
   - **对内政大臣的直接威胁**：1812-05-11 首相珀西瓦尔遇刺次日，曼彻斯特“Luddites”致信 Richard Ryder（N15）威胁其步后尘（Binfield `ch13#L820-L886`）。

@@ -43,6 +43,7 @@ updated_at: "2026-11-21"
   - **[工业衰退与纯经济修正派 / Malcolm I. Thomis]**：认为诺丁汉针织工实为“工业衰退（industrial decay）”而非“工业革命”的受害者，东米德兰运动自成一体、与北方无实质串联，后期滑向按单计酬的职业犯罪团伙（参见 `CLM-thomis-1970-regional-fragmentation-war-crisis`, `CLM-thomis-1970-decentralized-local-organization`）。
   - **[道德经济与特许法权派 / E. P. Thompson, Kevin Binfield]**：突出诺丁汉卢德高度的行业纪律性、对 1663 年查理二世特许状与 1808 年王座法庭胜诉法权的援引，认为其以“习惯与法律”构建了自我授权的道德-经济政体，政治目标最克制但组织最严密（参见 `CLM-thompson-1963-quasi-insurrectionary-luddism`, `CLM-binfield-2004-midlands-charter-legality`）。
   - **[乡村粗糙文化与权宜生计派 / Matthew Roberts]**：利用教区济贫与季审法庭档案颠覆“城市中心/温和宪政”叙事，指出郡内 123 起毁机事件仅 16 起发生在诺丁汉市，同时另在报告事件中识别出近四分之一的辅助抗议，且“老手”自始嵌于亲属社区而非后期外来职业罪犯（参见 `CLM-roberts-2017-violent-rural-notts-vs-constitutional-myth`, `CLM-roberts-2017-contracting-makeshift-economy`, `CLM-roberts-2017-rough-culture-and-lifecycle-poverty`）。
+  - **[迁机叙事、早期工会与三郡通史边界]**：巴贝奇记载卢德迫使花边机离开诺丁汉郡（`CLM-babbage-1832-machinery-discipline-and-combinations`）。鲁尔拒绝把本郡工会与毁机分成互不相干的箱子（`CLM-rule-1986-early-trade-unions-and-luddism-synthesis`）。贝利（`B级`）把东米德兰五年半写成主体，但是大众综合（`CLM-bailey-1998-regional-luddism-repression-and-legacy`）。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
 - **空间与人口精确统计**（Roberts 2017 `[PDF pp. 8–13]`）：

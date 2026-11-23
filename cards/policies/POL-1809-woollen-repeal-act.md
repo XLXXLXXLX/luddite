@@ -41,6 +41,7 @@ updated_at: "2026-11-22"
   - **[家长制速朽、前卢德延续与区域分化论 / E. P. Thompson & Adrian Randall (1991, 1995)]**：汤普森将 1809–1814 年旧法速朽视为理解卢德运动的根本结构坐标（工人被抛在宪法大门之外）；兰德尔在 1991 年专著与 1995 年论文中进一步把废法放回 1776–1809 年毛纺三方契约瓦解与西英格兰 *Verlagsystem* vs 约克郡 *Kaufsystem* 的区域分叉中，逐点反驳乔尔·莫基尔（Joel Mokyr）关于“技术外逃/地主无利害”的败因论，指出 1789 后恐革心理与 1806/1809 废法关闭合法通道、却保留工匠与机器出口禁令，直接催生了比 1802 威尔特郡骚动更决绝军事化的 1812 约克郡卢德运动（参见 `CLM-thompson-1963-paternalism-vs-laissez-faire`, `CLM-randall-1991-pre-luddite-continuity`, `CLM-randall-1991-regional-structure-divergence`, `CLM-randall-1991-industrial-moral-economy`, `CLM-randall-1995-state-shift-1809-defeat`）。
   - **[区域修辞比较论 / Kevin Binfield]**：通过对比 1808 年诺丁汉针织工凭 1663 年特许状胜诉与 1809 年约克郡剪绒工尽失成文法保护的法权落差，解释为何约克郡卢德文本最迅速地洞察官商勾结、放弃法律申诉并发展出“诺丁汉修辞”与道德/自然法话语（参见 `CLM-binfield-2004-yorkshire-nottingham-trope-expansion`）。
   - **[实证经济危机主因论 / Malcolm I. Thomis]**：承认 1809 年废法剥夺了剪绒工的法定武器，但强调废法后并未立即引发全区暴动，真正引爆 1812 年冲突的是拿破仑战争封锁、£100 万利兹毛呢积压、歉收高粮价与剪绒工半失业并发的即时生存危机（参见 `CLM-thomis-1970-regional-fragmentation-war-crisis`）。
+  - **[技能财产权 / John Rule (1986，`A级`)]**：1809 年毛呢废法削弱成文法诉求之后，1814 年废除学徒资格限制被鲁尔视为比《反结社法》更致命的一击。技能被写成习惯性财产，法定学徒门槛一撤，这重产权更难守住（`CLM-rule-1986-property-of-skill-and-craft-custom`）。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
 - **立法废除清单与时间轴**（Thompson 1963 `ch20#L442-L445`；Randall 1991 `pp. 288–291`；Randall 1995 `pp. 72, 75`）：

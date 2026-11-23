@@ -46,6 +46,7 @@ updated_at: "2026-11-22"
   - **[比较工业史与前卢德延续派 / Adrian Randall]**：将约克郡 1812 卢德置于 1776–1809 三十余年毛纺反机器延续谱中，证伪“工会谈判—毁机暴力分块论”，并借约克郡 *Kaufsystem*（吸纳前期机械、契合潘恩式反干预激进主义，促成 1806/07 击败 Lascelles）与西英格兰 *Verlagsystem*（1802 威尔特郡骚动震慑延缓装机、排斥潘恩而后期接纳科贝特）的结构对照解释区域抗争分岔（参见 `CLM-randall-1991-pre-luddite-continuity`, `CLM-randall-1991-regional-structure-divergence`）。
   - **[地方口述记忆与 1842 宪章拔塞延续派 / Frank Peel (`B级`)]**：保存 1812 年 Longroyd Bridge 作坊周六合资共读 *Leeds Mercury*、持《新约》宣誓的社区伦理记忆（须剥离维多利亚方言润色与欧文主义错置，`CLM-peel-1880-west-riding-luddite-memory-and-oath`）；并以 1842 年西莱丁拔塞暴动的高度宪章化、赤脚女工前锋及在职厂工分化限定了斯托克波特的去政治化叙事（`CLM-peel-1880-plug-riots-continuity`）。
   - **[空间劳作景观与修辞文本派 / Katrina Navickas, Kevin Binfield]**：Navickas 借 Matthew Tomlinson 日记证明西莱丁冲突跨越城乡与工农界限，将霍伯里圈地拆墙、夜间荒原操练与 Carlton/Soothill 脱粒机纵火纳入半乡村“劳作景观”保卫战（参见 `CLM-navickas-2011-semi-rural-taskscapes-defence`, `CLM-navickas-2011-agricultural-machinery-and-rumour-panic`）；Binfield 通过校勘 Mr. Smith 信（Y5）纠偏汤普森补字 `[till]`，指出原稿拉开了信中行动者与下院行动的距离，作者是否仍期待议会介入尚未判定（参见 `CLM-binfield-2004-textual-emendation-mr-smith-letter`）。
+  - **[早期工会连续体与三郡通史边界 / Rule, Bailey (`B级`)]**：鲁尔以 1799–1802 年威尔特剪绒工的请愿、罢工与预防性毁机，拒绝分块论（`CLM-rule-1986-early-trade-unions-and-luddism-synthesis`）。贝利把西莱丁写成约五个月的北方高潮而非全国司令部，边界是大众综合（`CLM-bailey-1998-regional-luddism-repression-and-legacy`）。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
 - **行业机械化与经济危机量化口径**：

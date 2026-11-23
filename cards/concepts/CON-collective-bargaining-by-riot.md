@@ -49,6 +49,7 @@ updated_at: "2026-11-22"
   - **[实证修正与替代论 / Malcolm Thomis]**：强调毁机只是正统工会失效后的“补充与最后替代品”，且短期加薪（每打 2 先令）昙花一现，长期既未挽救工资滑坡也未挡住机械化（`CLM-thomis-1970-trade-union-substitute-and-henson`, `CLM-thomis-1970-historical-efficacy-and-class-realignment`）。
   - **[策略并行与道德经济派 / Adrian Randall]**：反驳 Thomis 将正统工会与毁机二元对立，论证工匠在工业道德经济下协同运用罢工、请愿与分级克制毁机，且在局部确曾将机械化延迟数年至数十年（`CLM-randall-1995-selective-restraint-and-moral-economy`, `CLM-randall-1995-state-shift-1809-defeat`）。
   - **[准起义政治、反目的论剧目与空间文化派 / E. P. Thompson, Charles Tilly, Katrina Navickas, Matthew Roberts]**：Thompson 认为纯“暴动谈判”遮蔽了雅各宾地下政治与工人阶级形成；Tilly（1995）自我清算早年受 Hobsbawm/Rudé 启发的“前政治/现代化”目的论二分法（`CLM-tilly-1995-repertoire-transformation-parochial-to-modular`）；Navickas 批判其隐含的“前现代→现代工会”单线演进论（`CLM-navickas-2011-semi-rural-taskscapes-defence`）；Roberts 证明乡村百人白昼暴动、纵火与违抗指挥的暴力远超理性有序的谈判模型（`CLM-roberts-2017-violent-rural-notts-vs-constitutional-myth`）。
+  - **[早期工会连续体与沙俄对照 / John Rule, Victoria Bonnell]**：鲁尔认为《反结社法》不可忽略，但效力按阶级与地区分化；威尔特剪绒工在 1799–1802 年已熔合请愿、罢工与预防性毁机（`CLM-rule-1986-early-trade-unions-and-luddism-synthesis`）。邦内尔专著写 1907–1914 年摇摆镇压如何把合法工会推向激进，不可直接套到英国普通法缓冲（`CLM-bonnell-1983-roots-autocracy-trade-unionism-to-radicalism`）。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
 1. **霍布斯鲍姆（1952）原典核心档案链**：

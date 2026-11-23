@@ -42,6 +42,7 @@ updated_at: "2026-11-21"
   - **[合法与地下双轨互通论 / E. P. Thompson]**：认为 1811–1814 年间诺丁汉的合法请愿派（以亨森为首）与暴力卢德派可能处于同一广义工会网络内部（至少彼此知情），1812 年请愿期间委员会刻意压制毁机，而 1814 年毁机复燃则可能得到工会基金默许或互补（参见 `CLM-thompson-1963-paternalism-vs-laissez-faire`, `CLM-thompson-1963-illegal-underground-oathing-tradition`）。
   - **[实证审慎与群像剥离派 / Malcolm I. Thomis]**：既反对将亨森与卢德绝对切割（指出其在 1812 年公开谴责毁机属战术需要，且死罪在前绝无可能事后自认参与），更严厉批评汤普森把亨森等少数识字请愿精英的政治老练与幽默感张冠李戴为全体普通卢德分子的群像；同时指出纽卡斯尔公爵误把亨森的全国请愿奔走当成了“卢德全国串连”（参见 `CLM-thomis-1970-trade-union-substitute-and-henson`, `CLM-thomis-1970-decentralized-local-organization`）。
   - **[城乡阶层断裂派 / Matthew Roberts]**：依据 1812 年请愿签名分布（诺丁汉市 2,629 vs 诺丁汉郡其余广袤乡村仅 2,078）及 5 月委员在乡村募捐碰壁的档案，指出乡村底层粗袜工普遍怀疑亨森提案偏袒城市花边工与丝袜工，因而对宪政请愿冷漠甚至敌视，证明不能以亨森路线代表诺丁汉卢德主体（参见 `CLM-roberts-2017-violent-rural-notts-vs-constitutional-myth`）。
+  - **[资方迁机叙事与通史边界 / Babbage, Bailey (`B级`)]**：巴贝奇记载卢德迫使花边机离开诺丁汉郡，同时承认结社权；这可与亨森的请愿路线并读，不可互相替代（`CLM-babbage-1832-machinery-discipline-and-combinations`）。贝利的三郡叙事是大众综合，不能用来裁定亨森是否指挥乡村行动（`CLM-bailey-1998-regional-luddism-repression-and-legacy`）。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
 - **1812 年针织工请愿组织与财务细节**（Thompson 1963 `ch20#L390-L418`）：

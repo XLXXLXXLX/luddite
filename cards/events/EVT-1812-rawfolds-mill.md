@@ -47,6 +47,7 @@ updated_at: "2026-11-22"
 - **政治解释与口述史校准**：Thompson（1963, 1968）将枪声置于厂主和当局和解、准起义倾向与 Fitzwilliam MSS `F. 46(g)` 战后夺枪脉络中，并以新开一手档案平反 Frank Peel“秘密口述传统”总体可信度，同时严正剔除 Peel 让 1812 年 John Booth 发表欧文主义演说的时代错置（`CLM-thompson-1963-quasi-insurrectionary-luddism`, `CLM-thompson-1968-peel-oral-tradition-historiography`）；Thomis 强调流血后夺枪的自卫需求及地方行动，反对由军事化战术推定全国革命计划（`CLM-thomis-1970-no-revolutionary-conspiracy`）。
 - **记忆分层与公共史解释**：Peel（1880，`B级`）保存了拒射士兵受鞭获乡邻同情等社区伦理记忆，但包裹于维多利亚道德滤镜与方言润色之中（`CLM-peel-1880-west-riding-luddite-memory-and-oath`）；Merchant（2023，`B级`）将 1813 年名流向卡特赖特致谢视作“监督者借技术控权”体制确立的公共史坐标（`CLM-merchant-2023-entrepreneurs-vs-luddites-legacy`）。
 - **空间解释**：Navickas将此役与半乡村劳作景观、圈地道路冲突及恐慌联系，补充工厂中心叙事；这不证明每一起邻近纵火均由袭击者发动（`CLM-navickas-2011-semi-rural-taskscapes-defence`）。
+- **三郡通史中的罗福尔兹**：贝利（1998，`B级`）把北方毁机写成约五个月的高潮，罗福尔兹失败后转向人身暴力。这是大众综合，不是新的一线档案（`CLM-bailey-1998-regional-luddism-repression-and-legacy`）。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
 

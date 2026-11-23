@@ -40,6 +40,7 @@ updated_at: "2026-11-21"
 - **主要解释分歧**（详参 `DEB-luddism-economic-vs-political`）：
   - **[冷静高官证伪革命论 / Malcolm I. Thomis]**：高度倚重梅特兰与菲茨威廉的研判作为证伪“全国革命阴谋论”的基石，指出梅特兰直接否定兰开夏存在高度发达组织机器，且其强制征兵建议被议会否决本身就证明伦敦高层保持务实克制而非视政权濒临倾覆（参见 `CLM-thomis-1970-no-revolutionary-conspiracy`, `CLM-thomis-1970-decentralized-local-organization`, `CLM-thomis-1970-law-order-and-suppression-limits`）。
   - **[“无形文化”与高阶盲区批判 / E. P. Thompson]**：承认高级军政官员比博尔顿/曼彻斯特密探冷静，但提醒军方与中央官员面对的是具备极强保密防渗透能力的工人阶级“无形文化”与分散化地下传统——没有“巴贝夫式全国总司令部”并不等同于缺乏准起义潜能，且军警能破案很大程度上仍依赖于拷问威慑与污点证人背叛（参见 `CLM-thompson-1963-spies-archives-york-trials`, `CLM-thompson-1963-quasi-insurrectionary-luddism`）。
+  - **[三郡通史中的北方收束 / Brian Bailey (1998，`B级`)]**：贝利把北方毁机写成约五个月且无全国指挥，与梅特兰否定总司令部的报告同向。该书是大众综合，不能升格为一线军情档案（`CLM-bailey-1998-regional-luddism-repression-and-legacy`）。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
 - **关键实证记录与统计口径**：

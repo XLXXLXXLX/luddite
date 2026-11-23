@@ -12,7 +12,7 @@ coverage_status: multi-perspective
 perspectives_present: ["moral-economy-labor-history", "contentious-politics", "quantitative-cliometric", "ethnographic-micro", "marxist-labor-process"]
 perspectives_missing: ["sts-technopolitics", "bourdieusian-field", "structural-functionalist"]
 related_debates: ["DEB-luddism-economic-vs-political", "DEB-rural-vs-industrial-luddism", "DEB-luddite-ideology-and-rhetoric", "DEB-automation-productivity-bandwagon"]
-updated_at: "2026-11-22"
+updated_at: "2026-11-23"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -25,10 +25,12 @@ updated_at: "2026-11-22"
 - **1812 年春“薄膜交叠”与镇压地理**：1813 年全英动力织机仅约 2,400 台（手织工逾 21 万），1812 年 3–4 月西北冲突系粮食暴动、定点攻厂与激进改革高度纠缠：4 月 5 日索尔福德执行委员会达成 20% 协议后内部分裂，博尔顿/周本特脱离曼彻斯特单干；4 月 8 日曼彻斯特交易所骚乱终结“教会与国王暴民”神话（体面新一代改革者随后主动与街头暴力切割）；4 月 20–21 日米德尔顿 Daniel Burton 厂血战（矿工、帽匠跨业参与，至少 9–11 人丧生）；4 月 24 日威斯特霍顿厂在密探挑唆与骑兵疑被“假警报”支开下被焚；6 月 11 日曼彻斯特“三十八人”因起草将普选权、最低工资与废除《反结社法》熔于一炉的请愿书被捕（8 月 27 日全体无罪获释）。当局以博尔顿 1,000 名特警、刻意排除北方团的梅特兰“不列颠联军”（白金汉、劳斯、斯特灵三团）、兰开斯特“沙洲以北”陪审隔离与斯托克波特治安官 John Lloyd 酷刑逼供（逼得 Barrowclough 编造约克郡 Horsfall 案口供）强力镇压，形成显著镇压梯度，而沃灵顿与格洛索普等平静反例印证地方权力生态的决定性（`CLM-navickas-2009-lancashire-luddism-radical-overlap`, `CLM-navickas-2009-loyalist-magistracy-orangeism-and-repression-geography`）。
 - **外来转喻、斜向威胁与 1842 年斯托克波特“拔塞罢工”**：1812 年西北棉织工借“卢德将军”作外来转喻（metonym）并向保险代理与大厂发斜向威胁信（Binfield 2004）。三十年后，1842 年 8 月 11 日，6,000–8,000 名海德、康普斯托尔与阿什顿工人开进斯托克波特，以非毁损性的**拔锅炉塞/扒炉火停摆**取代物理毁机；厂主因萧条短工期护机省费而多不抵抗（驳斥反谷物法同盟阴谋论），工人内部分裂为棉纺厂工人主导的地方宪章派与工头/监工/手织工领衔的“唯工资派”（获小店主特别警员同情调停），当局却囿于 1839 搜枪阴影靶向逮捕宪章派，终结宪章派地方霸权并自 1842 开启经济工会主义主导格局（`CLM-reid-1979-plug-drawing-tactical-evolution`, `CLM-reid-1979-stockport-manufacturers-and-chartist-divide`）。
 
+- **社区政治里的织工动员与 1812 重演（Bohstedt 1983）**：1799–1808 年手织工跨镇结社（博尔顿；1800 年约 2.3 万签名，1807 年约 13 万），1808 年圣乔治广场遭骑兵冲击后工资约升 20%。1812 年曼彻斯特本城少见砸厂，冲突落到交易所骚乱、卫星城镇烧厂，以及把粮暴者当作替罪羊。博斯特德用 617 起骚乱把这一序列放进社区政治，Randall（2006）与 Navickas（2009）再校准其对工匠工会和地上动员的低估（`CLM-bohstedt-1983-community-politics-vs-moral-economy`, `CLM-bohstedt-1983-lancashire-weavers-and-1812-reprise`, `CLM-bohstedt-1983-from-riot-protocol-to-modern-politics`）。
+
 ### 2.2 时效关系摘要边表（Typed & Temporalized Edges）
 | 关联节点 ID | 关系类型 | 有效时段 / 情境 | 一句话关系实质摘要（防 N+1 盲跳） | 核心依据/争鸣 |
 | :--- | :--- | :--- | :--- | :--- |
-| `EVT-1811-1816-luddite-risings` | `theater-of` | 1812-03 至 1812-08 | 三大战区中政治与工会“界膜”最薄的西北战区，兼具委员会分裂激发的定点攻厂、粮食暴动与“三十八人”改革请愿 | `DEB-luddism-economic-vs-political`, `CLM-navickas-2009-lancashire-luddism-radical-overlap`, `CLM-thompson-1963-quasi-insurrectionary-luddism`, `CLM-thomis-1970-regional-fragmentation-war-crisis` |
+| `EVT-1811-1816-luddite-risings` | `theater-of` | 1812-03 至 1812-08 | 三大战区中政治与工会“界膜”最薄的西北战区，兼具委员会分裂激发的定点攻厂、粮食暴动与“三十八人”改革请愿 | `DEB-luddism-economic-vs-political`, `CLM-navickas-2009-lancashire-luddism-radical-overlap`, `CLM-thompson-1963-quasi-insurrectionary-luddism`, `CLM-thomis-1970-regional-fragmentation-war-crisis`, `CLM-bohstedt-1983-lancashire-weavers-and-1812-reprise` |
 | `PER-ludd-ned` | `metonymic-adoption` | 1812-03 至 1812-05 | 缺乏古老特许状的新兴棉织工群体借用“卢德”作外来转喻，整合减薪、饥荒与改革诉求 | `DEB-luddite-ideology-and-rhetoric`, `CLM-binfield-2004-northwest-metonym-oblique-threats` |
 | `INS-home-office` | `provocateur-and-repression` | 1812–1842 治安治理 | 1812 博尔顿弗莱彻密探、高教会/奥兰治会治安官与斯托克波特 Lloyd 刑讯塑造档案与大赦分布；1842 当局延续靶向打击宪章派惯性 | `DEB-luddism-economic-vs-political`, `CLM-navickas-2009-loyalist-magistracy-orangeism-and-repression-geography`, `CLM-reid-1979-stockport-manufacturers-and-chartist-divide`, `CLM-thompson-1963-spies-archives-york-trials` |
 | `INS-british-army` | `heavy-garrison` | 1812-04 至 1812-06 | 1812 年 5 月兰开夏驻步兵 71 连、骑兵 27 支队，索尔福德特别巡捕 1,500 名、博尔顿特警约 1,000 名，博尔顿营地 2,000 官兵刻意排除北方团 | `DEB-luddism-economic-vs-political`, `CLM-navickas-2009-loyalist-magistracy-orangeism-and-repression-geography`, `CLM-thomis-1970-law-order-and-suppression-limits` |
@@ -45,6 +47,7 @@ updated_at: "2026-11-22"
   - **[狭义卢德与密探拆解派 / Malcolm I. Thomis]**：主张将粮食暴动、曼彻斯特“38 人案”及议会改革剥离出“狭义卢德”，强调兰开夏真实毁机屈指可数，密探 Bent 与 Stones 的挑唆及夸大制造了虚假的全国起义恐慌（参见 `CLM-thomis-1970-no-revolutionary-conspiracy`, `CLM-thomis-1970-regional-fragmentation-war-crisis`）。
   - **[区域政治、镇压地理与后卢德战术演进派 / Katrina Navickas (2009, 2011), T. D. W. & Naomi Reid (1979)]**：Navickas（2009）双向修正 Thomis 与 Thompson——以 1808 圣乔治草场动员、保王仪式颠覆及“三十八人”请愿证伪“非政治论”，又以 1812 委员会分裂、地上激进复兴与体面改革者切割暴力校准“统一地下起义论”，并凸显奥兰治会治安官与 Lloyd 刑讯的镇压地理（`CLM-navickas-2009-lancashire-unions-and-combinations`, `CLM-navickas-2009-1808-minimum-wage-crisis-and-ritual-subversion`, `CLM-navickas-2009-lancashire-luddism-radical-overlap`, `CLM-navickas-2009-loyalist-magistracy-orangeism-and-repression-geography`）；Reid & Reid（1979）则以 1842 斯托克波特拔塞罢工揭示从物理毁机到非毁损停机及工人内部分裂转向经济工会主义的后卢德轨迹（`CLM-reid-1979-plug-drawing-tactical-evolution`, `CLM-reid-1979-stockport-manufacturers-and-chartist-divide`）。
   - **[修辞学与计量经济学派 / Kevin Binfield, Acemoglu & Johnson]**：Binfield 揭示西北卢德文本通过“转喻”与向保险代理/大厂合伙人发“斜向威胁”弥补组织缺位，且存在“托马斯·潘恩信（N13）”这类赞美省力机器、否定毁机的激进分支（参见 `CLM-binfield-2004-northwest-metonym-oblique-threats`）；Acemoglu & Johnson 则量化证明 1806–1820 年棉纺织业加权实际工资下降约 50%，印证劳工生存危机与权力失衡（参见 `CLM-acemoglu-johnson-2024-productivity-bandwagon-critique`）。
+  - **[工厂驯服话语、早期工会与三郡通史]**：尤尔把斯托克波特一类工厂写成巨大自动机，并欢呼铁人自动走锭机对付工会（`CLM-ure-1835-vast-automaton-and-skill-substitution`, `CLM-ure-1835-iron-man-self-acting-mule-against-unions`；辩护修辞不是社会史事实）。鲁尔拒绝把本区工会与卢德分成互不相干的箱子（`CLM-rule-1986-early-trade-unions-and-luddism-synthesis`）。贝利（`B级`）写北方持续毁机仅约五个月，且是大众综合（`CLM-bailey-1998-regional-luddism-repression-and-legacy`）。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
 - **棉纺织业生产率与工资剪刀差量化口径**（Acemoglu & Johnson 2024 `[PDF pp. 4–8]`；Thompson 1963 `ch14#L78-L424`）：
@@ -60,3 +63,4 @@ updated_at: "2026-11-22"
 - **一手档案直引**：
   - 1812 年 4 月 26 日“福斯塔夫”致威根火灾保险代理信（N5，H.O. 40/2/3，Binfield 2004 `[PDF p. 205]`）：“I am ordered by General Ludds Command in Chief of the Army of Bread Seekers &c &c &c / That shou’d you have any of the Persons Insured in your office not to Insure them anymore (for the sake of your Employers) who keeps winding machines or any other such like things in their Employment.”
   - 1812 年 5 月 6 日“托马斯·潘恩”致曼彻斯特自治市官 Richard Wood 信（N13，H.O. 40/1/1，Binfield 2004 `[PDF p. 216]`）：“I say we deny and disavow all, or any connection with machine breakers, burners of factories... We know that every machine for the abridgment of human labour is a blessing to the great family of which we are a part. We mean to begin at the Source of our grievances.”
+- **博斯特德的社区政治口径（1983）**：手织工约从 1795 年 7.5 万人增至 1811 年 22.5 万人，学艺约 3–6 周。1808 年 6 月工资约升 20% 之前，圣乔治广场集会遭骑兵冲击（“小彼得卢”）。1812 年曼彻斯特本城的主场是交易所骚乱，烧厂发生在卫星城镇，若干粮暴者被当作替罪羊绞死。617 起样本里的工资争端（36/45）远多于反机器（约 7 起，且集中于西英格兰毛纺），用来把兰开夏 1812 年从“见机器即砸”的叙述里拉开。

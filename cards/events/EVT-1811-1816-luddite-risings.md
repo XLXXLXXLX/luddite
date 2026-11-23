@@ -54,6 +54,7 @@ updated_at: "2026-11-21"
 - **政治性质与组织边界**：Thompson强调从行业苦难向准起义倾向扩展（`CLM-thompson-1963-quasi-insurrectionary-luddism`）；Thomis认为没有足够证据支持全国革命密谋，强调地方与行业危机（`CLM-thomis-1970-no-revolutionary-conspiracy`）。共同符号与纪律都不能单独裁决此争论。
 - **乡村与暴力**：Roberts指出有限目标不意味着温和手段，修正城市中心的纪律叙述（`CLM-roberts-2017-violent-rural-notts-vs-constitutional-myth`）；Navickas强调公地、小径及辅助性行动，同时承认纵火多因性（`CLM-navickas-2011-incendiarism-ancillary-continuum`）。
 - **修辞与后世继承**：Binfield以文本互引说明话语连续体；Jones强调新卢德的接受史断裂，Mueller强调劳动自主权上的结构联系。分别对接相关争鸣，不能由名字相同推导组织延续。
+- **早期工会连续体与三郡叙事边界**：鲁尔（1986，`A级`）以威尔特郡 1799–1802 年请愿、罢工与预防性毁机的熔合，拒绝把工会与卢德分成互不相干的箱子（`CLM-rule-1986-early-trade-unions-and-luddism-synthesis`）。贝利（1998，`B级`）把东米德兰五年半写成主体、北方约五个月且无全国指挥；这是大众综合，不是新档案（`CLM-bailey-1998-regional-luddism-repression-and-legacy`）。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
 

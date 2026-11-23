@@ -2,7 +2,8 @@ slug: tilly_2004_social_movements_zh
 category: monographs
 epistemic_tier: A
 source_file: 社会运动，1768—2004 (（美）查尔斯·蒂利) (z-library.sk, 1lib.sk, z-lib.sk).pdf
-chapter_count: 16
-empty_page_ratio: 1.0082
-needs_ocr: true
-ocr_note: 'Auto-quarantined by extract_book.py: >=85% pages lack embedded text layer.'
+chapter_count: 10
+empty_page_ratio: 0.0082
+needs_ocr: false
+total_lines: 7971
+total_chars: 240276

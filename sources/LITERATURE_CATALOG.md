@@ -1,6 +1,6 @@
 # 卢德运动与卢德主义：已规整馆藏文献总目录（`LITERATURE_CATALOG`）
 
-> 统计截至 `2026-11-22`（Batch B 拓展与 OCR Batch 1 完成）：从 `inbox/`（76 个文件）共规整 **70 个文献目录**，其中 **67 部可直接供 `close-reader` 整章顺读**（已接入 `kb.py locate-chapters` FTS5 章节雷达，含已完成离线 RapidOCR 解锁的钱乘旦 1988），**3 部纯图像扫描中文 PDF 保持标记 `needs_ocr: true` 隔离**（均已有英文原生版入库，待后续按需继续 OCR）。
+> 统计截至 `2026-11-23`（Batch C/D/E/F、霍布斯鲍姆专题与 Tilly 中文扫描本全量 RapidOCR 完结）：共规整 **104 个文献目录**（含 `inbox/` 根目录及 `hobsbawm/`、`batch-e/`、`batch-f/` 子目录原件），其中 **103 部可直接供 `close-reader` 整章顺读**（已接入 `kb.py locate-chapters` FTS5 章节雷达，含全部 4 部已完成离线 RapidOCR 解锁的中文扫描经典：钱乘旦 1988、《技术的社会形成》、蒂利《社会运动》与《欧洲的抗争与民主》），仅 **1 部新入库扫描 PDF 保持标记 `needs_ocr: true` 隔离**（`wajcman_2004_technofeminism`）。
 
 ---
 
@@ -14,9 +14,9 @@
 
 ---
 
-## 二、学术专著（`sources/monographs/`，52 部：49 部可精读 + 3 部纯扫描隔离）
+## 二、学术专著（`sources/monographs/`，82 部：81 部可精读 + 1 部纯扫描隔离）
 
-### 2.1 可直接精读专著（49 部）
+### 2.1 可直接精读专著（81 部）
 
 | Slug | 著者 | 书名 | 信源级 | 章节数 | 字符数 | 核心议题标签 |
 | :--- | :--- | :--- | :---: | ---: | ---: | :--- |
@@ -69,18 +69,48 @@
 | `bohstedt_1983_riots_community_politics` | John Bohstedt | *Riots and Community Politics in England and Wales, 1790–1810* (1983) | `A级` | 18 | 832,490 | 骚乱与社区政治、地方权力博弈、工业骚乱与粮食暴动因果机制 |
 | `bailey_1998_luddite_rebellion` | Brian Bailey | *The Luddite Rebellion* (1998) | `A级` | 9 | 462,034 | 1811–1817三郡卢德武装冲突实证档案复原、法庭审判与间谍网络（W-018） |
 | `qian_1988_industrial_revolution_working_class_zh` | 钱乘旦 | 《工业革命与英国工人阶级》（1988，已完成 RapidOCR 全本解锁） | `A级` | 13 | 241,091 | 中文英国史经典、工业革命与工人阶级形成、卢德运动与议会改革 |
+| `williams_mackenzie_social_shaping_technology_zh` | Robin Williams 等 / 殷登祥译 | 《技术的社会形成》（已完成 RapidOCR 全本解锁；英文原生版仍为 `mackenzie_wajcman_1999_social_shaping_technology`） | `A级` | 22 | 458,483 | 中文 STS 文集、技术的社会形成、技术决定论批判 |
+| `pollard_1965_genesis_of_modern_management` | Sidney Pollard | *The Genesis of Modern Management: A Study of the Industrial Revolution in Great Britain* (1965) | `A级` | 14 | 877,842 | 早期工厂管理、劳动纪律与管理人员起源 |
+| `polanyi_1944_great_transformation` | Karl Polanyi | *The Great Transformation* (1944 / Beacon 2001) | `A级` | 88 | 866,664 | 劳动力商品化、斯平汉姆兰法、社会双向保护运动 |
+| `silver_2003_forces_of_labor` | Beverly J. Silver | *Forces of Labor: Workers' Movements and Globalization since 1870* (2003) | `A级` | 11 | 648,678 | 技术修复、空间修复、全球工人阶级力量 |
+| `srnicek_2017_platform_capitalism` | Nick Srnicek | *Platform Capitalism* (2017) | `A级` | 9 | 202,344 | 平台资本主义、数据抽取结构 |
+| `stedman_jones_1983_languages_of_class` | Gareth Stedman Jones | *Languages of Class: Studies in English Working Class History, 1832–1982* (1983) | `A级` | 11 | 635,466 | 语言转向、宪章运动与英国工人政治 |
+| `robins_webster_1999_times_of_the_technoculture` | Kevin Robins & Frank Webster | *Times of the Technoculture: From the Information Society to the Virtual Life* (1999) | `A级` | 21 | 913,555 | 新卢德主义、信息资本主义技术文化（W-019） |
+| `scott_1998_seeing_like_a_state` | James C. Scott | *Seeing Like a State* (1998) | `A级` | 25 | 1,189,511 | 国家清晰化、高现代主义、地方实践知识 mētis |
+| `mumford_1934_technics_and_civilization` | Lewis Mumford | *Technics and Civilization* (1934 / Mariner EPUB) | `A级` | 10 | 1,138,621 | 机械时钟、古技术/新技术期、机器文明史 |
+| `cowan_1983_more_work_for_mother` | Ruth Schwartz Cowan | *More Work for Mother* (1983 / Basic Books 1985) | `A级` | 12 | 668,535 | 家务技术、省力技术并未减少家务劳动、女性主义 STS |
+| `rabinbach_1990_the_human_motor` | Anson Rabinbach | *The Human Motor* (Basic Books, 1990) | `A级` | 18 | 1,103,644 | 劳动身体、疲劳科学、泰罗制与现代性起源 |
+| `joyce_1980_work_society_and_politics` | Patrick Joyce | *Work, Society and Politics* (1980 / Methuen 1982) | `A级` | 16 | 987,928 | 后 1850 兰开夏工厂家长制、工人政治保守化 |
+| `thompson_ep_1975_whigs_and_hunters` | E. P. Thompson | *Whigs and Hunters: The Origin of the Black Act* (1975 / Penguin 1990) | `A级` | 13 | 851,343 | 黑法案、习惯权利、森林圈占与法治意识形态 |
+| `crawford_2021_atlas_of_ai` | Kate Crawford | *Atlas of AI* (Yale UP, 2021) | `A级` | 16 | 597,578 | AI 矿产与标注劳动、分类权力、国家安全 |
+| `rosenblat_2018_uberland` | Alex Rosenblat | *Uberland* (University of California Press, 2018) | `A级` | 17 | 569,856 | 网约车算法管理、一线司机民族志 |
+| `roberts_2019_behind_the_screen` | Sarah T. Roberts | *Behind the Screen* (Yale UP, 2019) | `A级` | 12 | 463,009 | 商业内容审核、隐形劳动民族志 |
+| `cant_2019_riding_for_deliveroo` | Callum Cant | *Riding for Deliveroo* (Polity, 2019) | `A级` | 14 | 336,895 | 英国外卖骑手工人调查、罢工与算法控制 |
+| `hammond_1919_skilled_labourer` | J. L. Hammond & Barbara Hammond | *The Skilled Labourer, 1760–1832* (1919，IA 公有领域 OCR EPUB) | `A级` | 17 | 1,036,357 | 熟练工匠、卢德与内政部档案、汤普森/霍布斯鲍姆论战原典 |
+| `hammond_1911_village_labourer` | J. L. Hammond & Barbara Hammond | *The Village Labourer, 1760–1832* (1911 / 1912 2nd imp.，IA 公有领域 EPUB) | `A级` | 17 | 1,078,777 | 圈地程序、乡村劳工、1830 最后一次劳工暴动 |
+| `harvey_1982_limits_to_capital` | David Harvey | *The Limits to Capital* (1982 / 2006 Verso 原生 EPUB) | `A级` | 22 | 1,492,854 | 固定资本、金融与空间修复、地理不平衡发展 |
+| `hobsbawm_1962_age_of_revolution_en` | Eric J. Hobsbawm | *The Age of Revolution: 1789–1848* (1962，英文原生 EPUB) | `A级` | 27 | 941,578 | 双元革命、工业革命宏观脉络（英文原版对勘） |
+| `hobsbawm_1968_industry_and_empire` | Eric J. Hobsbawm | *Industry and Empire: From 1750 to the Present Day* (1968/1999，原生 EPUB) | `A级` | 42 | 866,974 | 英国工业革命总论、生活水平大辩论与长期衰退 |
+| `hobsbawm_1969_bandits` | Eric J. Hobsbawm | *Bandits* (1969/2000，原生 EPUB) | `A级` | 23 | 446,183 | 社会盗匪与前现代抗争（《原始的叛乱》姊妹作） |
+| `hobsbawm_1975_age_of_capital` | Eric J. Hobsbawm | *The Age of Capital: 1848–1875* (1975，原生 EPUB) | `A级` | 28 | 920,103 | 工业资本主义全球扩张与 19 世纪中叶劳工 |
+| `hobsbawm_1984_worlds_of_labour` | Eric J. Hobsbawm | *Worlds of Labour: Further Studies in the History of Labour* (1984，原生 EPUB) | `A级` | 25 | 896,631 | *Labouring Men* 续集：工人阶级形成、劳工贵族、工匠与工会 |
+| `hobsbawm_1987_age_of_empire` | Eric J. Hobsbawm | *The Age of Empire: 1875–1914* (1987，原生 EPUB) | `A级` | 27 | 1,067,470 | 第二次工业革命、群众劳工政党与帝国时代 |
+| `hobsbawm_1994_age_of_extremes` | Eric J. Hobsbawm | *The Age of Extremes: The Short Twentieth Century, 1914–1991* (1994，原生 EPUB) | `A级` | 27 | 1,684,658 | 黄金年代、1970s 危机、去工业化与技术失业 |
+| `hobsbawm_2011_how_to_change_the_world` | Eric J. Hobsbawm | *How to Change the World: Reflections on Marx and Marxism* (2011，原生 EPUB) | `A级` | 7 | 992,463 | 马克思与恩格斯《英国工人阶级状况》晚年总评 |
+| `engels_1845_condition_working_class_en` | Friedrich Engels | *The Condition of the Working Class in England* (1845，Standard Ebooks 英文原生 EPUB) | `S级` | 19 | 705,737 | 工业无产阶级兴起、毁机阶段与英国工厂调查原典 |
+| `federici_2004_caliban_and_the_witch` | Silvia Federici | *Caliban and the Witch: Women, the Body and Primitive Accumulation* (2004，原生文字 PDF) | `A级` | 16 | 751,099 | 原始积累、圈地、性别分工与再生产劳动 |
+| `tilly_2004_social_movements_zh` | Charles Tilly | 《社会运动，1768—2004》（2004，已完成 RapidOCR 全本解锁；英文原生版 `tilly_2004_social_movements_en` 亦在库） | `A级` | 10 | 240,276 | 现代社会运动剧目演进、WUNC 与民主化 |
+| `tilly_2004_contention_and_democracy_zh` | Charles Tilly | 《欧洲的抗争与民主（1650–2000）》（2004，已完成 RapidOCR 全本解锁；英文原生版 `tilly_2004_contention_and_democracy_en` 亦在库） | `A级` | 13 | 287,961 | 欧洲抗争政治与民主化长时段比较 |
 
-### 2.2 纯扫描无文字层隔离清单（3 部，`needs_ocr: true`）
+### 2.2 纯扫描无文字层隔离清单（1 部，`needs_ocr: true`）
 
 | Slug | 著者 | 书名 | 状态与建议 |
 | :--- | :--- | :--- | :--- |
-| `tilly_2004_contention_and_democracy_zh` | Charles Tilly | 《欧洲的抗争与民主（1650–2000）》 | 扫描隔离；**已由英文原生版 `tilly_2004_contention_and_democracy_en` 替代** |
-| `tilly_2004_social_movements_zh` | Charles Tilly | 《社会运动，1768—2004》 | 扫描隔离；**已由英文原生版 `tilly_2004_social_movements_en` 替代** |
-| `williams_mackenzie_social_shaping_technology_zh` | Robin Williams 等 / 殷登祥译 | 《技术的社会形成》 | 扫描隔离；**已由英文原生版 `mackenzie_wajcman_1999_social_shaping_technology` 替代**（待后续按需继续 OCR） |
+| `wajcman_2004_technofeminism` | Judy Wajcman | *TechnoFeminism* (Polity, 2004) | 纯扫描 PDF 隔离；留待后续离线 OCR 或替换为原生 EPUB |
 
 ---
 
-## 三、同行评议期刊论文与专题研究（`sources/articles/`，15 篇，全部可精读）
+## 三、同行评议期刊论文与专题研究（`sources/articles/`，19 篇，全部可精读）
 
 | Slug | 著者 | 论文题名 | 信源级 | 章节数 | 字符数 | 核心议题标签 |
 | :--- | :--- | :--- | :---: | ---: | ---: | :--- |
@@ -99,3 +129,7 @@
 | `acemoglu_restrepo_automation_and_rent_dissipation` | Daron Acemoglu & Pascual Restrepo | *Automation and Rent Dissipation: Implications for Wages, Inequality, and Productivity* | `A级` | 10 | 221,262 | 自动化、寻租耗散与工资不平等 |
 | `acemoglu_johnson_2024_learning_from_ricardo_thompson_zh_mt` | Daron Acemoglu & Simon Johnson | 《向李嘉图和汤普森学习：早期工业革命与人工智能时代的机器与劳动力》（2024，中文机翻校订版） | `B级` | 11 | 46,202 | 李嘉图机器章、早期棉纺工资与 AI 类比 |
 | `autor_2015_why_still_many_jobs` | David H. Autor | *Why Are There Still So Many Jobs? The History and Future of Workplace Automation* (*JEP*, 2015) | `A级` | 10 | 269,781 | 劳动经济学主流对照、波兰尼悖论、常规替代 vs 互补效应、极化理论 |
+| `dubal_2023_algorithmic_wage_discrimination` | Veena Dubal | *On Algorithmic Wage Discrimination* (*Columbia Law Review*, 2023) | `A级` | 3 | 220,561 | 算法工资歧视、平台可变计件与劳动法干预 |
+| `wood_2019_good_gig_bad_gig` | Alex J. Wood, Mark Graham, Vili Lehdonvirta & Isis Hjorth | *Good Gig, Bad Gig: Autonomy and Algorithmic Control in the Global Gig Economy* (*Work, Employment and Society*, 2019) | `A级` | 1 | 61,935 | 全球零工经济中的自主性与算法控制实证 |
+| `acemoglu_restrepo_2020_robots_and_jobs` | Daron Acemoglu & Pascual Restrepo | *Robots and Jobs: Evidence from US Labor Markets* (*JPE*, 2020；本地为 2019-06-28 作者稿，DOI `10.1086/705716`) | `A级` | 5 | 304,158 | 工业机器人对美国通勤区就业与工资的实证 |
+| `acemoglu_restrepo_2022_tasks_automation_inequality` | Daron Acemoglu & Pascual Restrepo | *Tasks, Automation, and the Rise in U.S. Wage Inequality* (NBER w28920, June 2021 公开工作论文全文；*Econometrica* 2022) | `A级` | 14 | 258,506 | 任务置换、自动化与美国工资不平等 |

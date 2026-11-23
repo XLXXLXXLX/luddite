@@ -21,7 +21,7 @@ perspectives_present:
 perspectives_missing:
   - structural-functionalist
   - neo-luddite-ecological
-updated_at: "2026-11-22"
+updated_at: "2026-11-23"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -30,9 +30,10 @@ updated_at: "2026-11-22"
 ## [T2] 核心脉络、时效关系边表与学术争鸣光谱
 
 ### 2.1 核心演化脉络 / 结构特征
-- **第一期：历史原初形态与一手档案定性（1811–1817）**：发端于诺丁汉郡针织工反降薪与反劣质裁片袜（`cut-ups`），迅速扩展至约克郡西区剪绒工抗击起绒机/剪切机及兰开夏棉织工抗议动力织机与粮价危机；英国国家档案馆 `HO 40/1/1` 与 `HO 42/119, 120, 95`（`S级`）铁证了约克精准毁机、诺丁汉“足价”道德经济标尺（迫使受害袜商附表自证足价）与 Clifton 送还错拿布匹的克制，同时记录了 1812 年 2 月初查无外地组织唆使及 1808 Royton 织工合宪反战分化（`CLM-tna-ho42-luddite-primary-demands-and-surveillance`）。从宏观比较史看，1811–1816 恰落于“工作与社区尚未彻底割裂 + 国家禁社且拒扩选举权”（Katznelson 1986）以及 1791–1816 新旧抗争剧目并存的夹层（Tilly 2004）。
-- **第二期：维多利亚小说化与污名定型（1830s–1959）**：保密誓言造成的档案空白被《雪莉》（1849）等中产文学与企业主进步意识形态填充，“Luddite”经 1959 年 C. P. Snow“两种文化”演讲最终固化为“愚昧反技术者”贬义词。
-- **第三期：史学重估、比较社会学重绘与当代再激活（1952–2030）**：经 Hobsbawm（1952, 1959, 1962）与 Thompson（1963, 1968）翻转污名后，历经 Perry Anderson（1964, 1987）贵族霸权与“早熟无产阶级/法团意识”结构挑战、Thomis（1970）实证修正、Dinwiddy（1979）北方三郡档案再平衡、Calhoun（1982）“反动激进主义”与 1820s 断裂、Katznelson & Zolberg（1986）四层次模型、钱乘旦（1988/1991）“卢德学校”与 1850 年“断裂而非中断”、Tilly（1995, 2004）国家能力与 WUNC 剧目、Randall 道德经济、Binfield 文本校勘、Navickas/Roberts 乡村空间重塑、Efstathiou（2014）史学反思，直至 Frey（2019）“技术陷阱”、Mueller、Acemoglu/Johnson 与 Merchant（2023，`B级`）重启跨世纪对话。
+- **第一期（1811–1817）**：三郡从反降薪、起绒机走到粮价危机。`HO 40/1/1` 与 `HO 42` 记下精准毁机、足价标尺，以及 Clifton 布匹次日送还（`CLM-tna-ho42-luddite-primary-demands-and-surveillance`）。
+- **第二期（1830s–1959）**：《雪莉》与企业主进步叙事填上档案空白。1959 年 C. P. Snow 把 Luddite 固化为贬义词。
+- **第三期（1952–2030）**：Hobsbawm 与 Thompson 翻转污名后，各派分头重绘，见 2.3。
+- **社区政治与平台停工（1790–2021）**：博斯特德（`CLM-bohstedt-1983-community-politics-vs-moral-economy`, `CLM-bohstedt-1983-lancashire-weavers-and-1812-reprise`, `CLM-bohstedt-1983-from-riot-protocol-to-modern-politics`）。伍德科克与菲尔·琼斯接到平台（`CLM-woodcock-2021-platform-strikes-and-algorithmic-resistance`, `CLM-woodcock-2021-digital-workerism-and-class-composition`, `CLM-jones-2021-algorithmic-piecework-and-luddite-parallels`）。
 
 ### 2.2 时效关系摘要边表（Typed & Temporalized Edges）
 | 关联节点 ID | 关系类型 | 有效时段 / 情境 | 一句话关系实质摘要（防 N+1 盲跳） | 核心依据/争鸣 |
@@ -48,14 +49,15 @@ updated_at: "2026-11-22"
 | `POL-1812-frame-breaking-act` | `state-repression` | 1812-03-20 至 1813-12-20 | 将特定针织、织袜和蕾丝业毁坏定为死罪并配 12,000 驻军，折射高国家能力与英国倒向资本强破“技术陷阱”的底色 | `DEB-luddism-economic-vs-political`, `CLM-thomis-1970-law-order-and-suppression-limits`, `CLM-tilly-2004-british-state-capacity-and-contention`, `CLM-frey-2019-labor-replacing-vs-enabling-and-luddite-trap` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
-- **经验共识**：原初卢德分子并非盲目反一切技术的愚昧暴民，本身多为熟练技术从业者（`technologists`），攻击目标高度选择性（获 `HO 40/1/1` 与 `HO 42/119, 120` `S级` 一手证实）；三大战区产业结构与暴力烈度显著分化；1812 年夏当局调动约 12,000 名正规军驻防骚乱地区。
+- **经验共识**：原初卢德分子多为熟练技术从业者，攻击目标有选择性（`HO 40/1/1`、`HO 42`）。三郡产业结构不同。1812 年夏约 12,000 名正规军驻防。
 - **主要解释分歧**（详参 `DEB-luddism-economic-vs-political`、`DEB-rural-vs-industrial-luddism`、`DEB-luddite-ideology-and-rhetoric`、`DEB-luddism-to-neo-luddism-continuity`）：
-  - **[马克思主义社会史 / E. P. Thompson & Eric Hobsbawm]**：Thompson 定性为“半造反/准起义”政治文化实践（`CLM-thompson-1963-quasi-insurrectionary-luddism`）；Hobsbawm 则既首倡“暴动谈判”，又在（1959/1962）将其嵌入“前政治”暴民过渡期（1850 游戏规则分水岭）、行会保密仪式祛魅（政府误读盟誓）与熟练工匠先锋三层复合工运之中（`CLM-hobsbawm-1959-prepolitical-mob-and-transition`, `CLM-hobsbawm-1959-ritual-and-secret-oaths`, `CLM-hobsbawm-1962-labouring-poor-three-paths-and-labour-movement`）。
-  - **[档案折衷、社区“反动激进主义”与比较现代化修正派 / Dinwiddy, Calhoun & 钱乘旦]**：Dinwiddy（1979）以 800+ 特赦“解誓”与 Barnsley 跨郡联络折衷 Thompson 与 Thomis，凸显请愿撞墙催生普选激进主义（`CLM-dinwiddy-1979-middle-ground-thompson-vs-thomis`, `CLM-dinwiddy-1979-politicization-after-repression-and-orders-in-council`）；Calhoun（1982）定性为高密度社区“反动激进主义”与 1820s 断裂（`CLM-calhoun-1982-reactionary-radicalism-and-community-foundations`, `CLM-calhoun-1982-critique-of-thompson-continuous-class-making`）；钱乘旦（1988/1991）界定卢德为濒危工匠的“卢德学校”与战后独立议会改革起点，以英国宪政弹性与 1850 年手工工人消亡、厂工工会接棒的“断裂而非中断”消解工运失败论（`CLM-qian-1988-luddism-craft-decline-and-reform-turn`, `CLM-qian-1988-british-industrial-revolution-and-peaceful-transition`）。
-  - **[西方马克思主义结构史 / Perry Anderson]**：反驳汤普森，认为工业资产阶级自始向贵族霸权靠拢，1811–1848 早期无产阶级因“早熟”撞上理论匮乏而于 1848 留下“伟大记忆却无组织遗产”，英国工运随后长期深陷“法团阶级意识”（`CLM-anderson-1964-early-industrialization-aristocratic-hegemony`, `CLM-anderson-1964-premature-proletariat-corporate-consciousness`, `CLM-anderson-1987-thompson-debate-and-corporate-labour-limits`）。
-  - **[比较历史社会学、长时段经济史与史学反思派 / Katznelson, Tilly, Frey & Efstathiou]**：Katznelson 拆解阶级形成四层次并凸显国家政体与工作—社区耦合（`CLM-katznelson-1986-four-levels-of-class-formation`, `CLM-katznelson-1986-state-regime-and-work-community-split`）；Tilly（2004）以“高能力—低协商”国家、信任网络屏蔽与 WUNC 区分卢德直接行动与现代社会运动（`CLM-tilly-2004-british-state-capacity-and-contention`, `CLM-tilly-2004-sm-inventions-1768-1834-vs-direct-action`）；Frey（2019）以 250 年“替代 vs 赋能”框架指出英国 1688 后资本掌权借 12,000 驻军强破“技术陷阱”，承认卢德在三代人“恩格斯停顿”中短期完全理性（`CLM-frey-2019-labor-replacing-vs-enabling-and-luddite-trap`）；Efstathiou 剖析汤普森人民阵线政治底色与盲区（`CLM-efstathiou-thompson-agency-consciousness-and-blindspots`）。
-  - **[实证修正、工业道德经济与文本/空间史派 / Thomis, Randall, Binfield, Navickas, Roberts]**：Thomis 界定“狭义卢德”为战时衰退下的工会替代品（`CLM-thomis-1970-no-revolutionary-conspiracy`）；Randall 与 Binfield 凸显劳动组织结构与“Ned Ludd”话语连续体；Navickas 与 Roberts 重塑半乡村劳作景观、权宜生计收缩与高频纵火的乡村“粗糙文化”。
-  - **[当代接受史、阶级连续谱与公共话语派 / Jones, Mueller, Merchant (`B级`), Donovan (`B级`)]**：Jones 强调 1990s 新卢德的文化断裂；Mueller 将毁机重释为“政治阶级构成”实践；Merchant（`B级`）反转“企业主胜利 vs 卢德失败”公共史神话（`CLM-merchant-2023-entrepreneurs-vs-luddites-legacy`）；Donovan（`B级`）则将当代卢德贬为排斥人力资本的非理性偏见（`CLM-donovan-2020-modern-luddites-as-prejudice-against-human-capital`）。
+  - **[马克思主义社会史 / E. P. Thompson & Eric Hobsbawm]**：Thompson 定性为“半造反/准起义”政治文化实践（`CLM-thompson-1963-quasi-insurrectionary-luddism`）；Hobsbawm 首倡“暴动谈判”，并在 1959/1962 年写入前政治暴民、保密仪式与熟练工匠先锋（`CLM-hobsbawm-1959-prepolitical-mob-and-transition`, `CLM-hobsbawm-1959-ritual-and-secret-oaths`, `CLM-hobsbawm-1962-labouring-poor-three-paths-and-labour-movement`）。
+  - **[档案折衷与比较现代化 / Dinwiddy, Calhoun & 钱乘旦]**：Dinwiddy 折衷 Thompson 与 Thomis，并写请愿受挫后的激进主义（`CLM-dinwiddy-1979-middle-ground-thompson-vs-thomis`, `CLM-dinwiddy-1979-politicization-after-repression-and-orders-in-council`）。Calhoun 写成高密度社区的反动激进主义（`CLM-calhoun-1982-reactionary-radicalism-and-community-foundations`, `CLM-calhoun-1982-critique-of-thompson-continuous-class-making`）。钱乘旦以“卢德学校”和 1850 年“断裂而非中断”写厂工工会接棒（分母见 [T3]，`CLM-qian-1988-luddism-craft-decline-and-reform-turn`, `CLM-qian-1988-british-industrial-revolution-and-peaceful-transition`）。
+  - **[西方马克思主义结构史 / Perry Anderson]**：工业资产阶级向贵族霸权靠拢；1811–1848 早期无产阶级“早熟”，1848 后工运长期处于法团阶级意识（`CLM-anderson-1964-early-industrialization-aristocratic-hegemony`, `CLM-anderson-1964-premature-proletariat-corporate-consciousness`, `CLM-anderson-1987-thompson-debate-and-corporate-labour-limits`）。
+  - **[比较历史社会学 / Katznelson, Tilly, Frey & Efstathiou]**：Katznelson 拆四层次阶级形成（`CLM-katznelson-1986-four-levels-of-class-formation`, `CLM-katznelson-1986-state-regime-and-work-community-split`）。Tilly 用高能力—低协商国家与 WUNC 区分直接行动和社会运动（`CLM-tilly-2004-british-state-capacity-and-contention`, `CLM-tilly-2004-sm-inventions-1768-1834-vs-direct-action`）。Frey 承认卢德在恩格斯停顿中的短期理性（分母见 [T3]，`CLM-frey-2019-labor-replacing-vs-enabling-and-luddite-trap`）。Efstathiou 写汤普森的盲区（`CLM-efstathiou-thompson-agency-consciousness-and-blindspots`）。
+  - **[实证修正与空间史 / Thomis, Randall, Binfield, Navickas, Roberts]**：Thomis 把狭义卢德写成战时衰退下的工会替代（`CLM-thomis-1970-no-revolutionary-conspiracy`）。Randall、Binfield、Navickas 与 Roberts 分别写劳动组织、话语连续体与半乡村粗糙文化。
+  - **[接受史与公共话语 / Jones, Mueller, Merchant (`B级`), Donovan (`B级`)]**：Jones 写文化断裂；Mueller 写政治阶级构成；Merchant（`B级`）反转企业主胜利神话（`CLM-merchant-2023-entrepreneurs-vs-luddites-legacy`）；Donovan（`B级`）把当代卢德贬为偏见（`CLM-donovan-2020-modern-luddites-as-prejudice-against-human-capital`）。
+  - **[资方原典、技能财产权与三郡叙事 / Babbage, Ure, Rule, Bailey (`B级`), Bonnell]**：巴贝奇承认结社权，不同于尤尔以铁人宣称勒死工会（`CLM-babbage-1832-machinery-discipline-and-combinations`, `CLM-ure-1835-iron-man-self-acting-mule-against-unions`）。鲁尔把技能写成习惯性财产，并拒绝工会与卢德的分块论（`CLM-rule-1986-property-of-skill-and-craft-custom`, `CLM-rule-1986-early-trade-unions-and-luddism-synthesis`）。贝利（`B级`）以东米德兰五年半对北方约五个月校正全国司令部想象（`CLM-bailey-1998-regional-luddism-repression-and-legacy`）。邦内尔专著用 41 张表写工匠先锋与摇摆镇压；编著的约 3%（1,823/53,397）不得挪到这本专著（`CLM-bonnell-1983-roots-artisan-factory-union-pioneers`, `CLM-bonnell-1983-roots-autocracy-trade-unionism-to-radicalism`）。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
 1. **词源、一手内政部档案（`S级`）与跨学派定标**：
@@ -73,3 +75,4 @@ updated_at: "2026-11-22"
    - 钱乘旦 (1988/1991): “1850年以后逐步消失的是工人激进主义，而不是工人运动，1850年出现的是一次‘断裂’，而不是‘中断’……” (`结束语, Book pp. 242–243`)
    - Frey (2019): `"The Luddites were right, but later generations can still be grateful that they did not have it their way."` (`Preface, p. xii`)
    - Binfield (2004): `"Despite the variety, Luddite discourse can be understood as a more or less continuous practice deriving from one forceful exercise of naming—the creation of the eponym 'Ned Ludd.'"` (`p. 6`)
+4. **社区政治与平台停工（下沉细节）**：博斯特德统计 1790–1810 年 617 起骚乱（伦敦 123、外省 494；粮食 242 起，占 39.2%），与小麦价格几乎不相关，粮食骚乱拟合约 17%，伦敦仅 5 起粮暴。曼彻斯特人口由 1774 年 27,246 人升至 1801 年 84,025 人，被写成“陌生人之城”。约 45 起激烈劳资冲突中 36 起为工资争端、其中 34 起为进攻性加价；反机器约 7 起且几乎都在西英格兰毛纺。1865–1914 年仍逾 450 起骚乱。伍德科克把登出、围堵与 1842 年拔塞并列为停工；菲尔·琼斯则把云端微工的毁机类比限定为隐喻。Randall（2006）与 Navickas（2009）校准博斯特德对新兴城镇工匠工会和 1808 年地上动员的低估。

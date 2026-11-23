@@ -44,6 +44,7 @@ updated_at: "2026-11-22"
   - **[高危准起义与国家军事化转折派 / E. P. Thompson & Adrian Randall]**：Thompson 将 12,000 大军压境视为卢德运动具备高度纪律、跨阶层同情与准起义政治张力的铁证；Randall（1995, 2006）更将其嵌入百年结构演化，指出 1797 后兵营化与逾 50 万公民志愿兵/民兵武装打破精英对常备军的百年忌惮，使 1812 年国家得以摆脱 18 世纪“失序对话”约束、借反游击突击队推行“彻底根除”式武装强制（参见 `CLM-thompson-1963-quasi-insurrectionary-luddism`, `CLM-randall-1995-state-shift-1809-defeat`, `CLM-randall-2006-hanoverian-crowd-law-and-negotiation`, `CLM-randall-2006-1790s-to-luddism-breakdown-of-paternalism`）。
   - **[前现代治安短板与恐慌纠偏派 / Malcolm I. Thomis]**：反驳“重兵即等于革命濒临”，指出 12,000 人远逊滑铁卢 7 万大军，该部署反映的是对外全面战争期间三大产业危机与饥荒罕见并发引发的“新现象恐慌”，以及没有现代警队、地方治安官失职时的制度无奈（参见 `CLM-thomis-1970-law-order-and-suppression-limits`）。
   - **[空间地形阻力派 / Katrina Navickas, Matthew Roberts]**：从文化地理与空间控制维度解释驻军失灵——Navickas 展示西莱丁荒原驮马古道与林地如何使重骑兵在夜间丧失机动优势（参见 `CLM-navickas-2011-moorland-topography-and-enclosure-reclamation`）；Roberts 借詹姆斯·斯科特“地形阻力（friction of terrain）”概念指出，诺丁汉城外针织村实质上构成“相对自治地带”，连 1,900 名骑步兵亦一度难以遏止其不可治理性（参见 `CLM-roberts-2017-rural-geography-and-terrain-friction`）。
+  - **[三郡通史中的驻军 / Brian Bailey (1998，`B级`)]**：北方约五个月的毁机高潮依赖驻军与司法震慑来收束，但本书是大众综合，不能单独证明全国司令部（`CLM-bailey-1998-regional-luddism-repression-and-legacy`）。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
 - **驻军与治安警力精确统计口径**（Thompson 1963 `ch20#L569, L739`；Thomis 1970 `pp. 144–145`；Randall 2006 `pp. 39, 230–231, 292–293, 321–322`；Roberts 2017 `[PDF p. 4]`）：

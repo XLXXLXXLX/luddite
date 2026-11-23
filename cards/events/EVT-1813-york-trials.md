@@ -48,6 +48,7 @@ updated_at: "2026-11-22"
 - **Thompson（1963, 1968）**：把司法镇压、秘密文化和官方情报失真相连，并借 `PRO KB 8/91` 与 `Radcliffe MSS 126/127A` 既实证 Mellor 等人的高薪工匠身份与狱中 39 人议会改革请愿政治信仰，又纠正民间将 Walker 脸谱化为“£2,000 犹大”的口述失真（`CLM-thompson-1963-spies-archives-york-trials`, `CLM-thompson-1968-peel-oral-tradition-historiography`）。
 - **Thomis**：强调精准捕杀核心与经济复苏共同使运动衰退，并据案件行为区别毁机者（Rawfolds 5 人）与普通劫匪（夺枪抢劫等 9 人）；这种分类也依赖其狭义卢德定义（`CLM-thomis-1970-law-order-and-suppression-limits`、`CLM-thomis-1970-historical-efficacy-and-class-realignment`）。
 - **Peel（1880，`B级`）与 Binfield（2004）**：Peel 录存公开庭审中 William Hall 关于宣誓的证词与 Mellor 至死拒以告密换取自由和 £2,000 的绞架表态，但嵌套了小说化旁听者（`CLM-peel-1880-west-riding-luddite-memory-and-oath`）；Binfield 则指出当局可将绞刑架上的沉默曲解为认罪，文本批评须分辨行动者文字、当局归因与编者阐释（`CLM-binfield-2004-discursive-continuity-eponym`）。
+- **大众通史中的预谋定罪**：贝利（1998，`B级`）把约克特别法庭写成借污点证人与坐探完成的预谋定罪，并用以限定“只有本业工人毁机”。他漏引 Dinwiddy（1979），且这不是新档案研究（`CLM-bailey-1998-regional-luddism-repression-and-legacy`）。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
 

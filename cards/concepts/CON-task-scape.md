@@ -52,6 +52,7 @@ updated_at: "2026-11-22"
   - **[时间纪律史与比较农民学派 / E. P. Thompson, James C. Scott]**：Thompson（1991）补入从任务导向时间向钟表货币时间纪律转型的文化撕裂，同时警示勿把前工业家庭时间浪漫化（劳动妇女兼负田间与家务双重压迫，`CLM-thompson-1991-time-work-discipline`）；Scott（1985）以塞达卡机械化将穷人移出生产现场与跨村劳力替代作为对照，界定了半乡村社区究竟在何种条件下能爆发公开集体抗争、何种条件下退守匿名隐蔽消耗战（`CLM-scott-1985-sedaka-combine-harvester-barriers`）。
   - **[实证修正派 / Malcolm Thomis]**：坚持狭义卢德定义，否认东米德兰毁机与粮食暴动、纵火、盗猎存在有机关联，把后期越界暴力归为“职业罪犯团伙接管”（`CLM-thomis-1970-decentralized-local-organization`）；该阶段断裂论已遭 Roberts 以季审法庭与 1816 供词（“old hands”自始在场且深嵌亲属网）有力反驳（`CLM-roberts-2017-rough-culture-and-lifecycle-poverty`）。
   - **[经典劳工史与文本派 / E. P. Thompson (1963), Kevin Binfield, Adrian Randall]**：重在阐发工人阶级形成、特许状宪政文本与工业道德经济，但在 Roberts 看来易因识字高薪工匠档案偏好而产生“城市/温和抽样偏差”；同时 Navickas 本人亦自省乡村隐蔽抗议史料呈印象式，须警惕把多因性纵火一概归入阶级抗议（`CLM-navickas-2011-incendiarism-ancillary-continuum`）。
+  - **[都市工匠先锋的负面对照 / Victoria Bonnell (1983)]**：彼得堡与莫斯科的工会先锋是高技能、长期都市化的手工业者与工厂工匠，而不是脱根的半农新工。这是沙俄城市车间史，不可倒写成英国半乡村劳作景观（`CLM-bonnell-1983-roots-artisan-factory-union-pioneers`）。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
 1. **关键微观与计量实证锚点**：

@@ -15,12 +15,12 @@ perspectives_present:
   - weberian-institutional
   - ethnographic-micro
   - historical-comparative
-perspectives_missing:
   - marxist-labor-process
   - quantitative-cliometric
+perspectives_missing:
   - structural-functionalist
   - bourdieusian-field
-updated_at: "2026-11-22"
+updated_at: "2026-11-23"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -31,7 +31,9 @@ E. P. 汤普森（1971）由 18 世纪粮食暴动提炼的群众经济正当性
 ### 2.1 核心演化脉络 / 结构特征
 - **起源、操作化定义与“习惯抗争场域”（Thompson 1963/1971/1991）**：在《共有的习惯》第四章（原刊 1971），汤普森破除经济史“阵发论（spasmodic view）”与罗斯托“社会张力图”，将道德经济操作化为 18 世纪粮食骚乱中受**“合法化倾向（legitimising notion）”**指引的有纪律直接行动（如 `taxation populaire` 限价行动），即民众对 1580–1630《政令汇编》等家长制市场规制实施“有选择的重建”，使当局在一定程度上成为人民诉求的“囚徒”（`CLM-thompson-1991-moral-economy-legitimation`）；第一章更指出“习惯（custom）”绝非静态“古俗遗存”，而是对立利益集团激烈竞逐的**动态抗争场域（arena of contestation）**，构成形式保守、内容反叛的“难以控制的传统文化”悖论（`CLM-thompson-1991-custom-arena-of-contestation`）。1811–1813 年恰是旧家长制立法骤然废弛、自由放任政治经济学被强加于工人的历史分水岭。
 - **第五章防泛化红线与工业“三方契约”拓展（Thompson 1991 / Randall 1991, 1995 / Binfield 2004）**：汤普森在 1991 年新撰的第五章严厉划界：自身原初用法严格限于缺粮危机中围绕必需品市场获取权的对抗、制度规范与特定阶层力量均衡，批驳 Keith Snell 把抽象“价值观”抽离历史架构泛化为道德经济，但点名肯定 Randall 经严谨再定义后的工业拓展（`CLM-thompson-1991-moral-economy-boundaries`）。Randall（1991, 1995）遂将其机制化为由 70 余项毛纺法规加固的**“劳—资—国家裁判”三方契约（industrial moral economy）**——工匠并非否定资本主义雇佣本身，而是反对越轨的“不体面雇主（dishonourable men）”、主张“技艺即财产”与机器分阶段管制，同时也清醒揭示其双刃剑效应：既赋予强悍抗争合法性，又因对“体面呢商”与官方仲裁的残余期待延缓了清晰阶级对立意识的成型（`CLM-randall-1991-industrial-moral-economy`）。Binfield（2004）进一步指出东米德兰针织工直接援引 1663 年皇家特许状将其转化为自治的“道德-经济政体”。
-- **空间延展、汉诺威“失序对话”与 1795–1801 父权校准（Randall 2006 / Navickas 2011）**：Randall（2006）将道德经济拓为贯通 1714–1814 粮市、乡村公地/自由道路与工业抗争的“通过失序进行的对话（dialogue through disorder）”：1715《骚乱法》“高法典死罪—低地方警力”格局迫使治安法官充当中间人，同时校准 Thompson（1971）“1795–1801 自由市场速胜论”——证明 1800 年前后地方治安法官（如奥尔德姆 Sir Watts Horton）、伯明翰市民合作磨坊与王座首席法官凯尼恩（Lord Kenyon，Rusby/Waddington 案）仍坚守道德经济；真正终结百年对话的是全国统一市场架空地方交付力、1797 后 50 万公民武装军事化及 1809–1814 中央废法，使抗议沦为“独白”（`CLM-randall-2006-hanoverian-crowd-law-and-negotiation`, `CLM-randall-2006-enclosure-food-and-industrial-protest-continuum`, `CLM-randall-2006-1790s-to-luddism-breakdown-of-paternalism`）。Navickas（2011）则展示奔宁山区农场主（如 Matthew Tomlinson 1812 年平价售粮）与双重经济织工对土地“使用价值”的捍卫，印证道德经济贯穿市集、工坊与公地劳作景观。
+- **空间延展、汉诺威“失序对话”与 1795–1801 父权校准（Randall 2006 / Navickas 2011）**：Randall（2006）将道德经济拓为贯通 1714–1814 粮市、乡村公地/自由道路与工业抗争的“通过失序进行的对话（dialogue through disorder）”：1715《骚乱法》“高法典死罪—低地方警力”格局迫使治安法官充当中间人，同时校准 Thompson（1971）“1795–1801 自由市场速胜论”——证明 1800 年前后地方治安法官（如奥尔德姆 Sir Watts Horton）、伯明翰市民合作磨坊与王座首席法官凯尼恩（Lord Kenyon，Rusby/Waddington 案）仍坚守道德经济；真正终结百年对话的是全国统一市场架空地方交付力、1797 年后扩军、至 1803 年约 50 万公民被武装及 1809–1814 中央废法，使抗议沦为“独白”（`CLM-randall-2006-hanoverian-crowd-law-and-negotiation`, `CLM-randall-2006-enclosure-food-and-industrial-protest-continuum`, `CLM-randall-2006-1790s-to-luddism-breakdown-of-paternalism`）。Navickas（2011）则展示奔宁山区农场主（如 Matthew Tomlinson 1812 年平价售粮）与双重经济织工对土地“使用价值”的捍卫，印证道德经济贯穿市集、工坊与公地劳作景观。
+
+- **社区政治定量与车间限产伦理（1790–1920）**：博斯特德用 617 起骚乱说明粮暴更随社区政治与骚乱规约起伏，并用 1799–1808 年兰开夏织工动员及 1812 年重演限定道德经济的覆盖范围（`CLM-bohstedt-1983-community-politics-vs-moral-economy`, `CLM-bohstedt-1983-lancashire-weavers-and-1812-reprise`, `CLM-bohstedt-1983-from-riot-protocol-to-modern-politics`）。蒙哥马利的限产伦理是机器生产中的集体产量上限（`CLM-montgomery-1979-workers-control-and-stint-ethic`）。
 
 ### 2.2 时效关系摘要边表（Typed & Temporalized Edges）
 | 关联节点 ID | 关系类型 | 有效时段 / 情境 | 一句话关系实质摘要（防 N+1 盲跳） | 核心依据/争鸣 |
@@ -50,6 +52,8 @@ E. P. 汤普森（1971）由 18 世纪粮食暴动提炼的群众经济正当性
   - **[道德经济原典划界、工业三方契约与“失序对话”派 / E. P. Thompson, Adrian Randall]**：Thompson（1991）在奠定“合法化倾向”与“习惯抗争场域”的同时，在第五章明确画下防泛化红线——拒绝 Keith Snell 把抽象“价值观”稀释为道德经济，同时点名肯定 Randall 的工业再定义（`CLM-thompson-1991-moral-economy-legitimation`, `CLM-thompson-1991-moral-economy-boundaries`, `CLM-thompson-1991-custom-arena-of-contestation`）；Randall（1991, 1995, 2006）既揭示毛纺业“劳—资—国家裁判”三方契约及其双刃剑边界，又在 2006 年将其扩展为汉诺威百年“通过失序进行的对话”，并以 1795–1801 地方治安法官与凯尼恩大法官坚守道德经济之档案修正“政治经济学速胜论”（`CLM-randall-1991-industrial-moral-economy`, `CLM-randall-1995-selective-restraint-and-moral-economy`, `CLM-randall-2006-hanoverian-crowd-law-and-negotiation`, `CLM-randall-2006-1790s-to-luddism-breakdown-of-paternalism`）。
   - **[法权修辞具象化派 / Kevin Binfield]**：提示在东米德兰不应把道德经济泛化为模糊“习俗”，其核心支点是成文特许状所赋能的“道德-经济政体”；而约克郡在 1809 年丧失成文法后则面临习惯合法性危机（`CLM-binfield-2004-midlands-charter-legality`, `CLM-binfield-2004-yorkshire-nottingham-trope-expansion`）。
   - **[实证修正与乡村粗糙文化批评派 / Malcolm Thomis, Matthew Roberts]**：Thomis 质疑将三大异质战区统一归入“家长制 vs 自由放任危机点”，指出战争封锁与饥荒粮价才是共同主因，且残余手工业的替代性政治经济学无力主导工业化大势（`CLM-thomis-1970-regional-fragmentation-war-crisis`, `CLM-thomis-1970-historical-efficacy-and-class-realignment`）；Roberts 进一步指出诺丁汉乡村针织工的纵火、白昼暴动与粗糙文化远超克制守法的道德经济宪政图景（`CLM-roberts-2017-violent-rural-notts-vs-constitutional-myth`）。
+  - **[技能即习惯性财产权 / John Rule (1986，`A级`)]**：熟练工匠把技能写成可捍卫的习惯性产权。1814 年废除成文法学徒制比《反结社法》更具杀伤；自走锭机仍留下成年男工“领步人”（`CLM-rule-1986-property-of-skill-and-craft-custom`）。
+  - **[专制摇摆与激进化 / Victoria Bonnell (1983，专著)]**：1907–1911 年高压高峰反而对应孟什维克合法主义高峰。激进化来自权利诉求、合法窗口关闭与 1912–1914 年间歇镇压，不可写成绝对镇压必然导致革命（`CLM-bonnell-1983-roots-autocracy-trade-unionism-to-radicalism`）。编著中的约 3%（1,823/53,397）分母不得挪到这本专著的表号。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
 1. **具体成文法与习惯法依托清单（反抽象道德化排雷）**：
@@ -63,3 +67,4 @@ E. P. 汤普森（1971）由 18 世纪粮食暴动提炼的群众经济正当性
    - Randall (1995): `"Besides, they argued that the labourer's skills were his property and as such merited every bit as much protection and regard as the innovator's property in the machine."` (`p. 71`)
    - Randall (2006): `"Although popular protest certainly did not die out after 1814, it had mainly become a monologue. The dialogue of disorder had broken down in almost all of the venues where riotous assemblies had occurred in the preceding one hundred years."` (`pp. 322–323`)
    - Binfield (2004): `"Luddite declarations are especially good examples of the Luddites’ appropriation of official discourse, repeated in the course of transforming the moral economy into a moral-economic polity."` (`p. 25`)
+3. **社区政治定量与限产伦理（下沉细节）**：博斯特德把 617 起骚乱的主解释放在社区政治与骚乱规约上：德文小镇可以谈判，曼彻斯特在人口跳升后成为“陌生人之城”。1799–1808 年织工跨镇请愿与 1808 年圣乔治广场，在 1812 年重演为交易所骚乱和卫星城镇烧厂。规约消退被写成诱因离开与规模变大，保留家长制市场法之外的地方谈判，并接受 Randall（2006）与 Navickas（2009）对工匠工会和地上动员的校准。蒙哥马利的限产是机器生产里公开的集体产量上限，新泽西搅炼工在限产下 35 年产量仍升约 104%；这与汤普森 1967 年的任务时间、以及布若威的赶工游戏并列，分别说明前工业节奏、工业伦理和窄规则内的同意。
