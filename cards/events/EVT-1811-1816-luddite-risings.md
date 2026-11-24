@@ -24,11 +24,7 @@ updated_at: "2026-11-24"
 ## [T2] 核心脉络、时效关系边表与学术争鸣光谱
 
 ### 2.1 核心演化脉络 / 结构特征
-
-- **制度前提**：反结社立法压缩议价空间；1809年毛呢保护法规废除削弱剪绒工的成文法诉求。针织工仍援引1663年行业特许状，三地法权资源并不一致。
-- **1811–1812年扩展**：1811-03-11阿诺德毁机后，诺丁汉周边村庄成为主要行动空间；1812年西莱丁攻厂与西北棉织区骚动扩展。战争、贸易和粮价危机共同存在，不能代替各行业的机制分析。
-- **1812–1813年转折**：Rawfolds攻厂失败、Horsfall枪击、驻军和司法处置重组地方力量。跨区话语借用已获证明，统一指挥网络仍不足以确认。
-- **1814–1817年收束**：东米德兰毁机复燃，1816-06-28拉夫堡蕾丝厂遇袭；Towle于1816-11-20处决，1817年4月另6人处决。卡名采用1811–1816狭义范围，编年卷覆盖后续司法事件。
+- 1799–1817：禁社与 1809 废法后，1811 阿诺德首发、1812 死刑法与三郡爆发，1814 复燃至 1817 收束（见 [T3]）。
 
 ### 2.2 时效关系摘要边表（Typed & Temporalized Edges）
 
@@ -49,12 +45,7 @@ updated_at: "2026-11-24"
 | `CON-neo-luddism` | later-reappropriation | 20世纪后期起 | 后世借用名称与意象，文化中介与劳动过程联系须分别证明。 | `CLM-jones-2006-luddite-to-neo-luddism-discontinuity`, `CLM-mueller-2021-luddism-as-class-composition` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
-
-- **经验共识**：三大战区存在行业目标差异、选择性毁机、地方合作及驻军司法处置，不能还原为普遍的机器恐惧。
-- **政治性质与组织边界**：Thompson强调从行业苦难向准起义倾向扩展（`CLM-thompson-1963-quasi-insurrectionary-luddism`）；Thomis认为没有足够证据支持全国革命密谋，强调地方与行业危机（`CLM-thomis-1970-no-revolutionary-conspiracy`）。共同符号与纪律都不能单独裁决此争论。
-- **乡村与暴力**：Roberts指出有限目标不意味着温和手段，修正城市中心的纪律叙述（`CLM-roberts-2017-violent-rural-notts-vs-constitutional-myth`）；Navickas强调公地、小径及辅助性行动，同时承认纵火多因性（`CLM-navickas-2011-incendiarism-ancillary-continuum`）。
-- **修辞与后世继承**：Binfield以文本互引说明话语连续体；Jones强调新卢德的接受史断裂，Mueller强调劳动自主权上的结构联系。分别对接相关争鸣，不能由名字相同推导组织延续。
-- **早期工会、密探原点、法治双重性与宏观背景**：鲁尔（1986，`A级`）拒工会与卢德分块论（`CLM-rule-1986-early-trade-unions-and-luddism-synthesis`）；贝利（1998，`B级`）属大众综合（`CLM-bailey-1998-regional-luddism-repression-and-legacy`）；波兰尼（1944）置入双向运动（`CLM-polanyi-1944-double-movement-and-social-protection`）。Hammond（1919）首揭密探挑唆、Hobsbawm（1968）置入棉纺起飞与利润挤压、Thompson（1975）提供法治双重性支点（论断 ID 与细节见 [T3]）。
+- 三战区异质、选择性毁机；准起义/衰退/乡村暴力与 TNA 档案分歧及全量 `CLM-*` 详见 [T3]。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
 
@@ -81,7 +72,8 @@ Thomis的“后期雇佣罪犯接管”与Roberts的亲属、邻里和贫困生�
 
 本卡依托[Binfield札记](../../reading-notes/RN-binfield-2004-writings-of-the-luddites.md)、[Thompson札记](../../reading-notes/RN-thompson-1963-making-working-class-luddism.md)、[Thomis札记](../../reading-notes/RN-thomis-1970-the-luddites.md)、[Navickas札记](../../reading-notes/RN-navickas-2011-luddism-taskscapes.md)、[Roberts札记](../../reading-notes/RN-roberts-2017-rural-luddism-nottinghamshire.md)、[Randall札记](../../reading-notes/RN-bauer-1995-reinterpreting-luddism.md)，后世解释参[Jones](../../reading-notes/RN-jones-2006-against-technology.md)与[Mueller](../../reading-notes/RN-mueller-2021-breaking-things-at-work.md)。
 
-### Wave 12B–12C 增量史学接口（防 N+1 无损下沉）
-- **Hammond（1919）**：首掘 `H.O. 40/42/79` 与 `T.S.` 案卷拆解“全国革命委员会”恐慌并揭露博尔顿密探 `"B."`/Stones 与“密探奥利弗”编造诱发之密探镇压体制（须并置 Thompson 1963/1968 对其低估地下激进主体之批，`CLM-hammond-1919-luddism-spies-and-home-office-repression`）。
-- **Hobsbawm（1968/1999）**：以国内基座/殖民出口/海军护航三元起源与棉纺净产值 +40% vs 工资总额 +5% 结构挤压锚定卢德爆发的宏观工业周期底座（`CLM-hobsbawm-1968-industrial-revolution-origins-and-cotton`）。
-- **Thompson（1975）**：以《辉格党人与猎人》第十章第四节“法治双重性”解释卢德挪用 1663 特许状与陪审团无罪开释（如 1812 曼彻斯特 38 人案）之法理空间（`CLM-thompson-1975-rule-of-law-ideology-and-double-edge`）。
+### Wave 12B–12C & 12I 增量史学接口与全量论断索引（防 N+1 无损下沉）
+- **Historic Hansard（1812，`S级`）与 Marx（1867，`S级`）**：1812 上下院辩论与 `52 Geo. 3 c. 16` 留存未依 1788 旧法定罪一人即急推死刑与强制报案轻罪之程序，以及拜伦与 Holland 等人以宪政比例原则与反战立场抗辩（认同古典机械教条而非 1663 特许状）；Marx（《资本论》卷一第 15 章第 5 节）提出工人经时间与经验学会区分“机器本身”与“机器的资本主义应用”，奠基反盲目仇技传统（同时开启与 Panzieri 1961 反中性读法的张力）。
+- **Hammond（1919）、Hobsbawm（1968）与 Thompson（1975）**：Hammond 揭露密探挑唆与近沙俄式镇压体制；Hobsbawm 锚定棉纺起飞与净产值/工资背离；Thompson 提供“法治双重性”法理支点。
+- **Wave 13A–13B TNA 1812 OGL 精勘与青年马克思比较判准（`S级`）**：TNA OGL 三件原档纠偏 Lenton `HO 42/119 f.135` 实毁五台足价袜机（非教案简述三台，并录殴打 George Ball 与私商出资 £125 占 62.5%）、剥离 Linthwaite 1812-03-06 宣誓证词网页错标，并依 `HO 42/120 f.3-4` 记录 1/5 失业四步危机链、Clifton 一名毁机者带走的布匹次日获仔细送还（原文未称失误错拿）及 1812-02-06 查无外地组织唆使证据；青年马克思（1844）以西里西亚织工既毁机器又焚商人账簿论证早期毁机理论自觉（与 1867《资本论》构成内部张力）。
+- **本卡全量论断挂载索引**：`CLM-hansard-1812-byron-and-holland-opposition-to-frame-bill`, `CLM-hansard-1812-commons-lords-capital-punishment-debate`, `CLM-tna-1812-frame-breaking-rewards-and-local-evidence`, `CLM-marx-1844-silesian-weavers-and-account-books`, `CLM-marx-1867-capitalist-use-of-machinery-vs-luddite-target`, `CLM-hammond-1919-luddism-spies-and-home-office-repression`, `CLM-polanyi-1944-double-movement-and-social-protection`, `CLM-thompson-1963-quasi-insurrectionary-luddism`, `CLM-hobsbawm-1968-industrial-revolution-origins-and-cotton`, `CLM-thomis-1970-no-revolutionary-conspiracy`, `CLM-thompson-1975-rule-of-law-ideology-and-double-edge`, `CLM-rule-1986-early-trade-unions-and-luddism-synthesis`, `CLM-bailey-1998-regional-luddism-repression-and-legacy`, `CLM-navickas-2011-incendiarism-ancillary-continuum`, `CLM-roberts-2017-violent-rural-notts-vs-constitutional-myth`。

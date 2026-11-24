@@ -21,11 +21,7 @@ updated_at: "2026-11-24"
 ## [T2] 核心脉络、时效关系边表与学术争鸣光谱
 
 ### 2.1 核心演化脉络 / 结构特征
-- **“高国家能力—间接统治—低受保护协商”下的高层务实运作**：Tilly 指出 1689 至拿破仑战期英国中央能力攀升、受保护协商收缩，并依赖无薪乡绅治安官与教士间接统治，类别排斥则把信任网络屏蔽在官府之外（`CLM-tilly-2004-british-state-capacity-and-contention`, `CLM-tilly-2004-trust-networks-and-public-politics`）。现代警政前的人事与约克特别法庭见 [T3]。
-- **地方治安官的严重分化与失职**：
-  - **谨慎/辉格自治派**：约克西区郡守菲茨威廉伯爵排斥中央过度干预；诺丁汉治安官 Robert Baker 原函（`HO 42/120 f.3-4`，`S级`）记 Clifton 被带走的布匹次日获送还，并汇报严查外地组织唆使却**查无实据**（`CLM-tna-ho42-luddite-primary-demands-and-surveillance`）；乡村治安官多因惧报复瘫痪。
-  - **强硬实干与狂热构陷派**：哈德斯菲尔德 Joseph Radcliffe 强硬缉捕（录存 `HO 40/1/1` 与 `PRO KB 8/91`）；兰开夏 Ralph Fletcher、Joseph Nadin 与 John Lloyd 重金雇计件密探（`"B."`/Bent、Stones）与“密探奥利弗”编造诱发起义，被 Hammond（1919）定性为“近沙俄式密探镇压体制”，终由独立陪审团遏止（详见 [T3]）。
-- **盟誓误读与 `HO 40/42` 双重属性**：政府把入会仪式当成颠覆，释义见 2.3（`CLM-hobsbawm-1959-ritual-and-secret-oaths`）。`HO 40`、`HO 42` 与 `TS` 虽有密探偏斜，仍存精准毁机与足价自辩（卷宗号见 [T3]，`CLM-tna-ho42-luddite-primary-demands-and-surveillance`, `CLM-tna-ho40-1812-old-weaver-machinery-apologetics`）。
+- 1808–1830：高国家能力下治安官分化（Baker 记 Clifton 布匹次日获送还且外地唆使无据 vs 密探构陷），详参 [T3]。
 
 ### 2.2 时效关系摘要边表（Typed & Temporalized Edges）
 | 关联节点 ID | 关系类型 | 有效时段 / 情境 | 一句话关系实质摘要（防 N+1 盲跳） | 核心依据/争鸣 |
@@ -40,13 +36,7 @@ updated_at: "2026-11-24"
 | `PER-henson-gravener` | `surveilled-and-blocked` | 1812–1817 | 西德默思在上院誓言扼杀亨森行业规范法案，并于1817年将其赴伦敦请愿行为定性羁押18个月 | `DEB-luddism-economic-vs-political`, `CLM-thompson-1963-paternalism-vs-laissez-faire` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
-- **经验共识**：`HO 40/42` 档案既不可照单全收（存在密探计件夸大与地方派系偏见），亦不可全盘抛弃；必须结合地方手稿（Radcliffe、Fitzwilliam、Gott Papers）、`PRO KB 8/91`、`PRO TS 11/813/2673`、季审法庭案卷与私人日记交叉核验。
-- **主要解释分歧**（详参 `DEB-luddism-economic-vs-political`、`DEB-rural-vs-industrial-luddism`）：
-  - **[密探解构原点与档案互勘 / Hammond (1919) vs E. P. Thompson]**：Hammond 夫妇首掘 `H.O. 40/42/79` 与 `T.S.` 案卷，驳斥“全国革命委员会”恐慌并揭露博尔顿 `"B."`/Stones 与“密探奥利弗”构陷；Thompson 肯定其揭秘却批其弃用 Peel 口述、低估地下政治主体（`CLM-thompson-1963-spies-archives-york-trials`, `CLM-thompson-1968-peel-oral-tradition-historiography`，Hammond 论断 ID 见 [T3]）。
-  - **[仪式误读与信任网络 / Hobsbawm & Tilly]**：行会盟誓不是政治颠覆（`CLM-hobsbawm-1959-ritual-and-secret-oaths`）。高国家能力与类别排斥把信任网络屏蔽在官府之外（`CLM-tilly-2004-british-state-capacity-and-contention`, `CLM-tilly-2004-trust-networks-and-public-politics`）。
-  - **[拆解阴谋论 / Malcolm I. Thomis]**：以 Baker、菲茨威廉与梅特兰的冷静报告拆解全国起义神话（`CLM-thomis-1970-no-revolutionary-conspiracy`, `CLM-thomis-1970-law-order-and-suppression-limits`）。
-  - **[文本与乡村补盲 / Binfield, Roberts]**：`HO 40/42` 无意保存原信；乡村一度不可治理，须校准市区视角（`CLM-binfield-2004-discursive-continuity-eponym`, `CLM-roberts-2017-rural-geography-and-terrain-friction`）。
-  - **[三郡叙事通史 / Brian Bailey (1998，`B级`)]**：以内政部卷宗与地方手稿写东米德兰毁机持续约五年半、北方约五个月，并把约克特别法庭写成预谋定罪。这是大众历史综合，不是新的一线档案研究；结语滑向“青年人群本能”时须停用（`CLM-bailey-1998-regional-luddism-repression-and-legacy`）。
+- `HO 40/42` 须交叉核验；TNA OGL 精勘、密探偏斜与全量 `CLM-*` 详见 [T3]。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
 - **本库已直接精读的 TNA `HO 40 / HO 42` 一手原件（`S级`）**：
@@ -62,7 +52,10 @@ updated_at: "2026-11-24"
   - **对内政大臣的直接威胁**：1812-05-11 首相珀西瓦尔遇刺次日，曼彻斯特“Luddites”致信 Richard Ryder（N15）威胁其步后尘（Binfield `ch13#L820-L886`）。
   - **约克郡巡夜制流产**：1812 年西莱丁“值守与巡防”（Watch and Ward）仅在两个镇区真正落地（Thomis `pp. 147–154`）。
 - **核心档案与学者直引**：
-  - **Hammond（1919）密探体制解构与史学分界（防 N+1 无损下沉）**：J. L. & Barbara Hammond（1919 *The Skilled Labourer*）首度系统发掘 `H.O. 40/42/79` 与 `T.S.` 案卷，指博尔顿密探 `"B."`（Bent）与 John Stones、及 1817 年“密探奥利弗”编造诱发叛乱，铸成“逼近沙皇俄国政府氛围”的密探—镇压体制，最终赖独立陪审团（如曼彻斯特 38 人案与 1817 约克郡案无罪开释）与辉格反对派遏止（须并置 Thompson 1963/1968 对其“俯就同情”之批评，`CLM-hammond-1919-luddism-spies-and-home-office-repression`）。
+  - **Hammond（1911, 1919）与 Hansard（1812，`S级`）无损下沉**：Hammond（1911）详述 1830 年斯温暴动未致当局一人死伤，辉格内阁与内政大臣墨尔本勋爵仍迅速掐灭地方调解、动用特别巡回法庭严酷流放绞刑；Hammond（1919）首掘 `H.O. 40/42/79` 与 `T.S.` 案卷揭露博尔顿密探 `"B."`/Stones 与“密探奥利弗”构陷体制；1812 上下院辩论（`Historic Hansard` Vol. 21 & `52 Geo. 3 c. 16`）留存内政部在未依 1788 旧法定罪一人且拒查苦难下急推死刑、24/48 小时强制报案轻罪及 1,900 初期驻军报告。
+  - **Wave 13B TNA OGL 档案精勘补充（`S级`）**：严格隔离 TNA 教案二手综述的两处错讹——核实 Lenton `HO 42/119 f.135`（`partial transcript`）实毁**五台足价袜机**（非教案简述三台，4 台属遭殴打辱骂的 George Ball、1 台 40 针距属 Braithwaite，£200 悬赏中私商出资 £125 占 62.5%），剥离网页对 Linthwaite 1812-03-06 宣誓证词的 `HO 42/119 f.135` 错标（本页无自有档号）；`HO 42/120 f.3-4` 严守 Clifton 一名毁机者带走的布匹次日获仔细送还（原文未称失误错拿）及 1812-02-06 查无外地组织唆使证据的时间切片边界；同时将 `HO 40/1/1 f.108`（1812 拥机“泰晤士新桥”辩护传单，以儿童借机器谋生论证四倍就业）与 `HO 42/95 f.375`（1808 Royton 战争归因合宪传单）并置，明确其非卢德自述属性。
+  - **Wave 13F 城镇反工会战争与偏私治安官司法（Hammond 1917）**：J. L. & Barbara Hammond（1917 *The Town Labourer*）指出英国国家借 1799–1800《反结社法》向雇主阶级无条件“退位”，辅以阶级偏私的地方治安官司法与 155 座国内警政兵营构筑镇压网络（须与 Randall 2006 所记地方治安官内部分化互参）。
+  - **本卡全量论断挂载索引**：`CLM-hansard-1812-commons-lords-capital-punishment-debate`, `CLM-tna-ho40-1812-old-weaver-machinery-apologetics`, `CLM-tna-ho42-luddite-primary-demands-and-surveillance`, `CLM-tna-1812-frame-breaking-rewards-and-local-evidence`, `CLM-tna-1812-pro-machinery-broadsheet-and-war-blaming`, `CLM-hammond-1911-last-labourers-revolt-1830-swing`, `CLM-hammond-1917-new-discipline-and-war-on-trade-unions`, `CLM-hammond-1919-luddism-spies-and-home-office-repression`, `CLM-hobsbawm-1959-ritual-and-secret-oaths`, `CLM-thompson-1963-spies-archives-york-trials`, `CLM-thompson-1968-peel-oral-tradition-historiography`, `CLM-thomis-1970-no-revolutionary-conspiracy`, `CLM-thomis-1970-law-order-and-suppression-limits`, `CLM-bailey-1998-regional-luddism-repression-and-legacy`, `CLM-binfield-2004-discursive-continuity-eponym`, `CLM-tilly-2004-british-state-capacity-and-contention`, `CLM-tilly-2004-trust-networks-and-public-politics`, `CLM-roberts-2017-rural-geography-and-terrain-friction`。
   - `HO 42/120 f.3-4` (1812-02-06, `S级`): `"We have never for an hour lost sight of endeavour discover if these people were abetted in an organized way by persons from a distance and particularly by other manufacturers at Manchester, Birmingham etc., ... we have never been able to find any fact that gives countenance to it."`
   - Hobsbawm (1959): “十九世纪早期的英国政府相信入会式与秘密盟誓具有不可避免的颠覆性质，这可能是一种误解。” (`第九章第 2 节, ch22#L51`)
   - Thompson (1963 `ch20#L118`)：“然而这种情报却是一面观察历史的哈哈镜……”

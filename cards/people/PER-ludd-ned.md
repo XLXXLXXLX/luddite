@@ -12,7 +12,7 @@ coverage_status: multi-perspective
 perspectives_present: ["moral-economy-labor-history", "contentious-politics", "ethnographic-micro", "sts-technopolitics", "historical-comparative"]
 perspectives_missing: ["quantitative-cliometric", "weberian-institutional", "structural-functionalist"]
 related_debates: ["DEB-luddite-ideology-and-rhetoric", "DEB-luddism-economic-vs-political", "DEB-luddism-to-neo-luddism-continuity"]
-updated_at: "2026-11-22"
+updated_at: "2026-11-24"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -46,7 +46,7 @@ updated_at: "2026-11-22"
 - **主要解释分歧**（详参 `DEB-luddite-ideology-and-rhetoric`、`DEB-luddism-to-neo-luddism-continuity`）：
   - **[话语连续体与修辞分化派 / Kevin Binfield]**：主张“Ned Ludd”的命名行动造就了跨三战区的“话语连续体（discursive continuity）”，但绝非铁板一块的总体，而是在中部（eponym）、西北（metonym）与约克郡（Nottingham trope）承担截然不同的地方话语功能（参见 `CLM-binfield-2004-discursive-continuity-eponym`, `CLM-binfield-2004-yorkshire-nottingham-trope-expansion`）。
   - **[神话学双向共构、战时军事化与跨期对照派 / Katrina Navickas, Eric Hobsbawm & George Rudé]**：Navickas（2005）指出“卢德将军”由抗争者与当局双向共构，借 1807 地方民兵改制反弹与领袖真空颠覆 `John Bull` / `Jone O'Grinfilt` / `Bob Cranky`，并以 `General Ludd's wives` 及奔宁荒原“文本化地理”跨越 Calhoun 社区边界（`CLM-navickas-2005-general-ludd-mythology-and-regional-variation`, `CLM-navickas-2005-militarization-and-luddite-self-fashioning`）；Hobsbawm & Rudé（1969）则证明 1830 “Captain Swing”属城市新闻建构，与卢德工匠有机自我命名形成鲜明对照（`CLM-hobsbawm-rude-1969-swing-pattern-and-rural-machine-breaking`）。
-  - **[亚文化自我塑造与狂欢节讽刺派 / Steven E. Jones]**：指出原初卢德分子本身即是主动的“神话制造者”，通过拼贴罗宾汉传说、行会仪式与粗野音乐讽刺威慑雇主，而非落入霍布斯鲍姆抽象的“社会土匪”原型；同时也揭示该符号如何经 19 世纪小说化演变为现代新卢德“逆向构词”神话（参见 `CLM-jones-2006-mythmaking-carnival-subculture`, `CLM-jones-2006-luddite-to-neo-luddism-discontinuity`）。
+  - **[亚文化自我塑造与“高尚劫匪”神话文法 / Steven E. Jones, Eric J. Hobsbawm (1969/2000)]**：Hobsbawm（1969/2000 *Bandits*）提炼罗宾汉式“高尚劫匪”九点道德文法，考证“谢伍德森林—诺丁汉”歌谣经 1795 雅各宾派 Joseph Ritson 政治化后为 1811“内德·卢德将军”提供直接绿林与法权模板，并在 2000 版公开撤回“用民谣反推真实盗匪品行”以严分理想型神话与行动者实态（`CLM-hobsbawm-1969-noble-robber-myth-and-luddite-parallels`）；Jones 则强调原初卢德分子是主动拼贴罗宾汉传说、行会仪式与粗野音乐的“神话制造者”，不可直接等同于前工业社会盗匪，同时追踪该符号经 19 世纪小说化演变为现代新卢德“逆向构词”神话（参见 `CLM-jones-2006-mythmaking-carnival-subculture`, `CLM-jones-2006-luddite-to-neo-luddism-discontinuity`）。
   - **[实证去中心化派 vs 阶级构成派 / Malcolm I. Thomis vs E. P. Thompson & Gavin Mueller]**：Thomis 强调“卢德将军”纯粹是象征理念，绝无跨郡实体联络与统一指挥（参见 `CLM-thomis-1970-decentralized-local-organization`）；Thompson 与 Mueller 则视该共享符号为前工厂分散手工业者克服碎片化、缔结“排斥性团结”与政治阶级构成的核心组织黏合剂（参见 `CLM-thompson-1963-paternalism-vs-laissez-faire`, `CLM-mueller-2021-luddism-as-class-composition`）。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库

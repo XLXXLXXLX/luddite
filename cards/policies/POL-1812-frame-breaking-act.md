@@ -21,9 +21,8 @@ updated_at: "2026-11-24"
 ## [T2] 核心脉络、时效关系边表与学术争鸣光谱
 
 ### 2.1 核心演化脉络 / 结构特征
-- **从 1788 年流放重罪到 1812 年死刑升格**：1727 年英国议会曾立毁机死罪，但 1788 年针对针织业的 28 Geo. III c. 55 仅将强行入室毁坏织袜机定为最高 14 年流放重罪（1812 年 1 月 1 日拉德福德 M10《针织工宣言》即援引 1663 年皇家特许状斥其“无效”）。1811 年 11 月至 1812 年 1 月诺丁汉郡累毁约千台袜机后，斯宾塞·珀西瓦尔（Spencer Perceval）政府于 1812 年 2 月 14 日向议会急推《破坏织机法案》，在诺丁汉主波已近尾声之际匆忙通过，将法定范围内蓄意毁坏针织、织袜、蕾丝设备或在机货品等行为列为死罪。原定 1814 年 3 月 1 日失效，1813 年 12 月 20 日由 54 Geo. III c. 42 废止，废止前行为保留原法效力。
-- **拜伦勋爵的上院演说与议会冷漠**：作为诺丁汉郡新斯泰德修道院领主，诗人拜伦勋爵（Lord Byron）于 1812 年 2 月 27 日在上院发表处女演说痛斥该法案，指出议会对救助穷苦工匠的提案拖延数年，却毫不顾及后果地火速通过死刑令（此后拜伦亦向亨森主持的针织工请愿基金慷慨捐款）。与此同时，议会出席寥寥，且连部分诺丁汉袜商都轻视这部名义上保护自身财产的死刑法。
-- **威慑与取证**：Thomis认为死刑威胁可能降低邻里作证意愿。Roberts还记录证人害怕报复。亨森于2月11日启动行业规范运动，毁机法案于2月14日提出。春季北方抗争持续，各地秘密宣誓的形成还须结合原有组织和取证材料。
+- **从 1788 流放到 1812 死刑升格与强制报案**：1788 法案（`28 Geo. 3 c. 55`）原定 14 年流放；珀西瓦尔内阁在未依旧法定罪一人且拒设事实调查委员会下，于 `1812-02-14` 急推 `52 Geo. III c. 16`（`1812-03-20` 御准），照抄非死刑法措辞将毁坏针织/蕾丝织机升格为无教士特权死罪、创设 24/48 小时强制报案轻罪并否决被告辩护律师条款；`1813-12-20` 由 `54 Geo. III c. 42` 废止（先前行为保留效力）。
+- **拜伦上院抗辩与威慑边界**：`1812-02-27` 拜伦发表上院处女演说直指“蜘蛛网货”与战争致贫，联合 Holland/Grenville/Grey/Lauderdale 围攻立法仓促（17:32 惜败并立 3 月 2 日抗议书）。Thomis 认为死刑或降低告密意愿，Roberts 记证人惧报复（详参 [T3]）。
 
 ### 2.2 时效关系摘要边表（Typed & Temporalized Edges）
 | 关联节点 ID | 关系类型 | 有效时段 / 情境 | 一句话关系实质摘要（防 N+1 盲跳） | 核心依据/争鸣 |
@@ -36,12 +35,10 @@ updated_at: "2026-11-24"
 | `CON-moral-economy` | `legitimacy-clash` | 1812-02 起 | 议会严刑与卢德派援引1663年特许状及“行业共识”的反宣言正面碰撞，暴露国家与工匠法权撕裂 | `DEB-luddite-ideology-and-rhetoric`, `CLM-binfield-2004-midlands-charter-legality`, `CLM-thompson-1963-paternalism-vs-laissez-faire` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
-- **经验共识**：《破坏织机法》是摄政政府面对史无前例的战时工业骚乱时仓促祭出的死刑威慑工具，但事实证明其既未能靠单纯重刑遏制北方骚乱，也无法单独恢复地方治安。
+- **经验共识**：该法系摄政内阁仓促祭出的死刑威慑，未能单靠重刑遏制北方骚乱或恢复地方治安（完整 `CLM-*` 挂载见 [T3]）。
 - **主要解释分歧**（详参 `DEB-luddism-economic-vs-political`、`DEB-luddite-ideology-and-rhetoric`）：
-  - **[死刑反效果与务实克制派 / Malcolm I. Thomis]**：指出议会直至诺丁汉毁机高潮已过才偶发讨论该案且出席寥寥，并未配套暂停《人身保护令》；更关键的是，Thomis认为死刑威胁可能削弱告密意愿；3月17日巡回法庭仍按当时适用的法律判流放（参见 `CLM-thomis-1970-law-order-and-suppression-limits`）。
-  - **[宪制排斥与地下宣誓催化论 / E. P. Thompson]**：援引拜伦演说与“内德·卢德”斥该法为“骗人欺诈”的反宣言，强调死刑法与同年 7 月否决亨森规范法案构成鲜明对照，让工匠确信自己“被抛在宪法大门之外”；同时指出诺丁汉主阶段在死罪生效前结束故宣誓较少，而约克郡与兰开夏自始处于死罪阴影下，反而强化了高度排斥渗透的秘密宣誓传统（参见 `CLM-thompson-1963-paternalism-vs-laissez-faire`, `CLM-thompson-1963-illegal-underground-oathing-tradition`）。
-  - **[文本校勘与议会幻想破灭论 / Kevin Binfield]**：通过细读 1812 年 3 月 9/10 日约克郡致史密斯先生信（Y5）原文，指出作者虽提及希望下院“废除绞死毁机者的法案”，但紧接着宣告“不再请愿，必须战斗”，在去除汤普森/塞尔后人擅补的 `[till]` 后，Binfield认为补字强化了立法的条件性。Y5写于御准前，信中拒绝继续请愿，但作者是否仍期待下院介入尚不明确（参见 `CLM-binfield-2004-textual-emendation-mr-smith-letter`）。
-  - **[密探镇压体制与法治双重性 / Hammond (1919), Thompson (1975)]**：Hammond 揭示议会秘密委员会恐慌与密探挑唆构筑的严酷镇压氛围，而 Thompson（1975）“法治双重性”则解释为何在死刑立法阴影下独立陪审团与衡平程序仍能制约专断暴力（论断 ID 见 [T3]）。
+  - **[议会一手档案 / Historic Hansard 1812 (`S级`)]**：上下院辩论与制定法铁证内阁拒查经济苦难与实物抵薪、照搬非死刑措辞撒大网；同时划清拜伦与辉格贵族反对派认同古典机械进步教条而非 1663 特许状的阶级边界。
+  - **[务实克制 vs 宪制排斥与文本校勘 / Thomis vs Thompson, Binfield, Hammond, Thompson 1975]**：Thomis 指死刑削弱告密且未停《人身保护令》；Thompson 强调死刑与否决亨森案催化北方秘密宣誓；Binfield 校勘 Y5 原稿剥离 `[till]` 补字；Hammond 与 Thompson（1975）并置密探氛围与法治双重性。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
 - **立法与司法关键节点**：
@@ -52,6 +49,7 @@ updated_at: "2026-11-24"
   - 拜伦勋爵上院演说（引自 Thompson 1963 `ch20#L453`）：“当一个解放或救助的法案提出时，你们犹豫不决，想过来想过去地盘算多年，你们拖延处置，收买人心，但死刑令却必须马上通过，而毫不顾及其后果。”
   - 1812 年 3 月 9/10 日约克郡致希尔恩德史密斯先生信（Y5，Binfield 2004 `[PDF pp. 88–89]`）：“The House of Commons passes an Act to put down all Machinery hurtful to Commonality, and repeal that to hang Frame Breakers. But We. We petition no more that won’t do fighting must.”
   - 诺丁汉“内德·卢德”《宣言》斥责该法系以“最骗人的欺诈、偏私和到处拉票的方法”通过，宣布其“无效”（Thompson `ch20#L389`）。
-- **Wave 12C 增量史学挂载（防 N+1 无损下沉）**：
-  - **Hammond（1919）**：依托 `H.O. 40/42/79` 与 `T.S.` 案卷拆解 1812 与 1817 议会秘密委员会“全国革命委员会”恐慌，指出密探构陷塑造近沙俄式镇压氛围，终赖独立陪审团与辉格反对派遏止（`CLM-hammond-1919-luddism-spies-and-home-office-repression`）。
-  - **Thompson（1975）**：《辉格党人与猎人》第十章第四节阐发“法治双重性”——法律既服务阶级统治又须维持衡平逻辑，为在严刑下援引 1663 特许状与陪审团无罪开释提供法理枢纽（`CLM-thompson-1975-rule-of-law-ideology-and-double-edge`）。
+- **Wave 12C & 12I 增量史学挂载与本卡全量论断索引（防 N+1 无损下沉）**：
+  - **Historic Hansard Vol. 21 & `52 Geo. 3 c. 16`（1812，`S级`）**：完整呈现摄政内阁在未依 1788 旧法定罪一人且拒绝事实调查委员会下强推无教士特权死罪、24/48 小时强制报案轻罪、2 月 18 日否决被告律师条款及 Liverpool 承认照抄非死刑措辞；1812-02-27 拜伦处女演说痛斥“蜘蛛网货”与 18 年战争致贫（“十二个屠夫作陪审团、一个杰弗里斯作法官”），Holland/Grenville/Grey/Lauderdale 以 17:32 惜败并立 3 月 2 日书面抗议书（划清其宪政反战与古典机械教条边界）。
+  - **Hammond（1919）与 Thompson（1975）**：Hammond 拆解议会秘密委员会恐慌与密探构陷氛围；Thompson（1975）“法治双重性”解释严刑下独立陪审团与衡平程序之制约空间。
+  - **全量论断挂载索引**：`CLM-hansard-1812-byron-and-holland-opposition-to-frame-bill`, `CLM-hansard-1812-commons-lords-capital-punishment-debate`, `CLM-hammond-1919-luddism-spies-and-home-office-repression`, `CLM-thompson-1963-paternalism-vs-laissez-faire`, `CLM-thompson-1963-illegal-underground-oathing-tradition`, `CLM-thomis-1970-law-order-and-suppression-limits`, `CLM-thompson-1975-rule-of-law-ideology-and-double-edge`, `CLM-binfield-2004-textual-emendation-mr-smith-letter`。

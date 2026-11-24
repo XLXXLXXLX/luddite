@@ -1,6 +1,6 @@
 # 卢德运动与卢德主义：已规整馆藏文献总目录（`LITERATURE_CATALOG`）
 
-> 统计截至 `2026-11-23`（Batch C/D/E/F、霍布斯鲍姆专题与 Tilly 中文扫描本全量 RapidOCR 完结）：共规整 **104 个文献目录**（含 `inbox/` 根目录及 `hobsbawm/`、`batch-e/`、`batch-f/` 子目录原件），其中 **103 部可直接供 `close-reader` 整章顺读**（已接入 `kb.py locate-chapters` FTS5 章节雷达，含全部 4 部已完成离线 RapidOCR 解锁的中文扫描经典：钱乘旦 1988、《技术的社会形成》、蒂利《社会运动》与《欧洲的抗争与民主》），仅 **1 部新入库扫描 PDF 保持标记 `needs_ocr: true` 隔离**（`wajcman_2004_technofeminism`）。
+> 统计截至 `2026-11-24`（Batch C/D/E/F/G、霍布斯鲍姆全集专题与 Tilly 中文扫描本全量 RapidOCR 完结，已清除损坏 0 页文件 `wajcman_2004_technofeminism`）：共规整 **113 个文献目录**（含 `inbox/` 根目录及 `hobsbawm/`、`batch-e/`、`batch-f/`、`batch-g/` 子目录原件），**113/113 部（100%）均可直接供 `close-reader` 整章顺读**（已接入 `kb.py locate-chapters` FTS5 章节雷达，含全部 4 部已完成离线 RapidOCR 解锁的中文扫描经典：钱乘旦 1988、《技术的社会形成》、蒂利《社会运动》与《欧洲的抗争与民主》），**0 部 `needs_ocr` 隔离件**。
 
 ---
 
@@ -14,9 +14,9 @@
 
 ---
 
-## 二、学术专著（`sources/monographs/`，82 部：81 部可精读 + 1 部纯扫描隔离）
+## 二、学术专著与古典政治经济学/管理学原典（`sources/monographs/`，87 部，全部可精读）
 
-### 2.1 可直接精读专著（81 部）
+### 2.1 可直接精读专著与原典（87 部）
 
 | Slug | 著者 | 书名 | 信源级 | 章节数 | 字符数 | 核心议题标签 |
 | :--- | :--- | :--- | :---: | ---: | ---: | :--- |
@@ -101,16 +101,16 @@
 | `federici_2004_caliban_and_the_witch` | Silvia Federici | *Caliban and the Witch: Women, the Body and Primitive Accumulation* (2004，原生文字 PDF) | `A级` | 16 | 751,099 | 原始积累、圈地、性别分工与再生产劳动 |
 | `tilly_2004_social_movements_zh` | Charles Tilly | 《社会运动，1768—2004》（2004，已完成 RapidOCR 全本解锁；英文原生版 `tilly_2004_social_movements_en` 亦在库） | `A级` | 10 | 240,276 | 现代社会运动剧目演进、WUNC 与民主化 |
 | `tilly_2004_contention_and_democracy_zh` | Charles Tilly | 《欧洲的抗争与民主（1650–2000）》（2004，已完成 RapidOCR 全本解锁；英文原生版 `tilly_2004_contention_and_democracy_en` 亦在库） | `A级` | 13 | 287,961 | 欧洲抗争政治与民主化长时段比较 |
-
-### 2.2 纯扫描无文字层隔离清单（1 部，`needs_ocr: true`）
-
-| Slug | 著者 | 书名 | 状态与建议 |
-| :--- | :--- | :--- | :--- |
-| `wajcman_2004_technofeminism` | Judy Wajcman | *TechnoFeminism* (Polity, 2004) | 纯扫描 PDF 隔离；留待后续离线 OCR 或替换为原生 EPUB |
+| `ricardo_1821_principles_political_economy` | David Ricardo | *On the Principles of Political Economy and Taxation* (3rd ed., 1821; OLL Sraffa Vol. 1 精校原生 PDF，含第 31 章 *On Machinery*) | `S级` | 41 | 1,092,714 | 李嘉图机器章、固定资本转化、毛产值缩减与技术失业原典 |
+| `taylor_1911_scientific_management` | Frederick Winslow Taylor | *The Principles of Scientific Management* (1911，Project Gutenberg 公有领域 EPUB) | `S级` | 3 | 226,961 | 科学管理、系统怠工（soldiering）、构想与执行分离原典 |
+| `smith_1776_wealth_of_nations` | Adam Smith | *An Inquiry into the Nature and Causes of the Wealth of Nations* (1776，Standard Ebooks 公有领域 EPUB) | `S级` | 45 | 2,522,383 | 制针厂分工、雇主默契结社、分工致工人心智麻木原典 |
+| `hammond_1917_town_labourer` | J. L. Hammond & Barbara Hammond | *The Town Labourer, 1760–1832: The New Civilisation* (1917，IA 公有领域 EPUB) | `A级` | 14 | 737,708 | 城镇劳工、新工厂纪律、反工会战争与“两个民族”（补齐哈蒙德三部曲） |
+| `mill_1848_principles_political_economy` | John Stuart Mill | *Principles of Political Economy* (1848; OLL Ashley 1909 未删节版 EPUB) | `S级` | 6 | 2,768,056 | 流动/固定资本转化、停滞状态与“机械发明未减轻劳役”经典命题 |
+| `marx_1867_capital_vol1_pd` | Karl Marx | *Capital: A Critique of Political Economy, Volume I* (1867; MIA Moore-Aveling 1887 公有领域全本 EPUB) | `S级` | 51 | 2,084,403 | 机器与大工业、补偿理论批判、所谓原始积累与血腥立法全本 |
 
 ---
 
-## 三、同行评议期刊论文与专题研究（`sources/articles/`，19 篇，全部可精读）
+## 三、同行评议期刊论文与开放获取工作论文（`sources/articles/`，23 篇，全部可精读）
 
 | Slug | 著者 | 论文题名 | 信源级 | 章节数 | 字符数 | 核心议题标签 |
 | :--- | :--- | :--- | :---: | ---: | ---: | :--- |
@@ -133,3 +133,7 @@
 | `wood_2019_good_gig_bad_gig` | Alex J. Wood, Mark Graham, Vili Lehdonvirta & Isis Hjorth | *Good Gig, Bad Gig: Autonomy and Algorithmic Control in the Global Gig Economy* (*Work, Employment and Society*, 2019) | `A级` | 1 | 61,935 | 全球零工经济中的自主性与算法控制实证 |
 | `acemoglu_restrepo_2020_robots_and_jobs` | Daron Acemoglu & Pascual Restrepo | *Robots and Jobs: Evidence from US Labor Markets* (*JPE*, 2020；本地为 2019-06-28 作者稿，DOI `10.1086/705716`) | `A级` | 5 | 304,158 | 工业机器人对美国通勤区就业与工资的实证 |
 | `acemoglu_restrepo_2022_tasks_automation_inequality` | Daron Acemoglu & Pascual Restrepo | *Tasks, Automation, and the Rise in U.S. Wage Inequality* (NBER w28920, June 2021 公开工作论文全文；*Econometrica* 2022) | `A级` | 14 | 258,506 | 任务置换、自动化与美国工资不平等 |
+| `acemoglu_2024_simple_macroeconomics_of_ai` | Daron Acemoglu | *The Simple Macroeconomics of AI* (NBER Working Paper 32487, May 2024 公开工作论文全文) | `A级` | 6 | 147,585 | Hulten 定理、AI 宏观 TFP 温和增幅上限（~0.5–0.7%）与任务暴露 |
+| `brynjolfsson_li_raymond_2023_generative_ai_at_work` | Erik Brynjolfsson, Danielle Li & Lindsey Raymond | *Generative AI at Work* (arXiv:2304.11771v2, Nov 2024 开放全文；*QJE* 2025) | `A级` | 16 | 203,374 | 5,172 名客服准实验、新手效率大增（技能压缩）与隐性知识编码化 |
+| `autor_2024_applying_ai_middle_class` | David H. Autor | *Applying AI to Rebuild Middle Class Jobs* (NBER Working Paper 32140, Feb 2024 公开工作论文全文) | `A级` | 1 | 58,319 | AI 民主化专业判断假设、中等技能工作重建与价值稀释风险 |
+| `ilo_2023_wp96_generative_ai_and_jobs` | Paweł Gmyrek, Janine Berg & David Bescond (ILO) | *Generative AI and Jobs: A global analysis of potential effects on job quantity and quality* (ILO Working Paper 96, Aug 2023, CC-BY 4.0) | `A级` | 3 | 119,423 | 全球增强暴露高于替代暴露、文书岗性别不对称与高低收入国分化 |

@@ -12,7 +12,7 @@ coverage_status: multi-perspective
 perspectives_present: ["moral-economy-labor-history", "contentious-politics", "weberian-institutional", "ethnographic-micro", "historical-comparative"]
 perspectives_missing: ["quantitative-cliometric", "sts-technopolitics", "bourdieusian-field"]
 related_debates: ["DEB-luddism-economic-vs-political", "DEB-rural-vs-industrial-luddism", "DEB-luddite-ideology-and-rhetoric"]
-updated_at: "2026-11-21"
+updated_at: "2026-11-24"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -54,3 +54,4 @@ updated_at: "2026-11-21"
   - 1812 年 7 月法案被小组委员会阉割后亨森愤怒附言（Thompson `ch20#L415`）：“又及：现在他们可以心满意足地裁减工人，做裁剪袜、收买、用单股棉线、偷、窃、扒、拿和压迫别人了。”
   - 诺丁汉委员会论放弃最低工资条款（Thompson `ch20#L397`）：“政府的确在很久很久以前插手调节过工资，但亚当·斯密博士的书把上流社会对这个问题的看法改变了。所以，想靠议会的影响增加工资，就如同想调节风向一样荒唐。”
   - 亨森将《反结社法》、习惯法密谋罪与《伊丽莎白工匠法令》离职条款统称为压在工人脖颈上的“巨大磨盘石”（Thompson `ch20`，见 `CLM-thompson-1963-illegal-underground-oathing-tradition`）；又曾向 Francis Place 戏称卢德运动系“政府自导自演”（遭 Thomis 1970 第二章驳斥）。
+- **Wave 13B 1824–1825 议会废法与重限一手议事录对照（`S级`）**：1824 年 5 月 21 日 Hume 特别委员会决议（正式压过亨森与彼得·穆尔 1823 年保护性管制法案路线）以官方口吻确认旧法下工人屡依成文法与普通法入狱而雇主“无一例受罚”，推动全面废法与修改普通法；但仅一年后，1825 年 6 月 27 日 Wallace 与 7 月 4 日首相 Liverpool（当庭自承此前不知 1824 法细则）即在休会前两日仓促强推“双重废除+普通法复归”并否决 Denman 陪审团动议（53:78），以捍卫资本管理权收紧合法结社至纯工资协商（`CLM-combination-acts-1824-1825-repeal-and-reconstraint`）。

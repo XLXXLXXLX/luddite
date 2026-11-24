@@ -12,7 +12,7 @@ coverage_status: multi-perspective
 perspectives_present: ["weberian-institutional", "contentious-politics", "moral-economy-labor-history", "quantitative-cliometric", "historical-comparative"]
 perspectives_missing: ["sts-technopolitics", "bourdieusian-field", "structural-functionalist"]
 related_debates: ["DEB-luddism-economic-vs-political", "DEB-rural-vs-industrial-luddism"]
-updated_at: "2026-11-22"
+updated_at: "2026-11-24"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -44,7 +44,7 @@ updated_at: "2026-11-22"
   - **[高危准起义与国家军事化转折派 / E. P. Thompson & Adrian Randall]**：Thompson 将 12,000 大军压境视为卢德运动具备高度纪律、跨阶层同情与准起义政治张力的铁证；Randall（1995, 2006）更将其嵌入百年结构演化，指出 1797 后兵营化与逾 50 万公民志愿兵/民兵武装打破精英对常备军的百年忌惮，使 1812 年国家得以摆脱 18 世纪“失序对话”约束、借反游击突击队推行“彻底根除”式武装强制（参见 `CLM-thompson-1963-quasi-insurrectionary-luddism`, `CLM-randall-1995-state-shift-1809-defeat`, `CLM-randall-2006-hanoverian-crowd-law-and-negotiation`, `CLM-randall-2006-1790s-to-luddism-breakdown-of-paternalism`）。
   - **[前现代治安短板与恐慌纠偏派 / Malcolm I. Thomis]**：反驳“重兵即等于革命濒临”，指出 12,000 人远逊滑铁卢 7 万大军，该部署反映的是对外全面战争期间三大产业危机与饥荒罕见并发引发的“新现象恐慌”，以及没有现代警队、地方治安官失职时的制度无奈（参见 `CLM-thomis-1970-law-order-and-suppression-limits`）。
   - **[空间地形阻力派 / Katrina Navickas, Matthew Roberts]**：从文化地理与空间控制维度解释驻军失灵——Navickas 展示西莱丁荒原驮马古道与林地如何使重骑兵在夜间丧失机动优势（参见 `CLM-navickas-2011-moorland-topography-and-enclosure-reclamation`）；Roberts 借詹姆斯·斯科特“地形阻力（friction of terrain）”概念指出，诺丁汉城外针织村实质上构成“相对自治地带”，连 1,900 名骑步兵亦一度难以遏止其不可治理性（参见 `CLM-roberts-2017-rural-geography-and-terrain-friction`）。
-  - **[三郡通史中的驻军 / Brian Bailey (1998，`B级`)]**：北方约五个月的毁机高潮依赖驻军与司法震慑来收束，但本书是大众综合，不能单独证明全国司令部（`CLM-bailey-1998-regional-luddism-repression-and-legacy`）。
+  - **[三郡通史与议会一手原典中的驻军 / Brian Bailey (1998，`B级`), Historic Hansard (1812，`S级`)]**：Bailey 写北方约五个月毁机高潮依赖驻军与司法震慑收束（`CLM-bailey-1998-regional-luddism-repression-and-legacy`）；1812 上下院《破坏织机法案》辩论（`Historic Hansard` Vol. 21，`S级`）一手留存内政大臣报告派驻诺丁汉 900 骑兵 + 1,000 步兵（计 1,900 人）的初期重兵部署与城—乡治安分化档案（`CLM-hansard-1812-commons-lords-capital-punishment-debate`）。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
 - **驻军与治安警力精确统计口径**（Thompson 1963 `ch20#L569, L739`；Thomis 1970 `pp. 144–145`；Randall 2006 `pp. 39, 230–231, 292–293, 321–322`；Roberts 2017 `[PDF p. 4]`）：
@@ -56,3 +56,4 @@ updated_at: "2026-11-22"
   - 1812 年约克郡西区驻军指挥官格雷将军（General Grey）沮丧报告（引自 Thompson 1963 `ch20#L472`）：“上当受骗而怀有恶意的老百姓现在把气出在起毛机和剪绒机上面，居民中较体面的那部分居然也在这个问题上和他们一致，并且还波及该部门中拥有别种类型工场的人……”
   - Thomis (1970 `[p. 145, PDF p. 144]`)：“The actual numbers tell us that the new phenomenon was frightening but not that it was dangerous to the point of constituting a threat to public order throughout the country, to society, or to government.”
   - 1812 年 2 月内政大臣下院证言（引自 Roberts 2017 `[PDF p. 4]`）：“900 cavalry and 1000 infantry were sent into Nottingham, which was a larger force than had ever been found necessary in any period of our history to be employed in the quelling of any local disturbance.”
+- **Wave 13F 155 座国内警政兵营与反工会镇压（防 N+1 无损下沉）**：J. L. & Barbara Hammond（1917 *The Town Labourer*）将 1790s–1815 年全英新建 **155 座国内警政兵营**与 1799–1800《反结社法》及偏私治安官司法合观，论证国内军事部署旨在隔绝军民接触、将工业城镇劳工纳入严酷新纪律与反工会战争体制（与 Randall 2006 所记 1797 后兵营化及 50 万公民武装直接互证，`CLM-hammond-1917-new-discipline-and-war-on-trade-unions`）。
