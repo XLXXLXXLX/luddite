@@ -12,7 +12,7 @@ coverage_status: multi-perspective
 perspectives_present: ["moral-economy-labor-history", "weberian-institutional", "contentious-politics", "historical-comparative"]
 perspectives_missing: ["quantitative-cliometric", "ethnographic-micro", "sts-technopolitics"]
 related_debates: ["DEB-luddism-economic-vs-political", "DEB-luddite-ideology-and-rhetoric"]
-updated_at: "2026-11-21"
+updated_at: "2026-11-24"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -41,6 +41,7 @@ updated_at: "2026-11-21"
   - **[死刑反效果与务实克制派 / Malcolm I. Thomis]**：指出议会直至诺丁汉毁机高潮已过才偶发讨论该案且出席寥寥，并未配套暂停《人身保护令》；更关键的是，Thomis认为死刑威胁可能削弱告密意愿；3月17日巡回法庭仍按当时适用的法律判流放（参见 `CLM-thomis-1970-law-order-and-suppression-limits`）。
   - **[宪制排斥与地下宣誓催化论 / E. P. Thompson]**：援引拜伦演说与“内德·卢德”斥该法为“骗人欺诈”的反宣言，强调死刑法与同年 7 月否决亨森规范法案构成鲜明对照，让工匠确信自己“被抛在宪法大门之外”；同时指出诺丁汉主阶段在死罪生效前结束故宣誓较少，而约克郡与兰开夏自始处于死罪阴影下，反而强化了高度排斥渗透的秘密宣誓传统（参见 `CLM-thompson-1963-paternalism-vs-laissez-faire`, `CLM-thompson-1963-illegal-underground-oathing-tradition`）。
   - **[文本校勘与议会幻想破灭论 / Kevin Binfield]**：通过细读 1812 年 3 月 9/10 日约克郡致史密斯先生信（Y5）原文，指出作者虽提及希望下院“废除绞死毁机者的法案”，但紧接着宣告“不再请愿，必须战斗”，在去除汤普森/塞尔后人擅补的 `[till]` 后，Binfield认为补字强化了立法的条件性。Y5写于御准前，信中拒绝继续请愿，但作者是否仍期待下院介入尚不明确（参见 `CLM-binfield-2004-textual-emendation-mr-smith-letter`）。
+  - **[密探镇压体制与法治双重性 / Hammond (1919), Thompson (1975)]**：Hammond 揭示议会秘密委员会恐慌与密探挑唆构筑的严酷镇压氛围，而 Thompson（1975）“法治双重性”则解释为何在死刑立法阴影下独立陪审团与衡平程序仍能制约专断暴力（论断 ID 见 [T3]）。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
 - **立法与司法关键节点**：
@@ -51,3 +52,6 @@ updated_at: "2026-11-21"
   - 拜伦勋爵上院演说（引自 Thompson 1963 `ch20#L453`）：“当一个解放或救助的法案提出时，你们犹豫不决，想过来想过去地盘算多年，你们拖延处置，收买人心，但死刑令却必须马上通过，而毫不顾及其后果。”
   - 1812 年 3 月 9/10 日约克郡致希尔恩德史密斯先生信（Y5，Binfield 2004 `[PDF pp. 88–89]`）：“The House of Commons passes an Act to put down all Machinery hurtful to Commonality, and repeal that to hang Frame Breakers. But We. We petition no more that won’t do fighting must.”
   - 诺丁汉“内德·卢德”《宣言》斥责该法系以“最骗人的欺诈、偏私和到处拉票的方法”通过，宣布其“无效”（Thompson `ch20#L389`）。
+- **Wave 12C 增量史学挂载（防 N+1 无损下沉）**：
+  - **Hammond（1919）**：依托 `H.O. 40/42/79` 与 `T.S.` 案卷拆解 1812 与 1817 议会秘密委员会“全国革命委员会”恐慌，指出密探构陷塑造近沙俄式镇压氛围，终赖独立陪审团与辉格反对派遏止（`CLM-hammond-1919-luddism-spies-and-home-office-repression`）。
+  - **Thompson（1975）**：《辉格党人与猎人》第十章第四节阐发“法治双重性”——法律既服务阶级统治又须维持衡平逻辑，为在严刑下援引 1663 特许状与陪审团无罪开释提供法理枢纽（`CLM-thompson-1975-rule-of-law-ideology-and-double-edge`）。

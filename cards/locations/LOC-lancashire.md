@@ -12,7 +12,7 @@ coverage_status: multi-perspective
 perspectives_present: ["moral-economy-labor-history", "contentious-politics", "quantitative-cliometric", "ethnographic-micro", "marxist-labor-process"]
 perspectives_missing: ["sts-technopolitics", "bourdieusian-field", "structural-functionalist"]
 related_debates: ["DEB-luddism-economic-vs-political", "DEB-rural-vs-industrial-luddism", "DEB-luddite-ideology-and-rhetoric", "DEB-automation-productivity-bandwagon"]
-updated_at: "2026-11-23"
+updated_at: "2026-11-24"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -48,6 +48,8 @@ updated_at: "2026-11-23"
   - **[区域政治、镇压地理与后卢德战术演进派 / Katrina Navickas (2009, 2011), T. D. W. & Naomi Reid (1979)]**：Navickas（2009）双向修正 Thomis 与 Thompson——以 1808 圣乔治草场动员、保王仪式颠覆及“三十八人”请愿证伪“非政治论”，又以 1812 委员会分裂、地上激进复兴与体面改革者切割暴力校准“统一地下起义论”，并凸显奥兰治会治安官与 Lloyd 刑讯的镇压地理（`CLM-navickas-2009-lancashire-unions-and-combinations`, `CLM-navickas-2009-1808-minimum-wage-crisis-and-ritual-subversion`, `CLM-navickas-2009-lancashire-luddism-radical-overlap`, `CLM-navickas-2009-loyalist-magistracy-orangeism-and-repression-geography`）；Reid & Reid（1979）则以 1842 斯托克波特拔塞罢工揭示从物理毁机到非毁损停机及工人内部分裂转向经济工会主义的后卢德轨迹（`CLM-reid-1979-plug-drawing-tactical-evolution`, `CLM-reid-1979-stockport-manufacturers-and-chartist-divide`）。
   - **[修辞学与计量经济学派 / Kevin Binfield, Acemoglu & Johnson]**：Binfield 揭示西北卢德文本通过“转喻”与向保险代理/大厂合伙人发“斜向威胁”弥补组织缺位，且存在“托马斯·潘恩信（N13）”这类赞美省力机器、否定毁机的激进分支（参见 `CLM-binfield-2004-northwest-metonym-oblique-threats`）；Acemoglu & Johnson 则量化证明 1806–1820 年棉纺织业加权实际工资下降约 50%，印证劳工生存危机与权力失衡（参见 `CLM-acemoglu-johnson-2024-productivity-bandwagon-critique`）。
   - **[工厂驯服话语、早期工会与三郡通史]**：尤尔把斯托克波特一类工厂写成巨大自动机，并欢呼铁人自动走锭机对付工会（`CLM-ure-1835-vast-automaton-and-skill-substitution`, `CLM-ure-1835-iron-man-self-acting-mule-against-unions`；辩护修辞不是社会史事实）。鲁尔拒绝把本区工会与卢德分成互不相干的箱子（`CLM-rule-1986-early-trade-unions-and-luddism-synthesis`）。贝利（`B级`）写北方持续毁机仅约五个月，且是大众综合（`CLM-bailey-1998-regional-luddism-repression-and-legacy`）。
+  - **[早期管理规训与语言学转向 / Sidney Pollard (1965), Gareth Stedman Jones (1983)]**：Pollard 以棉纺分包制（8,136 vs 1,043 童工分包统计）与 1833 工厂委数据证伪早期科学管理与和谐自动机神话，揭示强制规训锻打棉纺无产阶级（`CLM-pollard-1965-early-industrial-management-origins`, `CLM-pollard-1965-factory-discipline-and-labor-adaptation`）；Stedman Jones 拆解福斯特奥尔德姆模型与“经验”决定论，并指出宪章派反“旧腐败”公共政治语言延续 18 世纪激进词汇（`CLM-stedman-jones-1983-critique-of-social-determinism-and-class-experience`, `CLM-stedman-jones-1983-rethinking-chartism-political-language`）。
+  - **[棉纺起飞、曼彻斯特实证与密探原点 / Eric Hobsbawm (1968, 1984, 2011), Hammond (1919)]**：Hobsbawm（1968）以兰开夏棉纺净产值 +40% vs 工资 +5% 及大城市隔离污染（引托克维尔论曼彻斯特）深化悲观派生活水平论证（`CLM-hobsbawm-1968-industrial-revolution-origins-and-cotton`, `CLM-hobsbawm-1968-human-results-standard-of-living-debate`），（1984）指出棉纺工等“工人贵族”在 1870–1914 统一工人阶级重塑中的位置（`CLM-hobsbawm-1984-artisan-labour-aristocracy-and-class-making`），（2011）平反恩格斯（1845）曼彻斯特一手调查（`CLM-hobsbawm-2011-marx-engels-industrial-capitalism-legacy`）；Hammond（1919）首揭博尔顿弗莱彻密探 `"B."`/Stones 挑唆威斯特霍顿焚厂与 38 人案构陷（`CLM-hammond-1919-luddism-spies-and-home-office-repression`）。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
 - **棉纺织业生产率与工资剪刀差量化口径**（Acemoglu & Johnson 2024 `[PDF pp. 4–8]`；Thompson 1963 `ch14#L78-L424`）：

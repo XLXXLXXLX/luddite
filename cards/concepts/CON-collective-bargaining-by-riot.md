@@ -19,7 +19,7 @@ perspectives_present:
 perspectives_missing:
   - structural-functionalist
   - bourdieusian-field
-updated_at: "2026-11-22"
+updated_at: "2026-11-24"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -45,11 +45,12 @@ updated_at: "2026-11-22"
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：在 1811–1812 年东米德兰，宽幅袜机已存在数十年，砸机直接指向拒付标准计件工资、收取高额机租与生产劣质裁片袜的雇主，确曾在短期内逼迫诺丁汉部分袜商（如 M3 所列 52 名同意加薪 6d. 的袜商）暂时让步；且该机制更适配应对工资突降或年度契约续签等间歇性施压。
 - **主要解释分歧**（详参 `DEB-luddism-economic-vs-political`、`DEB-rural-vs-industrial-luddism`）：
-  - **[暴动谈判奠基与国家边界派 / Eric J. Hobsbawm]**：论证在家庭包买制与无罢工基金阶段，“以暴动行集体谈判”具坚实技术理性，并在局部形成常备资本威慑（1829 年上院听证矿长直言降薪危及矿井设备）乃至在 1830 农村脱粒机抗争中反倒成效最著，宏观败局实因中央国家军事司法强力介入（`CLM-hobsbawm-1952-collective-bargaining-by-riot`, `CLM-hobsbawm-1952-efficacy-and-state-boundary`）。
+  - **[暴动谈判奠基、国家边界与组织辩证派 / Eric J. Hobsbawm (1952, 1984)]**：论证在家庭包买制与无罢工基金阶段，“以暴动行集体谈判”具坚实技术理性，并在局部形成常备资本威慑（1829 年上院听证矿长直言降薪危及矿井设备）乃至在 1830 农村脱粒机抗争中反倒成效最著，宏观败局实因中央国家军事司法强力介入（`CLM-hobsbawm-1952-collective-bargaining-by-riot`, `CLM-hobsbawm-1952-efficacy-and-state-boundary`）；在 1984 年《劳动的世界》（与 1952/1964 分界）评 Piven & Cloward 时进一步立“战斗第一天靠自发破坏、第二天起正式组织不可或缺”的经典辩证命题，并剖析英国作坊内化“行业习惯”与双轨工会演进（`CLM-hobsbawm-1984-custom-trade-unionism-and-workers-worlds`）。
   - **[实证修正与替代论 / Malcolm Thomis]**：强调毁机只是正统工会失效后的“补充与最后替代品”，且短期加薪（每打 2 先令）昙花一现，长期既未挽救工资滑坡也未挡住机械化（`CLM-thomis-1970-trade-union-substitute-and-henson`, `CLM-thomis-1970-historical-efficacy-and-class-realignment`）。
   - **[策略并行与道德经济派 / Adrian Randall]**：反驳 Thomis 将正统工会与毁机二元对立，论证工匠在工业道德经济下协同运用罢工、请愿与分级克制毁机，且在局部确曾将机械化延迟数年至数十年（`CLM-randall-1995-selective-restraint-and-moral-economy`, `CLM-randall-1995-state-shift-1809-defeat`）。
   - **[准起义政治、反目的论剧目与空间文化派 / E. P. Thompson, Charles Tilly, Katrina Navickas, Matthew Roberts]**：Thompson 认为纯“暴动谈判”遮蔽了雅各宾地下政治与工人阶级形成；Tilly（1995）自我清算早年受 Hobsbawm/Rudé 启发的“前政治/现代化”目的论二分法（`CLM-tilly-1995-repertoire-transformation-parochial-to-modular`）；Navickas 批判其隐含的“前现代→现代工会”单线演进论（`CLM-navickas-2011-semi-rural-taskscapes-defence`）；Roberts 证明乡村百人白昼暴动、纵火与违抗指挥的暴力远超理性有序的谈判模型（`CLM-roberts-2017-violent-rural-notts-vs-constitutional-myth`）。
   - **[早期工会连续体与沙俄对照 / John Rule, Victoria Bonnell]**：鲁尔认为《反结社法》不可忽略，但效力按阶级与地区分化；威尔特剪绒工在 1799–1802 年已熔合请愿、罢工与预防性毁机（`CLM-rule-1986-early-trade-unions-and-luddism-synthesis`）。邦内尔专著写 1907–1914 年摇摆镇压如何把合法工会推向激进，不可直接套到英国普通法缓冲（`CLM-bonnell-1983-roots-autocracy-trade-unionism-to-radicalism`）。
+  - **[政治语言、双轨动荡与骑手隐形组织 / Stedman Jones, Silver, Cant]**：Stedman Jones（1983）以 18 世纪反“旧腐败”公共政治语言重思宪章兴衰（`CLM-stedman-jones-1983-rethinking-chartism-political-language`）；Silver（2003）借 WLG 长周期数据将前工业防御抗争纳入“波兰尼型 vs 马克思型”双轨劳工动荡（`CLM-silver-2003-polanyi-vs-marx-type-labor-unrest`）；Cant（2019）以 Deliveroo 等候区与 WhatsApp“隐形组织”及闪电罢工、封锁幽灵厨房呈现地域锚定型平台的新型集体停工剧目（`CLM-cant-2019-workerist-inquiry-and-deliveroo-strike-repertoire`）。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
 1. **霍布斯鲍姆（1952）原典核心档案链**：

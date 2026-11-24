@@ -26,7 +26,7 @@ perspectives_present:
 perspectives_missing:
   - structural-functionalist
   - bourdieusian-field
-updated_at: "2026-11-22"
+updated_at: "2026-11-24"
 ---
 
 ## [T1] 核心问题定义
@@ -47,6 +47,10 @@ updated_at: "2026-11-22"
 | 城市宪政与经典工人阶级形成派 | E. P. Thompson (1963); Kevin Binfield (2004); Adrian Randall (1995) | 虽均承认乡村作坊存在，但重心落在工人阶级现代形成（Thompson）、识字工匠特许状宪政文本（Binfield）或工业社区道德经济（Randall）；常将诺丁汉郡描绘为纪律最严、最温和克制、最依托宪政请愿的战区 | `CLM-thompson-1963-quasi-insurrectionary-luddism`, `CLM-binfield-2004-midlands-charter-legality`, `CLM-randall-1995-work-structure-and-community-tradition` | Roberts 指出依赖 Joseph Woolley 等识字高薪工匠日记与留存文本造成严重的“城市/上层工匠抽样偏差”，混淆了“有限政治目标”与“温和抗议手段” |
 | 比较工业史 / 生产组织分化与百年道德经济连续谱派 | Adrian Randall (1991, 2006), *Before the Luddites* & *Riotous Assemblies* | 1991 年比较西英格兰包买外包制（*Verlagsystem*）与约克郡西区家庭小生产制（*Kaufsystem*），反驳原工业化线性转型预设；2006 年进一步贯通 18 世纪粮食骚乱、乡村小生产者公地/毁兔场/反收费公路/反《民兵法》/反圈地拆篱与早期工业抗争为同一道德经济连续谱（共享成文法与普通法硬锚点及公开仪典，而乡村小生产者直攻领主与治安法官），并批驳 Bohstedt 与 Binfield 低估兰开夏棉织工工匠传统 | `CLM-randall-1991-regional-structure-divergence`, `CLM-randall-2006-enclosure-food-and-industrial-protest-continuum`, `CLM-randall-2006-1790s-to-luddism-breakdown-of-paternalism` | 1991 年自省不可夸大约克郡家庭制适应性；2006 年亦坦言 18 世纪纯乡村反圈地与隐蔽抗争档案留存率偏低，且议会圈地以单教区推进客观限制了跨郡动员 |
 | 比较农民学 / 日常反抗与隐蔽破坏派 | James C. Scott (1985), *Weapons of the Weak* | 下层最普遍的斗争是低协调成本、匿名隐蔽的“日常反抗”（怠工、偷窃、暗中破坏），受劳动控制与报复风险塑形，公开暴动实为隐秘斗争危机的信号；1970s 马来西亚塞达卡穷人夜间拆毁/灌沙/焚烧联合收割机却未能达到 1830 英格兰斯温暴动公开规模，根源在于机械化将穷人移出生产现场、跨村/跨境替代劳力瓦解单村妇女插秧抵制、阶级分化、“退出”通道与国家镇压五重障碍 | `CLM-scott-1985-everyday-resistance-and-covert-sabotage`, `CLM-scott-1985-sedaka-combine-harvester-barriers` | 单一小型稻作村落（约 70 户）样本，作者自承日常反抗仅具边缘效力、未能阻挡收割机普及，且匿名破坏动机往往只能间接推论 |
+| 历史制度政治经济学 / 虚拟商品与斯平汉姆兰陷阱派 | Karl Polanyi (1944), *The Great Transformation* | 工业革命根本断裂在于专用机器迫使劳动、土地与货币沦为“虚拟商品”；1795–1834 乡村乡绅推行的斯平汉姆兰工资津贴制叠加《反结社法》后逆转为补贴雇主与全面“贫民化”陷阱，直至 1834《新济贫法》废“生存权”才确立竞争性劳动力市场 | `CLM-polanyi-1944-speenhamland-and-fictitious-commodities` | Blaug/Boyer 经济史修正派指其过信 1834 功利主义报告；把乡村劳工写成被动“贫民化”低估了卢德与 1830 斯温雇农的集体能动性 |
+| 国家简化与“清晰化”公地网格化派 | James C. Scott (1998), *Seeing Like a State* | 现代国家借科学林业、公制、地籍测绘与个人自由保有产权强行制造“清晰化（legibility）”，将复杂地方生态与习惯公地改造为同质化网格；与极端现代主义、威权暴力及瘫痪公民社会合流酿灾，且大型资本主义凭价格机制同样是强力简化引擎 | `CLM-scott-1998-legibility-high-modernism-and-standardization` | 须与 1985《弱者的武器》区隔书目；案例偏欧陆与殖民地（英国地籍测绘反较晚），且作者明确不反对良性国家清晰化 |
+| 18 世纪森林法权与共有使用权物化派 | E. P. Thompson (1975), *Whigs and Hunters* | 凭温莎与汉普郡未刊手稿推翻 1723《黑法案》“职业犯罪亚文化团伙论”（驳 Pat Rogers），论证“黑脸人”系林区自耕农与贫民反抗辉格官僚圈地建园的“使用者 vs 剥削者”冲突，揭示法庭将交错共有使用权物化为排他绝对产权并将穷人生存权定罪 | `CLM-thompson-1975-black-act-customary-rights-and-enclosure` | 聚焦英国南方王室森林与猎苑，与 19 世纪初北方工业奔宁山区双重经济公地存在地域产业差异，且少数案卷混杂个人恩怨 |
+| 马克思主义女性主义 / 原始积累“差异积累”与工资父权制派 | Silvia Federici (2004), *Caliban and the Witch* | 补正马克思、波兰尼与汤普森的性别盲区：16–17 世纪圈地与货币工资制通过“差异的积累”割裂有酬生产与无酬再生产，借行会排斥女工与剥夺女性产权铸成“工资父权制”，使女性无酬家务照护沦为替代丧失公地的“新公地” | `CLM-federici-2004-primitive-accumulation-enclosures-and-gender` | 主流早期现代史家（Levack、Briggs、Roper、Behringer）对其将欧洲猎巫直接归因于国家摧毁公地与规训女性劳动的强因果链持强烈保留 |
 
 ## [T3] 学术史演进脉络与待检验关键材料
 ### 1. 空间转向与“城乡二分”的瓦解
@@ -60,6 +64,9 @@ updated_at: "2026-11-22"
 4. **1830 斯温暴动的档案—计量互校（Hobsbawm & Rudé 1969 vs Caprettini & Voth 2020）**：
    - **档案微史与微经济学解谜（Hobsbawm & Rudé 1969）**：全面核实 1830–32 年 22 郡 387 台脱粒机（保守下限）与 26 台其他农机被毁，揭示运动实以村社白昼盛装仪典、强征扩散为核心，且无农场主、地主、牧师、监督官或治安人员丧生（纵火边缘反相，“Captain Swing”系城市报刊建构，`CLM-hobsbawm-rude-1969-swing-pattern-and-rural-machine-breaking`）；凭 34 郡 90 法庭与澳洲流放犯档案证伪“职业罪犯论”（70%–95% 本地体面已婚青壮年雇农 + 142/1,000 村社工匠先锋，遭 1,976 审/19 处决/505 判流放/481 实际押运惨烈镇压，`CLM-hobsbawm-rude-1969-swing-social-composition-and-repression`）；附录 IV 更破解“卢德国王真名实为斯温”悖论——1820–1823 年 12 个沿海地区的小麦在秋收后约 3–4 周内下跌 15%–20%（举例，不是 1827–1834 的一般序列） 抢卖囚徒困境迫使中小农场主违心用机，1830 暴动叠加拒保与赔法排除以“天意”触发农场主 `auto-Luddism`，使脱粒机在南部大片地区退场近二十年（东盎格利亚除外），却无力阻挡 1834《新济贫法》（`CLM-hobsbawm-rude-1969-threshing-machine-paradoxical-aftermath`）。
    - **重质粘土 2SLS 因果验证与边界互校（Caprettini & Voth 2020）**：在 9,674 个英格兰与威尔士教区截面中（主回归以教区为观测；教区×十年面板只用于事前趋势）以不利小麦耕作的重质粘土占比作工具变量（一阶段 $F=15.9\text{–}17.7$），首次从因果计量证实脱粒机扩散使斯温骚乱概率翻倍（13.6%→26.1%）、推升冬季失业率（7.6% vs 5.5%）并令 2SLS 系数达 6.361–6.557，同时借 OLS 分组佐证 1820 前高圈地教区显著放大骚乱（`CLM-caprettini-voth-2020-threshing-machines-and-swing-riots`）。档案史学与计量经济史形成高度互补：Caprettini & Voth 为 Hobsbawm & Rudé 的“冬季连枷生计剥夺”提供了外生因果识别，而 Hobsbawm & Rudé 揭示的秋收麦价抢卖与 `auto-Luddism` 机制又为解释为何 2SLS 尺度下的省力技术并非纯效率优胜提供了不可替代的制度注脚。
+
+5. **斯平汉姆兰虚拟商品陷阱与国家“清晰化”公地网格化（Polanyi 1944 / Scott 1998）**：波兰尼（1944）将乡村危机置入“虚拟商品”与 1795–1834 斯平汉姆兰工资津贴叠加《反结社法》致乡村贫民化的长时段制度断裂，直至 1834《新济贫法》废除“生存权”方建成竞争性劳动力市场（须并置 Blaug/Boyer 经济史修正及 Hobsbawm & Rudé 对乡村雇农能动性的证伪）；斯科特（1998，须与 1985 塞达卡民族志分书）则从科学林业、统一度量衡与个人自由保有产权切入，揭示国家“清晰化”与大型资本主义价格机制如何将多义习惯公地改造为可征税的同质化网格，为英国议会圈地与半乡村“劳作景观”瓦解提供跨国制度对照（注：英国全国地籍测绘受法律界抵制较晚）。
+6. **18 世纪初森林公地物化前史与原始积累性别补盲（Thompson 1975 / Federici 2004）**：Thompson（1975）借 1723《黑法案》与温莎森林档案把公地排他产权化及林区“使用者 vs 剥削者”抗争前推近一个世纪，直接奠基 Navickas（2011）“劳作景观”与 Roberts（2017）权宜生计收缩的制度前史（同时明示南方王室林区与北方工业奔宁之地域界线）；Federici（2004）则揭示 16–17 世纪圈地与货币工资制借行会排斥女工与剥夺产权铸成“工资父权制”，将女性无酬家务照护转化为替代丧失土地的“新公地”，补齐了乡村—工业抗争史长期偏重男性主体的性别盲区（并须保留主流早期现代史学对其猎巫强因果论的批评边界）。
 
 ### 2. 待检验关键经验缺口
 - **跨战区教区济贫与圈地计量比对**：Roberts（2017）提供诺丁汉郡若干教区的离散年份济贫数据及阶段性圈地统计，但西莱丁（`LOC-west-riding`）与兰开夏（`LOC-lancashire`）尚缺同口径的教区济贫账册、季审法庭案卷与自然村空间分布统计对照。

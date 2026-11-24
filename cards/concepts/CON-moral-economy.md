@@ -20,7 +20,7 @@ perspectives_present:
 perspectives_missing:
   - structural-functionalist
   - bourdieusian-field
-updated_at: "2026-11-23"
+updated_at: "2026-11-24"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -54,6 +54,8 @@ E. P. 汤普森（1971）由 18 世纪粮食暴动提炼的群众经济正当性
   - **[实证修正与乡村粗糙文化批评派 / Malcolm Thomis, Matthew Roberts]**：Thomis 质疑将三大异质战区统一归入“家长制 vs 自由放任危机点”，指出战争封锁与饥荒粮价才是共同主因，且残余手工业的替代性政治经济学无力主导工业化大势（`CLM-thomis-1970-regional-fragmentation-war-crisis`, `CLM-thomis-1970-historical-efficacy-and-class-realignment`）；Roberts 进一步指出诺丁汉乡村针织工的纵火、白昼暴动与粗糙文化远超克制守法的道德经济宪政图景（`CLM-roberts-2017-violent-rural-notts-vs-constitutional-myth`）。
   - **[技能即习惯性财产权 / John Rule (1986，`A级`)]**：熟练工匠把技能写成可捍卫的习惯性产权。1814 年废除成文法学徒制比《反结社法》更具杀伤；自走锭机仍留下成年男工“领步人”（`CLM-rule-1986-property-of-skill-and-craft-custom`）。
   - **[专制摇摆与激进化 / Victoria Bonnell (1983，专著)]**：1907–1911 年高压高峰反而对应孟什维克合法主义高峰。激进化来自权利诉求、合法窗口关闭与 1912–1914 年间歇镇压，不可写成绝对镇压必然导致革命（`CLM-bonnell-1983-roots-autocracy-trade-unionism-to-radicalism`）。编著中的约 3%（1,823/53,397）分母不得挪到这本专著的表号。
+  - **[虚拟商品、规训、语言学转向与当代算法脱嵌 / Polanyi, Pollard, Stedman Jones, Scott, Silver, Dubal]**：Polanyi 以虚拟商品、斯平汉姆兰与双向运动宏观测度市场脱嵌与社会自保（`CLM-polanyi-1944-double-movement-and-social-protection`, `CLM-polanyi-1944-speenhamland-and-fictitious-commodities`）；Pollard 证强制规训摧毁“生计目标”与“圣星期一”（`CLM-pollard-1965-factory-discipline-and-labor-adaptation`）；Scott（1998）证清晰化公地网格化瓦解地方习惯（`CLM-scott-1998-legibility-high-modernism-and-standardization`）；Stedman Jones 以反“旧腐败”政治语言重思经验决定论（`CLM-stedman-jones-1983-critique-of-social-determinism-and-class-experience`, `CLM-stedman-jones-1983-rethinking-chartism-political-language`）；Silver 将之延展为长周期“波兰尼型劳工动荡”（`CLM-silver-2003-polanyi-vs-marx-type-labor-unrest`）；Dubal 揭示黑箱算法工资歧视斩断美国百年工资法“计算公平”与同工同酬道德经济底线，倡“数据废奴”法定禁令（`CLM-dubal-2023-algorithmic-wage-discrimination-mechanism`, `CLM-dubal-2023-breaking-wage-time-link-and-legal-remedy`）。细节与限定见 [T3]。
+  - **[Wave 12B–12E 法治双重性、公地物化、作坊习惯与工资父权制 / Thompson (1975), Hobsbawm (1968, 1984), Federici (2004)]**：Thompson（1975）溯源 1723《黑法案》共有使用权物化并立“法治双重性”辩证框架；Hobsbawm（1968, 1984）分别以 1834《新济贫法》摧毁道德经济及英国作坊内化“行业习惯”纵深推进；Federici（2004）补入原始积累“工资父权制”与身体机械化性别维度（论断 ID 与细节见 [T3]）。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
 1. **具体成文法与习惯法依托清单（反抽象道德化排雷）**：
@@ -68,3 +70,8 @@ E. P. 汤普森（1971）由 18 世纪粮食暴动提炼的群众经济正当性
    - Randall (2006): `"Although popular protest certainly did not die out after 1814, it had mainly become a monologue. The dialogue of disorder had broken down in almost all of the venues where riotous assemblies had occurred in the preceding one hundred years."` (`pp. 322–323`)
    - Binfield (2004): `"Luddite declarations are especially good examples of the Luddites’ appropriation of official discourse, repeated in the course of transforming the moral economy into a moral-economic polity."` (`p. 25`)
 3. **社区政治定量与限产伦理（下沉细节）**：博斯特德把 617 起骚乱的主解释放在社区政治与骚乱规约上：德文小镇可以谈判，曼彻斯特在人口跳升后成为“陌生人之城”。1799–1808 年织工跨镇请愿与 1808 年圣乔治广场，在 1812 年重演为交易所骚乱和卫星城镇烧厂。规约消退被写成诱因离开与规模变大，保留家长制市场法之外的地方谈判，并接受 Randall（2006）与 Navickas（2009）对工匠工会和地上动员的校准。蒙哥马利的限产是机器生产里公开的集体产量上限，新泽西搅炼工在限产下 35 年产量仍升约 104%；这与汤普森 1967 年的任务时间、以及布若威的赶工游戏并列，分别说明前工业节奏、工业伦理和窄规则内的同意。
+4. **Wave 11A–11C 跨期脱嵌、规训与语言边界（下沉细节）**：Polanyi（1944）将 1795–1834 斯平汉姆兰叠加《反结社法》视作虚拟商品化前的贫民化陷阱，将 1860s–90s 立法与工会视作反向保护运动（须并置 Blaug/Boyer 经济史修正及 Silver 对其缺议价权分析之批评）；Pollard（1965）凭企业与 1833 工厂委档案证强制“大棒”摧毁前工业作坊节奏；Scott（1998）揭示国家度量衡/地籍/个人产权网格化清除习惯公地；Stedman Jones（1983）批透明“经验”模型，指宪章反“旧腐败”公共语言把机器危害归于立法垄断；Silver（2003）借 WLG 长周期数据将波兰尼型防御动荡与马克思型重构并置；Dubal（2023）则将 Thompson 道德经济接入美国 Lochner 时代“诚实度量衡/反代币”与百年工资法，指算法工资歧视与 Prop 22 构成当代波兰尼式脱嵌，唯以法定禁令（数据废奴）方能止损。
+5. **Wave 12B–12E 法治双重性、社会贫困化、作坊习惯与工资父权制（下沉细节与全量挂载）**：
+   - **Thompson（1975《辉格党人与猎人》）**：以温莎/汉普郡未刊档案证 1723《黑法案》系将交错共有使用权物化为排他绝对产权并将穷人生存权定罪（`CLM-thompson-1975-black-act-customary-rights-and-enclosure`）；在第十章第四节阐发“法治双重性”——法律既嵌于生产关系底层，又须维持独立衡平逻辑方能产生霸权，反为底层挪用宪政话语提供武器（`CLM-thompson-1975-rule-of-law-ideology-and-double-edge`，须并置 Horwitz/Anderson 激辩）。
+   - **Hobsbawm（1968, 1984）**：1968 年将 1834《新济贫法》摧毁传统谋生/救济权列为工业革命四重“社会贫困化”瓦解之一（`CLM-hobsbawm-1968-human-results-standard-of-living-debate`）；1984 年追踪英国工匠将前工业“行业习惯”内化于作坊与工具垄断并修正工人阶级成型于 1870–1914（`CLM-hobsbawm-1984-custom-trade-unionism-and-workers-worlds`, `CLM-hobsbawm-1984-artisan-labour-aristocracy-and-class-making`）。
+   - **Federici（2004）**：补正原始积累性别盲区，指 16–17 世纪圈地、行会排女与清剿大众魔法借“工资父权制”与身体机械化将女性无酬家务转化为替代公地的“新公地”（须保留主流史学对猎巫因果与人数口径之批评，`CLM-federici-2004-primitive-accumulation-enclosures-and-gender`, `CLM-federici-2004-social-reproduction-and-body-mechanization`）。

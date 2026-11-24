@@ -14,7 +14,7 @@ coverage_status: multi-perspective
 perspectives_present: ["conflict-critical", "institutional", "archival-micro", "spatial-rural", "rhetorical-cultural"]
 perspectives_missing: ["systematic-gender-comparison", "participant-complete-series"]
 related_debates: ["DEB-luddism-economic-vs-political", "DEB-rural-vs-industrial-luddism", "DEB-luddite-ideology-and-rhetoric", "DEB-luddism-to-neo-luddism-continuity"]
-updated_at: "2026-11-21"
+updated_at: "2026-11-24"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -54,7 +54,7 @@ updated_at: "2026-11-21"
 - **政治性质与组织边界**：Thompson强调从行业苦难向准起义倾向扩展（`CLM-thompson-1963-quasi-insurrectionary-luddism`）；Thomis认为没有足够证据支持全国革命密谋，强调地方与行业危机（`CLM-thomis-1970-no-revolutionary-conspiracy`）。共同符号与纪律都不能单独裁决此争论。
 - **乡村与暴力**：Roberts指出有限目标不意味着温和手段，修正城市中心的纪律叙述（`CLM-roberts-2017-violent-rural-notts-vs-constitutional-myth`）；Navickas强调公地、小径及辅助性行动，同时承认纵火多因性（`CLM-navickas-2011-incendiarism-ancillary-continuum`）。
 - **修辞与后世继承**：Binfield以文本互引说明话语连续体；Jones强调新卢德的接受史断裂，Mueller强调劳动自主权上的结构联系。分别对接相关争鸣，不能由名字相同推导组织延续。
-- **早期工会连续体与三郡叙事边界**：鲁尔（1986，`A级`）以威尔特郡 1799–1802 年请愿、罢工与预防性毁机的熔合，拒绝把工会与卢德分成互不相干的箱子（`CLM-rule-1986-early-trade-unions-and-luddism-synthesis`）。贝利（1998，`B级`）把东米德兰五年半写成主体、北方约五个月且无全国指挥；这是大众综合，不是新档案（`CLM-bailey-1998-regional-luddism-repression-and-legacy`）。
+- **早期工会、密探原点、法治双重性与宏观背景**：鲁尔（1986，`A级`）拒工会与卢德分块论（`CLM-rule-1986-early-trade-unions-and-luddism-synthesis`）；贝利（1998，`B级`）属大众综合（`CLM-bailey-1998-regional-luddism-repression-and-legacy`）；波兰尼（1944）置入双向运动（`CLM-polanyi-1944-double-movement-and-social-protection`）。Hammond（1919）首揭密探挑唆、Hobsbawm（1968）置入棉纺起飞与利润挤压、Thompson（1975）提供法治双重性支点（论断 ID 与细节见 [T3]）。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
 
@@ -80,3 +80,8 @@ Binfield的一手文本须区分原信、抄件和编者注。M10以特许状自
 Thomis的“后期雇佣罪犯接管”与Roberts的亲属、邻里和贫困生命周期连续性解释应并置。Towle临刑供词和Blackburn求减刑证词既提供组织线索，也受司法动机约束。不得因出现犯罪行为而将参与者自动排除出社区，亦不得因社区联系就否认针对同行和女工的暴力。[Thomis，第四章；Roberts，定稿PDF pp. 27–37]
 
 本卡依托[Binfield札记](../../reading-notes/RN-binfield-2004-writings-of-the-luddites.md)、[Thompson札记](../../reading-notes/RN-thompson-1963-making-working-class-luddism.md)、[Thomis札记](../../reading-notes/RN-thomis-1970-the-luddites.md)、[Navickas札记](../../reading-notes/RN-navickas-2011-luddism-taskscapes.md)、[Roberts札记](../../reading-notes/RN-roberts-2017-rural-luddism-nottinghamshire.md)、[Randall札记](../../reading-notes/RN-bauer-1995-reinterpreting-luddism.md)，后世解释参[Jones](../../reading-notes/RN-jones-2006-against-technology.md)与[Mueller](../../reading-notes/RN-mueller-2021-breaking-things-at-work.md)。
+
+### Wave 12B–12C 增量史学接口（防 N+1 无损下沉）
+- **Hammond（1919）**：首掘 `H.O. 40/42/79` 与 `T.S.` 案卷拆解“全国革命委员会”恐慌并揭露博尔顿密探 `"B."`/Stones 与“密探奥利弗”编造诱发之密探镇压体制（须并置 Thompson 1963/1968 对其低估地下激进主体之批，`CLM-hammond-1919-luddism-spies-and-home-office-repression`）。
+- **Hobsbawm（1968/1999）**：以国内基座/殖民出口/海军护航三元起源与棉纺净产值 +40% vs 工资总额 +5% 结构挤压锚定卢德爆发的宏观工业周期底座（`CLM-hobsbawm-1968-industrial-revolution-origins-and-cotton`）。
+- **Thompson（1975）**：以《辉格党人与猎人》第十章第四节“法治双重性”解释卢德挪用 1663 特许状与陪审团无罪开释（如 1812 曼彻斯特 38 人案）之法理空间（`CLM-thompson-1975-rule-of-law-ideology-and-double-edge`）。

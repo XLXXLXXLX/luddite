@@ -12,7 +12,7 @@ coverage_status: multi-perspective
 perspectives_present: ["quantitative-cliometric", "weberian-institutional", "marxist-labor-process", "historical-comparative", "sts-technopolitics"]
 perspectives_missing: ["ethnographic-micro", "contentious-politics", "neo-luddite-ecological"]
 related_debates: ["DEB-automation-productivity-bandwagon", "DEB-luddism-economic-vs-political"]
-updated_at: "2026-11-22"
+updated_at: "2026-11-24"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -40,6 +40,7 @@ updated_at: "2026-11-22"
   - **[经济思想史“机器问题”派 / Maxine Berg (1980)]**：将李嘉图 1821 年转向放回 1815–1848 年“机器问题”学科塑造史，揭示其如何震碎古典和谐教条、激怒麦克库洛赫并倒逼正统派（西尼尔/巴贝奇/尤尔）转向防御性固定资本与工厂纪律意识形态，同时冷静指出李嘉图本人因惧资本外逃反对限机，且同期李嘉图派社会主义者（霍奇斯金等）并未直接援评第 31 章（`CLM-berg-1980-machinery-question-and-political-economy`, `CLM-berg-1980-ricardo-babbage-ure-ideological-turn`, `CLM-berg-1980-artisan-radical-counter-economics`）。
   - **[新古典任务模型与双支柱综合派 / Daron Acemoglu & Simon Johnson]**：高度评价李嘉图率先揭示“平均劳动生产率”与“劳动边际产品价值”在纯替代型自动化下的剪刀差，但也尖锐指出李嘉图仍局限于狭义生产率与就业需求，忽视了工厂权力支配、去技能化、结社禁令与政治剥权，因而必须将“李嘉图（技术/任务机制）”与“汤普森（权力/制度机制）”双支柱整合，并进一步指出技术方向本身可借制度引导转向“创造新任务”（参见 `CLM-acemoglu-johnson-2024-productivity-bandwagon-critique`, `CLM-acemoglu-johnson-2024-ricardo-thompson-synthesis`, `CLM-acemoglu-johnson-2024-endogenous-direction-ai-choice`）。
   - **[马克思主义劳动过程批判派 / Karl Marx, Gavin Mueller]**：肯定李嘉图在古典经济学范围内展现的科学诚实（坦承机械化会制造过剩人口与损害工人阶级），但批判其仍未跳出将技术视为外生资本配置的视野，未能像马克思《资本论》“实质吸纳”理论那样揭示机器本身就是资本用来粉碎工人反抗与重构阶级支配的工具（参见 `CLM-mueller-2021-actually-existing-automation-and-control`, `CLM-mueller-2021-marxist-productivism-vs-deceleration`）。
+  - **[虚拟商品制度批判与当代任务/机器人计量验证 / Karl Polanyi (1944), Acemoglu & Restrepo (2020, 2022)]**：Polanyi 剖析斯平汉姆兰时期古典政治经济学（含李嘉图自然律工资论）如何将劳动自然化为受饥饿驱使的“虚拟商品”（`CLM-polanyi-1944-speenhamland-and-fictitious-commodities`）；Acemoglu & Restrepo（2020 *JPE*）在 722 个美国通勤区以 2SLS 因果识别为李嘉图 1821 替代预警提供现代计量证成（局部 -0.39 pp/-0.77%/约 6 岗；全美一般均衡 -0.2 pp/-0.42%/约 3.3 岗，`CLM-acemoglu-restrepo-2020-commuting-zones-exposure-and-displacement`, `CLM-acemoglu-restrepo-2020-robots-employment-and-wage-effects`）；2022 *Econometrica* 进一步在静态竞争性市场下证实任务置换解释 1980–2016 美国组间工资不平等 50%–70%（一般均衡 48.35%、净 TFP 仅 +3.77%）并将 SBTC 学历虚拟解释力由 55% 压降至 8%–9%，直接将李嘉图机械替代直觉形式化并构成向 2024/2025 租金消散论推进的理论分界（`CLM-acemoglu-restrepo-2022-task-displacement-wage-inequality`, `CLM-acemoglu-restrepo-2022-automation-vs-sbte-empirical-decomposition`）。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
 - **转向背后的精确经济史对照（1780–1820）**（Acemoglu & Johnson 2024 `[PDF pp. 3–7]`）：

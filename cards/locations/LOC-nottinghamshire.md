@@ -12,7 +12,7 @@ coverage_status: multi-perspective
 perspectives_present: ["moral-economy-labor-history", "contentious-politics", "ethnographic-micro", "historical-comparative", "quantitative-cliometric"]
 perspectives_missing: ["sts-technopolitics", "bourdieusian-field", "structural-functionalist"]
 related_debates: ["DEB-rural-vs-industrial-luddism", "DEB-luddism-economic-vs-political", "DEB-luddite-ideology-and-rhetoric"]
-updated_at: "2026-11-21"
+updated_at: "2026-11-24"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -43,7 +43,7 @@ updated_at: "2026-11-21"
   - **[工业衰退与纯经济修正派 / Malcolm I. Thomis]**：认为诺丁汉针织工实为“工业衰退（industrial decay）”而非“工业革命”的受害者，东米德兰运动自成一体、与北方无实质串联，后期滑向按单计酬的职业犯罪团伙（参见 `CLM-thomis-1970-regional-fragmentation-war-crisis`, `CLM-thomis-1970-decentralized-local-organization`）。
   - **[道德经济与特许法权派 / E. P. Thompson, Kevin Binfield]**：突出诺丁汉卢德高度的行业纪律性、对 1663 年查理二世特许状与 1808 年王座法庭胜诉法权的援引，认为其以“习惯与法律”构建了自我授权的道德-经济政体，政治目标最克制但组织最严密（参见 `CLM-thompson-1963-quasi-insurrectionary-luddism`, `CLM-binfield-2004-midlands-charter-legality`）。
   - **[乡村粗糙文化与权宜生计派 / Matthew Roberts]**：利用教区济贫与季审法庭档案颠覆“城市中心/温和宪政”叙事，指出郡内 123 起毁机事件仅 16 起发生在诺丁汉市，同时另在报告事件中识别出近四分之一的辅助抗议，且“老手”自始嵌于亲属社区而非后期外来职业罪犯（参见 `CLM-roberts-2017-violent-rural-notts-vs-constitutional-myth`, `CLM-roberts-2017-contracting-makeshift-economy`, `CLM-roberts-2017-rough-culture-and-lifecycle-poverty`）。
-  - **[迁机叙事、早期工会与三郡通史边界]**：巴贝奇记载卢德迫使花边机离开诺丁汉郡（`CLM-babbage-1832-machinery-discipline-and-combinations`）。鲁尔拒绝把本郡工会与毁机分成互不相干的箱子（`CLM-rule-1986-early-trade-unions-and-luddism-synthesis`）。贝利（`B级`）把东米德兰五年半写成主体，但是大众综合（`CLM-bailey-1998-regional-luddism-repression-and-legacy`）。
+  - **[迁机叙事、早期工会、绝望自卫原点与通史边界]**：Hammond（1919）首证诺丁汉无新机器却因老机“裁剪品（`cut-ups`）”改制与压价爆发工资崩塌与绝望自卫（论断 ID 见 [T3]）；巴贝奇记载卢德迫使花边机离开诺丁汉郡（`CLM-babbage-1832-machinery-discipline-and-combinations`）；鲁尔拒绝把本郡工会与毁机分块（`CLM-rule-1986-early-trade-unions-and-luddism-synthesis`）；贝利（`B级`）把东米德兰五年半写成主体，属大众综合（`CLM-bailey-1998-regional-luddism-repression-and-legacy`）。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
 - **空间与人口精确统计**（Roberts 2017 `[PDF pp. 8–13]`）：
@@ -57,3 +57,4 @@ updated_at: "2026-11-21"
   - 1812 年 1 月 1 日拉德福德张贴之《针织工宣言》（M10，H.O. 42/119，Binfield 2004 `[PDF pp. 121–122]`）：“Whereas by the charter granted by our late Sovereign Lord Charles the Second... the Framework knitters are empowered to break and destroy all Frames and Engines that fabricate Articles in a fraudulent and deceitful manner... We therefore the Framework knitters do hereby declare the aforesaid Act to be Null and Void to all intents and purposes whatsoever.”
   - 1811 年 12 月《诺丁汉评论》刊载德比丝袜工预算（M6，Binfield 2004 `ch09#L500-L551`）：每日密闭作坊工时 14–16 小时，周薪不超 10s. 6d.（偶达 13s.），五口之家扣除房租、煤、皂烛与面粉固定支出 11s. 6d. 后所剩无几。
   - 1812 年 2 月内政大臣在下院报告（引自 Roberts 2017 `[PDF p. 4]`）：“900 cavalry and 1000 infantry were sent into Nottingham, which was a larger force than had ever been found necessary in any period of our history to be employed in the quelling of any local disturbance.”
+- **Wave 12C 增量史学挂载（防 N+1 无损下沉）**：J. L. & Barbara Hammond（1919 *The Skilled Labourer*）率先奠定诺丁汉非反新机器的经验共识，指出在无新发明引入下，袜商借老织袜机非法改制“裁剪品（`cut-ups`）”与压价同样制造毁灭性工资崩塌（`CLM-hammond-1919-skilled-artisans-machinery-and-wage-collapse`，同时须注意其对 1760 前手工业略带田园色彩的局限）。

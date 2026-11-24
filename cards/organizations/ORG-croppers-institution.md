@@ -12,7 +12,7 @@ coverage_status: multi-perspective
 perspectives_present: ["moral-economy-labor-history", "contentious-politics", "marxist-labor-process", "historical-comparative", "ethnographic-micro"]
 perspectives_missing: ["quantitative-cliometric", "sts-technopolitics", "bourdieusian-field"]
 related_debates: ["DEB-luddism-economic-vs-political", "DEB-luddite-ideology-and-rhetoric", "DEB-rural-vs-industrial-luddism"]
-updated_at: "2026-11-21"
+updated_at: "2026-11-24"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -43,7 +43,7 @@ updated_at: "2026-11-21"
   - **[地下政治融合论 / E. P. Thompson]**：强调剪绒工行会在《反结社法》压制下与 1800–1802 年“黑灯照”及潘恩派地下宣誓传统汇流，1812 年行动绝非单纯孤立工场冲动，而兼具工会纪律与准起义政治张力（参见 `CLM-thompson-1963-illegal-underground-oathing-tradition`, `CLM-thompson-1963-quasi-insurrectionary-luddism`）。
   - **[工会替代与非正式酒馆网络派 / Malcolm I. Thomis]**：以“利兹强工会无暴力 vs 哈德斯菲尔德弱工会生毁机”为核心证据，论证毁机恰恰发生在正规工会组织缺位或失效之处，其筹划依靠的是分散作坊与 Shears' Inn 周末酒馆聚会等临时非正式网络，而非神秘的全国地下司令部或常设秘密工会机关（参见 `CLM-thomis-1970-trade-union-substitute-and-henson`, `CLM-thomis-1970-decentralized-local-organization`）。
   - **[策略并用与劳动结构比较派 / Adrian Randall]**：反驳辉格派劳工史及 Thomis 将“正统工会谈判”与“暴力毁机”截然二分的做法，指出 1796–1804 年间布里夫协会（Brief Institution）原本就在罢工、请愿与精准毁机三者间弹性并用，而约克郡与西英格兰剪绒工之所以跨越 `Kaufsystem` 与 `Verlagsystem` 差异爆发结构一致的激烈反抗，根源在于两地整理工序拥有高度一致的工匠自主权与社区凝聚力（参见 `CLM-randall-1995-work-structure-and-community-tradition`, `CLM-randall-1995-selective-restraint-and-moral-economy`）。
-  - **[技能财产权与早期工会连续体 / John Rule (1986)，及沙俄工匠对照 / Bonnell]**：鲁尔把剪绒一类熟练技艺写成习惯性财产权，并指出 1799–1802 年威尔特剪绒工已把请愿、罢工与预防性毁机熔在一起（`CLM-rule-1986-property-of-skill-and-craft-custom`, `CLM-rule-1986-early-trade-unions-and-luddism-synthesis`）。邦内尔专著里的工会先锋同样是高技能工匠与金属小车间熟手，而不是千人大厂的脱根新工（`CLM-bonnell-1983-roots-artisan-factory-union-pioneers`）。
+  - **[技能财产权、早期工会连续体、绝望自卫原点与沙俄对照 / Hammond (1919), John Rule (1986), Bonnell]**：Hammond（1919）率先将剪绒工反抗定位于《反结社法》与 1809 废除护法体系后捍卫行业尊严的绝望自卫（`CLM-hammond-1919-skilled-artisans-machinery-and-wage-collapse`）；鲁尔把剪绒一类熟练技艺写成习惯性财产权，并指出 1799–1802 年威尔特剪绒工已把请愿、罢工与预防性毁机熔在一起（`CLM-rule-1986-property-of-skill-and-craft-custom`, `CLM-rule-1986-early-trade-unions-and-luddism-synthesis`）；邦内尔专著里的工会先锋同样是高技能工匠与金属小车间熟手，而不是千人大厂的脱根新工（`CLM-bonnell-1983-roots-artisan-factory-union-pioneers`）。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
 - **行会组织、成员与行业衰落量化口径**：

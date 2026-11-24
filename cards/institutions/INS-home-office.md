@@ -12,7 +12,7 @@ coverage_status: multi-perspective
 perspectives_present: ["moral-economy-labor-history", "weberian-institutional", "contentious-politics", "ethnographic-micro", "historical-comparative"]
 perspectives_missing: ["quantitative-cliometric", "sts-technopolitics", "bourdieusian-field"]
 related_debates: ["DEB-luddism-economic-vs-political", "DEB-rural-vs-industrial-luddism", "DEB-luddite-ideology-and-rhetoric"]
-updated_at: "2026-11-22"
+updated_at: "2026-11-24"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -23,9 +23,8 @@ updated_at: "2026-11-22"
 ### 2.1 核心演化脉络 / 结构特征
 - **“高国家能力—间接统治—低受保护协商”下的高层务实运作**：Tilly 指出 1689 至拿破仑战期英国中央能力攀升、受保护协商收缩，并依赖无薪乡绅治安官与教士间接统治，类别排斥则把信任网络屏蔽在官府之外（`CLM-tilly-2004-british-state-capacity-and-contention`, `CLM-tilly-2004-trust-networks-and-public-politics`）。现代警政前的人事与约克特别法庭见 [T3]。
 - **地方治安官的严重分化与失职**：
-  - **谨慎/辉格自治派**：约克郡西区郡守菲茨威廉伯爵（Earl Fitzwilliam）排斥中央过度干预，与梅特兰共同否定全国起义阴谋；诺丁汉治安官 Robert Baker 致内政部原函（`HO 42/120 f.3-4`，1812-02-06，`S级`）冷静剖析五分之一针织工失业与低价袜商压价成因、记述 Clifton 被带走的布匹次日获送还，并郑重汇报严查曼彻斯特/伯明翰外地组织唆使却**查无实据**（`CLM-tna-ho42-luddite-primary-demands-and-surveillance`）；乡村治安官则因惧怕农田纵火与割伤牛马报复几近瘫痪（Thomas Boosey 密函，1812-01-14）。
-  - **强硬实干派**：哈德斯菲尔德治安官 Joseph Radcliffe 全力追查卢德（录存 John Sykes 宣誓证词 `HO 40/1/1 pt.2 f.6` 及 Walker 连番供词 `PRO KB 8/91`），承受死亡威胁（Y7、Y13、Y21）。
-  - **狂热构陷/挑唆派**：兰开夏博尔顿治安官 Ralph Fletcher、曼彻斯特副警监 Joseph Nadin 与斯托克波特律师 John Lloyd 大规模雇佣计件密探（Bent、“B”、John Stones），炮制“全国总起义”警报，甚至由 Stones 挑唆焚毁威斯特霍顿厂，“曼彻斯特 38 人案”最终全判无罪。
+  - **谨慎/辉格自治派**：约克西区郡守菲茨威廉伯爵排斥中央过度干预；诺丁汉治安官 Robert Baker 原函（`HO 42/120 f.3-4`，`S级`）记 Clifton 被带走的布匹次日获送还，并汇报严查外地组织唆使却**查无实据**（`CLM-tna-ho42-luddite-primary-demands-and-surveillance`）；乡村治安官多因惧报复瘫痪。
+  - **强硬实干与狂热构陷派**：哈德斯菲尔德 Joseph Radcliffe 强硬缉捕（录存 `HO 40/1/1` 与 `PRO KB 8/91`）；兰开夏 Ralph Fletcher、Joseph Nadin 与 John Lloyd 重金雇计件密探（`"B."`/Bent、Stones）与“密探奥利弗”编造诱发起义，被 Hammond（1919）定性为“近沙俄式密探镇压体制”，终由独立陪审团遏止（详见 [T3]）。
 - **盟誓误读与 `HO 40/42` 双重属性**：政府把入会仪式当成颠覆，释义见 2.3（`CLM-hobsbawm-1959-ritual-and-secret-oaths`）。`HO 40`、`HO 42` 与 `TS` 虽有密探偏斜，仍存精准毁机与足价自辩（卷宗号见 [T3]，`CLM-tna-ho42-luddite-primary-demands-and-surveillance`, `CLM-tna-ho40-1812-old-weaver-machinery-apologetics`）。
 
 ### 2.2 时效关系摘要边表（Typed & Temporalized Edges）
@@ -43,7 +42,7 @@ updated_at: "2026-11-22"
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：`HO 40/42` 档案既不可照单全收（存在密探计件夸大与地方派系偏见），亦不可全盘抛弃；必须结合地方手稿（Radcliffe、Fitzwilliam、Gott Papers）、`PRO KB 8/91`、`PRO TS 11/813/2673`、季审法庭案卷与私人日记交叉核验。
 - **主要解释分歧**（详参 `DEB-luddism-economic-vs-political`、`DEB-rural-vs-industrial-luddism`）：
-  - **[档案互勘 / E. P. Thompson]**：内政部档案有失真，但不能先验否定一切革命线索（`CLM-thompson-1963-spies-archives-york-trials`, `CLM-thompson-1968-peel-oral-tradition-historiography`）。
+  - **[密探解构原点与档案互勘 / Hammond (1919) vs E. P. Thompson]**：Hammond 夫妇首掘 `H.O. 40/42/79` 与 `T.S.` 案卷，驳斥“全国革命委员会”恐慌并揭露博尔顿 `"B."`/Stones 与“密探奥利弗”构陷；Thompson 肯定其揭秘却批其弃用 Peel 口述、低估地下政治主体（`CLM-thompson-1963-spies-archives-york-trials`, `CLM-thompson-1968-peel-oral-tradition-historiography`，Hammond 论断 ID 见 [T3]）。
   - **[仪式误读与信任网络 / Hobsbawm & Tilly]**：行会盟誓不是政治颠覆（`CLM-hobsbawm-1959-ritual-and-secret-oaths`）。高国家能力与类别排斥把信任网络屏蔽在官府之外（`CLM-tilly-2004-british-state-capacity-and-contention`, `CLM-tilly-2004-trust-networks-and-public-politics`）。
   - **[拆解阴谋论 / Malcolm I. Thomis]**：以 Baker、菲茨威廉与梅特兰的冷静报告拆解全国起义神话（`CLM-thomis-1970-no-revolutionary-conspiracy`, `CLM-thomis-1970-law-order-and-suppression-limits`）。
   - **[文本与乡村补盲 / Binfield, Roberts]**：`HO 40/42` 无意保存原信；乡村一度不可治理，须校准市区视角（`CLM-binfield-2004-discursive-continuity-eponym`, `CLM-roberts-2017-rural-geography-and-terrain-friction`）。
@@ -63,6 +62,7 @@ updated_at: "2026-11-22"
   - **对内政大臣的直接威胁**：1812-05-11 首相珀西瓦尔遇刺次日，曼彻斯特“Luddites”致信 Richard Ryder（N15）威胁其步后尘（Binfield `ch13#L820-L886`）。
   - **约克郡巡夜制流产**：1812 年西莱丁“值守与巡防”（Watch and Ward）仅在两个镇区真正落地（Thomis `pp. 147–154`）。
 - **核心档案与学者直引**：
+  - **Hammond（1919）密探体制解构与史学分界（防 N+1 无损下沉）**：J. L. & Barbara Hammond（1919 *The Skilled Labourer*）首度系统发掘 `H.O. 40/42/79` 与 `T.S.` 案卷，指博尔顿密探 `"B."`（Bent）与 John Stones、及 1817 年“密探奥利弗”编造诱发叛乱，铸成“逼近沙皇俄国政府氛围”的密探—镇压体制，最终赖独立陪审团（如曼彻斯特 38 人案与 1817 约克郡案无罪开释）与辉格反对派遏止（须并置 Thompson 1963/1968 对其“俯就同情”之批评，`CLM-hammond-1919-luddism-spies-and-home-office-repression`）。
   - `HO 42/120 f.3-4` (1812-02-06, `S级`): `"We have never for an hour lost sight of endeavour discover if these people were abetted in an organized way by persons from a distance and particularly by other manufacturers at Manchester, Birmingham etc., ... we have never been able to find any fact that gives countenance to it."`
   - Hobsbawm (1959): “十九世纪早期的英国政府相信入会式与秘密盟誓具有不可避免的颠覆性质，这可能是一种误解。” (`第九章第 2 节, ch22#L51`)
   - Thompson (1963 `ch20#L118`)：“然而这种情报却是一面观察历史的哈哈镜……”

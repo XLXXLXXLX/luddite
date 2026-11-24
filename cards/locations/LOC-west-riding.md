@@ -12,7 +12,7 @@ coverage_status: multi-perspective
 perspectives_present: ["moral-economy-labor-history", "contentious-politics", "ethnographic-micro", "historical-comparative", "marxist-labor-process"]
 perspectives_missing: ["quantitative-cliometric", "bourdieusian-field", "structural-functionalist"]
 related_debates: ["DEB-luddism-economic-vs-political", "DEB-rural-vs-industrial-luddism", "DEB-luddite-ideology-and-rhetoric"]
-updated_at: "2026-11-22"
+updated_at: "2026-11-24"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -47,6 +47,7 @@ updated_at: "2026-11-22"
   - **[地方口述记忆与 1842 宪章拔塞延续派 / Frank Peel (`B级`)]**：保存 1812 年 Longroyd Bridge 作坊周六合资共读 *Leeds Mercury*、持《新约》宣誓的社区伦理记忆（须剥离维多利亚方言润色与欧文主义错置，`CLM-peel-1880-west-riding-luddite-memory-and-oath`）；并以 1842 年西莱丁拔塞暴动的高度宪章化、赤脚女工前锋及在职厂工分化限定了斯托克波特的去政治化叙事（`CLM-peel-1880-plug-riots-continuity`）。
   - **[空间劳作景观与修辞文本派 / Katrina Navickas, Kevin Binfield]**：Navickas 借 Matthew Tomlinson 日记证明西莱丁冲突跨越城乡与工农界限，将霍伯里圈地拆墙、夜间荒原操练与 Carlton/Soothill 脱粒机纵火纳入半乡村“劳作景观”保卫战（参见 `CLM-navickas-2011-semi-rural-taskscapes-defence`, `CLM-navickas-2011-agricultural-machinery-and-rumour-panic`）；Binfield 通过校勘 Mr. Smith 信（Y5）纠偏汤普森补字 `[till]`，指出原稿拉开了信中行动者与下院行动的距离，作者是否仍期待议会介入尚未判定（参见 `CLM-binfield-2004-textual-emendation-mr-smith-letter`）。
   - **[早期工会连续体与三郡通史边界 / Rule, Bailey (`B级`)]**：鲁尔以 1799–1802 年威尔特剪绒工的请愿、罢工与预防性毁机，拒绝分块论（`CLM-rule-1986-early-trade-unions-and-luddism-synthesis`）。贝利把西莱丁写成约五个月的北方高潮而非全国司令部，边界是大众综合（`CLM-bailey-1998-regional-luddism-repression-and-legacy`）。
+  - **[早期工厂管理与密探史学原点 / Sidney Pollard (1965), Hammond (1919)]**：Pollard 以利兹戈特、马歇尔等先驱企业档案证实 1750–1830 借“混合工厂”与分包制规避管理并在固定资本会计失效下摸索，同时证伪“自愿选择”，揭示“大棒”规训与厂镇控制如何驯化前工业劳工（`CLM-pollard-1965-early-industrial-management-origins`, `CLM-pollard-1965-factory-discipline-and-labor-adaptation`）；Hammond（1919）首掘 `H.O. 40/42/79` 拆解“全国革命委员会”恐慌并揭露 1817 年“密探奥利弗”诱发事件，但因轻率弃用 Frank Peel 约克郡口述传统而遭 Thompson（1968）严厉校准（`CLM-hammond-1919-luddism-spies-and-home-office-repression`）。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
 - **行业机械化与经济危机量化口径**：

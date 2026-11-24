@@ -18,11 +18,11 @@ perspectives_present:
   - neo-luddite-ecological
   - historical-comparative
   - weberian-institutional
-perspectives_missing:
   - ethnographic-micro
+perspectives_missing:
   - bourdieusian-field
   - structural-functionalist
-updated_at: "2026-11-23"
+updated_at: "2026-11-24"
 ---
 
 ## [T1] 核心问题定义
@@ -41,6 +41,14 @@ updated_at: "2026-11-23"
 | 制度经济学 / 定向创新改良派 | Daron Acemoglu & Simon Johnson (2024), *Learning from Ricardo and Thompson* | 肯定历史卢德抗争根植于真实的去技能化与工资崩跌而非愚昧恐技，但拒绝反技术退缩或政治减速主义；主张通过民主制度、工会与公共研发激励将 AI 重塑为创造人类新任务的“亲劳动型技术” | `CLM-acemoglu-johnson-2024-endogenous-direction-ai-choice`, `CLM-acemoglu-johnson-2024-ricardo-thompson-synthesis` | 依赖 1850 年代后英国及战后欧美制度驯化史，被 Noble 与 Mueller 质疑高估了跨国资本流动下资本主义接受民主规训的意愿 |
 | 主流自由市场 / 人力资本偏见重译派（`B级`显式对立立场） | Paul Donovan (2020), *Profit and Prejudice* | 承袭 Gary Becker 歧视经济学，将“21 世纪卢德分子”重译为因恐惧剧烈经济变迁（损失厌恶与地位焦虑）而诉诸“替罪羊经济学”与非理性偏见排斥女性、移民和少数族裔、从而**破坏人力资本**的民粹势力，并斥“机器人税”荒谬 | `CLM-donovan-2020-modern-luddites-as-prejudice-against-human-capital` | 属 `B级` 大众金融政策读物，将 1811 经典卢德简化为分散砸“大型织布机”且延续了 19 世纪晚期污名化修辞，与劳工过程抗争谱系南辕北辙 |
 | 数字计件的毁机边界 / 数字工人主义三元构成 | Phil Jones (2021), *Work Without the Worker*；Jamie Woodcock (2021), *The Fight Against Platform Capitalism* | 菲尔·琼斯与 `SCH-jones-steven` 分卡。计件、数字公司镇与时间纪律仍在：MTurk 约 90% 的任务低于 0.10 美元，约 30% 经常拿不到报酬，肯尼亚有周工时 78 小时的记录。数据非竞争、雇主匿名、全球后备军使云端“毁机”近于隐喻；2020 年 7 月圣保罗约 5,000 名摩托骑手的流通阻断才是有效停工。伍德科克把技术构成、社会构成与政治构成分开：平台是资本的回应，抽掉监工也抽掉申诉缓冲，智能手机与等候区中心属于社会构成。登出能在具体城市停工。二者都不同于 1990 年代生态新卢德 | `CLM-jones-2021-algorithmic-piecework-and-luddite-parallels`, `CLM-woodcock-2021-digital-workerism-and-class-composition` | 云端隐喻与地域登出是两种战术。伪自动化微工的编号在生产力大篷车争鸣，登出罢工的编号在经济/政治争鸣 |
+| 世界体系双轨劳工动荡派 | Beverly J. Silver (2003), *Forces of Labor* | 借 1870–1996 年 168 国 91,947 条 WLG 数据整合波兰尼型（反市场解构的防御反噬）与马克思型（新生产格局下新阶级重构）双轨动荡，证伪“工人阶级终结”并揭示排他性边界划界与国家去社会化，将 1811 卢德与当代平台/AI 抗争贯通于长周期“解构—重构”连续谱 | `CLM-silver-2003-polanyi-vs-marx-type-labor-unrest` | 刻意悬置生活方式与文化倾向层次；WLG 起点为 1870 年，无法直接定量覆盖 1810s–1840s |
+| 赛博资本主义批判与反生态怀旧派 | Kevin Robins & Frank Webster (1999), *Times of the Technoculture* | 拆解“进步”神话与技术拜物教对“卢德”污名的武器化，沿“绝对动员→相对动员→赛博动员”光谱主张继承反资本支配批判，同时早在 Jones 之前正面批驳 Sale 式将技术本体化、沉溺封闭社区怀旧的“化石化生态新卢德”，倡议以现代都市世界主义重占使用价值 | `CLM-robins-webster-1999-cybernetic-capitalism-and-neo-luddite-critique` | 历史卢德史实主要依托 Thompson 等二手经典；当代对抗方案偏重宏观文化政治倡议 |
+| 地域平台工人调查与“隐形组织”派 | Callum Cant (2019), *Riding for Deliveroo* | 依托工人主义调查与布莱顿田野证伪“不稳定=无力组织”：平台运力过剩与伪自雇在物理等候区与 WhatsApp 催生“隐形组织”并反噬英国 2016《工会法》，引爆伦敦闪电罢工、封锁幽灵厨房与 IWW 网络模型，同时坦承移民/学生分化与性别排斥瓶颈 | `CLM-cant-2019-workerist-inquiry-and-deliveroo-strike-repertoire` | 须严格区分一手田野见证与末章“没收平台”规范主张；多数野猫行动仍处向持久组织过渡早期 |
+| AI 政治认识论与“拒绝政治”派 | Kate Crawford (2021), *Atlas of AI* | 揭示 AI 将数据圈占、本质化分类（“统计衔尾蛇”）与 DARPA/NSA 军情瞄准下沉至警务与福利审查（MiDAS），指出自愿伦理准则与单纯“去偏见”无效，主张联结劳工、气候与种族正义的“拒绝政治（politics of refusal）” | `CLM-crawford-2021-ai-classification-surveillance-and-state-power` | 案例高度集中于美/跨大西洋且成书于 2020–2021 年；对跨国可执行监管制度着墨少于结构解构 |
+| 马克思主义社会史 / 去工业化与“自下而上史学”危机派 | Eric J. Hobsbawm (2011), *How to Change the World* | 剖析 1970s 中反结构叙事转向、核心资本主义国家去工业化、消费私有化与民族国家退却如何同步瓦解传统工人阶级政治基石，使左翼抗争分化为缺乏系统替代方案的中产化生态/身份/新无政府抗议，并为排外极右翼收编失落工人留出真空 | `CLM-hobsbawm-2011-history-from-below-and-working-class-crisis` | 终审截点为 2011 年（早于 2016 后民粹与平台工会化新浪潮），对 21 世纪新型替代体制保持开放存疑 |
+| 平台零工日常反抗与网络化反审计派 | Alex Rosenblat (2018), *Uberland* | 揭示 Uber 借峰价“幽灵诱饵”充当运力“放牧工具”、借 5 星乘客评分与自动封号将管理绩效考核外包给乘客；高度原子化司机则以“别追峰价”、多平台切换、行车记录仪留证及 30 万人在线论坛“虚拟饮水机/制度记忆库”展开众包反审计与网络化抵抗 | `CLM-rosenblat-2018-surge-pricing-ratings-and-driver-resistance` | 在线论坛跨区分散且含不实传闻，无法自动转化为持久地方实体工会，部分自助分享甚至客观分担了平台培训成本 |
+| 商业内容审核全球外包链与心理创伤抗争派 | Sarah T. Roberts (2019), *Behind the Screen* | 串联硅谷“红白牌”旋转门数字工厂与菲律宾马尼拉 BPO 后殖民廉价劳工池，揭露跨国竞底、多级转包防火墙与 NDA 如何瓦解组织并将永久 PTSD 创伤外化给“食罪者”劳工，直至微软/脸书诉讼与菲律宾 BIEN 维权撕开隐蔽成本链 | `CLM-roberts-2019-global-outsourcing-and-psychological-toll` | 受限于 NDA 墙，田野为小样本化名深访（重在揭示结构链条而非统计全行业 PTSD 发病率），且定稿早于 2022–2024 肯尼亚 Sama/AI 标注维权潮 |
+| 三阶段技术复合体与“文化伪晶”批判派 | Lewis Mumford (1934), *Technics and Civilization* | 将西方技术史划分为始生代/古生代/新生代三复合体，控诉古生代碳素资本主义工厂“技艺阉割—饥饿规训—土地垄断”三要件与生态毁损，诊断 20 世纪陷入“以新生代手段服务古生代目的”的文化伪晶，主张夺回社会价值控制权而非原教旨捣毁机器 | `CLM-mumford-1934-eotechnic-paleotechnic-neotechnic-phases` | 早于 1950s 后卢德档案重估而低估历史卢德策略理性；1934 年对电力/通信自动促成去中心化民主带有时代乐观 |
 
 ## [T3] 学术史演进脉络与待检验关键材料
 ### 1. 两百年语义迁徙与当代多元交锋（Jones vs Sale vs Noble vs Mueller / Merchant / Donovan）
@@ -53,6 +61,8 @@ updated_at: "2026-11-23"
    - **制度改良派 vs 自由市场污名重译派（Acemoglu & Johnson 2024 vs Donovan 2020, `B级`）**：Acemoglu & Johnson 承认历史与当代劳工忧虑的合理性，却主张以定向创新创造亲劳动新任务而非减速（`CLM-acemoglu-johnson-2024-endogenous-direction-ai-choice`）；反观 Paul Donovan（2020，`B级`）则站在主流金融自由市场立场，将“21 世纪卢德分子”重新定义为出于损失厌恶与地位焦虑而借歧视偏见“破坏人力资本”的民粹排斥势力并斥“机器人税”荒谬（`CLM-donovan-2020-modern-luddites-as-prejudice-against-human-capital`），生动印证了“Luddite”标签在当代政治经济学场域仍处于持续的话语争夺之中。
 
 4. **数字计件的隐喻边界与数字工人主义（Phil Jones 2021 / Woodcock 2021）**：菲尔·琼斯与史蒂文·E. 琼斯分卡。前者承认计件与时间纪律仍在，同时把云端微工的“毁机”限定为隐喻，因为数据非竞争、雇主匿名、后备军全球分布。伍德科克把技术构成、社会构成与政治构成分开，登出罢工能在具体城市停工。两套说法都不同于 1990 年代的生态新卢德。
+5. **长周期双轨动荡、反生态怀旧、隐形组织与“拒绝政治”（Robins & Webster 1999 / Silver 2003 / Cant 2019 / Crawford 2021）**：Robins & Webster（1999）早于 Jones（2006）七年即以“赛博动员”连续谱正面批驳 Sale 式封闭社区怀旧，主张以都市世界主义重占使用价值；Silver（2003）借 WLG 长周期数据将经典卢德与当代算法抗争统一为“波兰尼型防御反噬”与“马克思型新阶级重构”的交替连续谱；Cant（2019）以布莱顿 Deliveroo 工人调查证实物理等候区与加密群聊如何孕育“隐形组织”并反噬英国 2016《工会法》（同时明示其规范主张与经验见证之界）；Crawford（2021）则从数据圈占、本质化分类与军情警务外包出发，提出超越自愿伦理准则与单纯技术去偏见的“拒绝政治”，为 2020 年代新卢德补齐国家监控与认识论批判维度。
+6. **Wave 12B–12E 文化伪晶前史、工人阶级危机与平台/审核微抗争拓展（Mumford 1934 / Hobsbawm 2011 / Rosenblat 2018 / Sarah T. Roberts 2019）**：Mumford（1934）以“始生代—古生代—新生代”与“文化伪晶”在生态新卢德之前六十年即确立反碳素资本主义生态/技艺批判，却明确拒斥原教旨毁机、主张社会化掌控技术以换闲暇（直接划清与 Sale 原初退隐的界线）；Hobsbawm（2011）从 1970s 中后去工业化、体力工人萎缩与民族国家退却解释为何当代左翼抗争转向中产化生态/身份抗议并面临极右翼收编风险，为 Jones（2006）与 Frey（2019）补足宏观史学根基；Rosenblat（2018）与 Sarah T. Roberts（2019）则分别在网约车与商业内容审核（CCM）一线补齐数字抗争谱系——前者呈现原子化司机借“别追峰价”、多平台套利与 30 万人论坛众包反审计展开的网络化日常抵抗，后者揭示跨国 BPO 与硅谷“红白牌”旋转门如何通过 NDA 与转包防火墙压制集体行动，直至 PTSD 诉讼与菲律宾 BIEN 等草根维权撕开隐形创伤链。
 
 ### 2. 待补采与待检验关键材料
 - **生态与宣言一手文献**：补采 Chellis Glendinning "Notes toward a Neo-Luddite Manifesto"（1990）原件全文，以完整核验 1990s 共同体技术宣言文本；

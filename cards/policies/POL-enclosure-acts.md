@@ -12,7 +12,7 @@ coverage_status: multi-perspective
 perspectives_present: ["moral-economy-labor-history", "ethnographic-micro", "quantitative-cliometric", "contentious-politics", "historical-comparative"]
 perspectives_missing: ["sts-technopolitics", "bourdieusian-field", "structural-functionalist"]
 related_debates: ["DEB-rural-vs-industrial-luddism", "DEB-luddism-economic-vs-political", "DEB-automation-productivity-bandwagon"]
-updated_at: "2026-11-22"
+updated_at: "2026-11-24"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -43,6 +43,8 @@ updated_at: "2026-11-22"
   - **[权宜生计收缩与劳作景观保卫派 / Katrina Navickas, Matthew Roberts]**：将圈地史、旧济贫法史与卢德史合流——Navickas 指出 1812 年西莱丁荒原夜间操练、拆墙、剥树皮与盗猎是对圈地私有化空间的象征与物理重夺（参见 `CLM-navickas-2011-moorland-topography-and-enclosure-reclamation`）；Roberts 量化诺丁汉 84,475 英亩圈地与教区吝啬济贫，证明“工作世界”与“生存世界”锁死循环是乡村针织工走向暴力恐怖的结构根源（同时自省圈地与 1811 年爆发存在 10–20 年时滞，属累积脆弱性而非即时导火索，参见 `CLM-roberts-2017-contracting-makeshift-economy`）。
   - **[工业/商业危机主导派 / Malcolm I. Thomis]**：把卢德运动严格限定为特定工业部门在战争封锁与粮价飙升下的机器破坏，淡化甚至否认诺丁汉卢德与圈地、盗猎、纵火等传统乡村抗议犯罪之间存在结构关联（参见 `CLM-thomis-1970-regional-fragmentation-war-crisis`）。
   - **[百年小生产者保卫谱系、济贫税关切与计量放大检验派 / Adrian Randall, Acemoglu & Johnson, Caprettini & Voth]**：Randall 反驳 Mokyr 称“地主对机器失业无利害”，指出 1834 年前教区济贫税飙升乃乡绅切身痛点（`CLM-randall-1995-state-shift-1809-defeat`），并在 2006 年勾勒 18 世纪反圈地/自由道路百年小生产者保卫谱系（`CLM-randall-2006-enclosure-food-and-industrial-protest-continuum`）；Acemoglu & Johnson 指出圈地堵死农业退路解释手织工滞留困局（`CLM-acemoglu-johnson-2024-productivity-bandwagon-critique`）；Caprettini & Voth（2020）则借 6,715 个教区 1820 前圈地数据量化证实高圈地显著放大 1830 脱粒机骚乱，但严谨标注因高圈地子样本弱 IV（$F=2.6$）及登记区层级限制仅属 OLS 启发性证据（`CLM-caprettini-voth-2020-alternative-employment-and-unrest-buffer`）。
+  - **[斯平汉姆兰虚拟商品陷阱与国家“清晰化”简化 / Karl Polanyi (1944), James C. Scott (1998)]**：Polanyi 论证 1795–1834 斯平汉姆兰工资津贴制叠加《反结社法》逆转为补贴雇主与乡村贫民化陷阱，直至 1834《新济贫法》废除“生存权”才确立竞争性劳动力市场（须并置 Blaug/Boyer 经济史修正，`CLM-polanyi-1944-speenhamland-and-fictitious-commodities`）；Scott（1998）以科学林业、公制与个人自由保有产权的“国家清晰化”及大型资本主义价格简化，为圈地清除习惯公地提供跨国比较框架（注：英国全国地籍测绘反较晚，`CLM-scott-1998-legibility-high-modernism-and-standardization`）。
+  - **[森林共有权物化、农工无产化与工资父权制 / E. P. Thompson (1975), Eric Hobsbawm (1968), Silvia Federici (2004)]**：Thompson（1975）以 1723《黑法案》温莎档案将共有使用权物化为排他绝对产权的前史前推百年（`CLM-thompson-1975-black-act-customary-rights-and-enclosure`）；Hobsbawm（1968）指出比圈地法案本身更深层的是农场集中合并与年雇农仆退化为周雇现金工，叠加 1834《新济贫法》构成劳动世界四重社会贫困化，亦为英国国内市场与工业起源奠基（`CLM-hobsbawm-1968-human-results-standard-of-living-debate`, `CLM-hobsbawm-1968-industrial-revolution-origins-and-cotton`）；Federici（2004）揭示 16–17 世纪圈地与血腥流浪法通过“工资父权制”与身体机械化将女性无酬家务照护转化为替代丧失公地的“新公地”（须保留主流史学对猎巫因果与人数口径之批评，`CLM-federici-2004-primitive-accumulation-enclosures-and-gender`, `CLM-federici-2004-social-reproduction-and-body-mechanization`）。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
 - **诺丁汉郡圈地与教区济贫核心量化数据**（Roberts 2017 `[PDF pp. 38–42]`）：

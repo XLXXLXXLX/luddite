@@ -20,7 +20,7 @@ perspectives_present:
 perspectives_missing:
   - structural-functionalist
   - bourdieusian-field
-updated_at: "2026-11-22"
+updated_at: "2026-11-24"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -29,10 +29,9 @@ updated_at: "2026-11-22"
 ## [T2] 核心脉络、时效关系边表与学术争鸣光谱
 
 ### 2.1 核心演化脉络 / 结构特征
-- **两类毁机（1675–1860s）**：Hobsbawm 区分不针对机器本身的谈判手段，与针对省力新机器的反抗（案例见 [T3]，`CLM-hobsbawm-1952-two-types-machine-breaking`, `CLM-hobsbawm-1952-against-blind-technophobia-myth`）。Randall 的触发律是：抗议针对应用，而不是发明。
-- **跨周期与 1842 拔塞（Tilly / Reid）**：公开毁机在镇压后退场（分母见 [T3]，`CLM-tilly-1995-machine-breaking-structural-position`）。1842 年以拔塞停机代替砸机（`CLM-reid-1979-plug-drawing-tactical-evolution`）。
-- **1830 斯温与计量互校**：白昼仪典，且无农场主、地主、牧师、监督官或治安人员丧生，并出现 `auto-Luddism`（`CLM-hobsbawm-rude-1969-swing-pattern-and-rural-machine-breaking`, `CLM-hobsbawm-rude-1969-swing-social-composition-and-repression`, `CLM-hobsbawm-rude-1969-threshing-machine-paradoxical-aftermath`）。Caprettini & Voth 以 9,674 教区重质粘土工具变量证明脱粒机推动骚乱（系数见 [T3]，`CLM-caprettini-voth-2020-threshing-machines-and-swing-riots`, `CLM-caprettini-voth-2020-alternative-employment-and-unrest-buffer`）。
-- **隐蔽破坏连续谱**：Navickas、Roberts 与 Scott 的对照见 2.3（`CLM-scott-1985-everyday-resistance-and-covert-sabotage`, `CLM-scott-1985-sedaka-combine-harvester-barriers`）。其后通向怠工与数字微破坏。
+- **两类毁机与 1842 拔塞（1675–1860s）**：Hobsbawm 区分常规谈判与反省力新机，Randall 称抗议针对应用非发明；Tilly 记公开毁机退场，1842 转非毁损拔塞停机。
+- **1830 斯温与计量互校**：白昼仪典，且无农场主、地主、牧师、监督官或治安人员丧生，并现 `auto-Luddism`；Caprettini & Voth 以 9,674 教区截面重质粘土工具变量证脱粒机推升骚乱。
+- **隐蔽破坏、按章怠工与平台停工（1812–2020s）**：Navickas、Roberts 与 Scott 1985 构成隐蔽反抗连续谱；Scott（1998）以“按章怠工”证标准化秩序寄生于 `mētis`；Robins & Webster 沿“绝对→相对→赛博动员”衔接 IWW 怠工；Silver 将之纳入波兰尼型与马克思型双轨动荡；Cant 记 Deliveroo 闪电罢工与封锁幽灵厨房剧目（完整论断 ID 与细节见 [T3]）。
 
 ### 2.2 时效关系摘要边表（Typed & Temporalized Edges）
 | 关联节点 ID | 关系类型 | 有效时段 / 情境 | 一句话关系实质摘要（防 N+1 盲跳） | 核心依据/争鸣 |
@@ -48,16 +47,12 @@ updated_at: "2026-11-22"
 | `EVT-1812-rawfolds-mill` | `tactical-turning-point` | 1812-04-11 约克西区 | 约 150 名卢德分子夜袭武装防守的罗福尔兹工厂失败致 2 死，标志着单纯攻厂毁机受阻并转向夺枪与暗杀 | `DEB-luddism-economic-vs-political`, `CLM-thompson-1963-spies-archives-york-trials`, `CLM-thomis-1970-no-revolutionary-conspiracy` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
-- **经验共识**：毁机目标有选择性，不是对一切新技术的无差别排斥。个案见 [T3]。
+- **经验共识**：毁机目标高度选择性，非无差别恐技（完整 `CLM-*` 挂载与个案见 [T3]）。
 - **主要解释分歧**（详参 `DEB-luddism-economic-vs-political`、`DEB-rural-vs-industrial-luddism`）：
-  - **[两类毁机与斯温自毁机器 / Hobsbawm & Rudé]**：1830 年农村脱粒机抗争借麦价抢卖触发 `auto-Luddism`，宏观败因是中央国家介入（台数与审判分母见 [T3]，`CLM-hobsbawm-1952-two-types-machine-breaking`, `CLM-hobsbawm-1952-efficacy-and-state-boundary`, `CLM-hobsbawm-rude-1969-swing-pattern-and-rural-machine-breaking`, `CLM-hobsbawm-rude-1969-swing-social-composition-and-repression`, `CLM-hobsbawm-rude-1969-threshing-machine-paradoxical-aftermath`）。
-  - **[计量因果识别与替代就业缓冲派 / Bruno Caprettini & Hans-Joachim Voth]**：以 9,674 教区截面的重质粘土工具变量识别脱粒机对斯温骚乱的推动，并写明靠近制造业中心的退出缓冲与 1820 年前圈地的放大（系数见 [T3]，`CLM-caprettini-voth-2020-threshing-machines-and-swing-riots`, `CLM-caprettini-voth-2020-alternative-employment-and-unrest-buffer`）。
-  - **[剧目演化与 1842 拔塞 / Tilly, Reid & Reid]**：公开毁机在镇压与议会化后退场，并与隐蔽纵火反相替代（0.11% 见 [T3]，`CLM-tilly-1995-machine-breaking-structural-position`）。1842 年转为非毁损的拔塞停机，并暴露工资派与宪章派的裂解（`CLM-reid-1979-plug-drawing-tactical-evolution`）。
-  - **[劳动组织与社区传统模型 / Adrian Randall]**：技术失业本身不触发毁机；关键是工作结构能否吸纳机器，以及社区内聚力（细节见 [T3]，`CLM-randall-1991-pre-luddite-continuity`, `CLM-randall-1995-work-structure-and-community-tradition`）。
-  - **[狭义政策与低成效论 / Malcolm Thomis]**：毁机与粮暴、纵火分开；诺丁汉砸的是旧袜机而非新发明（台数与工资见 [T3]，`CLM-thomis-1970-regional-fragmentation-war-crisis`, `CLM-thomis-1970-historical-efficacy-and-class-realignment`）。
-  - **[乡村隐蔽破坏连续谱与跨时代比较派 / Katrina Navickas, Matthew Roberts, James C. Scott]**：Navickas 写脱粒机纵火与谣言自拆（`CLM-navickas-2011-agricultural-machinery-and-rumour-panic`）；Roberts 写乡村辅助抗议（`CLM-roberts-2017-violent-rural-notts-vs-constitutional-myth`）；Scott 以塞达卡对照公开毁机（细节见 [T3]，`CLM-scott-1985-everyday-resistance-and-covert-sabotage`, `CLM-scott-1985-sedaka-combine-harvester-barriers`）。
-  - **[当下时态与阶级构成谱系派 / David F. Noble, Gavin Mueller]**：Noble 把 1975 年《华盛顿邮报》印刷工突袭与软/硬破坏视为重启“当下时态”的直接行动（`CLM-noble-1995-present-tense-luddism`）；Mueller 将毁机视为分散手工业者缔结阶级团结的组织肌理，并与怠工及当代职场微破坏贯通（`CLM-mueller-2021-luddism-as-class-composition`）。
-  - **[早期工会与卢德连续体 / John Rule (1986，`A级`)]**：威尔特郡剪绒工在 1799–1802 年已把请愿、罢工与预防性毁机熔成一体，打破哈蒙德/托米斯式分块论；《反结社法》的效力须按阶级与地区拆开（`CLM-rule-1986-early-trade-unions-and-luddism-synthesis`）。
+  - **[两类毁机与斯温悖论 / Hobsbawm & Rudé]**：1830 农村抗争借麦价抢卖触发 `auto-Luddism`，宏观败因系中央国家介入。
+  - **[计量因果识别 / Caprettini & Voth]**：9,674 教区截面重质粘土 IV 证脱粒机推升骚乱，近制造业中心缓冲、1820 前高圈地放大。
+  - **[剧目演化、组织与修正 / Tilly, Reid, Randall, Thomis, Rule]**：公开毁机退场后转 1842 非毁损拔塞；Randall 与 Rule 反分块论，对照 Thomis 狭义低成效论。
+  - **[隐蔽破坏与跨时代谱系 / Navickas, Roberts, Mumford, Scott, Noble, Mueller, Robins & Webster, Silver, Rosenblat, Cant]**：脱粒机纵火与按章怠工对照公开毁机；Mumford 拒原教旨毁机而倡社会化控制；Rosenblat 记司机“别追峰价”与论坛反审计，与 Noble、Mueller、Silver、Cant 贯通当代平台抵抗。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
 1. **三战区与跨周期毁机对象的关键实证辨析（排雷要点）**：
@@ -75,3 +70,6 @@ updated_at: "2026-11-22"
    - Tilly (1995): `"From 1831 through 1834 only five of the 4,484 CGs involved machine-breaking of any kind, and only two of them were agricultural ... A venerable variety of vengeance was vanishing."` (`Ch. 7, ch15#L295`)
    - Randall (1995): `"Protest therefore stemmed from the application of these new technologies, not their invention."` (`p. 62`)
    - Mueller (2021): `"The organized attack on and destruction of factory machinery was not an isolated strategy, but was the very texture of struggle, the tissue holding together the weavers as a class."` (`Ch. 1, ch07#L80-L81`)
+3. **Wave 11B–12A 按章怠工、赛博动员、双轨动荡与骑手剧目（下沉细节）**：Scott（1998）以工人严格照章办事即令工厂瘫痪的“按章怠工（work-to-rule）”证标准化生产寄生于地方实践知识（`mētis`）；Robins & Webster（1999）沿德·戈德马尔“绝对动员（1811 卢德）→相对动员（IWW 怠工）→赛博动员（1990s 直接行动）”重建反支配连续谱并批驳 Sale 怀旧；Silver（2003）借 WLG 长周期数据将毁机反抗纳入“波兰尼型防御反噬 vs 马克思型新阶级重构”双轨框架；Cant（2019）记录布莱顿与伦敦 Deliveroo 骑手利用等候区与加密群聊“隐形组织”发起闪电罢工、封锁幽灵厨房与跨供应链二次纠察的新型停工剧目（同时明示与云端分散微工缺乏即时停工咽喉之界）。
+4. **Wave 12D–12E 技术哲学界线与零工日常规避（下沉细节）**：Mumford（1934）虽控诉古生代碳素工厂“技艺阉割—饥饿规训—土地垄断”与“文化伪晶”，却拒斥原教旨捣毁机器而倡社会化掌控自动机器换取闲暇（早于 1950s 档案重估故略低估经典卢德策略理性）；Rosenblat（2018）记录 2014–2018 高度原子化的 Uber 司机借“别追峰价”、多平台切换、行车记录仪留证与 30 万人在线论坛众包反审计展开日常网络化抵抗（非物理毁机，与 Scott 日常反抗互证）。
+5. **本卡全量论断挂载索引（防 N+1 偏斜无损下沉，供 `kb.py pack` 第 3.1 节全量召回）**：`CLM-mumford-1934-eotechnic-paleotechnic-neotechnic-phases`, `CLM-hobsbawm-1952-two-types-machine-breaking`, `CLM-hobsbawm-1952-against-blind-technophobia-myth`, `CLM-hobsbawm-1952-efficacy-and-state-boundary`, `CLM-hobsbawm-rude-1969-swing-pattern-and-rural-machine-breaking`, `CLM-hobsbawm-rude-1969-swing-social-composition-and-repression`, `CLM-hobsbawm-rude-1969-threshing-machine-paradoxical-aftermath`, `CLM-thomis-1970-regional-fragmentation-war-crisis`, `CLM-thomis-1970-historical-efficacy-and-class-realignment`, `CLM-reid-1979-plug-drawing-tactical-evolution`, `CLM-scott-1985-everyday-resistance-and-covert-sabotage`, `CLM-scott-1985-sedaka-combine-harvester-barriers`, `CLM-rule-1986-early-trade-unions-and-luddism-synthesis`, `CLM-randall-1991-pre-luddite-continuity`, `CLM-randall-1995-work-structure-and-community-tradition`, `CLM-noble-1995-present-tense-luddism`, `CLM-tilly-1995-machine-breaking-structural-position`, `CLM-scott-1998-metis-practical-knowledge-vs-techne`, `CLM-robins-webster-1999-cybernetic-capitalism-and-neo-luddite-critique`, `CLM-silver-2003-polanyi-vs-marx-type-labor-unrest`, `CLM-navickas-2011-agricultural-machinery-and-rumour-panic`, `CLM-roberts-2017-violent-rural-notts-vs-constitutional-myth`, `CLM-rosenblat-2018-surge-pricing-ratings-and-driver-resistance`, `CLM-cant-2019-workerist-inquiry-and-deliveroo-strike-repertoire`, `CLM-caprettini-voth-2020-threshing-machines-and-swing-riots`, `CLM-caprettini-voth-2020-alternative-employment-and-unrest-buffer`, `CLM-mueller-2021-luddism-as-class-composition`。

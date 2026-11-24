@@ -30,7 +30,7 @@ perspectives_present:
   - bourdieusian-field
 perspectives_missing:
   - structural-functionalist
-updated_at: "2026-11-23"
+updated_at: "2026-11-24"
 ---
 
 ## [T1] 核心问题定义
@@ -63,6 +63,10 @@ updated_at: "2026-11-23"
 | 文化神话与史学叙事反身派 | Steven E. Jones (2006), *Against Technology* | 强调原初卢德本身是熟练技术从业者的主动亚文化自我塑造（狂欢节讽刺、罗宾汉神话）；保密誓言造成档案空白，使维多利亚小说化与严肃史学深度缠绕 | `CLM-jones-2006-mythmaking-carnival-subculture`, `CLM-jones-2006-novelization-and-historiography` | 侧重文本与文化接受史，对各郡产业经济结构与镇压警政机制着墨较少 |
 | 社区政治 / 617 起骚乱定量修正 | John Bohstedt (1983), *Riots and Community Politics in England and Wales, 1790–1810* | 1790–1810 年 617 起骚乱（伦敦 123、外省 494；粮食 242 起，占 39.2%）与小麦价格几乎不相关，粮食骚乱拟合约 17%，伦敦仅 5 起粮暴。解释主轴是社区政治与骚乱规约：德文小镇可谈判，曼彻斯特是“陌生人之城”（1774 年 27,246 人，1801 年 84,025 人）。手织工 1795–1811 年约从 7.5 万增至 22.5 万，1799–1808 年跨镇动员（1800 年 2.3 万签名、1807 年 13 万；1808 年圣乔治广场骑兵，随后工资约升 20%）在 1812 年重演为交易所骚乱与卫星城镇烧厂，曼彻斯特本城少见砸厂。约 45 起激烈劳资冲突中 36 起为工资争端、其中 34 起为进攻性加价；反机器约 7 起且几乎都在西英格兰毛纺。规约消退是诱因离开与规模变大；1865–1914 年仍逾 450 起骚乱 | `CLM-bohstedt-1983-community-politics-vs-moral-economy`, `CLM-bohstedt-1983-lancashire-weavers-and-1812-reprise`, `CLM-bohstedt-1983-from-riot-protocol-to-modern-politics` | Randall（2006）指出本书低估新兴城镇工匠工会；Navickas（2009）以 1808 年地上动员补上社区政治的公开面 |
 | 平台登出罢工与草根组织 | Jamie Woodcock (2021), *The Fight Against Platform Capitalism* | 登出、围堵餐厅与认领后退单，平行于以暴动行集体谈判和 1842 年拔塞，停工与否取决于劳动力能否从具体地域撤出。Turkopticon、IWGB/IWW 与 2018 年 10 月布鲁塞尔跨国骑手联合会（12 国 34 个组织）是草根结社。Deliveroo 伦敦 2016 年 8 月与 2019 年 5 月 8 日 Uber 上市两小时全球罢工显示支付是首要诉求；动态加价使破坏罢工更有利，多数野猫行动尚未变成持久协议。三元构成见连续谱卡 | `CLM-woodcock-2021-platform-strikes-and-algorithmic-resistance` | 案例集中于 2016–2019 年的英语平台，尚未写成已取代工会的普遍胜利 |
+| 历史制度政治经济学 / “双向运动”与国家计划派 | Karl Polanyi (1944), *The Great Transformation* | 颠覆自由主义神话：“自由放任是计划出来的；计划本身却不是计划出来的”——自律性市场须经国家行政暴力强推，而跨国保护立法与工会则是面对市场自毁风险的无预设自发反向运动；英国工人阶级历经卢德、欧文主义与宪章运动走出不同于欧陆的工团主导保护路径 | `CLM-polanyi-1944-double-movement-and-social-protection` | Silver 批评“社会自发保护”近功能主义、缺乏群体结构性议价权剖析；将卢德偏向未分化怀旧并高估托利“开明反动派”对《十小时法》之功 |
+| 语言学转向 / 反社会决定论与政治话语建构派 | Gareth Stedman Jones (1983), *Languages of Class* | 批判社会史与传统马克思主义依赖“存在决定意识”与“经验”透明指涉模型：阶级首先是嵌于特定政治话语的“话语现实”，不是意识产生政治，而是政治语言界定利益与归因；拆解福斯特奥尔德姆模型、“工人贵族”论与功能主义“社会控制”同义反复 | `CLM-stedman-jones-1983-critique-of-social-determinism-and-class-experience` | 全书第 1/2/4 章写于语言学转向之前，须与 1983 导言区分；社会史与劳动过程派批评其悬置车间物质权力博弈与国家行动之阶级根源 |
+| 爱德华时代档案社会史 / 绝望自卫与密探构陷解构派 | J. L. Hammond & Barbara Hammond (1919), *The Skilled Labourer, 1760–1832* | 首度系统发掘 `H.O. 40/42/79` 与 `T.S.` 案卷，证熟练工匠毁机系护法体系瓦解、禁社与“裁剪品”压价下的绝望自卫而非盲目仇技；驳斥议会秘密委员会“全国革命委员会”恐慌，揭露博尔顿密探 `"B."`/Stones 与“密探奥利弗”编造挑唆所铸近沙俄式密探镇压体制 | `CLM-hammond-1919-skilled-artisans-machinery-and-wage-collapse`, `CLM-hammond-1919-luddism-spies-and-home-office-repression` | Thompson（1963/1968）批其受自由派—费边式“俯就同情”局限、弃用 Peel 口述传统并将起义者矮化为“密探受骗者”；Clapham/Ashton 批其略美化 1760 前手工业 |
+| 马克思主义社会史 / 工人阶级晚成型、工人贵族重构与工匠五幕剧派 | Eric J. Hobsbawm (1984), *Worlds of Labour*（与 1952/1964 分界） | 修正 Thompson 1830s 断代，论证具统一生活方式与全国认同的英国工人阶级实成型于 1870–1914，撤回 1954 列宁式单因工人贵族改良论并指 1890s 去技能化推动工匠左转；剖析作坊内化习惯、个人工具垄断与“行会合并+综合工会”双轨制，立“第一天靠自发、第二天靠组织”辩证命题 | `CLM-hobsbawm-1984-artisan-labour-aristocracy-and-class-making`, `CLM-hobsbawm-1984-custom-trade-unionism-and-workers-worlds` | 聚焦 1870–1950 英国男性主导工业工人世界，对非正规女性劳动着墨有限；自承“工人贵族”边界在 10%–40% 间难以精确切分 |
 
 ## [T3] 学术史演进脉络与待检验关键材料
 ### 1. 学术史五阶段演进与理论坐标系重绘
@@ -73,6 +77,8 @@ updated_at: "2026-11-23"
 5. **文本转向、区域政治/镇压地理与阶级构成再激活（Binfield 2004 / Jones 2006 / Navickas 2009, 2011 / Roberts 2017 / Mueller 2021）**：Navickas（2009）在兰开夏深挖 1798–1815 保王—激进互动，揭示 1808 圣乔治草场反讽仪式与 1812 激进派/工会/邻里“极薄界膜”（`CLM-navickas-2009-lancashire-unions-and-combinations`, `CLM-navickas-2009-1808-minimum-wage-crisis-and-ritual-subversion`, `CLM-navickas-2009-lancashire-luddism-radical-overlap`, `CLM-navickas-2009-loyalist-magistracy-orangeism-and-repression-geography`）；叠加区域法权修辞（Binfield）、城乡地形与生计收缩（Navickas 2011, Roberts）及劳动过程阶级构成（Mueller），各方对“1812 年夏驻军 12,000 人”“三战区显著异质性”“毁机具选择性而非盲目反技术”已形成高度经验共识，核心分歧聚焦于**跨区联络实证门槛、口述史与密探采信尺度、英国国家能力与四层次阶级形成中的制度中介，以及非政党型暴力抗争是否具备政治构成属性**。
 
 6. **社区政治定量与平台登出（Bohstedt 1983 / Woodcock 2021）**：博斯特德的 617 起骚乱样本把粮暴的主解释从单一道德经济改写为社区政治与骚乱规约，并写下 1799–1808 年兰开夏织工的跨镇动员，以及 1812 年曼彻斯特本城少砸厂、卫星城镇烧厂的重演。Randall（2006）与 Navickas（2009）校准其中对新兴城镇工匠工会和 1808 年地上动员的低估。伍德科克的登出、围堵与草根工会是平台上的停工，多数野猫行动尚未变成持久协议。
+7. **双向运动国家建构与语言学转向校准（Polanyi 1944 / Stedman Jones 1983）**：波兰尼（1944）以“自由放任是计划出来的；计划本身不是计划出来的”为 Orth（1991）、Randall（2006）与 Frey（2019）揭示的英国国家强力开道提供宏观制度总括，但 Silver（2003）指其缺不同群体议价权机制且其对卢德偏重“未分化怀旧”。加雷斯·斯特德曼·琼斯（1983）则从非指涉性语言观挑战从经济苦难/经验直推阶级意识的社会史范式，将阶级界定为受政治话语结构中介的“话语现实”，并拆解福斯特“工人贵族”论与“社会控制”同义反复，为 Katznelson（1986）四层次框架与 Dinwiddy（1979）政治语言分析构成方法论对照（须区分其 1983 导言与早期章节时序）。
+8. **Wave 12B–12C 史学原点补全与工人阶级晚成型/组织辩证修正（Hammond 1919 / Hobsbawm 1984）**：J. L. & Barbara Hammond（1919）首度系统发掘 `H.O. 40/42/79` 与 `T.S.` 案卷，一方面从工匠尊严、“裁剪品”压价与护法废除奠定“反盲目仇技”经验基石，另一方面揭露博尔顿密探 `"B."`/Stones 与“密探奥利弗”编造诱发之密探镇压体制，成为 Thompson（1963/1968）批评其“俯就同情、弃用 Peel 口述并矮化地下激进主体”与 Thomis（1970）承接“无全国密谋”的共同史学原点；Eric Hobsbawm（1984 *Worlds of Labour*，严守与 1952/1964 书目分界）则在致敬 Thompson 的同时将英国统一工人阶级成型断代后移至 1870–1914（与 Calhoun 1982、钱乘旦 1988 互校）、撤回 1954 单因工人贵族论，并凭英国作坊内化习惯、工具垄断与“第一天靠自发破坏、第二天靠正式组织”命题，为理解卢德之后工会双轨演化提供长时段标尺。
 
 ### 2. 待补采与待检验关键材料
 - **一手档案与议会文献**：托马斯·梅特兰将军（General Thomas Maitland）1812 年战地报告全件、1806 年下院毛纺业调查委员会证词全录、1813 年 1 月约克特别巡回法庭（`EVT-1813-york-trials`）逐案庭审原录，以及更多 `HO 40 / HO 42` 1812 春夏北方密件；

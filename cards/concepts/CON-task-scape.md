@@ -19,7 +19,7 @@ perspectives_missing:
   - marxist-labor-process
   - structural-functionalist
   - bourdieusian-field
-updated_at: "2026-11-22"
+updated_at: "2026-11-24"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -53,6 +53,8 @@ updated_at: "2026-11-22"
   - **[实证修正派 / Malcolm Thomis]**：坚持狭义卢德定义，否认东米德兰毁机与粮食暴动、纵火、盗猎存在有机关联，把后期越界暴力归为“职业罪犯团伙接管”（`CLM-thomis-1970-decentralized-local-organization`）；该阶段断裂论已遭 Roberts 以季审法庭与 1816 供词（“old hands”自始在场且深嵌亲属网）有力反驳（`CLM-roberts-2017-rough-culture-and-lifecycle-poverty`）。
   - **[经典劳工史与文本派 / E. P. Thompson (1963), Kevin Binfield, Adrian Randall]**：重在阐发工人阶级形成、特许状宪政文本与工业道德经济，但在 Roberts 看来易因识字高薪工匠档案偏好而产生“城市/温和抽样偏差”；同时 Navickas 本人亦自省乡村隐蔽抗议史料呈印象式，须警惕把多因性纵火一概归入阶级抗议（`CLM-navickas-2011-incendiarism-ancillary-continuum`）。
   - **[都市工匠先锋的负面对照 / Victoria Bonnell (1983)]**：彼得堡与莫斯科的工会先锋是高技能、长期都市化的手工业者与工厂工匠，而不是脱根的半农新工。这是沙俄城市车间史，不可倒写成英国半乡村劳作景观（`CLM-bonnell-1983-roots-artisan-factory-union-pioneers`）。
+  - **[虚拟商品、工厂纪律与国家“清晰化”公地网格化 / Polanyi, Pollard, Scott (1998)]**：Polanyi（1944）将 1795–1834 斯平汉姆兰津贴叠加《反结社法》视作土地/劳动虚拟商品化前的乡村贫民化陷阱（须并置 Blaug/Boyer 修正与 Hobsbawm & Rudé 能动性反证，`CLM-polanyi-1944-speenhamland-and-fictitious-commodities`）；Pollard（1965）以企业与 1833 工厂委档案印证雇主借“大棒”与厂镇统治摧毁“圣星期一”与作坊节律（`CLM-pollard-1965-factory-discipline-and-labor-adaptation`）；Scott（1998，与 1985 分书）揭示现代国家借科学林业、公制与个人自由保有产权强推“清晰化”网格化，与英国议会圈地瓦解习惯公地高度呼应（注：英国地籍测绘反较晚，`CLM-scott-1998-legibility-high-modernism-and-standardization`）。
+  - **[18 世纪森林公地前史与家务/再生产性别维度 / Thompson (1975), Federici (2004), Cowan (1983)]**：Thompson（1975）凭温莎林区档案证 1723《黑法案》将交错共有使用权物化为排他绝对产权，为半乡村劳作景观提供百年制度前史（`CLM-thompson-1975-black-act-customary-rights-and-enclosure`）；Federici（2004）以原始积累“差异的积累”与“工资父权制”揭示圈地丧失公地后女性无酬家务照护沦为“新公地”（须保留猎巫史学争议边界，`CLM-federici-2004-primitive-accumulation-enclosures-and-gender`）；Cowan（1983）则跨世纪延展至 20 世纪家庭劳作空间，以 1912–1965 主妇周工时顽固停滞 50–60 小时的“母亲的更多工作”悖论证伪省力技术自动缩减无酬家务工时（`CLM-cowan-1983-more-work-for-mother-paradox`）。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
 1. **关键微观与计量实证锚点**：

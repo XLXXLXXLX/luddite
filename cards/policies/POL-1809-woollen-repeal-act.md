@@ -12,7 +12,7 @@ coverage_status: multi-perspective
 perspectives_present: ["moral-economy-labor-history", "weberian-institutional", "contentious-politics", "marxist-labor-process", "historical-comparative"]
 perspectives_missing: ["quantitative-cliometric", "ethnographic-micro", "bourdieusian-field"]
 related_debates: ["DEB-luddism-economic-vs-political", "DEB-luddite-ideology-and-rhetoric"]
-updated_at: "2026-11-22"
+updated_at: "2026-11-24"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -42,6 +42,7 @@ updated_at: "2026-11-22"
   - **[区域修辞比较论 / Kevin Binfield]**：通过对比 1808 年诺丁汉针织工凭 1663 年特许状胜诉与 1809 年约克郡剪绒工尽失成文法保护的法权落差，解释为何约克郡卢德文本最迅速地洞察官商勾结、放弃法律申诉并发展出“诺丁汉修辞”与道德/自然法话语（参见 `CLM-binfield-2004-yorkshire-nottingham-trope-expansion`）。
   - **[实证经济危机主因论 / Malcolm I. Thomis]**：承认 1809 年废法剥夺了剪绒工的法定武器，但强调废法后并未立即引发全区暴动，真正引爆 1812 年冲突的是拿破仑战争封锁、£100 万利兹毛呢积压、歉收高粮价与剪绒工半失业并发的即时生存危机（参见 `CLM-thomis-1970-regional-fragmentation-war-crisis`）。
   - **[技能财产权 / John Rule (1986，`A级`)]**：1809 年毛呢废法削弱成文法诉求之后，1814 年废除学徒资格限制被鲁尔视为比《反结社法》更致命的一击。技能被写成习惯性财产，法定学徒门槛一撤，这重产权更难守住（`CLM-rule-1986-property-of-skill-and-craft-custom`）。
+  - **[国家计划建构自由市场与绝望自卫原点 / Karl Polanyi (1944), Hammond (1919)]**：波兰尼以“自由放任是计划出来的”总括议会主动废法清场与行政扩权建构自律性市场的历史悖论（`CLM-polanyi-1944-double-movement-and-social-protection`）；Hammond（1919）更早将 1809 毛纺废法与 1813 废定薪视作摧毁都铎—斯图亚特护法体系、逼迫熟练工匠转入绝望毁机的关键转折（`CLM-hammond-1919-skilled-artisans-machinery-and-wage-collapse`）。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
 - **立法废除清单与时间轴**（Thompson 1963 `ch20#L442-L445`；Randall 1991 `pp. 288–291`；Randall 1995 `pp. 72, 75`）：

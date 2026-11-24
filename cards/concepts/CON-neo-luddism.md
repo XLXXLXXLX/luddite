@@ -18,7 +18,7 @@ perspectives_present:
 perspectives_missing:
   - ethnographic-micro
   - bourdieusian-field
-updated_at: "2026-11-23"
+updated_at: "2026-11-24"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -27,11 +27,9 @@ updated_at: "2026-11-23"
 ## [T2] 核心脉络、时效关系边表与学术争鸣光谱
 
 ### 2.1 核心演化脉络 / 结构特征
-- **战后概念前置与“当下时态”劳工卢德（1945–1984）**：液态技术把具象机器变成难指认的系统。Noble 在生态新卢德成型前记录车间暂停令与软硬破坏，拒斥抽象反技术（`CLM-noble-1995-present-tense-luddism`）。Winner 以技术梦游和信息神话把限度诉求接到公共生活（`CLM-winner-1986-artifacts-have-politics-and-forms-of-life`, `CLM-winner-1986-technological-somnambulism-and-mythinformation`）。个案清单见 [T3]。
-- **第一波：1990 年代生态新卢德与污名（1984–2001）**：Pynchon（1984）、Chellis Glendinning（1990）与 Sale（1995）把纲领定型。Sale 提出深生态四对立，并倾向社区退出（`CLM-sale-1995-neo-luddite-manifesto-and-lessons`）。硅谷把 Luddite 武器化为骂名，并与 Ted Kaczynski 个案缠在一起。纲领细则见 [T3]。
-- **第二波（2015–2030）**：Mueller 把维修权写成政治减速。Merchant（`B级`，2023 年 9 月截稿）记生成式 AI 把新卢德拉回职场（`CLM-merchant-2023-generative-ai-and-new-luddite-repoliticization`）。Donovan（`B级`）把当代卢德污名为偏见（`CLM-donovan-2020-modern-luddites-as-prejudice-against-human-capital`, `CLM-donovan-2020-market-liberal-anti-prejudice-response`）。Acemoglu & Johnson 以定向创新回应（`CLM-acemoglu-johnson-2023-redirecting-technology-agenda`）。
-
-- **云端隐喻、幽灵工作与登出罢工（2014–2021）**：菲尔·琼斯限定数字计件下的毁机边界（`CLM-jones-2021-algorithmic-piecework-and-luddite-parallels`）。Gray & Suri（2019，`A级`）写算法残酷性与平台外工人网络，治理上是改良而非减速（`CLM-gray-suri-2019-algorithmic-cruelty-and-worker-networks`）。胡斯写无酬与创意劳动商品化（`CLM-huws-2014-commodification-of-unpaid-and-creative-labor`）。伍德科克把登出放回可以停工的现场（`CLM-woodcock-2021-digital-workerism-and-class-composition`, `CLM-woodcock-2021-platform-strikes-and-algorithmic-resistance`）。
+- **文化伪晶前置与第一波生态新卢德（1934–2001）**：Mumford（1934）控诉古生代生态破坏与“文化伪晶”却拒原教旨毁机；Noble 记录车间暂停令，Winner 立技术梦游与信息神话；Chellis Glendinning（1990）与 Sale（1995）定型深生态纲领，Robins & Webster 则早于 Jones 七年批 Sale 封闭社区怀旧。
+- **第二波劳工/平台卢德、去工业化危机与微抗争（2003–2030）**：Hobsbawm（2011）从 1970s 中后去工业化与工人萎缩解释中产化生态/身份抗议兴起；Silver 以双轨动荡贯通两百年；Mueller、Merchant（`B级`）、Donovan（`B级`）与 Acemoglu & Johnson 交锋于 2.3。
+- **云端边界、隐形审核、论坛反审计与拒绝政治（2014–2023）**：Rosenblat 记司机“别追峰价”与 30 万人论坛反审计；Sarah T. Roberts 揭商业内容审核（CCM）跨国外包与 PTSD 维权；菲尔·琼斯、Gray & Suri、胡斯、伍德科克、Cant、Crawford 与 Dubal 分界云端隐喻、地域隐形组织、拒绝政治与数据废奴（完整论断 ID 与细节见 [T3]）。
 
 ### 2.2 时效关系摘要边表（Typed & Temporalized Edges）
 | 关联节点 ID | 关系类型 | 有效时段 / 情境 | 一句话关系实质摘要（防 N+1 盲跳） | 核心依据/争鸣 |
@@ -43,14 +41,11 @@ updated_at: "2026-11-23"
 | `CON-machine-breaking` | `tactical-translation` | 1975–2030 破坏战术转译 | 从 1811 砸机演变为生态“扔扳手（ecotage）”、1975–83 车间暂停令与软/硬破坏、仓库微破坏与开源反向技术 | `DEB-luddism-to-neo-luddism-continuity`, `CLM-noble-1995-present-tense-luddism`, `CLM-mueller-2021-high-tech-luddism-and-decelerationist-politics` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
-- **经验共识**：须按组织形态、阶层基础与政治纲领严格分型，绝不可将主流生态/劳工新卢德学术批判与 Ted Kaczynski 式反技术个人暴力恐怖主义混为一谈；同时当代“Luddite”在大众舆论中高度承受硅谷资本与自由市场话语的污名争夺。
+- **经验共识**：须严分生态/劳工学术批判与 Kaczynski 个人暴力，并辨识硅谷与市场话语的污名争夺（完整 `CLM-*` 挂载见 [T3]）。
 - **主要解释分歧**（详参 `DEB-luddism-to-neo-luddism-continuity`、`DEB-automation-productivity-bandwagon`）：
-  - **[深生态新卢德 / Kirkpatrick Sale（吸纳 Chellis Glendinning）]**：技术圈对抗生物圈，主张社区退出而非改良政治（`CLM-sale-1995-neo-luddite-manifesto-and-lessons`, `CLM-sale-1995-technology-non-neutrality`）。
-  - **[当下时态劳工卢德 / David F. Noble]**：否定抽象“技术”本体，主张在生产现场设暂停令与否决权（`CLM-noble-1995-present-tense-luddism`, `CLM-noble-1995-ideology-of-progress-and-luddite-stigmatization`）。
-  - **[技术政治哲学 / Langdon Winner]**：技术即生活形式；技术梦游与信息神话把限度问题推到公共生活，而不是退回原初主义（`CLM-winner-1986-artifacts-have-politics-and-forms-of-life`, `CLM-winner-1986-technological-somnambulism-and-mythinformation`）。
-  - **[文化接受史断裂派 / Steven E. Jones]**：界定 1990s 新卢德为“逆向构词（back-formation）”的个人哲学与中产消费者生活方式，本质上是互联网泡沫技术狂热主义的负像镜像（`CLM-jones-2006-luddite-to-neo-luddism-discontinuity`）。
-  - **[劳动过程与公共史 / Gavin Mueller, Brian Merchant（`B级`）]**：Mueller 提出政治减速与卢德技术（`CLM-mueller-2021-high-tech-luddism-and-decelerationist-politics`）。Merchant（`B级`，2023 年 9 月截稿）写生成式 AI 把新卢德拉回职场，从而限定 Jones 的断裂论（`CLM-merchant-2023-generative-ai-and-new-luddite-repoliticization`）。
-  - **[定向创新 vs 自由市场偏见 / Acemoglu & Johnson vs Donovan（`B级`）]**：前者拒绝减速与 UBI 失败主义，主张定向研发（`CLM-acemoglu-johnson-2023-redirecting-technology-agenda`, `CLM-acemoglu-johnson-2024-endogenous-direction-ai-choice`）。Donovan（`B级`）把“21 世纪卢德”写成破坏人力资本的偏见（`CLM-donovan-2020-modern-luddites-as-prejudice-against-human-capital`, `CLM-donovan-2020-market-liberal-anti-prejudice-response`）。
+  - **[生态新卢德 vs 文化伪晶与当下时态 / Sale, Glendinning, Mumford, Noble, Winner]**：Sale 吸纳 Chellis Glendinning 主张技术圈退隐；Mumford（1934）批古生代文化伪晶但拒原教旨毁机；Noble 倡车间暂停令，Winner 以技术梦游推入公共审议。
+  - **[断裂论、工人危机与平台/审核抗争 / Jones, Hobsbawm (2011), Mueller, Merchant (`B级`), Rosenblat, S. Roberts, Robins & Webster, Silver, Cant, Crawford, Dubal]**：Jones 定性消费“逆向构词”，Hobsbawm 归因于去工业化与工人萎缩；Mueller、Rosenblat（论坛反审计）、Sarah T. Roberts（CCM 创伤维权）、Cant、Crawford 与 Dubal 拓展职场与数字抗争连续谱。
+  - **[定向创新 vs 自由市场偏见 / Acemoglu & Johnson vs Donovan (`B级`)]**：前者倡定向研发反 UBI 失败主义；Donovan（`B级`）把“21 世纪卢德”写成破坏人力资本的歧视偏见。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
 1. **概念内部分型矩阵（防概念混淆）**：
@@ -66,3 +61,11 @@ updated_at: "2026-11-23"
    - Merchant (2023, `B级`): `"Robots are not killing jobs. Managers who see a cost benefit to replacing a human role with an algorithmic one, and who choose to make the switch, are killing jobs."` (`Afterword, ch104#L86`)
    - Donovan (2020, `B级`): `"Twenty-first-century Luddites are trying to destroy human capital in the same way as earlier Luddites tried to destroy physical capital (machinery)."` (`Ch. 1, ch06#L216-L218`)
 3. **云端隐喻、无酬商品化与登出罢工（下沉细节）**：菲尔·琼斯承认维多利亚计件与汤普森的时间纪律仍在（MTurk 约 90% 的任务低于 0.10 美元，约 30% 经常拿不到报酬，肯尼亚有周工时 78 小时的记录），同时把云端毁机限定为隐喻；2020 年 7 月圣保罗约 5,000 名摩托骑手的流通阻断才构成停工。胡斯写创意工人困于创造之后即被剥夺的循环，与 1990 年代生态退出分开。伍德科克的登出能在具体城市停工，草根组织包括 IWGB/IWW 与跨国骑手联合会。这三套说法都不同于 Chellis Glendinning 与 Sale 的生态新卢德纲领。
+4. **Wave 11A–12A 反生态怀旧、双轨动荡、隐形组织、拒绝政治与数据废奴（下沉细节）**：
+   - **Robins & Webster（1999）**：沿德·戈德马尔“绝对动员→相对动员→赛博动员”谱系与“社会泰罗制”批判，早于 Jones（2006）七年正面批驳 Sale 式将技术本体化、沉溺封闭社区怀旧的“化石化生态新卢德”，倡议以现代都市世界主义重占使用价值（1999 样本边界）。
+   - **Silver（2003）**：借 1870–1996 年 168 国 91,947 条 WLG 数据区分波兰尼型防御反噬与马克思型新阶级重构，以资本空间/技术/产品/金融修复串联 1811 经典卢德与 21 世纪服务业/平台抗争。
+   - **Cant（2019）、Crawford（2021）与 Dubal（2023）**：Cant 以布莱顿 Deliveroo 工人调查记录物理等候区与 WhatsApp 催生“隐形组织”、反噬英国 2016《工会法》并演化出 IWW 网络模型（同时坦承移民/学生与性别裂痕，并区隔一手见证与“没收平台”规范主张）；Crawford 从数据圈占、本质化分类（统计衔尾蛇）、DARPA/NSA 军情警务/福利算法（MiDAS）及行星榨取工业出发，批自愿伦理与单纯去偏见，倡联结劳工、气候与种族正义的“拒绝政治”；Dubal 驳 GDPR 透明与数据合作社改良，倡以“数据废奴”绝对禁令废除算法工资歧视。
+5. **Wave 12B–12E 文化伪晶、工人阶级危机与零工/审核微抗争（下沉细节）**：
+   - **Mumford（1934）与 Hobsbawm（2011）**：Mumford 划始生代—古生代—新生代三复合体并批 20 世纪“以新生代手段服务古生代目的”的文化伪晶，但明确拒绝全面反机器而主张社会化自动化换取闲暇（构成与 Sale 生态退隐的关键分界）；Hobsbawm 剖析 1970s 中后反结构叙事转向、核心国去工业化与民族国家退却如何催生缺乏系统替代蓝图的中产化生态/身份抗议并留出极右翼民粹真空。
+   - **Rosenblat（2018）与 Sarah T. Roberts（2019）**：Rosenblat 记录原子化 Uber 司机发展出“别追峰价”、多平台切换、行车记录仪留证及 30 万人论坛“虚拟饮水机/制度记忆库”众包反审计（同时自限在线论坛无法自动转化为持久地方工会）；Sarah T. Roberts 揭示商业内容审核（CCM）借硅谷红白牌旋转门、马尼拉 BPO 转包防火墙与严格 NDA 刻意隐形并瓦解集体组织，直至微软/脸书 PTSD 诉讼与菲律宾 BIEN 维权撕开隐形创伤链。
+6. **本卡全量论断挂载索引（防 N+1 偏斜无损下沉，供 `kb.py pack` 第 3.1 节全量召回）**：`CLM-mumford-1934-eotechnic-paleotechnic-neotechnic-phases`, `CLM-winner-1986-artifacts-have-politics-and-forms-of-life`, `CLM-winner-1986-technological-somnambulism-and-mythinformation`, `CLM-noble-1995-present-tense-luddism`, `CLM-noble-1995-ideology-of-progress-and-luddite-stigmatization`, `CLM-sale-1995-neo-luddite-manifesto-and-lessons`, `CLM-sale-1995-technology-non-neutrality`, `CLM-robins-webster-1999-cybernetic-capitalism-and-neo-luddite-critique`, `CLM-robins-webster-1999-information-revolution-as-social-control`, `CLM-silver-2003-polanyi-vs-marx-type-labor-unrest`, `CLM-silver-2003-technological-spatial-fixes-and-labor-power`, `CLM-jones-2006-luddite-to-neo-luddism-discontinuity`, `CLM-hobsbawm-2011-history-from-below-and-working-class-crisis`, `CLM-huws-2014-commodification-of-unpaid-and-creative-labor`, `CLM-rosenblat-2018-surge-pricing-ratings-and-driver-resistance`, `CLM-gray-suri-2019-algorithmic-cruelty-and-worker-networks`, `CLM-roberts-2019-commercial-content-moderation-hidden-labor`, `CLM-roberts-2019-global-outsourcing-and-psychological-toll`, `CLM-cant-2019-black-box-algorithmic-management-and-riders`, `CLM-cant-2019-workerist-inquiry-and-deliveroo-strike-repertoire`, `CLM-donovan-2020-modern-luddites-as-prejudice-against-human-capital`, `CLM-donovan-2020-market-liberal-anti-prejudice-response`, `CLM-crawford-2021-materiality-extraction-and-hidden-ai-labor`, `CLM-crawford-2021-ai-classification-surveillance-and-state-power`, `CLM-jones-2021-algorithmic-piecework-and-luddite-parallels`, `CLM-mueller-2021-high-tech-luddism-and-decelerationist-politics`, `CLM-woodcock-2021-digital-workerism-and-class-composition`, `CLM-woodcock-2021-platform-strikes-and-algorithmic-resistance`, `CLM-acemoglu-johnson-2023-redirecting-technology-agenda`, `CLM-acemoglu-johnson-2024-endogenous-direction-ai-choice`, `CLM-merchant-2023-generative-ai-and-new-luddite-repoliticization`, `CLM-dubal-2023-breaking-wage-time-link-and-legal-remedy`。

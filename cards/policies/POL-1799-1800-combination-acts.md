@@ -12,7 +12,7 @@ coverage_status: multi-perspective
 perspectives_present: ["moral-economy-labor-history", "weberian-institutional", "contentious-politics", "marxist-labor-process", "quantitative-cliometric", "historical-comparative"]
 perspectives_missing: ["ethnographic-micro", "sts-technopolitics", "bourdieusian-field"]
 related_debates: ["DEB-luddism-economic-vs-political", "DEB-automation-productivity-bandwagon"]
-updated_at: "2026-11-22"
+updated_at: "2026-11-24"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -47,6 +47,8 @@ updated_at: "2026-11-22"
   - **[政治经济学剥权分配论 / Daron Acemoglu & Simon Johnson]**：从宏观分配视角切入，强调《反结社法》剥夺工人集体谈判能力与 <10% 选举权相叠加，是解释 1806–1820 年英国生产率激增却出现全棉纺业实际工资腰斩的决定性政治制度变量；直至 1824 年后工会逐步合法化与多阶段选举权扩大，共享繁荣方才成为可能（`CLM-acemoglu-johnson-2024-ricardo-thompson-synthesis`）。
   - **[晚发工业化跨国对照派 / Victoria E. Bonnell]**：借 1890–1914 沙皇俄国证伪“国家工厂法可替代自愿结社”，指出沙俄高压禁社叠加形式化监察、职场“总体专制”与普通法宪政缓冲缺失，促使劳工从“手推车游街”等非正式制裁更快跃向全面政治激进化（`CLM-bonnell-1983-state-repression-and-labor-radicalization`）。
   - **[阶级分化的早期工会与专著对照 / John Rule (1986), Victoria Bonnell (1983)]**：鲁尔认为《反结社法》不可忽略，但须按阶级与地区拆开（`CLM-rule-1986-early-trade-unions-and-luddism-synthesis`）。邦内尔专著写沙俄禁社下的摇摆镇压与激进化；对照时须保留英国普通法与陪审团缓冲。编著里的约 3%（1,823/53,397）工厂就业分母不得挪到专著表号（`CLM-bonnell-1983-roots-autocracy-trade-unionism-to-radicalism`）。
+  - **[斯平汉姆兰致命叠加论 / Karl Polanyi (1944)]**：波兰尼论证正是 1799–1800《反结社法》堵死议薪自保，才使 1795–1834 斯平汉姆兰工资津贴制逆转为压薪、补贴雇主与全面“贫民化”的制度陷阱（须并置 Blaug/Boyer 经济史修正，`CLM-polanyi-1944-speenhamland-and-fictitious-commodities`）。
+  - **[绝望自卫原点与法治双重性 / Hammond (1919), Thompson (1975)]**：Hammond 夫妇将《反结社法》剥夺工会自救权与废除护法并列为工匠绝望毁机根源；Thompson（1975）“法治双重性”则解释为何在禁社高压下普通法程序与陪审团仍留下抗争与撤案空间（论断 ID 见 [T3]）。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
 1. **关键法史判例与执行细节（Orth 1991; Thompson 1963; Thomis 1970）**：
@@ -60,3 +62,6 @@ updated_at: "2026-11-22"
    - Thompson (1963 `ch20#L176`)：“正是皮特实施结社法，才无意中使雅各宾传统和非法的工会结合起来了。兰开郡和约克郡的情况尤为如此，1799年的法案促使雅各宾派和工会分子结成一个着重于半政治性、半产业性广泛的秘密结盟。”
    - Acemoglu & Johnson (2024 `[PDF p. 2]`, 本地中文校订译本)：“英国工人既缺乏政治话语权，又在法律上被剥夺了集体谈判权，这一事实对于理解他们为何在工业革命早期阶段未能从生产力提高中获益至关重要。”
    - Bonnell (ed., 1983, `p. 138 n.27 / PDF p. 155`): `"The weakness of the mutual aid movement among Russian workers was not due to the salutary character of labor legislation, as Pavlov asserts, but rather to the government's highly restrictive policies and inhospitable environment for voluntary associations."`
+3. **Wave 12C 增量史学挂载（防 N+1 无损下沉）**：
+   - **Hammond（1919）**：指出《反结社法》剥夺工会合法自救权叠加 1809/1813 废除都铎—斯图亚特护法体系，将棉织工、剪绒工与针织工推向绝望自卫（`CLM-hammond-1919-skilled-artisans-machinery-and-wage-collapse`）。
+   - **Thompson（1975）**：《辉格党人与猎人》第十章第四节“法治双重性”为《反结社法》高压下仍存在王座法庭撤案（如 1805 *Nield*）与陪审团无罪开释提供辩证法理支点（`CLM-thompson-1975-rule-of-law-ideology-and-double-edge`，与 Orth 1991 缺席审判对勘）。
