@@ -5,7 +5,7 @@ scholar: SCH-randall-adrian
 work_title: "Before the Luddites: Custom, Community and Machinery in the English Woollen Industry, 1776-1809"
 publication_year: 1991
 source_tier: A
-local_source_path: "sources/monographs/randall_1991_before_the_luddites/ch11_pages_276-300.md#L25-L77"
+local_source_path: "sources/monographs/randall_1991_before_the_luddites/ch09_ch08_machinery_custom_and_class.md#L347"
 original_pages: "pp. 256-257"
 targets_cards: ["CON-moral-economy", "CON-machine-breaking", "POL-1809-woollen-repeal-act", "POL-1799-1800-combination-acts", "INS-home-office"]
 debate: DEB-luddite-ideology-and-rhetoric

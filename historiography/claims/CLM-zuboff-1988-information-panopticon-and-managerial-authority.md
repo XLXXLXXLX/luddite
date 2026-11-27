@@ -5,7 +5,7 @@ scholar: SCH-zuboff-shoshana
 work_title: "In the Age of the Smart Machine: The Future of Work and Power"
 publication_year: 1988
 source_tier: A
-local_source_path: "sources/monographs/zuboff_1988_age_of_smart_machine/ch13_pages_326-350.md#L853-L929"
+local_source_path: "sources/monographs/zuboff_1988_age_of_smart_machine/ch08_ch07_the_dominion_of_the_smart_machine.md#L1640"
 original_pages: "Ch. 7 pp. 277–284 (PDF pp. 301–308); Ch. 8 pp. 285–310 (PDF pp. 309–334); Part Three & Ch. 9 pp. 313–361 (PDF pp. 337–385)"
 targets_cards:
   - CON-algorithmic-management

@@ -39,4 +39,4 @@ qualifies: ["CLM-acemoglu-restrepo-2022-task-displacement-wage-inequality", "CLM
 > "As a result, workers may eventually be subject to a ratchet effect if AI assistance leads performance targets to be readjusted upwards... If customer demand for assistance is inelastic, then the productivity gains we document will likely translate into less demand for human labor. A back-of-the-envelope calculation suggests the firm could field the same number of customer support issues with 12% fewer worker-hours." `[MS p. 35 / PDF p. 36, ch07_conclusion.md#L53-L58]`
 
 ## 语境说明与局限提示
-本卡严格据 2024 年 11 月修订版（`arXiv:2304.11771v2`，主估计 +15.2%，最低五分位 +36%）核验，不同于 Acemoglu（2024）与 Autor（2024）所引 2023 年 4 月初稿（14%）。本研究属**单一企业、单一职业、产品与问答相对稳定的中短期局部均衡评估**，缺乏个体真实工资、全公司雇佣总量及新招员工技能构成的账簿数据，不能直接外推为全经济工资平等化或净就业扩张。
+本卡严格据 2024 年 11 月修订版（`arXiv:2304.11771v2`，主估计 +15.2%，最低五分位 +36%）核验，不同于 Acemoglu（2024）与 Autor（2024）所引 2023 年 4 月初稿（v1 / NBER w31161：N=5,179、平均 +14%、新手与低技能 +34%；v1 未入本地档案，数字据其摘要，不得与 v2 的 N=5,172、+15.2%、+36% 混用）。本研究属**单一企业、单一职业、产品与问答相对稳定的中短期局部均衡评估**，缺乏个体真实工资、全公司雇佣总量及新招员工技能构成的账簿数据，不能直接外推为全经济工资平等化或净就业扩张。

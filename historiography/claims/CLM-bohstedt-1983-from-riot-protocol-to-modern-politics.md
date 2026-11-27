@@ -41,7 +41,7 @@ qualifies:
    - 援引查尔斯·蒂利（Charles Tilly）论断——集体暴力并非天生古老而是现代西欧常态政治的衍生物，并以 **1865–1914 年大不列颠仍发生逾 450 起骚乱**为证：当全国化政党与集体谈判机构脱离草根关切、成熟工业工人社区重新定型且阶级贫富悬殊犹存时，维多利亚晚期工人仍会重拾祖辈的直接强制传统。
 3. **双线批驳“准革命论”与汤普森“统治阶级霸权论”（pp. 221–223 / PDF pp. 231–233，`ch11#L918-L1036`）**：
    - **非革命务实主义**：绝大多数骚乱者将目标限定在具体、局部、地方层面的财产权微调，缺乏挑战整个产权与权力体系的革命企图；客观上援引 Theda Skocpol 强调社会革命依赖罕见结构合流（数百起地方骚乱不会累加为革命，1798 爱尔兰起义惨败更印证英格兰武装起义之徒劳）。
-   - **击穿“霸权剧场”神话**：不造反绝不意味着平民被法官假发、法袍与法律威严的“霸权剧场”洗脑顺从——那套戏服犹如**“皇帝的新衣”**，只说服了台上演员而未说服民众；恰恰相反，骚乱史证明请愿屡被无视，唯有承担身体风险采取直接行动方能赢得让步，政治立基于**双方的实力博弈（force—from both sides）**。因此应以具体的**“社会庇护政治（patronage politics）”**取代虚幻的“父权制/礼让”概念，将阶级政治的兴起归因于**城市化瓦解社区议价机制与冲突全国化**，而非单纯的意识形态转变或工作场所无产阶级化。
+   - **系统驳斥“霸权剧场”神话**：不造反绝不意味着平民被法官假发、法袍与法律威严的“霸权剧场”洗脑顺从——那套戏服犹如**“皇帝的新衣”**，只说服了台上演员而未说服民众；恰恰相反，骚乱史证明请愿屡被无视，唯有承担身体风险采取直接行动方能赢得让步，政治立基于**双方的实力博弈（force—from both sides）**。因此应以具体的**“社会庇护政治（patronage politics）”**取代虚幻的“父权制/礼让”概念，将阶级政治的兴起归因于**城市化瓦解社区议价机制与冲突全国化**，而非单纯的意识形态转变或工作场所无产阶级化。
 
 ## 原文直引（Verbatim Quote）
 > "Riots appear to have ceased to be the predominant form of popular politics in the nineteenth century, but not merely because of political 'enlightenment' and industrial change. Rather, the provocations to riot that had been most important before 1815 either ceased in the nineteenth century or receded beyond the reach of direct physical action and community bargaining. At the same time, the optimum community frameworks for bargaining by riot, exemplified in Devon's market towns, became less common because of rapid urbanization." `[p. 210 / PDF p. 220, ch11_9_riots_and_community_politics_in_histor.md#L409-L418]`

@@ -43,4 +43,4 @@ AI 远非“机器人全面取代人类”的自主奇观，而是深陷**“自
 > "It is the paradox of automation’s last mile—not automation itself—that episodically unsettles the meaning and value of human labor, provoking pitched battles over what types of employment matter and who deserves worker protections and investment." `[Ch. 2, ch04_2.md#L163, epub:OPS/c02.xhtml]`
 
 ## 语境说明与局限提示
-本论断提炼自全书导论及第 1–2 章，以扎实的一线田野与美国劳工法制史击穿“AI 自动取代全部工作”的技术决定论神话，与 Autor（2015）波兰尼悖论、Mueller（2021）“波将金 AI”及 Phil Jones（2021）“伪自动化（fauxtomation）”形成跨学派呼应。需注意其经验样本偏重美印高学历英语群体（四平台本科及以上占比达 70%–85%），且强调平台匿名性为部分受照料责任、地域或族裔/性别歧视困扰的工人提供了缓冲与简历跳板——这一温和视角旋即受到 Phil Jones（2021）基于全球南方难民营与马克思主义过剩人口理论的严厉批判。
+本论断提炼自全书导论及第 1–2 章，以扎实的一线田野与美国劳工法制史系统驳斥“AI 自动取代全部工作”的技术决定论神话，与 Autor（2015）波兰尼悖论、Mueller（2021）“波将金 AI”及 Phil Jones（2021）“伪自动化（fauxtomation）”形成跨学派呼应。需注意其经验样本偏重美印高学历英语群体（四平台本科及以上占比达 70%–85%），且强调平台匿名性为部分受照料责任、地域或族裔/性别歧视困扰的工人提供了缓冲与简历跳板——这一温和视角旋即受到 Phil Jones（2021）基于全球南方难民营与马克思主义过剩人口理论的严厉批判。

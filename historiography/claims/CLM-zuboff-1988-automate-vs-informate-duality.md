@@ -5,7 +5,7 @@ scholar: SCH-zuboff-shoshana
 work_title: "In the Age of the Smart Machine: The Future of Work and Power"
 publication_year: 1988
 source_tier: A
-local_source_path: "sources/monographs/zuboff_1988_age_of_smart_machine/ch01_pages_26-50.md#L279-L398"
+local_source_path: "sources/monographs/zuboff_1988_age_of_smart_machine/ch01_introduction_dilemmas_of_transformation.md#L283"
 original_pages: "Introduction pp. 8–12 (PDF pp. 32–36); Ch. 1 pp. 22–24, 42–57 (PDF pp. 46–48, 66–81); Ch. 2 pp. 58–96 (PDF pp. 82–120); Ch. 8 pp. 302–308 (PDF pp. 326–332); Conclusion pp. 387–399 (PDF pp. 411–423)"
 targets_cards:
   - CON-deskilling-labor-process

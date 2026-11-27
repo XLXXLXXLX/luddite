@@ -9,7 +9,7 @@ perspectives:
   - historical-comparative
   - neo-luddite-ecological
   - weberian-institutional
-local_source_path: "sources/monographs/mill_1848_principles_political_economy/ch02_introduction.md#L8746-L8790"
+local_source_path: "sources/monographs/mill_1848_principles_political_economy/ch18_book4_ch06_of_the_stationary_state.md#L21-L23"
 original_pages: "Book IV, Ch. VI §§1–2, pp. 746–751; cf. Ch. VII §§1–6, pp. 752–792 [Ashley 1909 7th ed.]"
 targets_cards:
   - CON-technological-determinism

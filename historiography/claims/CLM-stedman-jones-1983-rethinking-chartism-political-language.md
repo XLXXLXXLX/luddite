@@ -7,7 +7,7 @@ publication_year: 1983
 source_tier: A
 local_source_path: "sources/monographs/stedman_jones_1983_languages_of_class/ch04_pages_101-125.md#L435-L827"
 original_pages: "Ch. 3 'Rethinking Chartism', Book pp. 90–178 (esp. pp. 100–110, 133–158, 173–178) / PDF pp. 98–186 (Book = PDF - 8)"
-targets_cards: ["CON-luddism", "CON-moral-economy", "CON-collective-bargaining-by-riot", "LOC-lancashire"]
+targets_cards: ["CON-luddism", "CON-moral-economy", "CON-collective-bargaining-by-riot", "LOC-lancashire", "CON-chartist-radicalism"]
 debate: DEB-luddite-ideology-and-rhetoric
 supports: []
 rebuts: []

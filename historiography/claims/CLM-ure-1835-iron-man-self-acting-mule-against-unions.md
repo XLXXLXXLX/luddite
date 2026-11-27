@@ -40,7 +40,7 @@ qualifies: []
 3. **配合反工会宣传的“工厂道德经济”与“生产力大篷车”辩护话术及其自曝裂隙（`ch13#L211-L598, L750-L858, L1007-L1073, L1540-L1548`）**：
    - **童工体制与十小时法案污名化**：借工厂专员 Tufnell 报告攻击萨德勒委员会（1832）证词虚假，将工厂内 49/50 童工的雇佣与虐待责任全盘推卸给成年纺纱工，诬称工人呼吁十小时法案纯属抬价保薪阴谋，更将 12 小时轮班中的走锭机接线童工美化为享有 6–9 小时闲暇、宛如嬉戏的**“活泼小精灵（lively elves）”**（`ch13#L216-L279, L383-L571`）；
    - **算术辩护中的自相矛盾**：一面以 1834 年 312→648 锭走锭机测算声称单磅件薪虽跌（3s. 6d.→2s. 5d.）但周净薪反涨（41s.→50s. 4d.，`ch13#L780-L814`），一面却在 `ch13#L750-L774` 坦言若棉业扩张受阻或机器骤然排斥成年工，成年人将被迫按童工标准竞价，并在 `ch13#L1540-L1547` 自认 35s.–40s. 高薪纺纱工按锭数比例**已减半**、斯托克波特某全自动走锭厂仅用 6 名 14s./周青年与 2 名男童即可看管 6 台自动机；
-   - **无意留存的反“显示偏好”证词**：尤尔为贬损手工业赤贫而记录的贝尔珀织袜工家庭辞离 Strutt 工厂重返“散漫独立”（`ch13#L1007-L1014`）及居家蕾丝女工宁忍低薪亦要“在家自由”（`ch13#L1068-L1073`），反为后世劳工史提供了抵制工厂规训的一手铁证。
+   - **无意留存的反“显示偏好”证词**：尤尔为贬损手工业赤贫而记录的贝尔珀织袜工家庭辞离 Strutt 工厂重返“散漫独立”（`ch13#L1007-L1014`）及居家蕾丝女工宁忍低薪亦要“在家自由”（`ch13#L1068-L1073`），反为后世劳工史提供了抵制工厂规训的直接档案证据。
 
 ## 原文直引（Verbatim Quote）
 > "It is one of the most important truths resulting from the analysis of manufacturing industry, that unions are conspiracies of workmen against the interests of their own order, and never fail to end in the suicide of the body corporate which forms them; an event the more speedy, the more coercive or the better organized the union is. The very name of union makes capital restive, and puts ingenuity on the alert to defeat its objects." `[Book I, Ch. I, ch04_chapter_i.md#L697-L700]`
@@ -50,5 +50,5 @@ qualifies: []
 > "The work of these lively elves seemed to resemble a sport, in which habit gave them a pleasing dexterity. Conscious of their skill, they were delighted to show it off to any stranger." `[Book III, Ch. I, ch13_chapter_i.md#L440-L442]`
 
 ## 语境说明与局限提示
-- **严守“亲历者/辩护者双重属性”铁律**：本卡严格将尤尔文本定级为 **`S级` 1835 年厂主反工会意识形态与工厂辩护原典**。尤尔对萨德勒委员会证人的政治人身攻击、对工厂童工“小精灵嬉戏”的田园牧歌粉饰（与 1833 工厂法调查大量伤残、过劳记录及马克思《资本论》第一卷第 13 章揭露形成尖锐对立），以及其“工厂主天生仁慈、虐童皆由纺纱工所致”的转嫁修辞，**绝不可当作客观社会史实采信**，仅可作为透视 1830 年代英国大工业资本话语策略与阶级敌意的一手证据。
-- **跨世纪理论枢纽价值**：尤尔关于“牺牲最优车间采光布局也要加长走锭机以重掌控制权”及斥资 £12,000 定制“铁人”勒死工会的直白记述，击穿了新古典“技术纯按中性效率自然演化”的决定论神话，与 1880 年代麦考密克气动铸模机摧毁铁模工会（`CLM-winner-1986-artifacts-have-politics-and-forms-of-life`）及 1950–1970 年代空军/GE 借数控与 DNC 锁死机工权限（`CLM-noble-1984-anti-determinism-and-social-choice-of-technology`）构成跨越一个半世纪的严密史料连续链。
+- **严守“亲历者/辩护者双重属性”刚性规律**：本卡严格将尤尔文本定级为 **`S级` 1835 年厂主反工会意识形态与工厂辩护原典**。尤尔对萨德勒委员会证人的政治人身攻击、对工厂童工“小精灵嬉戏”的田园牧歌粉饰（与 1833 工厂法调查大量伤残、过劳记录及马克思《资本论》第一卷第 13 章揭露形成尖锐对立），以及其“工厂主天生仁慈、虐童皆由纺纱工所致”的转嫁修辞，**绝不可当作客观社会史实采信**，仅可作为透视 1830 年代英国大工业资本话语策略与阶级敌意的一手证据。
+- **跨世纪理论枢纽价值**：尤尔关于“牺牲最优车间采光布局也要加长走锭机以重掌控制权”及斥资 £12,000 定制“铁人”勒死工会的直白记述，系统驳斥新古典“技术纯按中性效率自然演化”的决定论神话，与 1880 年代麦考密克气动铸模机摧毁铁模工会（`CLM-winner-1986-artifacts-have-politics-and-forms-of-life`）及 1950–1970 年代空军/GE 借数控与 DNC 锁死机工权限（`CLM-noble-1984-anti-determinism-and-social-choice-of-technology`）构成跨越一个半世纪的严密史料连续链。

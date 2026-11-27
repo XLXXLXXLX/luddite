@@ -5,7 +5,7 @@ scholar: SCH-berg-maxine
 work_title: "The Machinery Question and the Making of Political Economy, 1815–1848"
 publication_year: 1980
 source_tier: A
-local_source_path: "sources/monographs/berg_1980_machinery_question/ch03_pages_76-100.md"
+local_source_path: "sources/monographs/berg_1980_machinery_question/ch05_ch04_ricardos_chapter.md"
 original_pages: "Book pp. 65–73, 106–108, 113–132, 181–189, 197–202 (PDF pp. 79–87, 120–122, 127–146, 195–203, 211–216)"
 targets_cards:
   - PER-ricardo-david
@@ -43,13 +43,13 @@ Maxine Berg 指出，1821 年大卫·李嘉图在《政治经济学及赋税原�
 ## 3. 原文直引（Verbatim Quote）
 
 > "‘That the opinion entertained by the labouring class, that the employment of machinery is frequently detrimental to their interests, is not founded on prejudice and error, but is conformable to the correct principles of political economy.’ ... He stood up to McCulloch's wrath that he had given authority to ‘all those who raise a yell against the extension of machinery’, and that by his word, ‘the laws against the Luddites are a disgrace to the Statute Book’."
-> — Maxine Berg (1980), Chapter 4: *Ricardo's chapter*, `Book p. 72 / PDF p. 86` (`sources/monographs/berg_1980_machinery_question/ch03_pages_76-100.md#L483-L494`)
+> — Maxine Berg (1980), Chapter 4: *Ricardo's chapter*, `Book p. 72 / PDF p. 86` (`sources/monographs/berg_1980_machinery_question/ch05_ch04_ricardos_chapter.md#L1339-L1350`)
 
 > "Babbage regarded the machine as a great corrective of the indiscipline of labour: it could function as a check against the inattention, idleness, and dishonesty of human labour."
-> — Maxine Berg (1980), Chapter 8: *The order of the factory*, `Book p. 186 / PDF p. 200` (`sources/monographs/berg_1980_machinery_question/ch07_pages_176-200.md#L1144-L1147`)
+> — Maxine Berg (1980), Chapter 8: *The order of the factory*, `Book p. 186 / PDF p. 200` (`sources/monographs/berg_1980_machinery_question/ch09_ch08_the_order_of_the_factory.md#L333`)
 
 > "‘...on the automatic plan, skilled labour gets progressively superseded, and will eventually, be replaced by mere overlookers of machines.’ ... ‘Thus the Iron Man, as the operatives fitly call it, sprung out of the hands of our modern Prometheus at the bidding of Minerva — a creation destined to restore order among the industrious classes, and to confirm to Great Britain the empire of art. The news of this Herculean prodigy spread dismay through the Union, and even long before it left its cradle, so to speak, it strangled the Hydra of misrule.’"
-> — Maxine Berg (1980), Chapter 8: *The order of the factory*, `Book pp. 199, 201 / PDF pp. 213, 215` (`sources/monographs/berg_1980_machinery_question/ch08_pages_201-225.md#L583-L585, L663-L669`)
+> — Maxine Berg (1980), Chapter 8: *The order of the factory*, `Book pp. 199, 201 / PDF pp. 213, 215` (`sources/monographs/berg_1980_machinery_question/ch09_ch08_the_order_of_the_factory.md#L953-L1039, L663-L669`)
 
 ## 4. 语境与方法论限定（Context & Limitations）
 

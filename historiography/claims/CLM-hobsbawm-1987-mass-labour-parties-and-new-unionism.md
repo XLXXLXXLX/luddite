@@ -37,7 +37,7 @@ qualifies:
    - **英国反常特例**：早期手工与蒸汽结合及 **1867–1875 年远超他国的工会法律特权**（延至 1980s），赋予英国劳工独一无二的车间权力，在 1914 前成功挫败资方借机械化或行政管理清除工会的企图；
    - **欧陆与美国常态**：有效工会主要存于小作坊与中小企业（鲁尔重工业几乎无 SPD/工会势力；美国大企业工会于 1890s 被几近剿灭、至 1930s 方重返）；三大非手艺战略突破口为：（a）高危社区团结的**矿工**；（b）具全国瘫痪威力的**海陆运输**（1889–90 英国海员/码头工开启新工会主义、欧洲港市经济总罢工、英“三国同盟”、1910 法国强征 15 万铁路工入伍破罢工）；（c）**金属与机械大厂**——顽固熟练工匠在此正面撞上企图将其降格为半熟练操作工的专用机床，酝酿了 1914 后各国兵工厂革命潮。
 3. **“不搞革命的革命政党”、工团主义反弹与革命东移**（`ch10#L192-L215, #L232-L241`）：
-   - 在西欧与中欧，纪律严明的群众政党以集会、游行与选举取代暴动起义（考茨基自嘲 SPD 是“革命但不搞革命的政党”，1905 前德《共产党宣言》印数仅 2,000–3,000 册，远逊《达尔文对抗摩西》），反而加速了社会革命退潮，激起 1905–1914 基层激进派转向反政党、崇总罢工的**革命工团主义**；真正的革命火药桶则东移至西班牙—意大利—巴尔干—沙俄“半月形贫困动荡带”。同时划出社会边界：大量内城赤贫旧平民与新移民仍游离于阶级政治之外。
+   - 在西欧与中欧，纪律严明的群众政党以集会、游行与选举取代暴动起义（考茨基自嘲 SPD 是“革命但不搞革命的政党”，1905 前德《共产党宣言》印数仅 2,000–3,000 册，远逊《达尔文对抗摩西》），反而加速了社会革命退潮，激起 1905–1914 基层激进派转向反政党、崇总罢工的**革命工团主义**；真正的革命爆发的前沿地带则东移至西班牙—意大利—巴尔干—沙俄“半月形贫困动荡带”。同时划出社会边界：大量内城赤贫旧平民与新移民仍游离于阶级政治之外。
 
 ## 原文直引（Verbatim Quote）
 > "Labour organization was not merely present and accepted, but powerful, expecially [sic] in the workplace. This exceptional, indeed unique, power of labour was to create growing problems for the British industrial economy in the future, and indeed even during our period major difficulties for industrialists who wished to mechanize or administer it out of existence." `[Chapter 5 'Workers of the World', ch10_chapter_5.md#L85]`

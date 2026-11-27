@@ -28,7 +28,7 @@ qualifies: ["CLM-acemoglu-johnson-2023-ai-illusion-and-machine-usefulness"]
 3. **商业脆弱性、“风投福利”与全球停滞未解（`ch06#L286-L329`, `ch07#L112-L153, L184`）**：
    - **寄生基建与持续亏损**：Uber 建于 AWS、Google Maps、Twilio 等他方平台之上；Instacart 获品牌补贴仍在 **60%** 业务上亏损（未计总部开支）；Uber 仅在华与滴滴竞争即年亏 **$10 亿**并动用逾 **135 家**子公司避税及恶意刷单破坏对手。2009 后风投交易翻三倍（2015 Uber/Airbnb/滴滴独吞 59% 按需融资，主力实为对冲与共同基金），纯靠“风投福利”与压低工资份额维持（引《经济学人》：若美工资占总收益比重回升至 1990s 均值，美企利润将跌五分之一）。
    - **五重天花板**：低频服务难维生（家政 Homejoy 倒闭）、高技能工易脱媒、业余分散采购反失规模经济、劳工抗争推高法务成本（集体诉讼估 Uber 若认雇员须赔 **$8.52 亿** vs Uber 自估 $4.29 亿）、资本退潮（2015 Q4 美初创融资骤降 $60 亿）。
-   - **宏观停滞铁证**：美制造业产出增速 1999–2008 的 2.1% 跌至 **1.3%**、劳动生产率 4.9% 跌至 **1.9%**；中国 2015 产全球逾半钢铁（2020 预计 11 亿吨产能 vs 8 亿吨内外需）且煤炭过剩 33 亿吨；全球劳动生产率 2.6%→**2.0%**、TFP 近 **0%**。工业互联网亦仅压价抽租，未能打破长期下行。
+   - **宏观停滞档案证实**：美制造业产出增速 1999–2008 的 2.1% 跌至 **1.3%**、劳动生产率 4.9% 跌至 **1.9%**；中国 2015 产全球逾半钢铁（2020 预计 11 亿吨产能 vs 8 亿吨内外需）且煤炭过剩 33 亿吨；全球劳动生产率 2.6%→**2.0%**、TFP 近 **0%**。工业互联网亦仅压价抽租，未能打破长期下行。
 
 ## 原文直引（Verbatim Quote）
 > “Set in context, the lean platform economy ultimately appears as an outlet for surplus capital in an era of ultra-low interest rates and dire investment opportunities rather than the vanguard destined to revive capitalism.” `[Ch. 2 Conclusion, ch06_2_platform_capitalism.md#L328, epub:OPS/chapter02.xhtml]`

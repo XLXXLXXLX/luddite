@@ -5,7 +5,7 @@ scholar: SCH-thompson-ep
 work_title: 英国工人阶级的形成（The Making of the English Working Class）
 publication_year: 1963
 source_tier: A
-local_source_path: sources/monographs/thompson_ep_1963_making_english_working_class_zh/ch20_第十四章_替天行道.md#L91-L141
+local_source_path: sources/monographs/thompson_ep_1963_making_english_working_class_zh/ch20_02_第十四章_替天行道_2_无形之影.md#L31
 original_pages: 第十四章《替天行道》第2、5、6节 [EPUB ch022.xhtml]
 targets_cards:
 - INS-home-office
@@ -19,7 +19,7 @@ qualifies: []
 ---
 
 ## 核心论断命题（Thesis）
-内政部密探档案既非客观实录，也非一文不值的伪造品，而是一面受制于**“按件取酬”线人激励、托利党热心法官与辉格党地方贵族分歧、以及国家策略性刑事化起诉**三重扭曲的“历史哈哈镜”；政府在 1812–1813 年（尤其是约克特别法庭）刻意回避不得人心的“叛逆罪”而专攻谋杀、毁机与宣誓等明确刑事重罪，而罗福尔兹工厂保卫战则促成了大工厂主与托利党乡绅/教士的根本情感和解，使国家机器得以有效遏制革命并重构工业区治安秩序。
+内政部密探档案既非客观实录，也非一文不值的伪造品，而是一面受制于**“按件取酬”线人激励、托利党热心法官与辉格党地方贵族分歧、以及国家策略性刑事化起诉**三重扭曲的高偏差情报档案；政府在 1812–1813 年（尤其是约克特别法庭）刻意回避不得人心的“叛逆罪”而专攻谋杀、毁机与宣誓等明确刑事重罪，而罗福尔兹工厂保卫战则促成了大工厂主与托利党乡绅/教士的根本情感和解，使国家机器得以有效遏制革命并重构工业区治安秩序。
 
 ## 论证链条与经验依据（Reasoning & Evidence）
 1. **内政部档案的五重结构性失真与批判性读法**：

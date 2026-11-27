@@ -5,7 +5,7 @@ scholar: SCH-berg-maxine
 work_title: "The Machinery Question and the Making of Political Economy, 1815–1848"
 publication_year: 1980
 source_tier: A
-local_source_path: "sources/monographs/berg_1980_machinery_question/ch10_pages_251-275.md"
+local_source_path: "sources/monographs/berg_1980_machinery_question/ch11_ch10_the_handloom_weavers.md"
 original_pages: "Book pp. 16–17, 148–172, 226–252, 269–290, 314 (PDF pp. 30–31, 162–186, 240–266, 283–304, 328)"
 targets_cards:
   - CON-luddism
@@ -44,10 +44,10 @@ Maxine Berg 论证，1815–1848 年间的英国工匠、手织工、技工讲�
 ## 3. 原文直引（Verbatim Quote）
 
 > "The Bolton Committee was aware of this: ‘The chief advantage of power looms is the facility of executing a quantity of work under more immediate control and management, and the prevention of embezzlement, and not in the reduced cost of production.’"
-> — Maxine Berg (1980), Chapter 10: *The handloom weavers*, `Book p. 242 / PDF p. 256` (`sources/monographs/berg_1980_machinery_question/ch10_pages_251-275.md#L256-L259`)
+> — Maxine Berg (1980), Chapter 10: *The handloom weavers*, `Book p. 242 / PDF p. 256` (`sources/monographs/berg_1980_machinery_question/ch11_ch10_the_handloom_weavers.md#L762-L766`)
 
 > "The weavers themselves consistently drew attention to piece rates, home competition, and the specific technical and market conditions for the introduction of power looms. They demanded a policy on technology. However, the middle classes were all too ready to have these difficulties which clouded ‘improvement’ shunted off into the ‘problem of poverty’. ... The everyday struggle between master and worker over the very techniques of production was central to the formation of both middle-class and working-class consciousness during the first Industrial Revolution."
-> — Maxine Berg (1980), Chapter 10: *The handloom weavers*, `Book p. 252 / PDF p. 266` (`sources/monographs/berg_1980_machinery_question/ch10_pages_251-275.md#L754-L778`)
+> — Maxine Berg (1980), Chapter 10: *The handloom weavers*, `Book p. 252 / PDF p. 266` (`sources/monographs/berg_1980_machinery_question/ch11_ch10_the_handloom_weavers.md#L1261-L1285`)
 
 ## 4. 语境与方法论限定（Context & Limitations）
 

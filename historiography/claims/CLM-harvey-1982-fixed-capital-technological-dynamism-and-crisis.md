@@ -52,4 +52,4 @@ qualifies:
 > "On the other hand, fixed capital is 'value imprisoned within a specific use value', associated with specific forms of commodity production under specific technological conditions. ... Fixed capital, which appears from the standpoint of production as the pinnacle of capital's success, becomes, from the standpoint of the circulation of capital, a mere barrier to further accumulation." `[Ch. 8, OEBPS/14_Chapter8.xhtml, ch11_chapter_8.md#L428, #L432]`
 
 ## 语境说明与局限提示
-本论断为“自动化—生产率热潮”与“去技能化”争鸣奠定了最深层的马克思主义政治经济学基石：它既彻底粉碎了将技术演进视作外生必然进步的决定论（直接呼应 Noble 1984 与 MacKenzie & Wajcman 1999，反驳 Donovan 2020 的技术进化平滑叙事），又超越了 Braverman 与 Burawoy/Paul Thompson 之间非此即彼的车间视角，揭示**固定资本折旧周期、价值构成与道德损耗贬值**如何从宏观积累层面同时制约技术跃进与车间控制。局限在于全书保持纯理论抽象，未对特定历史产业的折旧数据做计量检验，且 1982 年写作时未能涵盖软件/数据中心与算法平台资本中“边际复制近零成本 vs 巨额算力电力基础设施沉淀”的新型固定资本形态。
+本论断为“自动化—生产率热潮”与“去技能化”争鸣奠定了最深层的马克思主义政治经济学基石：它既系统反驳了将技术演进视作外生必然进步的决定论（直接呼应 Noble 1984 与 MacKenzie & Wajcman 1999，反驳 Donovan 2020 的技术进化平滑叙事），又超越了 Braverman 与 Burawoy/Paul Thompson 之间非此即彼的车间视角，揭示**固定资本折旧周期、价值构成与道德损耗贬值**如何从宏观积累层面同时制约技术跃进与车间控制。局限在于全书保持纯理论抽象，未对特定历史产业的折旧数据做计量检验，且 1982 年写作时未能涵盖软件/数据中心与算法平台资本中“边际复制近零成本 vs 巨额算力电力基础设施沉淀”的新型固定资本形态。

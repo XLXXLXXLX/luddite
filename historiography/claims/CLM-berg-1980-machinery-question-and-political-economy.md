@@ -5,7 +5,7 @@ scholar: SCH-berg-maxine
 work_title: "The Machinery Question and the Making of Political Economy, 1815–1848"
 publication_year: 1980
 source_tier: A
-local_source_path: "sources/monographs/berg_1980_machinery_question/ch00_pages_1-25.md"
+local_source_path: "sources/monographs/berg_1980_machinery_question/ch01_introduction.md"
 original_pages: "Book pp. 1–8, 9–19, 35–48, 110–118, 296–313, 338–342 (PDF pp. 15–22, 23–33, 49–62, 124–132, 310–327, 352–356)"
 targets_cards:
   - CON-technological-determinism
@@ -41,10 +41,10 @@ Maxine Berg 论证，1815 至 1848 年间围绕机械化的全国性争论——
 ## 3. 原文直引（Verbatim Quote）
 
 > "The machinery question became in fact the hinge which connected the new economic relations of production with the wider culture and consciousness of the new bourgeoisie and working classes. With perhaps greater clarity than any other contemporary issue the machinery question defined the lines of division between these classes. ... Faced with their resistance, however, the industrial bourgeoisie and their associates adopted an attitude of increasingly aggressive determinism and optimism. For them it became axiomatic that mechanical change was natural and evolutionary, the very motor of progress itself."
-> — Maxine Berg (1980), Introduction, `Book p. 2 / PDF p. 16` (`sources/monographs/berg_1980_machinery_question/ch00_pages_1-25.md#L311-L321`)
+> — Maxine Berg (1980), Introduction, `Book p. 2 / PDF p. 16` (`sources/monographs/berg_1980_machinery_question/ch01_introduction.md#L65-L76`)
 
 > "Political economy between the end of the Napoleonic Wars and the 1840s did not carry the messages of gloom and pessimism generally associated with the ‘dismal science’ in these years. It was, rather, a literature of improvement, singing the praises of the great technological advances of the time. But these optimistic economists and the many layers of middle-class apologists who vulgarised their message were missionaries come to spread the gospel of the machine in a land of heretical anti-machinery attitudes. ... In another sense the critics lost, for there was to be no policy on technology, no redistribution of the gains of increased productivity, and no state or private means of providing for those displaced, if even for a time, by the machine."
-> — Maxine Berg (1980), Chapter 14: *Engels and Mill: beyond machinery*, `Book p. 339 / PDF p. 353` (`sources/monographs/berg_1980_machinery_question/ch14_pages_351-375.md#L108-L128`)
+> — Maxine Berg (1980), Chapter 14: *Engels and Mill: beyond machinery*, `Book p. 339 / PDF p. 353` (`sources/monographs/berg_1980_machinery_question/ch15_epilogue_engels_and_mill.md#L1105-L1126`)
 
 ## 4. 语境与方法论限定（Context & Limitations）
 

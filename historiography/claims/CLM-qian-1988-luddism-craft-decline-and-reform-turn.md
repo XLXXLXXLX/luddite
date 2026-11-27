@@ -5,7 +5,7 @@ scholar: SCH-qian-chengdan
 work_title: "工业革命与英国工人阶级"
 publication_year: 1988
 source_tier: A
-local_source_path: "sources/monographs/qian_1988_industrial_revolution_working_class_zh/ch05_pages_126-150.md"
+local_source_path: "sources/monographs/qian_1988_industrial_revolution_working_class_zh/ch04_part2_ch04_01_undercurrents_and_luddism.md"
 original_pages: "Book pp. 10–36, 132–146 (PDF pp. 19–45, 141–155)"
 targets_cards:
   - EVT-1811-1816-luddite-risings
@@ -48,10 +48,10 @@ qualifies:
 ## 3. 原文直引（Verbatim Quote）
 
 > “由此可见，兰开郡的卢德运动，既是反对新机器，又是反对工广[OCR 校读：工厂]主，不过有一点必须记住：卷入运动的不是工厂工人，而是濒临破产的手工工人。在卢德运动中，站在工厂主对面的不是直接受他们剥削的工厂工人，而是还没有进工厂的手工工人，他们反对机器，是不愿进工厂，不愿使用机器，不愿失去他们生而就有的‘独立’地位。……卢德运动的特别之处正是在这里：手工工人反对机器，不是因为机器剥削了他们，而是因为机器排挤了他们，夺走了他们的生计这一点，又是干[OCR 校读：千]真万确的事实，决不是他们无中生有的瘾[OCR 校读：臆]想。”
-> — 钱乘旦（1988/南京出版社版），第四章《孤军奋战（1800～1820）》，`Book p. 134 / PDF p. 143`（`sources/monographs/qian_1988_industrial_revolution_working_class_zh/ch05_pages_126-150.md#L561-L573`）
+> — 钱乘旦（1988/南京出版社版），第四章《孤军奋战（1800～1820）》，`Book p. 134 / PDF p. 143`（`sources/monographs/qian_1988_industrial_revolution_working_class_zh/ch04_part2_ch04_01_undercurrents_and_luddism.md#L205-L218`）
 
 > “但它绝不是盲目的，也不是无组织的，更不是单纯的经济斗争。它即使不属于工人激进主义的实践范畴，最起码也受它强烈的理论影响。……如果说一个工人在开始投入运动时仅仅出于对机器的憎恨，那他从卢德学校毕业时，八成已变为工人激进派了。卢德运动为战后的工人激进运动提供了大量的干部和基本群众，从这个角度上说，它本身就具有政治意义。”
-> — 钱乘旦（1988/南京出版社版），第四章《孤军奋战（1800～1820）》，`Book pp. 140–141 / PDF pp. 149–150`（`sources/monographs/qian_1988_industrial_revolution_working_class_zh/ch05_pages_126-150.md#L771-L784`）
+> — 钱乘旦（1988/南京出版社版），第四章《孤军奋战（1800～1820）》，`Book pp. 140–141 / PDF pp. 149–150`（`sources/monographs/qian_1988_industrial_revolution_working_class_zh/ch04_part2_ch04_01_undercurrents_and_luddism.md#L415-L415`）
 
 ## 4. 语境与方法论限定（Context & Limitations）
 

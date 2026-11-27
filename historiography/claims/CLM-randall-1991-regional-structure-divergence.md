@@ -5,7 +5,7 @@ scholar: SCH-randall-adrian
 work_title: "Before the Luddites: Custom, Community and Machinery in the English Woollen Industry, 1776-1809"
 publication_year: 1991
 source_tier: A
-local_source_path: "sources/monographs/randall_1991_before_the_luddites/ch01_pages_26-50.md#L1025-L1058"
+local_source_path: "sources/monographs/randall_1991_before_the_luddites/ch02_ch01_industrial_organisation_and_culture.md#L614"
 original_pages: "p. 26"
 targets_cards: ["LOC-west-riding", "ORG-croppers-institution", "CON-machine-breaking", "CON-deskilling-labor-process", "POL-1809-woollen-repeal-act"]
 debate: DEB-rural-vs-industrial-luddism
@@ -15,7 +15,7 @@ qualifies: []
 ---
 
 ## 核心论断命题（Thesis）
-英国毛纺业两大核心产区的比较史直接反驳了“原工业化理论（proto-industrialisation）”关于“资本集中、工人无产化的包买外包制（*Verlagsystem*）比独立小生产家庭制（*Kaufsystem*）更易向工厂制转型”的线性预设：恰恰相反，约克郡西区看似“落后”的小生产家庭制因能将早期预备与纺纱机械吸纳进既有作坊结构而实现快速扩张；而西英格兰高度资本化、专业分工的包买制却受制于自身滋生的社会文化体系——绅士呢商鄙视亲身管理工厂纪律，无产化工匠则凭借深厚行会团结顽强阻击机器——最终在1830年代陷入不可逆的衰落。
+英国毛纺业两大核心产区的比较史直接反驳了“原工业化理论（proto-industrialisation）”关于“资本集中、工人无产化的包买外包制（*Verlagsystem*）比独立小生产家庭制（*Kaufsystem*）更易向工厂制转型”的线性预设：恰恰相反，约克郡西区看似“落后”的小生产家庭制因能将早期预备与纺纱机械吸纳进既有作坊结构而实现快速扩张；而西英格兰高度资本化、专业分工的包买制却受制于自身滋生的社会文化体系——绅士呢商鄙视亲身管理工厂纪律，无产化工匠则凭借深厚行会团结持续抵制机械化推广——最终在1830年代陷入不可逆的衰落。
 
 ## 论证链条与经验依据（Reasoning & Evidence）
 1. **两地生产组织的根本分野**：据1806年议会特别委员会报告及地方档案，西英格兰（格洛斯特、威尔特、萨默塞特）由不超过数百名资本雄厚（1万–4万镑）的“绅士呢商（gentlemen clothiers）”作为总付款人全程掌控原料与成品，生产高度细分，工人丧失对成品的所有权，且入行当呢商需200–500镑资本，帮工几乎永无晋升可能（`ch01#L524-L671, L1134-L1175`）；约克郡西区则由超过3,500名拥有少量土地的独立小作坊主（master clothiers）自购羊毛、与家人及2–7名帮工并肩织布，经由利兹等公共织布厅直接卖给当场付现的商人，资本周转极快、帮工升任小作坊主门槛极低（`ch01#L672-L875, L1114-L1125`）。

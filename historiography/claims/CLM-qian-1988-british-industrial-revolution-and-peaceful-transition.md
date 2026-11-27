@@ -5,7 +5,7 @@ scholar: SCH-qian-chengdan
 work_title: "工业革命与英国工人阶级"
 publication_year: 1988
 source_tier: A
-local_source_path: "sources/monographs/qian_1988_industrial_revolution_working_class_zh/ch06_pages_151-175.md"
+local_source_path: "sources/monographs/qian_1988_industrial_revolution_working_class_zh/ch06_part2_ch04_03_peterloo_and_institutional_flexibility.md"
 original_pages: "Book pp. 58–77, 119–125, 160–162, 179–188, 219–243 (PDF pp. 67–86, 128–134, 169–171, 188–197, 228–252)"
 targets_cards:
   - CON-luddism
@@ -43,10 +43,10 @@ qualifies:
 ## 3. 原文直引（Verbatim Quote）
 
 > “英国始终不存在革命的形势，统治阶级从未把人民逼到非革命不可的死胡同中去。在这里，英国政治制度的灵活性起了很大作用。例如：人身保护法最多中止二三年，以后就自动恢复，对改革派的镇压虽然无情，但还未到残酷的地步，陪审团制度又往往能对他们起保护作用，政府不能随心所欲为所欲为；……反结社法虽然严厉，但由于中央政权相对虚弱，有些地方政府就变通执行，工人组织仍然合法存在，此外，集会、出版、言论、信仰的自由在多数情况下至少在表面上是受到尊重的——所有这些都使工人阶级的大部分认为和平变革的前途是存在的，因此不必链[OCR 校读：铤]而走险，发动革命，而情愿停留在法律允许的范围内进行活动。”
-> — 钱乘旦（1988/南京出版社版），第四章《孤军奋战（1800～1820）》，`Book pp. 161–162 / PDF pp. 170–171`（`sources/monographs/qian_1988_industrial_revolution_working_class_zh/ch06_pages_151-175.md#L640-L658`）
+> — 钱乘旦（1988/南京出版社版），第四章《孤军奋战（1800～1820）》，`Book pp. 161–162 / PDF pp. 170–171`（`sources/monographs/qian_1988_industrial_revolution_working_class_zh/ch06_part2_ch04_03_peterloo_and_institutional_flexibility.md#L316-L333`）
 
 > “结论：工业革命消灭了手工工人。前面说过：工人激进主义的阶级基础是手工工人。但如果这个基础没有了，工人激进运动也就必然失去存在的可能性。……由此可以得出结论：1850年以后逐步消失的是工人激进主义，而不是工人运动，1850年出现的是一次‘断裂’，而不是‘中断’，1850年开始的‘衡平时期’，不意味着工人运动的停顿，而意味着新旧两个主流的交替。1850年，对于英国工人运动来说，就是这样一个分水岭[OCR 校读：原 OCR 误作“分水龄”]。”
-> — 钱乘旦（1988/南京出版社版），《1850年以后（结束语）》，`Book pp. 242–243 / PDF pp. 251–252`（`sources/monographs/qian_1988_industrial_revolution_working_class_zh/ch10_pages_251-275.md#L33-L35, L62-L66`）
+> — 钱乘旦（1988/南京出版社版），《1850年以后（结束语）》，`Book pp. 242–243 / PDF pp. 251–252`（`sources/monographs/qian_1988_industrial_revolution_working_class_zh/ch09_conclusion_after_1850_rupture.md#L61-L95`）
 
 ## 4. 语境与方法论限定（Context & Limitations）
 

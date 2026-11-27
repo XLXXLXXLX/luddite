@@ -45,4 +45,4 @@ qualifies:
 > "And yet, before we hail this impressive crop of innovations as a ‘second industrial revolution’, let us not forget that it is so only in retrospect. For contemporaries, the major innovation consisted in the updating of the first industrial revolution by improvements in the tried technology of steam and iron: by steel and turbines. ... As yet the new industrial revolution reinforced rather than replaced the old one." `[Chapter 2 'An Economy Changes Gear', ch07_chapter_2.md#L169]`
 
 ## 语境说明与局限提示
-本论断依托 Bairoch、W. Arthur Lewis、Sidney Pollard、Hilgerdt 与 Alfred Chandler 等经济史成果，为 Braverman（1974）、Montgomery（1979）、Edwards（1979）与 Silver（2003）提供关键宏观校准：一方面它坐实了泰勒制与企业集中同源出 1873–96 利润挤压、英国金融城压倒本土工业（呼应 Perry Anderson 1987）以及 1899–1913 实际工资回落；另一方面它以 1914 前“严格泰勒制几无实装”与“新旧工业革命叠加而非骤替”的经验节制，防止将一战后全面泰勒—福特化与技术控制体制过早倒推至 1880–1914 年代。
+本论断依托 Bairoch、W. Arthur Lewis、Sidney Pollard、Hilgerdt 与 Alfred Chandler 等经济史成果，为 Braverman（1974）、Montgomery（1979）、Edwards（1979）与 Silver（2003）提供关键宏观校准：一方面它印证了泰勒制与企业集中同源出 1873–96 利润挤压、英国金融城压倒本土工业（呼应 Perry Anderson 1987）以及 1899–1913 实际工资回落；另一方面它以 1914 前“严格泰勒制几无实装”与“新旧工业革命叠加而非骤替”的经验节制，防止将一战后全面泰勒—福特化与技术控制体制过早倒推至 1880–1914 年代。
