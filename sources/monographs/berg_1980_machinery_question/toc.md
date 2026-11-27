@@ -2,24 +2,25 @@
 
 - **原始文件**: `The machinery question and the making of political economy, 1815 1848 (Berg, Maxine, 1950-).pdf`
 - **规整目录**: `sources/monographs/berg_1980_machinery_question`
-- **章节总数**: `16` | **总行数**: `19070` | **总字符数**: `980773` | **needs_ocr**: `false`
+- **章节总数**: `17` | **总行数**: `19118` | **总字符数**: `983825` | **needs_ocr**: `false`
 - **精读指引 (`close-reader`)**: 请直接按下方文件名使用 `read` 工具（`offset=1, limit=1800` 翻页）连续顺读整章，严禁使用 `grep` 断章取义。
 
 | 序号 | 章节文件 | 章节标题 | 页码/来源锚点 | 总行数 | 字符数 |
 | ---: | :--- | :--- | :--- | ---: | ---: |
-| 00 | `ch00_pages_1-25.md` | Pages 1-25 | `1-25` | `717` | `32635` |
-| 01 | `ch01_pages_26-50.md` | Pages 26-50 | `26-50` | `1092` | `62680` |
-| 02 | `ch02_pages_51-75.md` | Pages 51-75 | `51-75` | `1151` | `65196` |
-| 03 | `ch03_pages_76-100.md` | Pages 76-100 | `76-100` | `1157` | `63734` |
-| 04 | `ch04_pages_101-125.md` | Pages 101-125 | `101-125` | `1156` | `65964` |
-| 05 | `ch05_pages_126-150.md` | Pages 126-150 | `126-150` | `1175` | `65200` |
-| 06 | `ch06_pages_151-175.md` | Pages 151-175 | `151-175` | `1146` | `63699` |
-| 07 | `ch07_pages_176-200.md` | Pages 176-200 | `176-200` | `1181` | `65293` |
-| 08 | `ch08_pages_201-225.md` | Pages 201-225 | `201-225` | `1133` | `63506` |
-| 09 | `ch09_pages_226-250.md` | Pages 226-250 | `226-250` | `1152` | `63480` |
-| 10 | `ch10_pages_251-275.md` | Pages 251-275 | `251-275` | `1191` | `62448` |
-| 11 | `ch11_pages_276-300.md` | Pages 276-300 | `276-300` | `1116` | `60489` |
-| 12 | `ch12_pages_301-325.md` | Pages 301-325 | `301-325` | `1467` | `63632` |
-| 13 | `ch13_pages_326-350.md` | Pages 326-350 | `326-350` | `1119` | `61723` |
-| 14 | `ch14_pages_351-375.md` | Pages 351-375 | `351-375` | `1321` | `68324` |
-| 15 | `ch15_pages_376-400.md` | Pages 376-400 | `376-400` | `1796` | `52770` |
+| 00 | `ch00_frontmatter_and_preface.md` | Frontmatter, Contents & Preface | `pp. 1-14` | `247` | `5915` |
+| 01 | `ch01_introduction.md` | Introduction | `pp. 15-22` | `342` | `19656` |
+| 02 | `ch02_ch01_the_age_of_machinery.md` | Part I, Ch. 1: The age of machinery | `pp. 23-33` | `497` | `28114` |
+| 03 | `ch03_ch02_the_progress_of_the_machine.md` | Part I, Ch. 2: The progress of the machine | `pp. 34-45` | `510` | `29370` |
+| 04 | `ch04_ch03_the_advent_of_political_economy.md` | Part I, Ch. 3: The advent of political economy | `pp. 46-56` | `522` | `29492` |
+| 05 | `ch05_ch04_ricardos_chapter.md` | Part II, Ch. 4: Ricardo's chapter | `pp. 57-88` | `1451` | `82893` |
+| 06 | `ch06_ch05_political_economy_and_division_of_labour.md` | Part II, Ch. 5: Political economy and the division of labour | `pp. 89-124` | `1692` | `94058` |
+| 07 | `ch07_ch06_political_economy_and_capital.md` | Part II, Ch. 6: Political economy and capital | `pp. 125-158` | `1586` | `88736` |
+| 08 | `ch08_ch07_the_scientific_movement.md` | Part III, Ch. 7: The scientific movement (Mechanics' Institutes) | `pp. 159-192` | `1584` | `86976` |
+| 09 | `ch09_ch08_the_order_of_the_factory.md` | Part III, Ch. 8: The order of the factory (Babbage & Ure) | `pp. 193-216` | `1086` | `60641` |
+| 10 | `ch10_ch09_the_export_of_machinery.md` | Part IV, Ch. 9: The export of machinery | `pp. 217-239` | `1068` | `60201` |
+| 11 | `ch11_ch10_the_handloom_weavers.md` | Part IV, Ch. 10: The handloom weavers | `pp. 240-266` | `1286` | `67654` |
+| 12 | `ch12_ch11_tories.md` | Part V, Ch. 11: Tories | `pp. 267-282` | `713` | `37944` |
+| 13 | `ch13_ch12_radicals.md` | Part V, Ch. 12: Radicals (Artisan Press & Popular Political Economy) | `pp. 283-304` | `979` | `54158` |
+| 14 | `ch14_ch13_social_reformers.md` | Part V, Ch. 13: Social reformers (Owenism & Cooperative Socialism) | `pp. 305-328` | `1436` | `62044` |
+| 15 | `ch15_epilogue_engels_and_mill.md` | Epilogue: Beyond Machinery — Engels and Mill | `pp. 329-356` | `1248` | `68241` |
+| 16 | `ch16_bibliography_and_index.md` | Bibliography & Index | `pp. 357-400` | `2871` | `107732` |

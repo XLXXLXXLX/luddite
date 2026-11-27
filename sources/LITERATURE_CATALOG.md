@@ -1,28 +1,51 @@
 # 卢德运动与卢德主义：已规整馆藏文献总目录（`LITERATURE_CATALOG`）
 
-> 统计截至 `2026-11-24`（Batch C/D/E/F/G、霍布斯鲍姆全集专题与 Tilly 中文扫描本全量 RapidOCR 完结，已清除损坏 0 页文件 `wajcman_2004_technofeminism`）：共规整 **113 个文献目录**（含 `inbox/` 根目录及 `hobsbawm/`、`batch-e/`、`batch-f/`、`batch-g/` 子目录原件），**113/113 部（100%）均可直接供 `close-reader` 整章顺读**（已接入 `kb.py locate-chapters` FTS5 章节雷达，含全部 4 部已完成离线 RapidOCR 解锁的中文扫描经典：钱乘旦 1988、《技术的社会形成》、蒂利《社会运动》与《欧洲的抗争与民主》），**0 部 `needs_ocr` 隔离件**。
+> 统计截至 `2026-11-27`（新增 Batch J 好莱坞编剧工会 WGA 与演员工会 SAG-AFTRA 专项 35 个文献目录——含 7 部专著、5 篇论文/口述史及 23 份一手集体协议、章程、财报与官方指南/OCR 三折页）：全库共规整 **158 个文献目录**，**158/158 部（100%）均可直接供 `close-reader` 整章顺读**（已接入 `kb.py locate-chapters` FTS5 章节雷达），**0 部 `needs_ocr` 隔离件**。
 
 ---
 
-## 一、一手史料与早期文献汇编（`sources/primary/`，3 部，全部可精读）
+## 一、一手史料与早期文献汇编（`sources/primary/`，26 部，全部可精读）
 
 | Slug | 编者 / 著者 | 文献题名 | 信源级 | 章节数 | 字符数 | OCR 状态 |
 | :--- | :--- | :--- | :---: | ---: | ---: | :---: |
 | `binfield_2004_writings_of_the_luddites` | Kevin Binfield (ed.) | *Writings of the Luddites* (2004) | `S级` | 18 | 679,304 | 可精读 |
 | `tna_why_did_the_luddites_protest` | The National Archives (UK) | *Why did the Luddites protest?*（内含 TNA 一手档案转录件与教学说明） | `S级` | 1 | 29,551 | 可精读 |
 | `peel_1880_risings_of_the_luddites` | Frank Peel | *The Risings of the Luddites, Chartists and Plug-Drawers* (1880) | `B级` | 50 | 669,114 | 可精读 |
+| `wga_2023_mba_moa` | WGA / AMPTP | *2023 WGA Theatrical and Television Basic Agreement MOA* (2023-09-25) | `S级` | 7 | 209,983 | 可精读 |
+| `wga_2026_mba_moa` | WGA / AMPTP | *2026 WGA Theatrical and Television Basic Agreement MOA* (2026-05-02 生效) | `S级` | 5 | 103,286 | 可精读 |
+| `wga_screen_credits_manual_2021` | WGAW & WGAE | *Screen Credits Manual* (2021 现行官方手册) | `S级` | 1 | 62,816 | 可精读 |
+| `wgaw_constitution_2016` | Writers Guild of America, West | *WGAW Constitution and By-Laws* (2016) | `S级` | 3 | 175,613 | 可精读 |
+| `wgaw_working_rules` | Writers Guild of America, West | *WGAW Working Rules* | `S级` | 1 | 9,769 | 可精读 |
+| `wgae_constitution_2022` | Writers Guild of America, East | *WGAE Constitution and By-Laws* (2022) | `S级` | 3 | 129,567 | 可精读 |
+| `wgae_financial_statement_2024` | Writers Guild of America, East | *WGAE Audited Financial Statements FY2024* (2024) | `S级` | 1 | 38,717 | 可精读 |
+| `wga_2023_usco_ai_comment` | WGA | *Comments to U.S. Copyright Office on AI and Copyright* (2023) | `S级` | 1 | 18,024 | 可精读 |
+| `wga_sagaftra_2026_nyt_openai_amicus` | SAG-AFTRA, AFM, WGAW & WGAE | *Amicus Brief in In re OpenAI Copyright Infringement Litigation* (2026) | `S级` | 6 | 56,804 | 可精读 |
+| `sagaftra_constitution_2026` | SAG-AFTRA | *SAG-AFTRA Constitution*（2026 官网下载文本，PDF 扉页载修订日期为 `October 16, 2021`） | `S级` | 24 | 114,740 | 可精读 |
+| `sagaftra_merger_agreement_2012` | SAG & AFTRA | *SAG-AFTRA Merger Agreement* (2012) | `S级` | 2 | 63,680 | 可精读 |
+| `sagaftra_2023_moa` | SAG-AFTRA / AMPTP | *2023 TV/Theatrical Contracts Memorandum of Agreement* (2023) | `S级` | 6 | 312,829 | 可精读 |
+| `sagaftra_2026_moa` | SAG-AFTRA / AMPTP | *2026 TV/Theatrical Contracts Memorandum of Agreement* (2026) | `S级` | 7 | 357,769 | 可精读 |
+| `sagaftra_2025_ima_strike_suspension` | SAG-AFTRA / Game Companies | *2025 Interactive Media Agreement Strike Suspension Agreement* (2025-06-11) | `S级` | 1 | 4,178 | 可精读 |
+| `wga_separated_rights_guide` | WGA | *Understanding Separated Rights*（官方权益指南） | `B级` | 2 | 56,028 | 可精读 |
+| `wga_writers_and_ai_guide` | WGA | *Writers and Artificial Intelligence*（会员与公众指引） | `B级` | 1 | 4,107 | 可精读 |
+| `sagaftra_2023_ai_tvth` | SAG-AFTRA | *2023 TV/Theatrical Contracts: Artificial Intelligence Overview* | `B级` | 1 | 4,278 | 可精读 |
+| `sagaftra_2023_summary` | SAG-AFTRA | *Summary of 2023 TV/Theatrical Contracts Tentative Agreement* | `B级` | 1 | 65,949 | 可精读 |
+| `sagaftra_2025_ima_summary` | SAG-AFTRA | *2025 Interactive Media (Video Game) Agreement Summary* (2025) | `B级` | 1 | 27,717 | 可精读 |
+| `sagaftra_2026_summary` | SAG-AFTRA | *Summary of 2026 TV/Theatrical Contracts Tentative Agreement* (2026) | `B级` | 1 | 57,698 | 可精读 |
+| `sagaftra_2026_ai_explainer` | SAG-AFTRA | *2026 TV/Theatrical AI Explainer Flyer*（RapidOCR 文本层嵌入） | `B级` | 1 | 2,776 | 可精读 (OCR) |
+| `sagaftra_2026_digital_replicas_explainer` | SAG-AFTRA | *2026 Digital Replicas Explainer Flyer*（RapidOCR 文本层嵌入） | `B级` | 1 | 2,268 | 可精读 (OCR) |
+| `sagaftra_2026_synthetic_performers_explainer` | SAG-AFTRA | *2026 Synthetic Performers Explainer Flyer*（RapidOCR 文本层嵌入） | `B级` | 1 | 1,781 | 可精读 (OCR) |
 
 ---
 
-## 二、学术专著与古典政治经济学/管理学原典（`sources/monographs/`，87 部，全部可精读）
+## 二、学术专著与古典政治经济学/管理学原典（`sources/monographs/`，104 部，全部可精读）
 
-### 2.1 可直接精读专著与原典（87 部）
+### 2.1 可直接精读专著与原典（104 部）
 
 | Slug | 著者 | 书名 | 信源级 | 章节数 | 字符数 | 核心议题标签 |
 | :--- | :--- | :--- | :---: | ---: | ---: | :--- |
 | `hobsbawm_1964_labouring_men` | Eric J. Hobsbawm | *Labouring Men: Studies in the History of Labour* (1964，含 1952《机器破坏者》原典) | `A级` | 22 | 1,008,744 | 以暴动行集体谈判、两类毁机、习惯与工资 |
 | `hobsbawm_rude_1969_captain_swing` | Eric Hobsbawm & George Rudé | *Captain Swing* (1969 / Verso 2014) | `A级` | 30 | 737,146 | 1830斯温暴动、脱粒机破坏、乡村劳工抗争、习惯与济贫法 |
-| `randall_1991_before_the_luddites` | Adrian Randall | *Before the Luddites: Custom, Community and Machinery in the English Woollen Industry, 1776–1809* (1991) | `A级` | 14 | 848,986 | 前卢德毛纺抵抗、工业道德经济、区域结构分化 |
+| `randall_1991_before_the_luddites` | Adrian Randall | *Before the Luddites: Custom, Community and Machinery in the English Woollen Industry, 1776–1809* (1991) | `A级` | 12 | 851,367 | 前卢德毛纺抵抗、工业道德经济、区域结构分化 |
 | `randall_2006_riotous_assemblies` | Adrian Randall | *Riotous Assemblies: Popular Protest in Hanoverian England* (2006) | `A级` | 16 | 1,172,881 | 前卢德抗议、工业道德经济 |
 | `sale_1995_rebels_against_the_future` | Kirkpatrick Sale | *Rebels Against the Future* (1995) | `A级` | 14 | 684,718 | 1990s 生态反工业新卢德主义代表作 |
 | `navickas_2009_loyalism_and_radicalism_lancashire` | Katrina Navickas | *Loyalism and Radicalism in Lancashire, 1798–1815* (2009) | `A级` | 16 | 709,572 | 兰开夏工会、1808最低工资、卢德与激进交叠 |
@@ -30,18 +53,18 @@
 | `tilly_2004_contention_and_democracy_en` | Charles Tilly | *Contention and Democracy in Europe, 1650–2000* (2004，替代中文扫描本) | `A级` | 18 | 413,854 | 欧洲抗争与民主长时段比较 |
 | `tilly_2004_social_movements_en` | Charles Tilly | *Social Movements, 1768–2004* (2004，替代中文扫描本) | `A级` | 9 | 400,240 | 现代社会运动剧目演进 |
 | `tilly_1995_popular_contention_great_britain` | Charles Tilly | *Popular Contention in Great Britain, 1758–1834* (1995) | `A级` | 20 | 1,107,556 | 抗争剧目转型、定量事件目录 |
-| `thompson_ep_1963_making_english_working_class_zh` | E. P. Thompson | 《英国工人阶级的形成》（EPUB 全本，第 14 章《替天行道》为核心） | `A级` | 22 | 696,514 | 阶级形成、卢德准起义/政治文化解释 |
+| `thompson_ep_1963_making_english_working_class_zh` | E. P. Thompson | 《英国工人阶级的形成》（EPUB 全本，第 14 章《替天行道》为核心） | `A级` | 39 | 697,841 | 阶级形成、卢德准起义/政治文化解释 |
 | `thomis_1970_the_luddites` | Malcolm I. Thomis | *The Luddites: Machine-Breaking in Regency England* (1970) | `A级` | 8 | 395,180 | 经典卢德、实证修正派 |
 | `thompson_ep_1991_customs_in_common_zh` | E. P. Thompson | 《共有的习惯：18世纪英国的平民文化》 | `A级` | 16 | 547,223 | 道德经济、时间纪律、习惯法 |
 | `jones_2006_against_technology` | Steven E. Jones | *Against Technology: From the Luddites to Neo-Luddism* (2006) | `A级` | 12 | 635,244 | 概念史、语义漂移、新卢德主义 |
 | `noble_1984_forces_of_production` | David F. Noble | *Forces of Production: A Social History of Industrial Automation* (1984) | `A级` | 26 | 1,242,479 | 数控机床自动化、生产控制设计、技术路线选择 |
 | `noble_1995_progress_without_people` | David F. Noble | *Progress Without People: In Defense of Luddism* (1995) | `A级` | 7 | 429,898 | 技术政治、反进步意识形态 |
-| `berg_1980_machinery_question` | Maxine Berg | *The Machinery Question and the Making of Political Economy, 1815–1848* (1980) | `A级` | 16 | 980,773 | 政治经济学机器问题、李嘉图论战、早期工业技术争议 |
+| `berg_1980_machinery_question` | Maxine Berg | *The Machinery Question and the Making of Political Economy, 1815–1848* (1980) | `A级` | 17 | 983,825 | 政治经济学机器问题、李嘉图论战、早期工业技术争议 |
 | `calhoun_1982_question_of_class_struggle` | Craig Calhoun | *The Question of Class Struggle: Social Foundations of Popular Radicalism during the Industrial Revolution* (1982) | `A级` | 20 | 950,285 | 汤普森批判、社区传统与激进主义根基、反动激进主义 |
 | `edwards_1979_contested_terrain` | Richard Edwards | *Contested Terrain: The Transformation of the Workplace in the Twentieth Century* (1979) | `A级` | 16 | 224,374 | 车间控制模式（简单/技术/科层控制）、分割劳动力市场 |
 | `burawoy_1979_manufacturing_consent` | Michael Burawoy | *Manufacturing Consent: Changes in the Labor Process under Monopoly Capitalism* (1979) | `A级` | 11 | 612,599 | 制造同意、赶工博弈、车间内部国家与内部劳动力市场 |
 | `burawoy_1979_manufacturing_consent_zh` | Michael Burawoy (李荣荣译) | 《制造同意：垄断资本主义劳动过程的变迁》（商务印书馆，2008） | `A级` | 25 | 258,418 | 汉译学术名著、劳动过程理论、芝加哥机械厂车间民族志 |
-| `zuboff_1988_age_of_smart_machine` | Shoshana Zuboff | *In the Age of the Smart Machine: The Future of Work and Power* (1988) | `A级` | 20 | 1,164,685 | 信息技术控制、自动化 vs 信息化、智力技能分化 |
+| `zuboff_1988_age_of_smart_machine` | Shoshana Zuboff | *In the Age of the Smart Machine: The Future of Work and Power* (1988) | `A级` | 14 | 1,167,264 | 信息技术控制、自动化 vs 信息化、智力技能分化 |
 | `benanav_2020_automation_and_the_future_of_work` | Aaron Benanav | *Automation and the Future of Work* (2020) | `A级` | 14 | 294,493 | 自动化神话批判、去工业化与劳动力需求停滞 |
 | `jones_2021_work_without_the_worker` | Phil Jones | *Work Without the Worker: Labour in the Age of Platform Capitalism* (2021) | `A级` | 15 | 244,699 | 平台资本主义、微工作与伪自动化、幽灵劳动 |
 | `mueller_2021_breaking_things_at_work` | Gavin Mueller | *Breaking Things at Work* (2021) | `A级` | 12 | 325,023 | 阶级卢德主义、数字自动化 |
@@ -68,7 +91,7 @@
 | `bonnell_1983_roots_of_rebellion` | Victoria E. Bonnell | *Roots of Rebellion: Workers' Politics and Organizations in St. Petersburg and Moscow, 1900–1914* (1983) | `A级` | 24 | 1,403,947 | 跨国阶级比较、沙俄工匠与产业工人自发反抗与组织化 |
 | `bohstedt_1983_riots_community_politics` | John Bohstedt | *Riots and Community Politics in England and Wales, 1790–1810* (1983) | `A级` | 18 | 832,490 | 骚乱与社区政治、地方权力博弈、工业骚乱与粮食暴动因果机制 |
 | `bailey_1998_luddite_rebellion` | Brian Bailey | *The Luddite Rebellion* (1998) | `A级` | 9 | 462,034 | 1811–1817三郡卢德武装冲突实证档案复原、法庭审判与间谍网络（W-018） |
-| `qian_1988_industrial_revolution_working_class_zh` | 钱乘旦 | 《工业革命与英国工人阶级》（1988，已完成 RapidOCR 全本解锁） | `A级` | 13 | 241,091 | 中文英国史经典、工业革命与工人阶级形成、卢德运动与议会改革 |
+| `qian_1988_industrial_revolution_working_class_zh` | 钱乘旦 | 《工业革命与英国工人阶级》（1988，已完成 RapidOCR 全本解锁） | `A级` | 13 | 245,525 | 中文英国史经典、工业革命与工人阶级形成、卢德运动与议会改革 |
 | `williams_mackenzie_social_shaping_technology_zh` | Robin Williams 等 / 殷登祥译 | 《技术的社会形成》（已完成 RapidOCR 全本解锁；英文原生版仍为 `mackenzie_wajcman_1999_social_shaping_technology`） | `A级` | 22 | 458,483 | 中文 STS 文集、技术的社会形成、技术决定论批判 |
 | `pollard_1965_genesis_of_modern_management` | Sidney Pollard | *The Genesis of Modern Management: A Study of the Industrial Revolution in Great Britain* (1965) | `A级` | 14 | 877,842 | 早期工厂管理、劳动纪律与管理人员起源 |
 | `polanyi_1944_great_transformation` | Karl Polanyi | *The Great Transformation* (1944 / Beacon 2001) | `A级` | 88 | 866,664 | 劳动力商品化、斯平汉姆兰法、社会双向保护运动 |
@@ -86,7 +109,7 @@
 | `rosenblat_2018_uberland` | Alex Rosenblat | *Uberland* (University of California Press, 2018) | `A级` | 17 | 569,856 | 网约车算法管理、一线司机民族志 |
 | `roberts_2019_behind_the_screen` | Sarah T. Roberts | *Behind the Screen* (Yale UP, 2019) | `A级` | 12 | 463,009 | 商业内容审核、隐形劳动民族志 |
 | `cant_2019_riding_for_deliveroo` | Callum Cant | *Riding for Deliveroo* (Polity, 2019) | `A级` | 14 | 336,895 | 英国外卖骑手工人调查、罢工与算法控制 |
-| `hammond_1919_skilled_labourer` | J. L. Hammond & Barbara Hammond | *The Skilled Labourer, 1760–1832* (1919，IA 公有领域 OCR EPUB) | `A级` | 17 | 1,036,357 | 熟练工匠、卢德与内政部档案、汤普森/霍布斯鲍姆论战原典 |
+| `hammond_1919_skilled_labourer` | J. L. Hammond & Barbara Hammond | *The Skilled Labourer, 1760–1832* (1919，IA 公有领域 OCR EPUB) | `A级` | 14 | 1,036,074 | 熟练工匠、卢德与内政部档案、汤普森/霍布斯鲍姆论战原典 |
 | `hammond_1911_village_labourer` | J. L. Hammond & Barbara Hammond | *The Village Labourer, 1760–1832* (1911 / 1912 2nd imp.，IA 公有领域 EPUB) | `A级` | 17 | 1,078,777 | 圈地程序、乡村劳工、1830 最后一次劳工暴动 |
 | `harvey_1982_limits_to_capital` | David Harvey | *The Limits to Capital* (1982 / 2006 Verso 原生 EPUB) | `A级` | 22 | 1,492,854 | 固定资本、金融与空间修复、地理不平衡发展 |
 | `hobsbawm_1962_age_of_revolution_en` | Eric J. Hobsbawm | *The Age of Revolution: 1789–1848* (1962，英文原生 EPUB) | `A级` | 27 | 941,578 | 双元革命、工业革命宏观脉络（英文原版对勘） |
@@ -105,12 +128,29 @@
 | `taylor_1911_scientific_management` | Frederick Winslow Taylor | *The Principles of Scientific Management* (1911，Project Gutenberg 公有领域 EPUB) | `S级` | 3 | 226,961 | 科学管理、系统怠工（soldiering）、构想与执行分离原典 |
 | `smith_1776_wealth_of_nations` | Adam Smith | *An Inquiry into the Nature and Causes of the Wealth of Nations* (1776，Standard Ebooks 公有领域 EPUB) | `S级` | 45 | 2,522,383 | 制针厂分工、雇主默契结社、分工致工人心智麻木原典 |
 | `hammond_1917_town_labourer` | J. L. Hammond & Barbara Hammond | *The Town Labourer, 1760–1832: The New Civilisation* (1917，IA 公有领域 EPUB) | `A级` | 14 | 737,708 | 城镇劳工、新工厂纪律、反工会战争与“两个民族”（补齐哈蒙德三部曲） |
-| `mill_1848_principles_political_economy` | John Stuart Mill | *Principles of Political Economy* (1848; OLL Ashley 1909 未删节版 EPUB) | `S级` | 6 | 2,768,056 | 流动/固定资本转化、停滞状态与“机械发明未减轻劳役”经典命题 |
+| `mill_1848_principles_political_economy` | John Stuart Mill | *Principles of Political Economy* (1848; OLL Ashley 1909 未删节版 EPUB) | `S级` | 24 | 2,772,788 | 流动/固定资本转化、停滞状态与“机械发明未减轻劳役”经典命题 |
 | `marx_1867_capital_vol1_pd` | Karl Marx | *Capital: A Critique of Political Economy, Volume I* (1867; MIA Moore-Aveling 1887 公有领域全本 EPUB) | `S级` | 51 | 2,084,403 | 机器与大工业、补偿理论批判、所谓原始积累与血腥立法全本 |
+| `wajcman_2004_technofeminism` | Judy Wajcman | *TechnoFeminism* (Polity Press, 2004，英文原生 EPUB) | `A级` | 10 | 286,228 | 女性主义 STS、性别与技术的相互构成、赛博女性主义物质化批判 |
+| `horn_2006_path_not_taken` | Jeff Horn | *The Path Not Taken: French Industrialization in the Age of Revolution, 1750–1830* (MIT Press, 2006，英文原生 PDF) | `A级` | 18 | 918,458 | 英法工业化分流、底层毁机威慑（“另一种大恐惧”）、沙普塔尔产业政策 |
+| `pasquinelli_2023_eye_of_the_master` | Matteo Pasquinelli | *The Eye of the Master: A Social History of Artificial Intelligence* (Verso, 2023，英文原生 EPUB) | `A级` | 18 | 596,835 | 巴贝奇心智分工、马克思自动机、感知机与神经网络劳动社会史 |
+| `delfanti_2021_the_warehouse` | Alessandro Delfanti | *The Warehouse: Workers and Robots at Amazon* (Pluto Press, 2021，英文原生 PDF) | `A级` | 13 | 444,068 | 亚马逊仓库、条码与混沌存储、增强型专制主义与跨国工人抗争 |
+| `jarrige_2016_technocritiques_fr` | François Jarrige | *Technocritiques: Du refus des machines à la contestation des technosciences* (La Découverte, 2016 2e éd.，法文原生 EPUB) | `A级` | 44 | 1,242,792 | 18 世纪至今全球反机器抗争、浪漫/生态批判与技术宿命论通史 |
+| `hao_2025_empire_of_ai` | Karen Hao | *Empire of AI: Dreams and Nightmares in Sam Altman's OpenAI* (Penguin Press, 2025，英文原生 EPUB) | `B级` | 49 | 1,127,811 | 超大规模算力扩张、智利与美国反数据中心水电抗争、全球南方标注劳工调查 |
+| `bender_hanna_2025_the_ai_con` | Emily M. Bender & Alex Hanna | *The AI Con: How to Fight Big Tech's Hype and Create the Future We Want* (Harper, 2025，英文原生 EPUB) | `A级` | 16 | 643,438 | 生成式 AI 炒作与末日论双向批判、职场去技能化、算力资源消耗与拒绝指南 |
+| `mcquillan_2022_resisting_ai` | Dan McQuillan | *Resisting AI: An Anti-fascist Approach to Artificial Intelligence* (Bristol UP, 2022，英文原生 EPUB) | `A级` | 14 | 398,708 | 算法紧缩与统计暴力、去计算化（de-computing）、工人委员会与民众评议会 |
+| `narayanan_kapoor_2024_ai_snake_oil` | Arvind Narayanan & Sayash Kapoor | *AI Snake Oil: What Artificial Intelligence Can Do, What It Can't, and How to Tell the Difference* (Princeton UP, 2024，英文原生 EPUB) | `A级` | 15 | 641,883 | 预测型 AI 失效证伪、生成式 AI 边界、生存风险（x-risk）转移监管批判 |
+| `klein_thompson_2025_abundance` | Ezra Klein & Derek Thompson | *Abundance* (Avid Reader Press / Simon & Schuster, 2025，英文原生 EPUB) | `B级` | 16 | 542,894 | 民主党“丰裕议程”、1970s 环评否决点批判、清洁电网与科技基础设施加速建设 |
+| `banks_2015_the_writers` | Miranda J. Banks | *The Writers: A History of American Screenwriters and Their Guild* (Rutgers UP, 2015) | `A级` | 18 | 825,846 | SWG/WGA 百年史、署名权、分离权利与创意劳工组织 |
+| `fisk_2016_writing_for_hire` | Catherine L. Fisk | *Writing for Hire: Unions, Hollywood, and Madison Avenue* (Harvard UP, 2016) | `A级` | 19 | 794,546 | 雇佣创作（work-for-hire）、版权剥夺与好莱坞集体谈判法史 |
+| `fortmueller_2021_below_the_stars` | Kate Fortmueller | *Below the Stars: How the Labor of Working Actors and Extras Shapes Media Production* (UT Press, 2021) | `A级` | 9 | 550,614 | 职业演员与群演不稳定劳动、SEG/SAG/AFTRA 分层与数字媒介冲击 |
+| `prindle_1988_politics_of_glamour` | David F. Prindle | *The Politics of Glamour: Ideology and Democracy in the Screen Actors Guild* (U of Wisconsin Press, 1988) | `A级` | 12 | 652,599 | SAG 内部派系政治、明星 vs 普通会员分层与冷战民主机制 |
+| `horne_2001_class_struggle_in_hollywood` | Gerald Horne | *Class Struggle in Hollywood, 1930–1950: Moguls, Mobsters, Stars, Reds, & Trade Unionists* (UT Press, 2001) | `A级` | 17 | 846,240 | 好莱坞工会大战（CSU vs IATSE）、SAG 与冷战黑名单重组 |
+| `segrave_2009_film_actors_organize` | Kerry Segrave | *Film Actors Organize: Union Formation Efforts in America, 1912–1937* (McFarland, 2009) | `A级` | 16 | 531,292 | 1912–1937 电影演员早期组建尝试与 1933 SAG 创立突围 |
+| `littleton_2012_tv_on_strike` | Cynthia Littleton | *TV on Strike: Why Hollywood Went to War over the Internet* (Syracuse UP, 2012) | `B级` | 4 | 660,945 | 2007–2008 WGA 百日罢工、新媒体重播权谈判与好莱坞罢工纪实 |
 
 ---
 
-## 三、同行评议期刊论文与开放获取工作论文（`sources/articles/`，23 篇，全部可精读）
+## 三、同行评议期刊论文与开放获取工作论文（`sources/articles/`，28 篇，全部可精读）
 
 | Slug | 著者 | 论文题名 | 信源级 | 章节数 | 字符数 | 核心议题标签 |
 | :--- | :--- | :--- | :---: | ---: | ---: | :--- |
@@ -137,3 +177,8 @@
 | `brynjolfsson_li_raymond_2023_generative_ai_at_work` | Erik Brynjolfsson, Danielle Li & Lindsey Raymond | *Generative AI at Work* (arXiv:2304.11771v2, Nov 2024 开放全文；*QJE* 2025) | `A级` | 16 | 203,374 | 5,172 名客服准实验、新手效率大增（技能压缩）与隐性知识编码化 |
 | `autor_2024_applying_ai_middle_class` | David H. Autor | *Applying AI to Rebuild Middle Class Jobs* (NBER Working Paper 32140, Feb 2024 公开工作论文全文) | `A级` | 1 | 58,319 | AI 民主化专业判断假设、中等技能工作重建与价值稀释风险 |
 | `ilo_2023_wp96_generative_ai_and_jobs` | Paweł Gmyrek, Janine Berg & David Bescond (ILO) | *Generative AI and Jobs: A global analysis of potential effects on job quantity and quality* (ILO Working Paper 96, Aug 2023, CC-BY 4.0) | `A级` | 3 | 119,423 | 全球增强暴露高于替代暴露、文书岗性别不对称与高低收入国分化 |
+| `fortmueller_2016_sag_aftra_merger` | Kate Fortmueller | *Gendered Labor, Race, and the 2012 SAG-AFTRA Merger* (*HJFRT*, 2016) | `A级` | 1 | 50,454 | 2012 SAG-AFTRA 合并谈判史、性别与种族职业分层整合 |
+| `banks_2010_picket_line_online` | Miranda J. Banks | *The Picket Line Online: Creative Labor, Digital Activism, and the 2007–2008 Writers Guild of America Strike* (*Popular Communication*, 2010) | `A级` | 1 | 52,585 | 2007–08 WGA 罢工中的线上动员、数字纠察与粉丝联盟 |
+| `svelch_2020_recasting_life_is_strange` | Jan Švelch | *Recasting the Performer: The 2016–2017 SAG-AFTRA Video Game Strike and Life is Strange* (*Games and Culture*, 2020) | `A级` | 1 | 57,192 | 2016–17 游戏配音罢工、IMA 二次报酬与替换风险 |
+| `ertan_2021_social_networks_hollywood_writers_strike` | Güneş Ertan | *Social Networks and Collective Action: The 2007–2008 Hollywood Writers' Strike* (2021) | `A级` | 14 | 99,974 | 2007–08 编剧罢工团结网络与组织协调结构实证 |
+| `lawson_1977_organizing_screen_writers_guild` | John Howard Lawson (interviewer: Carol Easton) | *Organizing the Screen Writers Guild* (UCLA Oral History, 1977) | `B级` | 9 | 52,362 | 1933 SWG 首任主席建会经过与早期制片厂冲突口述史 |
