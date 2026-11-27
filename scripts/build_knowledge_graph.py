@@ -12,6 +12,7 @@ from __future__ import annotations
 import collections
 import glob
 import json
+import math
 import os
 import re
 from pathlib import Path
@@ -409,6 +410,114 @@ RELATION_ZH = {
     "spatial-manifestation": "地方具体表现",
     "tactical-evolution": "手段演变",
     "transatlantic-contrast": "欧美规制对照",
+    # Wave 17 added relation types (107)
+    "agrarian-grievance": "土地剥夺诉求",
+    "ai-and-pension-bargaining": "AI 与养老金谈判",
+    "ai-and-pension-restructuring": "AI 边界与养老金重组",
+    "armed-adversary": "武装交锋对手",
+    "banned-and-redirected": "取缔与地下合流",
+    "bargained-deployment": "协议约束技术部署",
+    "biometric-and-voice-guardrail": "生物特征与声音护栏",
+    "bodily-integrity-and-exclusion": "身体同意与内部分层",
+    "co-striker": "并肩罢工方",
+    "coercive-containment": "武力遏制",
+    "collective-bargaining-adversary": "集体谈判对手",
+    "comparative-typology": "比较类型界定",
+    "conceptual-bridge": "概念先声与桥梁",
+    "constitutional-organizer": "宪政请愿组织者",
+    "contested-doctrine-in": "学说争夺场域",
+    "contractual-ai-compromise": "契约 AI 妥协边界",
+    "contractual-ai-regulation": "契约 AI 规制",
+    "contractual-governance-model": "集体契约治理模式",
+    "convergent-diagnosis": "会聚诊断",
+    "coordinated-by": "跨区协调组织",
+    "coordinated-with": "军政密谋协同",
+    "corporate-innovation-rhetoric": "商业创新修辞",
+    "craft-autonomy-defense": "技艺自主防御",
+    "craft-resistance-against": "工匠技艺抵制",
+    "critical-qualification": "批判性边界限定",
+    "cross-union-coalition": "跨工会联盟",
+    "data-opacity-and-synthetic-use": "数据黑箱与合成替身",
+    "deployed-against": "派兵弹压",
+    "digital-and-star-leverage": "明星与数字动员杠杆",
+    "digital-voice-commodification": "数字语音商品化",
+    "direct-precursor-to": "直接先声",
+    "dual-track-repertoire": "双轨交替抗争剧目",
+    "employed-by": "秘密雇用",
+    "employer-coalition-party": "资方谈判联盟方",
+    "employer-counterparty": "资方谈判对手",
+    "epistemic-forerunner": "认识论先驱",
+    "exhaustion-of-legal-redress": "合法救济穷尽",
+    "exposed-in": "身份败露地",
+    "foundational-prototype": "管理原型先声",
+    "guarded-ai-negotiation": "分项护栏式 AI 谈判",
+    "guild-honor-and-closure": "行会名誉与行业闭合",
+    "historical-lineage": "历史谱系延续",
+    "historical-lineage-and-rupture": "谱系延续与断裂之争",
+    "ideological-arena-for": "意识形态传播场域",
+    "ideological-counter-to": "意识形态反制",
+    "ideological-interplay": "意识形态互动",
+    "ideological-reconfiguration": "意识形态重构",
+    "ima-strike-leader": "游戏互动媒体罢工主导方",
+    "institutional-precursor": "制度变革先声",
+    "institutional-threshold": "制度门槛切换",
+    "intellectual-affinity": "思想共鸣",
+    "internal-critique": "学科内部批判",
+    "intervened-in": "跨区司法介入",
+    "judgment-displacement-warning": "判断力取代预警",
+    "key-figure-in": "关键转折人物",
+    "labor-cost-and-flexibility": "用工成本与灵活用工压缩",
+    "labor-guardrail-comparison": "劳动护栏比较样本",
+    "lead-striker-bargainer": "首轮罢工与谈判主导方",
+    "led-assault": "率众夜袭",
+    "legal-loophole-and-constraint": "法律夹缝与庇护",
+    "licensing-and-data-counter": "许可通知与数据披露反制",
+    "local-commander-in": "地方网络组织者",
+    "mass-mobilization-vehicle": "大众动员载体",
+    "militant-offshoot-of": "激进地方分支",
+    "mobilization-and-defeat": "规模动员与议会受挫",
+    "mobilization-nexus": "动员交汇枢纽",
+    "modular-strike-repertoire": "模块化现代罢工剧目",
+    "negotiates-ima-strike": "主导游戏媒体谈判",
+    "oathing-and-reform-corridor": "宣誓与改革走廊",
+    "occupational-homology": "职业构成同源",
+    "office-extension": "白领办公分工延伸",
+    "organizational-incubator": "组织孵化器",
+    "parallel-craft-network": "并行工匠与政治网络",
+    "parallel-sectoral-strike": "平行行业赛道罢工",
+    "plebeian-stronghold": "平民改革基地",
+    "political-ideology": "政治纲领与路线张力",
+    "politicization-boundary": "政治化连续性边界",
+    "politicization-feedback": "请愿受挫催化政治化",
+    "post-luddite-aftermath": "后卢德激进余波",
+    "post-repeal-context": "废法后制度重组语境",
+    "postwar-precursor": "战后技术批判先驱",
+    "precarious-performer-protection": "零工演员与声优保护",
+    "primary-initiator": "首要罢工发起方",
+    "provoked-rising-in": "诱发武装起义地区",
+    "pursued-by": "遭其追捕",
+    "rebuffed-in": "遭冷淡抵制地区",
+    "reform-and-insurrection-turn": "请愿平息与禁会后起义转向",
+    "regional-split-in": "地方路线分裂",
+    "regional-stronghold": "主要区域依托",
+    "relational-dialogue": "跨派理论对话",
+    "repertoire-reclassification": "抗争剧目重分类",
+    "repertoire-transition": "抗争剧目转型",
+    "repression-shift": "镇压体制转换",
+    "revised-concept-via": "概念边界修正",
+    "sectoral-continuation": "跨赛道规则延续",
+    "stratified-labor-for": "工人分层与纪律筛选",
+    "structural-positioning": "结构定位与量化边界",
+    "suppressed-via": "援引该法镇压",
+    "surveilled-and-prosecuted": "监控与司法检控",
+    "tactical-alternation-case": "策略反相交替样本",
+    "tactical-mutation": "隐蔽抗争形态演变",
+    "tested-boundary-of": "检验道德经济红线",
+    "theoretical-ally-of": "理论呼应",
+    "transitional-interstice": "剧目过渡夹层",
+    "tried-and-executed-at": "受审并伏法",
+    "underground-bridge": "地下延续桥梁",
+    "voice-synthesis-governance": "合成语音与提示词规制",
 }
 
 ERA_TITLES = {
@@ -447,6 +556,11 @@ _LATEX_EXACT = (
     (r"$\rho=20\%$", "ρ = 20%"),
     (r"$\rho=35\%$", "ρ = 35%"),
     (r"$\rho=50\%$", "ρ = 50%"),
+    (r"$\rho=0.8124^{***}$", "ρ = 0.8124***"),
+    (r"$\rho$", "ρ"),
+    (r"$\le 3$", "≤ 3"),
+    (r"$R^2 = 0.45\text{–}0.46$", "R² = 0.45–0.46"),
+    (r"$R^2=0.45\text{–}0.46$", "R² = 0.45–0.46"),
     (r"$\Gamma(I,N)$", "Γ(I, N)"),
     (r"$Y=F(A_K K, A_L L)$", "Y = F(A_K·K, A_L·L)"),
     (r"$Y = F(A_K K, A_L L)$", "Y = F(A_K·K, A_L·L)"),
@@ -495,6 +609,9 @@ def clean_prose(text: str) -> str:
     s = re.sub(r"见\s*2\.2\s*与\s*\[?T3\]?", "", s)
     s = re.sub(r"\[?T[123]\]?", "", s)
     s = re.sub(r"(?:CLM|DEB|CON|EVT|POL|PER|ORG|INS|LOC|CAS|THE|SCH)-[a-z0-9-]+", "", s)
+    s = re.sub(r"(?<![A-Za-z])Wave\s*\d+[A-Z]?(?:[–-]\d+[A-Z]?)?\s*", "", s)
+    s = re.sub(r"量化微序列", "定量数据", s)
+    s = re.sub(r"微序列", "定量序列", s)
     s = re.sub(r"[（(]\s*[、,，；;]*\s*[)）]", "", s)
     s = re.sub(r"[（(][、,，；;\s]*[：:]", "：", s)
     s = re.sub(r"^>\s*", "", s, flags=re.M)
@@ -553,15 +670,110 @@ def rel_to_zh(rel: str) -> str:
 
 def rel_group(rel: str) -> str:
     r = rel.lower()
-    if any(k in r for k in ("contrast", "comparison", "antonym", "rebut", "contest", "collision", "mirror", "tension", "rupture", "diverg")):
+    if any(
+        k in r
+        for k in (
+            "contrast",
+            "comparison",
+            "antonym",
+            "rebut",
+            "contest",
+            "collision",
+            "mirror",
+            "tension",
+            "rupture",
+            "diverg",
+            "adversary",
+            "counter",
+            "critique",
+            "qualification",
+            "split",
+            "exclusion",
+        )
+    ):
         return "contrast"
-    if any(k in r for k in ("repress", "suppress", "garrison", "criminal", "prosecut", "monitor", "jail", "spy", "assault", "enclosure", "squeeze")):
+    if any(
+        k in r
+        for k in (
+            "repress",
+            "suppress",
+            "garrison",
+            "criminal",
+            "prosecut",
+            "monitor",
+            "jail",
+            "spy",
+            "assault",
+            "enclosure",
+            "squeeze",
+            "banned",
+            "coercive",
+            "deployed",
+            "pursued",
+            "provok",
+            "executed",
+            "tried-and",
+        )
+    ):
         return "repression"
-    if any(k in r for k in ("theory", "analyt", "model", "complement", "mechanism", "critique", "vindication", "interpret", "determin")):
+    if any(
+        k in r
+        for k in (
+            "theory",
+            "analyt",
+            "model",
+            "complement",
+            "mechanism",
+            "vindication",
+            "interpret",
+            "determin",
+            "typology",
+            "conceptual",
+            "diagnosis",
+            "epistemic",
+            "doctrine",
+            "rhetoric",
+            "prototype",
+        )
+    ):
         return "theory"
-    if any(k in r for k in ("institut", "policy", "legal", "charter", "petition", "regul", "statut", "jurisdict")):
+    if any(
+        k in r
+        for k in (
+            "institut",
+            "policy",
+            "legal",
+            "charter",
+            "petition",
+            "regul",
+            "statut",
+            "jurisdict",
+            "bargain",
+            "contractual",
+            "governance",
+            "guardrail",
+            "licensing",
+            "repeal",
+            "redress",
+        )
+    ):
         return "institution"
-    if any(k in r for k in ("spatial", "arena", "site", "located", "theater", "pennine", "rural", "regional")):
+    if any(
+        k in r
+        for k in (
+            "spatial",
+            "arena",
+            "site",
+            "located",
+            "theater",
+            "pennine",
+            "rural",
+            "regional",
+            "stronghold",
+            "corridor",
+            "exposed-in",
+        )
+    ):
         return "space"
     return "lineage"
 
@@ -612,8 +824,17 @@ def parse_eras() -> list[dict[str, Any]]:
 
 
 # ---------------------------------------------------------------------------
-# 2. Debates (5)
+# 2. Debates (5 Primary + Extended Special Topics)
 # ---------------------------------------------------------------------------
+
+PRIMARY_DEBATE_ORDER = [
+    "DEB-automation-productivity-bandwagon",
+    "DEB-luddism-economic-vs-political",
+    "DEB-luddism-to-neo-luddism-continuity",
+    "DEB-luddite-ideology-and-rhetoric",
+    "DEB-rural-vs-industrial-luddism",
+]
+SUBDEBATE_IDS = {"DEB-chartism-property-socialism-and-suffrage"}
 
 
 def parse_debates() -> list[dict[str, Any]]:
@@ -644,30 +865,52 @@ def parse_debates() -> list[dict[str, Any]]:
                         }
                     )
 
+        did = str(fm.get("id", f.stem))
         era_str = str(fm.get("era", "1811-2030"))
         yrs = re.findall(r"\d{4}", era_str)
         sy = int(yrs[0]) if yrs else 1811
         ey = int(yrs[-1]) if yrs else 2030
         debates.append(
             {
-                "id": fm.get("id", f.stem),
+                "id": did,
                 "title": clean_prose(str(fm.get("title", f.stem))),
                 "era": era_str,
                 "start_year": sy,
                 "end_year": ey,
                 "eras": map_eras_for_span(sy, ey),
+                "is_subdebate": did in SUBDEBATE_IDS,
                 "core_cards": fm.get("core_cards", []),
                 "perspectives": fm.get("perspectives_present", []),
                 "t1": t1,
                 "positions": positions,
             }
         )
+
+    order_map = {did: idx for idx, did in enumerate(PRIMARY_DEBATE_ORDER)}
+    debates.sort(
+        key=lambda d: (
+            1 if d["is_subdebate"] else 0,
+            order_map.get(d["id"], 99),
+            d["id"],
+        )
+    )
     return debates
 
 
 # ---------------------------------------------------------------------------
-# 3. Cards (39) + Aliases
+# 3. Cards (Core + Extended Granular Topics) + Aliases
 # ---------------------------------------------------------------------------
+
+EXTENDED_CARD_IDS = {
+    "ORG-wga",
+    "ORG-sag-aftra",
+    "ORG-amptp",
+    "EVT-2024-2025-sag-aftra-video-game-strike",
+    "CAS-2025-2026-southaven-xai-turbines-and-tucson-project-blue",
+    "PER-oliver-the-spy",
+    "ORG-mechanics-institutes",
+    "CON-mass-petitioning-and-subscriptional-culture",
+}
 
 
 def parse_aliases() -> dict[str, Any]:
@@ -749,6 +992,7 @@ def parse_cards(aliases_map: dict[str, Any]) -> list[dict[str, Any]]:
                 "start_year": sy,
                 "end_year": ey,
                 "eras": map_eras_for_span(sy, ey),
+                "display_tier": "extended" if cid in EXTENDED_CARD_IDS else "core",
                 "perspectives": fm.get("perspectives_present") or [],
                 "t1": t1,
                 "t21": t21_bullets[:8],
@@ -820,8 +1064,41 @@ def parse_edges() -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
 
 
 # ---------------------------------------------------------------------------
-# 5. Timeline Ledger (136)
+# 5. Timeline Ledger (with cross-era display equilibrium overrides)
 # ---------------------------------------------------------------------------
+
+TIMELINE_ERA_OVERRIDES = {
+    "TL-1819-08-16-peterloo-massacre": "E03",
+}
+
+DEMOTE_TL_L1_TO_L2 = {
+    "TL-1933-04-06-swg-union-reorganized",
+    "TL-1933-07-12-sag-incorporated",
+    "TL-1937-05-08-sag-first-studio-contract",
+    "TL-1941-06-swg-first-mba",
+    "TL-1954-11-wga-east-west-confederation",
+    "TL-1982-02-amptp-unified",
+    "TL-2012-03-30-sag-aftra-merger",
+    "TL-2016-10-21-sagaftra-first-ima-strike",
+    "TL-2023-09-25-wga-tentative",
+    "TL-2023-09-27-wga-strike-ends",
+    "TL-2023-11-09-sag-aftra-film-tv-strike-suspended",
+    "TL-2026-06-04-sagaftra-2026-tvth-ratified",
+    "TL-2026-11-13-wga-mba-notice",
+    "TL-2025-11-04-utility-bill-elections-va-nj-ga",
+    "TL-2026-09-21-ca-sb886-sb887-cost-allocation",
+    "TL-2026-10-30-southaven-xai-motion-denied",
+}
+
+PROMOTE_TL_L2_TO_L1 = {
+    "TL-1792-01-25-london-corresponding-society",
+    "TL-1802-07-22-wiltshire-shearmen-outrages",
+    "TL-1817-06-09-pentrich-rising-and-oliver-exposure",
+    "TL-1819-08-16-peterloo-massacre",
+    "TL-1826-04-24-lancashire-powerloom-rising",
+    "TL-1832-06-07-great-reform-act-and-betrayal",
+    "TL-1949-08-13-wiener-letter-to-reuther",
+}
 
 
 def parse_source_ref(raw: str) -> dict[str, Any]:
@@ -852,18 +1129,28 @@ def parse_timeline() -> list[dict[str, Any]]:
             if not line.strip():
                 continue
             obj = json.loads(line)
+            tid = obj["id"]
             date_ns = obj.get("date_ns", "")
             prec = obj.get("precision", "year")
             sy = extract_year(date_ns)
+            lvl = int(obj.get("level", 1))
+            if tid in DEMOTE_TL_L1_TO_L2:
+                disp_lvl = 2
+            elif tid in PROMOTE_TL_L2_TO_L1:
+                disp_lvl = 1
+            else:
+                disp_lvl = lvl
+            era_val = TIMELINE_ERA_OVERRIDES.get(tid, obj.get("era", "E02"))
             items.append(
                 {
-                    "id": obj["id"],
+                    "id": tid,
                     "date_ns": date_ns,
                     "display_date": format_date_by_precision(date_ns, prec),
                     "year": sy,
                     "precision": prec,
-                    "level": int(obj.get("level", 1)),
-                    "era": obj.get("era", "E02"),
+                    "level": lvl,
+                    "display_level": disp_lvl,
+                    "era": era_val,
                     "title": clean_prose(obj.get("title", "")),
                     "summary": clean_prose(obj.get("summary", "")),
                     "actors": obj.get("actors") or [],
@@ -876,7 +1163,7 @@ def parse_timeline() -> list[dict[str, Any]]:
 
 
 # ---------------------------------------------------------------------------
-# 6. Scholars (92)
+# 6. Scholars
 # ---------------------------------------------------------------------------
 
 
@@ -891,6 +1178,8 @@ def parse_scholars() -> list[dict[str, Any]]:
             trads = [trads]
         m_t1 = re.search(r"##\s*\[T1\][^\n]*\n+(.*?)(?=\n##\s|\Z)", body, re.S)
         t1 = clean_prose(m_t1.group(1)) if m_t1 else ""
+        related_clm = list(dict.fromkeys(re.findall(r"CLM-[a-z0-9-]+", body)))
+        related_rn = list(dict.fromkeys(re.findall(r"(?:RN|WB)-[a-z0-9-]+", body)))
         scholars.append(
             {
                 "id": sid,
@@ -901,7 +1190,9 @@ def parse_scholars() -> list[dict[str, Any]]:
                 "traditions_zh": [PERSPECTIVE_ZH.get(t, t) for t in trads],
                 "t1": t1,
                 "claims": [],
+                "related_claims": related_clm,
                 "reading_notes": [],
+                "related_notes": related_rn,
                 "top_cards": [],
                 "debates": [],
             }
@@ -910,8 +1201,52 @@ def parse_scholars() -> list[dict[str, Any]]:
 
 
 # ---------------------------------------------------------------------------
-# 7. Claims (307)
+# 7. Claims
 # ---------------------------------------------------------------------------
+
+CLAIM_YEAR_OVERRIDES = {
+    "CLM-banks-fisk-wga-foundations-credits-and-separated-rights": 2021,
+    "CLM-fisk-wga-work-for-hire-governance-and-working-rules": 2016,
+    "CLM-fortmueller-working-actors-precarity-and-2012-sag-aftra-merger": 2021,
+    "CLM-prindle-segrave-horne-sag-origins-democracy-and-cold-war": 2009,
+    "CLM-sagaftra-2023-2026-primary-moa-replicas-synthetics-and-pensions": 2026,
+    "CLM-svelch-sagaftra-2016-2025-video-game-strikes-and-voice-ai": 2025,
+    "CLM-wga-2007-2008-new-media-strike-and-solidarity-networks": 2021,
+    "CLM-wga-2023-2026-primary-moa-ai-guardrails-and-licensing": 2026,
+}
+
+
+def _clean_evidence_fallback(raw: str) -> str:
+    lines_out: list[str] = []
+    for raw_ln in raw.splitlines():
+        ln = raw_ln.strip()
+        if not ln or ln.startswith("### "):
+            continue
+        if ln.startswith("|"):
+            if re.match(r"^\|\s*:?---", ln):
+                continue
+            cols = [c.strip() for c in ln.strip("|").split("|")]
+            if cols and cols[0] in ("维度", "指标", "类别", "方面"):
+                continue
+            c0 = clean_prose(cols[0]) if len(cols) > 0 else ""
+            c1 = clean_prose(cols[1]) if len(cols) > 1 else ""
+            if c0 and c1:
+                lines_out.append(f"{c0}：{c1}")
+            elif c0 or c1:
+                lines_out.append(c0 or c1)
+        else:
+            s = re.sub(r"^\s*(?:[-*]|\d+\.)\s+", "", ln)
+            s = re.sub(r"[（(]\s*(?:ch\d+|OPS/|[A-Za-z0-9_-]+\.md#L)[^）)]*[)）]", "", s)
+            s = re.sub(r"\s*见\s*`?[A-Za-z0-9_.-]+\.md(?:#L[^\s`）)]*)?`?\.?", "", s)
+            s = re.sub(r"\s*\[PDF\s*pp?\.\s*[^]]+\]", "", s)
+            s = clean_prose(s)
+            if s:
+                lines_out.append(s)
+    joined = "；".join(lines_out)
+    joined = re.sub(r"；\s*；", "；", joined)
+    if len(joined) > 420:
+        joined = joined[:417] + "…"
+    return joined
 
 
 def make_short_title(h1_text: str | None, thesis: str, fallback: str) -> str:
@@ -920,10 +1255,8 @@ def make_short_title(h1_text: str | None, thesis: str, fallback: str) -> str:
         if t:
             return t[:34] + ("…" if len(t) > 34 else "")
     if thesis:
-        # Take first clause/sentence up to 30 chars
         first = re.split(r"[。；;！!\n]", thesis)[0].strip()
         if len(first) > 32:
-            # try comma split if reasonably long
             sub = re.split(r"[，,：:]", first)[0].strip()
             if 10 <= len(sub) <= 32:
                 return sub
@@ -940,10 +1273,10 @@ def parse_claims() -> tuple[list[dict[str, Any]], int, int]:
         fm, body = parse_fm_and_body(f)
         cid = fm.get("id", f.stem)
         m_h1 = re.search(r"^#\s+(.+)$", body, re.M)
-        h1 = clean_prose(m_h1.group(1)) if m_h1 else None
+        h1 = clean_prose(m_h1.group(1)) if m_h1 else clean_prose(str(fm.get("title") or ""))
 
         m_t = re.search(
-            r"##\s*(?:\d+\.\s*)?(?:核心论断|命题陈述)[^\n]*\n+(.*?)(?=\n##\s|\Z)",
+            r"##\s*(?:[一二三四五]、\s*|\d+\.\s*)?(?:核心论断(?:命题)?|命题陈述)[^\n]*\n+(.*?)(?=\n##\s|\Z)",
             body,
             re.S,
         )
@@ -953,12 +1286,22 @@ def parse_claims() -> tuple[list[dict[str, Any]], int, int]:
             re.S,
         )
         thesis = clean_prose(m_t.group(1)) if m_t else ""
+        quote_kind = "quote"
         quote_raw = m_q.group(1).strip() if m_q else ""
-        # Keep first 1-2 quote paragraphs trimmed cleanly
-        quote_paras = [clean_prose(p) for p in re.split(r"\n\s*\n", quote_raw) if clean_prose(p)]
-        quote = " / ".join(quote_paras[:2])
-        if len(quote) > 420:
-            quote = quote[:417] + "…"
+        if quote_raw:
+            quote_paras = [clean_prose(p) for p in re.split(r"\n\s*\n", quote_raw) if clean_prose(p)]
+            quote = " / ".join(quote_paras[:2])
+            if len(quote) > 420:
+                quote = quote[:417] + "…"
+        else:
+            m_ev = re.search(
+                r"##\s*(?:[一二三四五]、\s*|\d+\.\s*)?(?:本地卷宗摘要|经验依据与一手/二手锚点|论证链条与经验依据[^\n]*)[^\n]*\n+(.*?)(?=\n##\s|\Z)",
+                body,
+                re.S,
+            )
+            quote = _clean_evidence_fallback(m_ev.group(1)) if m_ev else ""
+            if quote:
+                quote_kind = "evidence"
 
         if not thesis:
             miss_thesis += 1
@@ -972,22 +1315,39 @@ def parse_claims() -> tuple[list[dict[str, Any]], int, int]:
         if isinstance(deb, list):
             deb = deb[0] if deb else ""
 
+        work_raw = str(fm.get("work_title") or fm.get("source_work") or "")
         pub_year = fm.get("publication_year")
-        try:
-            year_int = int(str(pub_year)[:4]) if pub_year is not None else 1900
-        except Exception:
-            year_int = 1900
+        if cid in CLAIM_YEAR_OVERRIDES:
+            year_int = CLAIM_YEAR_OVERRIDES[cid]
+        elif pub_year is not None:
+            try:
+                year_int = int(str(pub_year)[:4])
+            except Exception:
+                year_int = 1900
+        else:
+            yrs = [int(y) for y in re.findall(r"\b(1[6-9]\d{2}|20[0-2]\d)\b", work_raw)]
+            year_int = max(yrs) if yrs else 2026
+
+        tier_raw = fm.get("source_tier")
+        if tier_raw:
+            tier = str(tier_raw)
+        elif cid.startswith(("CLM-wga-2023-2026-primary-moa", "CLM-sagaftra-2023-2026-primary-moa")) or "S-tier" in work_raw:
+            tier = "S"
+        else:
+            tier = "A"
+
+        local_src = str(fm.get("local_source_path") or fm.get("reading_note") or "").strip()
 
         claims.append(
             {
                 "id": cid,
                 "scholar": fm.get("scholar", ""),
-                "work": clean_prose(str(fm.get("work_title", ""))),
+                "work": clean_prose(work_raw),
                 "year": year_int,
                 "pub_eras": map_eras_for_span(year_int, year_int),
-                "tier": str(fm.get("source_tier", "A")),
+                "tier": tier,
                 "pages": str(fm.get("original_pages", "")).strip(),
-                "local_source_path": str(fm.get("local_source_path", "")).strip(),
+                "local_source_path": local_src,
                 "path": str(f.relative_to(ROOT)).replace("\\", "/"),
                 "debate": deb,
                 "perspectives": persp,
@@ -998,6 +1358,7 @@ def parse_claims() -> tuple[list[dict[str, Any]], int, int]:
                 "short_title": make_short_title(h1, thesis, cid),
                 "thesis": thesis,
                 "quote": quote,
+                "quote_kind": quote_kind,
             }
         )
     return claims, miss_thesis, miss_quote
@@ -1219,6 +1580,34 @@ DATASET_CURATED_META: dict[int, dict[str, Any]] = {
         ],
         "debates": ["DEB-automation-productivity-bandwagon", "DEB-luddism-to-neo-luddism-continuity"],
     },
+    17: {
+        "obs_period": "1926–2026（多源分列）",
+        "pub_years": "1988–2026",
+        "eras": ["E04", "E05", "E06"],
+        "cards": [
+            "EVT-2023-hollywood-wga-sag-aftra-strikes",
+            "ORG-wga",
+            "ORG-sag-aftra",
+            "ORG-amptp",
+            "EVT-2024-2025-sag-aftra-video-game-strike",
+        ],
+        "debates": ["DEB-luddism-to-neo-luddism-continuity", "DEB-automation-productivity-bandwagon"],
+    },
+    18: {
+        "obs_period": "1750–2025（多源分列）",
+        "pub_years": "1919–2025",
+        "eras": ["E01", "E02", "E03", "E04", "E05", "E06"],
+        "cards": [
+            "EVT-1802-wiltshire-shearmen-outrages",
+            "ORG-london-corresponding-society-and-hampden-clubs",
+            "THE-contentious-repertoire-and-wunc",
+            "ORG-mechanics-institutes",
+            "THE-automate-vs-informate",
+            "CON-deskilling-labor-process",
+            "CON-algorithmic-management",
+        ],
+        "debates": ["DEB-luddism-economic-vs-political", "DEB-automation-productivity-bandwagon", "DEB-luddite-ideology-and-rhetoric"],
+    },
 }
 
 
@@ -1243,6 +1632,7 @@ def clean_dataset_title(raw_title: str) -> str:
     s = re.sub(r"\s*Wave\s*\d+[A-Z]?(?:[–-]\d+[A-Z]?)?\s*", "", s)
     s = re.sub(r"（严格分母隔离）", "", s)
     s = re.sub(r"量化微序列", "定量数据", s)
+    s = re.sub(r"精拆微序列", "精拆数据", s)
     s = re.sub(r"微序列", "数据", s)
     s = re.sub(r"(?<=[\u4e00-\u9fff])\s+(?=[\u4e00-\u9fff])", "", s)
     return re.sub(r"\s+", " ", s).strip()
@@ -1251,7 +1641,14 @@ def clean_dataset_title(raw_title: str) -> str:
 def clean_dataset_cell(cell: str) -> str:
     s = re.sub(r"量化微序列", "定量数据", cell)
     s = re.sub(r"微序列", "定量序列", s)
+    s = re.sub(r"\s*\(ch\d{2}[^)]*#L\d+[^)]*\)", "", s)
     s = re.sub(r"\s*\(ch\d{2}(?:[–-]\s*ch\d{2}|,\s*ch\d{2})+\)", "", s)
+    s = re.sub(r"[（(]\s*(?:ch\d+(?:_\d+)?|Book\s*pp?\.[^）)]*#L\d+[^）)]*)[)）]", "", s)
+    s = re.sub(r"\bch\d+(?:_[a-z0-9_]+)?#L\d+(?:-L?\d+)?\b", "", s)
+    s = re.sub(r"[（(]\s*#L\d+[^）)]*[)）]", "", s)
+    s = re.sub(r"[；;]\s*(?:精读)?札记\s*RN-[^；;。]+", "", s)
+    s = re.sub(r"\s*RN-[a-z0-9*-]+(?:\.md)?", "", s)
+    s = re.sub(r"\s+", " ", s).strip()
     return s
 
 
@@ -1262,13 +1659,15 @@ def clean_dataset_note(raw_lines: list[str]) -> str:
         s = clean_prose(ln)
         s = re.sub(r"[（(]\s*(?:本地(?:规整|中译)[^）)]*|札记\s*RN-[^）)]*)[)）]", "", s)
         s = re.sub(r"；\s*(?:本地(?:规整|中译)|全经济四组涨幅另见|札记\s*RN-)[^）)]*(?=[)）])", "", s)
+        s = re.sub(r"本表(?:是|在)文末(?:顺延编号)?(?:干净)?追加（[^）]*）[。；;]?\s*", "", s)
         s = re.sub(
-            r"本表(?:是|在)文末(?:干净)?追加[。；;]\s*表\s*1[–-]表\s*\d+\s*的(?:全部)?(?:既有)?(?:文本、|字节、)?(?:数字|数值)与(?:分母|口径)(?:维持(?:原样、)?)?(?:零改动|不在这里改写)(?:（[^）]*SHA256[^）]*）)?(?:，也不能与下面任何一行首尾拼接)?[。；;]?\s*",
+            r"本表(?:是|在)文末(?:顺延编号)?(?:干净)?追加[^。；;]*[。；;]?\s*表\s*1[–-]表\s*\d+\s*的(?:全部)?(?:既有)?(?:文本、|字节、)?(?:数字|数值)与(?:分母|口径)(?:维持(?:原样、)?)?(?:零改动|不在这里改写)(?:（[^）]*SHA256[^）]*）)?(?:，也不能与下面任何一行首尾拼接)?[。；;]?\s*",
             "",
             s,
         )
         s = re.sub(r"\s*Wave\s*\d+[A-Z]?(?:[–-]\d+[A-Z]?)?\s*全文精读核准的\s*", "", s)
         s = re.sub(r"量化微序列", "定量数据", s)
+        s = re.sub(r"精拆微序列", "精拆数据", s)
         s = re.sub(r"微序列", "数据", s)
         s = re.sub(r"[（(]\s*[)）]", "", s)
         s = re.sub(r"\s+([）)])", r"\1", s)
@@ -1286,7 +1685,7 @@ def parse_datasets() -> list[dict[str, Any]]:
     sections = re.split(r"(?=^##\s+表\s*\d+)", txt, flags=re.M)
     datasets = []
     for sec in sections:
-        m = re.match(r"^##\s+(表\s*(\d+)[：:]\s*([^\n]+))", sec)
+        m = re.match(r"^##\s+(表\s*(\d+)[：:｜|]\s*([^\n]+))", sec)
         if not m:
             continue
         num = int(m.group(2))
@@ -1321,6 +1720,8 @@ def parse_datasets() -> list[dict[str, Any]]:
                 subtables.append({"subtitle": "", "headers": headers, "rows": [[clean_dataset_cell(c) for c in r] for r in rows]})
 
         meta = DATASET_CURATED_META[num]
+        if not note:
+            note = f"本表按各自文献、时间地理窗与统计分母独立分列，覆盖 {meta['obs_period']} 观测序列。"
         pub_yrs = [int(y) for y in re.findall(r"\d{4}", meta["pub_years"])]
         pub_eras = map_eras_for_span(min(pub_yrs), max(pub_yrs)) if pub_yrs else []
         total_rows = sum(len(st["rows"]) for st in subtables)
@@ -1350,6 +1751,7 @@ def parse_datasets() -> list[dict[str, Any]]:
 
 RN_SCHOLAR_OVERRIDES = {
     "RN-bauer-1995-reinterpreting-luddism": "SCH-randall-adrian",
+    "RN-sag-aftra-foundations-segrave-prindle-horne-fortmueller": "SCH-wga-sagaftra-unions",
 }
 
 
@@ -1391,6 +1793,8 @@ def parse_reading_notes(scholar_ids: set[str], scholars_by_name: dict[str, str])
         year = fm.get("publication_year")
         if not year:
             m_yr = re.search(r"\b(1[789]\d{2}|20[0-2]\d)\b", f.stem + " " + title)
+            if not m_yr:
+                m_yr = re.search(r"\b(1[789]\d{2}|20[0-2]\d)\b", "\n".join(body.splitlines()[:35]))
             year = m_yr.group(1) if m_yr else ""
 
         notes.append(
@@ -1435,6 +1839,8 @@ def build_payload() -> tuple[dict[str, Any], dict[str, int]]:
     scholar_map = {s["id"]: s for s in scholars}
     card_map = {c["id"]: c for c in cards}
     deb_map = {d["id"]: d for d in debates}
+    claim_map = {c["id"]: c for c in claims}
+    rn_map = {r["id"]: r for r in reading_notes}
 
     sch_card_cnt: dict[str, collections.Counter] = collections.defaultdict(collections.Counter)
     sch_deb_cnt: dict[str, set[str]] = collections.defaultdict(set)
@@ -1452,9 +1858,24 @@ def build_payload() -> tuple[dict[str, Any], dict[str, int]]:
             scholar_map[sid]["reading_notes"].append(rn["id"])
 
     for sid, s in scholar_map.items():
+        s["related_claims"] = [
+            cid for cid in s.get("related_claims", []) if cid in claim_map and cid not in s["claims"]
+        ]
+        s["related_notes"] = [
+            rid for rid in s.get("related_notes", []) if rid in rn_map and rid not in s["reading_notes"]
+        ]
+        basis_claims = s["claims"] or s["related_claims"]
+        if not s["claims"] and basis_claims:
+            for cid in basis_claims:
+                clm = claim_map[cid]
+                for tc in clm["targets"]:
+                    sch_card_cnt[sid][tc] += 1
+                if clm["debate"]:
+                    sch_deb_cnt[sid].add(clm["debate"])
+
         s["top_cards"] = [c for c, _ in sch_card_cnt[sid].most_common(6)]
         s["debates"] = sorted(sch_deb_cnt[sid])
-        s_years = [c["year"] for c in claims if c["scholar"] == sid and c["year"]]
+        s_years = [claim_map[cid]["year"] for cid in basis_claims if cid in claim_map and claim_map[cid]["year"]]
         s["claim_count"] = len(s["claims"])
         s["primary_card"] = s["top_cards"][0] if s["top_cards"] else ""
         s["latest_year"] = max(s_years) if s_years else 2000
@@ -1481,7 +1902,7 @@ def build_payload() -> tuple[dict[str, Any], dict[str, int]]:
             "en": "Concepts & Theoretical Models",
             "types": ["concept", "theory"],
             "count_label": f"{ct.get('concept', 0)} 个概念 · {ct.get('theory', 0)} 个模型",
-            "summary": f"收录卢德主义、道德经济、暴动集体谈判、去技能化、技术决定论、算法管理、劳作景观、新卢德主义、AI 算力与资源外部性等 {ct.get('concept', 0)} 个概念，以及巴贝奇原则、技术的社会形成（SST）、任务置换与复归 {ct.get('theory', 0)} 个理论模型。",
+            "summary": f"收录卢德主义、道德经济、暴动集体谈判、去技能化、技术决定论、算法管理、劳作景观、宪章激进主义、大众联署请愿与 AI 算力外部性等 {ct.get('concept', 0)} 个概念，以及巴贝奇原则、技术的社会形成（SST）、自动化与信息化、抗争剧目与 WUNC、任务置换与复归 {ct.get('theory', 0)} 个理论模型。",
         },
         {
             "id": "DOM-events-cases",
@@ -1489,15 +1910,15 @@ def build_payload() -> tuple[dict[str, Any], dict[str, int]]:
             "en": "Historical Events & Comparative Cases",
             "types": ["event", "case"],
             "count_label": f"{ct.get('event', 0)} 件史事 · {ct.get('case', 0)} 个案例",
-            "summary": f"收录 1811–1816 年经典卢德起义、罗福尔兹夜袭、约克审判、斯温暴动、里昂丝织工起义、1842 年拔塞罢工、2023 年好莱坞双罢工、2024–2026 年美国反数据中心抗争等 {ct.get('event', 0)} 件史事，以及西里西亚、马来西亚塞达卡、肯尼亚内罗毕与美国 Southaven/图森 {ct.get('case', 0)} 个比较案例。",
+            "summary": f"收录 1802 年威尔特郡剪绒工抗机风潮、1811–1816 年经典卢德起义、罗福尔兹夜袭、约克审判、斯温暴动、里昂丝织工起义、1842 年拔塞罢工、2023 年好莱坞双罢工与美国反数据中心抗争等 {ct.get('event', 0)} 件史事，以及西里西亚、马来西亚塞达卡、内罗毕 AI 标注与 Southaven/图森 {ct.get('case', 0)} 个比较案例。",
         },
         {
             "id": "DOM-actors-orgs",
-            "title": "人物、行会与国家机构",
-            "en": "Actors, Guilds & State Institutions",
+            "title": "人物、组织与国家机构",
+            "en": "Actors, Organizations & State Institutions",
             "types": ["person", "organization", "institution"],
-            "count_label": f"{ct.get('person', 0)} 位人物 · {ct.get('organization', 0)} 个行会 · {ct.get('institution', 0)} 个机构",
-            "summary": "收录象征人物内德·卢德，历史人物亨森、卡特赖特、梅特兰与李嘉图，约克郡剪绒工秘密行会，以及英国内政部密探网与英国陆军国内驻防军团。",
+            "count_label": f"{ct.get('person', 0)} 位人物 · {ct.get('organization', 0)} 个组织 · {ct.get('institution', 0)} 个机构",
+            "summary": f"收录内德·卢德、亨森、梅勒、卡特赖特、梅特兰、奥利弗、李嘉图与维纳 {ct.get('person', 0)} 位人物，剪绒工秘密行会、伦敦通讯会与汉普登俱乐部、技工讲习所、WGA、SAG-AFTRA 与 AMPTP {ct.get('organization', 0)} 个组织，以及英国内政部密探网与英国陆军国内驻防军团。",
         },
         {
             "id": "DOM-policies-locations",
@@ -1513,7 +1934,7 @@ def build_payload() -> tuple[dict[str, Any], dict[str, int]]:
             "en": "Scholars, Primary Archives & Reading Notes",
             "types": ["scholar"],
             "count_label": f"{len(scholars)} 位学者/档案 · {len(reading_notes)} 篇札记 · {len(claims)} 条论断",
-            "summary": f"收录汤普森、霍布斯鲍姆、兰德尔、蒂利、布雷弗曼、诺布尔、阿西莫格鲁等 {len(scholars)} 位学者与一手档案源、{len(reading_notes)} 篇读书札记与外网简报，以及 {len(claims)} 条带页码原文引证的学者论断。",
+            "summary": f"收录汤普森、霍布斯鲍姆、兰德尔、钱乘旦、蒂利、伯格、布雷弗曼、诺布尔、祖博夫与阿西莫格鲁等 {len(scholars)} 位学者与一手档案源、{len(reading_notes)} 篇读书札记与外网简报，以及 {len(claims)} 条带出处引证的学者论断。",
         },
         {
             "id": "DOM-genealogy-data",
@@ -1521,7 +1942,7 @@ def build_payload() -> tuple[dict[str, Any], dict[str, int]]:
             "en": "Concept Genealogy & Quantitative Series",
             "types": ["genealogy", "dataset"],
             "count_label": f"{len(genealogy)} 条词条 · {len(datasets)} 组数据表",
-            "summary": f"收录 {len(genealogy)} 组术语的跨期语义演变与常见误读辨析（其中 {gen_drift_cnt} 组附学派对照），以及 {len(datasets)} 组按各自统计口径独立分列的定量数据表（涉及毁机频次、实际工资、自动化份额、平台工时与算力基建外溢效应）。",
+            "summary": f"收录 {len(genealogy)} 组术语的跨期语义演变与常见误读辨析（其中 {gen_drift_cnt} 组附学派对照），以及 {len(datasets)} 组按各自统计口径独立分列的定量数据表（涉及毁机频次、工序替代、实际工资、抗争剧目、自动化份额、工会协商与算力基建外溢效应）。",
         },
     ]
 
@@ -1533,30 +1954,32 @@ def build_payload() -> tuple[dict[str, Any], dict[str, int]]:
         for d in tl["debates"]:
             era_deb_counts[(tl["era"], d)] += 1
 
-    macro_links = []
+    raw_macro: list[dict[str, Any]] = []
     for deb in debates:
         for eid in deb["eras"]:
             if eid == "E00":
                 continue
             cnt = era_deb_counts.get((eid, deb["id"]), 0)
             if cnt > 0:
-                macro_links.append({
+                raw_macro.append({
                     "source": eid,
                     "target": deb["id"],
                     "kind": "era-debate",
+                    "family": "era-debate",
                     "count": cnt,
                     "is_thematic": False,
-                    "visual_weight": min(3.2, 1.1 + 0.5 * (cnt ** 0.5)),
+                    "metric": math.log1p(cnt),
                     "label": f"{cnt} 条事件",
                 })
             else:
-                macro_links.append({
+                raw_macro.append({
                     "source": eid,
                     "target": deb["id"],
                     "kind": "era-debate",
+                    "family": "era-debate-thematic",
                     "count": 0,
                     "is_thematic": True,
-                    "visual_weight": 1.0,
+                    "metric": 0.0,
                     "label": "主题关联",
                 })
 
@@ -1570,39 +1993,64 @@ def build_payload() -> tuple[dict[str, Any], dict[str, int]]:
                 if c["type"] in dom["types"]:
                     dom_card_cnt[dom["id"]] += 1
         for dom_id, cnt in sorted(dom_card_cnt.items()):
-            macro_links.append({
+            raw_macro.append({
                 "source": deb["id"],
                 "target": dom_id,
                 "kind": "debate-domain",
+                "family": "core-card",
                 "count": cnt,
                 "is_thematic": False,
-                "visual_weight": min(3.0, 1.0 + 0.55 * (cnt ** 0.5)),
+                "metric": math.log1p(cnt),
                 "label": f"{cnt} 个条目",
             })
 
         # Debate -> Scholars & Notes (exact claim count)
         clm_cnt = sum(1 for cl in claims if cl["debate"] == deb["id"])
-        macro_links.append({
+        raw_macro.append({
             "source": deb["id"],
             "target": "DOM-scholars-notes",
             "kind": "debate-domain",
+            "family": "claims",
             "count": clm_cnt,
             "is_thematic": False,
-            "visual_weight": min(3.2, 1.1 + 0.16 * (clm_cnt ** 0.5)),
+            "metric": math.log1p(clm_cnt),
             "label": f"{clm_cnt} 条论断",
         })
 
         # Debate -> Genealogy & Datasets (explicit multi-unit label)
         gen_cnt = sum(1 for g in genealogy if deb["id"] in g["debates"])
         ds_cnt = sum(1 for ds in datasets if deb["id"] in ds["debates"])
-        macro_links.append({
+        raw_macro.append({
             "source": deb["id"],
             "target": "DOM-genealogy-data",
             "kind": "debate-domain",
+            "family": "gen-ds",
             "count": gen_cnt + ds_cnt,
             "is_thematic": False,
-            "visual_weight": min(2.8, 1.0 + 0.25 * ((gen_cnt + ds_cnt * 2) ** 0.5)),
+            "metric": math.log1p(gen_cnt + ds_cnt * 2),
             "label": f"{gen_cnt} 词条·{ds_cnt} 表",
+        })
+
+    # Log-normalize visual_weight within each comparable family onto [1.2, 3.0]
+    fam_max: dict[str, float] = collections.defaultdict(float)
+    for item in raw_macro:
+        if not item["is_thematic"] and item["metric"] > fam_max[item["family"]]:
+            fam_max[item["family"]] = item["metric"]
+    macro_links = []
+    for item in raw_macro:
+        if item["is_thematic"]:
+            vw = 1.0
+        else:
+            mx = fam_max[item["family"]] or 1.0
+            vw = round(1.2 + 1.8 * (item["metric"] / mx), 3)
+        macro_links.append({
+            "source": item["source"],
+            "target": item["target"],
+            "kind": item["kind"],
+            "count": item["count"],
+            "is_thematic": item["is_thematic"],
+            "visual_weight": vw,
+            "label": item["label"],
         })
 
     # Compute dataset links per card & debate for quick lookup
@@ -1642,10 +2090,13 @@ def build_payload() -> tuple[dict[str, Any], dict[str, int]]:
     }
     stats = {
         **payload["meta"]["counts"],
+        "cards_core": sum(1 for c in cards if c.get("display_tier") == "core"),
+        "cards_extended": sum(1 for c in cards if c.get("display_tier") == "extended"),
         "claims_missing_thesis": miss_t,
         "claims_missing_quote": miss_q,
         "genealogy_with_drift": sum(1 for g in genealogy if g["pitfall"]),
         "timeline_l1": sum(1 for t in timeline if t["level"] == 1),
+        "timeline_display_l1": sum(1 for t in timeline if t["display_level"] == 1),
         "timeline_l2": sum(1 for t in timeline if t["level"] == 2),
         "timeline_l3": sum(1 for t in timeline if t["level"] == 3),
         "claims_attack_edges": sum(
@@ -2269,6 +2720,7 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
     hoveredId: null,
     detailTab: "overview",
     l2Groups: { eventcase: true, actor: true, policy: true, concept: true, debate: true },
+    l2ShowExtended: false,
     l3Layers: { tlMode: "l1", schMode: "core", genealogy: false, datasets: false },
     l4Debate: "ALL",
     l4Tiers: { S: true, A: true, B: true },
@@ -2341,6 +2793,28 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
       [1960, 0.77],
       [2005, 0.89],
       [2030, 1.00]
+    ];
+    for (let i = 0; i < knots.length - 1; i++) {
+      const [y0, r0] = knots[i];
+      const [y1, r1] = knots[i + 1];
+      if (y <= y1) {
+        return r0 + ((y - y0) / (y1 - y0)) * (r1 - r0);
+      }
+    }
+    return 1;
+  }
+
+  function pubYearToRatio(yr) {
+    const y = Math.max(1770, Math.min(2028, yr || 1960));
+    const knots = [
+      [1770, 0.00],
+      [1850, 0.16],
+      [1920, 0.28],
+      [1960, 0.42],
+      [2000, 0.65],
+      [2018, 0.80],
+      [2026, 0.98],
+      [2028, 1.00]
     ];
     for (let i = 0; i < knots.length - 1; i++) {
       const [y0, r0] = knots[i];
@@ -2442,13 +2916,6 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
         res.add(cl.id);
         if (cl.scholar) res.add(cl.scholar);
       });
-      (d.debates_ref || []).forEach(x => res.add(x));
-      (CARD_TIMELINE.get(d.id) || []).forEach(t => res.add(t.id));
-      (CARD_GENEALOGY.get(d.id) || []).forEach(g => res.add(g.id));
-      (CARD_DATASETS.get(d.id) || []).forEach(ds => res.add(ds.id));
-      (CARD_CLAIMS.get(d.id) || []).forEach(cl => {
-        if (cl.scholar) res.add(cl.scholar);
-      });
     } else if (k === "timeline") {
       (d.cards || []).forEach(x => res.add(x));
       (d.debates || []).forEach(x => res.add(x));
@@ -2457,6 +2924,7 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
       (d.top_cards || []).forEach(x => res.add(x));
       (d.debates || []).forEach(x => res.add(x));
       (d.claims || []).forEach(x => res.add(x));
+      (d.related_claims || []).forEach(x => res.add(x));
     } else if (k === "genealogy" || k === "dataset") {
       (d.cards || []).forEach(x => res.add(x));
       (d.debates || []).forEach(x => res.add(x));
@@ -2532,7 +3000,7 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
       const W = 1360, H = 760;
       state.zones = [
         { x: 30, y: 26, w: W - 60, h: 175, title: "一 · 历史分期（1750–2030）" },
-        { x: 30, y: 245, w: W - 60, h: 205, title: "二 · 五个主要学术争鸣" },
+        { x: 30, y: 245, w: W - 60, h: 205, title: "二 · 学术争鸣（5 主干 + 1 延伸专题）" },
         { x: 30, y: 494, w: W - 60, h: 215, title: "三 · 六个主题板块（双击展开）" }
       ];
       mainEras.forEach((e, i) => {
@@ -2543,11 +3011,13 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
         });
       });
       DATA.debates.forEach((d, i) => {
-        const x = 165 + i * ((W - 330) / (DATA.debates.length - 1));
+        const x = 140 + i * ((W - 280) / Math.max(1, DATA.debates.length - 1));
         const short = d.title.split("：")[0];
+        const isSub = !!d.is_subdebate;
         nodes.push({
-          id: d.id, kind: "debate", label: short, subLabel: d.era,
-          x, y: 355, r: 30, priority: 10, fixed: true
+          id: d.id, kind: "debate", label: short,
+          subLabel: isSub ? `专题 · ${d.era}` : d.era,
+          x, y: 355, r: isSub ? 22 : 30, priority: isSub ? 8 : 10, isSub, fixed: true
         });
       });
       DATA.domains.forEach((dom, i) => {
@@ -2562,9 +3032,12 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
       const cx = 680, cy = 420;
       DATA.debates.forEach((d, i) => {
         const ang = -Math.PI / 2 + (i * 2 * Math.PI) / DATA.debates.length;
+        const isSub = !!d.is_subdebate;
         nodes.push({
-          id: d.id, kind: "debate", label: d.title.split("：")[0], subLabel: d.era,
-          x: cx + Math.cos(ang) * 165, y: cy + Math.sin(ang) * 145, r: 28, priority: 10, fixed: true
+          id: d.id, kind: "debate", label: d.title.split("：")[0],
+          subLabel: isSub ? `专题 · ${d.era}` : d.era,
+          x: cx + Math.cos(ang) * 175, y: cy + Math.sin(ang) * 155,
+          r: isSub ? 21 : 28, priority: isSub ? 8 : 10, isSub, fixed: true
         });
       });
       mainEras.forEach((e, i) => {
@@ -2605,7 +3078,9 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
   }
 
   function buildLevel2(nodes, edges, layout) {
-    const activeCards = DATA.cards.filter(c => state.l2Groups[cardGroup(c.type)]);
+    const activeCards = DATA.cards.filter(c =>
+      state.l2Groups[cardGroup(c.type)] && (state.l2ShowExtended || c.display_tier !== "extended")
+    );
     const activeDebates = state.l2Groups.debate ? DATA.debates : [];
 
     if (layout === "domain") {
@@ -2618,12 +3093,22 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
       const gCo = activeCards.filter(c => cardGroup(c.type) === "concept")
         .sort((a, b) => (a.type === "theory" ? 1 : 0) - (b.type === "theory" ? 1 : 0));
 
-      // 5 clean well-spaced zones across 2100x1380 world
-      const zEvent = { x: 40, y: 40, w: 940, h: 380, title: `一 · 历史事件与比较案例（${gEv.length}）` };
-      const zActor = { x: 1020, y: 40, w: 1040, h: 380, title: `二 · 人物、行会、机构与地区（${gAc.length}）` };
-      const zPolicy = { x: 40, y: 460, w: 760, h: 420, title: `三 · 法律与政策（${gPo.length}）` };
-      const zConcept = { x: 840, y: 460, w: 1220, h: 420, title: `四 · 概念与理论模型（${gCo.length}）` };
-      const zDebate = { x: 40, y: 920, w: 2020, h: 280, title: `五 · 学术争鸣（${DATA.debates.length}）` };
+      const colsEv = 4;
+      const colsAc = gAc.length > 16 ? 5 : 4;
+      const colsPo = 2;
+      const colsCo = gCo.length > 16 ? 5 : 4;
+      const rowsTop = Math.max(1, Math.ceil(gEv.length / colsEv), Math.ceil(gAc.length / colsAc));
+      const rowsMid = Math.max(1, Math.ceil(gPo.length / colsPo), Math.ceil(gCo.length / colsCo));
+      const hTop = Math.max(340, 140 + (rowsTop - 1) * 90);
+      const hMid = Math.max(360, 140 + (rowsMid - 1) * 90);
+      const yMid = 40 + hTop + 36;
+      const yDeb = yMid + hMid + 36;
+
+      const zEvent = { x: 40, y: 40, w: 960, h: hTop, title: `一 · 历史事件与比较案例（${gEv.length}）` };
+      const zActor = { x: 1040, y: 40, w: 1120, h: hTop, title: `二 · 人物、组织、机构与地区（${gAc.length}）` };
+      const zPolicy = { x: 40, y: yMid, w: 660, h: hMid, title: `三 · 法律与政策（${gPo.length}）` };
+      const zConcept = { x: 740, y: yMid, w: 1420, h: hMid, title: `四 · 概念与理论模型（${gCo.length}）` };
+      const zDebate = { x: 40, y: yDeb, w: 2120, h: 220, title: `五 · 学术争鸣（${activeDebates.length}）` };
 
       if (state.l2Groups.eventcase) state.zones.push(zEvent);
       if (state.l2Groups.actor) state.zones.push(zActor);
@@ -2634,7 +3119,7 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
       const placeGrid = (items, zone, cols, maker) => {
         if (!items.length) return;
         const rows = Math.ceil(items.length / cols);
-        const padX = 128, padTop = 76, padBot = 54;
+        const padX = 122, padTop = 78, padBot = 54;
         const stepX = cols > 1 ? (zone.w - padX * 2) / (cols - 1) : 0;
         const stepY = rows > 1 ? (zone.h - padTop - padBot) / (rows - 1) : 0;
         items.forEach((item, idx) => {
@@ -2646,13 +3131,14 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
         });
       };
 
-      placeGrid(gEv, zEvent, 4, (c, x, y) => makeCardNode(c, x, y));
-      placeGrid(gAc, zActor, 4, (c, x, y) => makeCardNode(c, x, y));
-      placeGrid(gPo, zPolicy, 2, (c, x, y) => makeCardNode(c, x, y));
-      placeGrid(gCo, zConcept, 4, (c, x, y) => makeCardNode(c, x, y));
-      placeGrid(activeDebates, zDebate, 5, (d, x, y) => ({
-        id: d.id, kind: "debate", label: d.title.split("：")[0], subLabel: d.era,
-        x, y, r: 22, priority: 9, fixed: true
+      placeGrid(gEv, zEvent, colsEv, (c, x, y) => makeCardNode(c, x, y));
+      placeGrid(gAc, zActor, colsAc, (c, x, y) => makeCardNode(c, x, y));
+      placeGrid(gPo, zPolicy, colsPo, (c, x, y) => makeCardNode(c, x, y));
+      placeGrid(gCo, zConcept, colsCo, (c, x, y) => makeCardNode(c, x, y));
+      placeGrid(activeDebates, zDebate, Math.max(5, activeDebates.length), (d, x, y) => ({
+        id: d.id, kind: "debate", label: d.title.split("：")[0],
+        subLabel: d.is_subdebate ? `专题 · ${d.era}` : d.era,
+        x, y, r: d.is_subdebate ? 18 : 22, priority: d.is_subdebate ? 7 : 9, isSub: !!d.is_subdebate, fixed: true
       }));
     } else if (layout === "timeline") {
       const X0 = 120, W = 2000;
@@ -2660,7 +3146,7 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
       state.axisTicks = ticks.map(yr => ({ x: X0 + yearToRatio(yr) * W, label: String(yr) }));
       const lanes = [
         { key: "eventcase", y: 170, h: 210, title: "历史事件与比较案例" },
-        { key: "actor",     y: 410, h: 210, title: "人物·行会·机构·地区" },
+        { key: "actor",     y: 410, h: 210, title: "人物·组织·机构·地区" },
         { key: "policy",    y: 650, h: 190, title: "法律与政策" },
         { key: "concept",   y: 870, h: 220, title: "概念与理论模型" },
         { key: "debate",    y: 1120, h: 170, title: "学术争鸣" }
@@ -2692,8 +3178,9 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
       placeLane(activeCards.filter(c => cardGroup(c.type) === "policy"), 650, 190, makeCardNode);
       placeLane(activeCards.filter(c => cardGroup(c.type) === "concept"), 870, 220, makeCardNode);
       placeLane(activeDebates, 1120, 170, (d, x, y) => ({
-        id: d.id, kind: "debate", label: d.title.split("：")[0], subLabel: d.era,
-        x, y, r: 20, priority: 9
+        id: d.id, kind: "debate", label: d.title.split("：")[0],
+        subLabel: d.is_subdebate ? `专题 · ${d.era}` : d.era,
+        x, y, r: d.is_subdebate ? 17 : 20, priority: d.is_subdebate ? 7 : 9, isSub: !!d.is_subdebate
       }));
     } else {
       // force layout seeded cleanly by domain centers
@@ -2711,7 +3198,8 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
         const ang = (i * 2 * Math.PI) / Math.max(1, activeDebates.length);
         nodes.push({
           id: d.id, kind: "debate", label: d.title.split("：")[0], subLabel: d.era,
-          x: 980 + Math.cos(ang) * 210, y: 560 + Math.sin(ang) * 160, r: 22, priority: 9, vx: 0, vy: 0
+          x: 980 + Math.cos(ang) * 210, y: 560 + Math.sin(ang) * 160,
+          r: d.is_subdebate ? 18 : 22, priority: 9, isSub: !!d.is_subdebate, vx: 0, vy: 0
         });
       });
       state.simActive = true;
@@ -2746,30 +3234,46 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
     "CAS-1844-silesian-weavers-uprising": "1844 西里西亚织工起义",
     "CAS-1970s-sedaka-combine-harvester-sabotage": "1970s 塞达卡收割机破坏",
     "CAS-2022-2024-nairobi-ai-data-labor-and-moderation": "2022–24 内罗毕 AI 标注",
+    "CAS-2025-2026-southaven-xai-turbines-and-tucson-project-blue": "2025–26 Southaven 与图森案",
+    "EVT-1802-wiltshire-shearmen-outrages": "1802 威尔特郡剪绒工风潮",
     "EVT-1813-york-trials": "1813 约克特别审判",
     "EVT-1830-1832-captain-swing-riots": "1830–32 斯温船长抗议",
     "EVT-2023-hollywood-wga-sag-aftra-strikes": "2023 好莱坞双罢工",
+    "EVT-2024-2025-sag-aftra-video-game-strike": "2024–25 游戏语音罢工",
+    "EVT-2024-2026-us-data-center-backlash-and-moratoriums": "2024–26 美国反数据中心抗争",
+    "CON-ai-infrastructure-and-resource-extraction": "AI 算力与资源外部性",
+    "CON-chartist-radicalism": "宪章激进主义与劳动产权",
+    "CON-mass-petitioning-and-subscriptional-culture": "大众联署与请愿政治",
     "CON-task-scape": "半乡村劳作景观与权宜生计",
+    "THE-automate-vs-informate": "自动化与信息化二重性",
+    "THE-contentious-repertoire-and-wunc": "抗争剧目与 WUNC 理论",
     "THE-social-shaping-of-technology": "技术的社会形成 (SST)",
     "THE-task-displacement-and-reinstatement": "任务置换与复归模型",
     "POL-1814-statute-of-artificers-repeal": "1813–14 废除《工匠法》条款",
+    "POL-2025-2026-us-ai-moratorium-and-ratepayer-acts": "2025–26 美国 AI 暂停与电价法",
     "LOC-west-riding": "约克郡西区与斯彭谷地",
     "LOC-nottinghamshire": "诺丁汉郡与东米德兰兹",
     "INS-home-office": "英国内政部与密探网",
     "ORG-croppers-institution": "约克郡剪绒工秘密行会",
+    "ORG-london-corresponding-society-and-hampden-clubs": "伦敦通讯会与汉普登俱乐部",
+    "ORG-mechanics-institutes": "英国技工讲习所运动",
+    "ORG-amptp": "美国片商联盟 (AMPTP)",
+    "ORG-sag-aftra": "演员工会 (SAG-AFTRA)",
+    "ORG-wga": "美国编剧工会 (WGA)",
     "PER-ludd-ned": "内德·卢德 (卢德将军)",
-    "CON-ai-infrastructure-and-resource-extraction": "AI 算力与资源外部性",
-    "EVT-2024-2026-us-data-center-backlash-and-moratoriums": "2024–26 美国反数据中心抗争",
-    "CAS-2025-2026-southaven-xai-turbines-and-tucson-project-blue": "2025–26 Southaven 与图森案",
-    "POL-2025-2026-us-ai-moratorium-and-ratepayer-acts": "2025–26 美国 AI 暂停与电价法"
+    "PER-mellor-george": "乔治·梅勒",
+    "PER-oliver-the-spy": "密探奥利弗",
+    "PER-wiener-norbert": "诺伯特·维纳"
   };
 
   function makeCardNode(c, x, y, fixed = true) {
+    const isExt = c.display_tier === "extended";
+    const baseR = isExt ? 13 : (c.type === "concept" || c.type === "event" ? 18 : 15);
     return {
       id: c.id, kind: "card", subType: c.type, label: CARD_SHORT_TITLES[c.id] || c.title,
       subLabel: c.start_year ? (c.end_year && c.end_year !== c.start_year ? `${c.start_year}–${c.end_year}` : `${c.start_year}`) : "",
-      x, y, r: c.type === "concept" || c.type === "event" ? 18 : 15,
-      priority: 8, fixed, vx: 0, vy: 0
+      x, y, r: baseR,
+      priority: isExt ? 6 : 8, isSub: isExt, fixed, vx: 0, vy: 0
     };
   }
 
@@ -2779,7 +3283,7 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
     const showGen = state.l3Layers.genealogy;
     const showData = state.l3Layers.datasets;
 
-    const tlItems = tlMode === "none" ? [] : (tlMode === "l1" ? DATA.timeline.filter(t => t.level === 1) : DATA.timeline);
+    const tlItems = tlMode === "none" ? [] : (tlMode === "l1" ? DATA.timeline.filter(t => (t.display_level || t.level) === 1) : DATA.timeline);
     const schItems = schMode === "none" ? [] : (schMode === "core" ? DATA.scholars.filter(s => s.claim_count >= 3) : DATA.scholars);
     const genItems = showGen ? DATA.genealogy : [];
     const dsItems = showData ? DATA.datasets : [];
@@ -2800,7 +3304,7 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
       const lastX = { 1: -999, 2: -999, 3: -999 };
       const idxMap = { 1: 0, 2: 0, 3: 0 };
       sortedTl.forEach(tl => {
-        const lv = tl.level || 1;
+        const lv = (tlMode === "l1" ? (tl.display_level || tl.level) : tl.level) || 1;
         let x = X0 + yearToRatio(tl.year || 1812) * W;
         if (Math.abs(x - lastX[lv]) < 70) {
           idxMap[lv] = (idxMap[lv] + 1) % stagger.length;
@@ -2815,16 +3319,16 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
         });
       });
 
-      // Place core cards along bottom band by start_year
+      // Place cards along bottom band by start_year
       const sortedCards = [...DATA.cards].sort((a, b) => (a.start_year || 1812) - (b.start_year || 1812));
-      const cSlots = [-130, 120, -40, 50, -180, 170];
+      const cSlots = [-140, 130, -50, 45, -185, 180];
       let prevCX = -999, cIdx = 0;
       sortedCards.forEach(c => {
         let x = X0 + yearToRatio(c.start_year || 1812) * W;
-        if (Math.abs(x - prevCX) < 130) cIdx = (cIdx + 1) % cSlots.length;
+        if (Math.abs(x - prevCX) < 120) cIdx = (cIdx + 1) % cSlots.length;
         else cIdx = 0;
         prevCX = x;
-        nodes.push(makeCardNode(c, x, 930 + cSlots[cIdx]));
+        nodes.push(makeCardNode(c, x, 935 + cSlots[cIdx]));
       });
 
       if (showData) {
@@ -2862,95 +3366,107 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
         nodes.push(makeGenericNode(id, e, cx + Math.cos(ang) * rad, cy + Math.sin(ang) * rad, 5));
       });
     } else {
-      // Domain-clustered fine-grained map (default L3)
-      // Left/Center-Top: 39 cards + 5 debates in crisp structured grid
-      // Right Band: Scholars; Bottom-Left: Timeline; Bottom-Right: Genealogy & Datasets
-      const coreCols = 8;
+      // Domain-clustered fine-grained map (adaptive sizing for zero overflow)
       const allCore = [
         ...DATA.debates.map(d => ({ k: "debate", obj: d })),
         ...DATA.cards.map(c => ({ k: "card", obj: c }))
       ];
-      const zCore = { x: 40, y: 40, w: 1460, h: 720, title: `一 · 核心条目与学术争鸣（${allCore.length}）` };
+      const coreCols = 9;
+      const coreRows = Math.max(1, Math.ceil(allCore.length / coreCols));
+      const zCoreH = Math.max(660, 155 + (coreRows - 1) * 92);
+      const zCore = { x: 40, y: 40, w: 1520, h: zCoreH, title: `一 · 核心条目与学术争鸣（${allCore.length}）` };
       state.zones.push(zCore);
       allCore.forEach((it, idx) => {
         const r = Math.floor(idx / coreCols);
         const c = idx % coreCols;
-        const x = zCore.x + 115 + c * 175;
-        const y = zCore.y + 95 + r * 114;
+        const x = zCore.x + 105 + c * ((zCore.w - 210) / Math.max(1, coreCols - 1));
+        const y = zCore.y + 88 + r * 92;
         if (it.k === "debate") {
           nodes.push({
             id: it.obj.id, kind: "debate", label: it.obj.title.split("：")[0], subLabel: it.obj.era,
-            x, y, r: 19, priority: 9, fixed: true
+            x, y, r: it.obj.is_subdebate ? 16 : 19, priority: 9, isSub: !!it.obj.is_subdebate, fixed: true
           });
         } else {
           nodes.push(makeCardNode(it.obj, x, y));
         }
       });
 
-      if (tlItems.length) {
-        const zTl = { x: 40, y: 800, w: 1460, h: 520, title: `二 · 历史事件编年（${tlItems.length} 条）` };
-        state.zones.push(zTl);
-        const cols = 12;
-        const rows = Math.ceil(tlItems.length / cols);
-        const stepX = (zTl.w - 130) / Math.max(1, cols - 1);
-        const stepY = Math.min(72, (zTl.h - 110) / Math.max(1, rows - 1));
-        tlItems.forEach((tl, idx) => {
-          const r = Math.floor(idx / cols), c = idx % cols;
-          nodes.push({
-            id: tl.id, kind: "timeline", tlLevel: tl.level, label: tl.title, subLabel: tl.display_date || tl.date_ns,
-            x: zTl.x + 65 + c * stepX, y: zTl.y + 72 + r * stepY,
-            r: tl.level === 1 ? 7 : 5, priority: tl.level === 1 ? 5 : 3, fixed: true
-          });
-        });
-      }
-
       if (schItems.length) {
-        const zSch = { x: 1540, y: 40, w: 840, h: 720, title: `三 · 学者与档案源（${schItems.length} 位）` };
+        const cols = schItems.length > 50 ? 9 : 5;
+        const rows = Math.max(1, Math.ceil(schItems.length / cols));
+        const zSchH = Math.max(zCoreH, 130 + (rows - 1) * 54);
+        const zSch = { x: 1600, y: 40, w: 920, h: zSchH, title: `三 · 学者与档案源（${schItems.length} 位）` };
         state.zones.push(zSch);
-        const cols = schItems.length > 45 ? 8 : 5;
-        const rows = Math.ceil(schItems.length / cols);
         const stepX = (zSch.w - 120) / Math.max(1, cols - 1);
-        const stepY = Math.min(82, (zSch.h - 110) / Math.max(1, rows - 1));
+        const stepY = Math.min(82, (zSch.h - 115) / Math.max(1, rows - 1));
         schItems.forEach((s, idx) => {
           const r = Math.floor(idx / cols), c = idx % cols;
           nodes.push({
             id: s.id, kind: "scholar", label: s.title, subLabel: `${s.claim_count} 论断`,
-            x: zSch.x + 60 + c * stepX, y: zSch.y + 75 + r * stepY,
+            x: zSch.x + 60 + c * stepX, y: zSch.y + 72 + r * stepY,
             r: Math.min(12, 5.5 + Math.sqrt(s.claim_count)),
             priority: s.claim_count >= 5 ? 7 : 4, fixed: true
           });
         });
       }
 
+      const yBot = 40 + zCoreH + 40;
+      const tlCols = tlItems.length > 130 ? 15 : 12;
+      const tlRows = tlItems.length ? Math.max(1, Math.ceil(tlItems.length / tlCols)) : 0;
+      const tlRowStep = tlItems.length > 130 ? 46 : 58;
+      const zTlH = tlItems.length ? Math.max(520, 128 + (tlRows - 1) * tlRowStep) : 0;
+
+      if (tlItems.length) {
+        const zTl = { x: 40, y: yBot, w: 1520, h: zTlH, title: `二 · 历史事件编年（${tlItems.length} 条）` };
+        state.zones.push(zTl);
+        const stepX = (zTl.w - 130) / Math.max(1, tlCols - 1);
+        const stepY = Math.min(72, (zTl.h - 115) / Math.max(1, tlRows - 1));
+        tlItems.forEach((tl, idx) => {
+          const r = Math.floor(idx / tlCols), c = idx % tlCols;
+          const lv = (tlMode === "l1" ? (tl.display_level || tl.level) : tl.level) || 1;
+          nodes.push({
+            id: tl.id, kind: "timeline", tlLevel: tl.level, label: tl.title, subLabel: tl.display_date || tl.date_ns,
+            x: zTl.x + 65 + c * stepX, y: zTl.y + 72 + r * stepY,
+            r: lv === 1 ? 7 : 5, priority: lv === 1 ? 5 : 3, fixed: true
+          });
+        });
+      }
+
       if (genItems.length || dsItems.length) {
+        const dsCols = 9;
+        const dsRows = dsItems.length ? Math.ceil(dsItems.length / dsCols) : 0;
+        const genRows = genItems.length ? Math.ceil(genItems.length / 9) : 0;
+        const minGDH = (genItems.length ? 80 + genRows * 42 : 70) + (dsItems.length ? dsRows * 54 + 45 : 20);
+        const zGDH = Math.max(zTlH, minGDH, 520);
         const zGD = {
-          x: 1540, y: 800, w: 840, h: 520,
+          x: 1600, y: yBot, w: 920, h: zGDH,
           title: `四 · 概念谱系（${genItems.length}）与定量数据表（${dsItems.length}）`
         };
         state.zones.push(zGD);
         if (genItems.length) {
           const cols = 9;
           const rows = Math.ceil(genItems.length / cols);
-          const stepX = (zGD.w - 110) / (cols - 1);
-          const stepY = Math.min(42, (dsItems.length ? 330 : 420) / Math.max(1, rows - 1));
+          const stepX = (zGD.w - 120) / (cols - 1);
+          const genSpan = zGDH - (dsItems.length ? dsRows * 54 + 125 : 105);
+          const stepY = Math.min(44, genSpan / Math.max(1, rows - 1));
           genItems.forEach((g, idx) => {
             const r = Math.floor(idx / cols), c = idx % cols;
             nodes.push({
               id: g.id, kind: "genealogy", label: g.zh.split("/")[0].trim(), subLabel: g.en,
-              x: zGD.x + 55 + c * stepX, y: zGD.y + 68 + r * stepY,
+              x: zGD.x + 60 + c * stepX, y: zGD.y + 68 + r * stepY,
               r: g.pitfall ? 5.5 : 4.5, priority: 3, fixed: true
             });
           });
         }
         if (dsItems.length) {
-          const baseY = genItems.length ? zGD.y + 445 : zGD.y + 160;
-          const cols = 8;
+          const baseY = genItems.length ? zGD.y + zGDH - (dsRows * 50 + 18) : zGD.y + 150;
+          const stepX = (zGD.w - 130) / (dsCols - 1);
           dsItems.forEach((ds, idx) => {
-            const r = Math.floor(idx / cols), c = idx % cols;
+            const r = Math.floor(idx / dsCols), c = idx % dsCols;
             nodes.push({
               id: ds.id, kind: "dataset", label: `表${ds.num}: ${ds.short_title.slice(0, 10)}`,
               subLabel: `${ds.row_count} 行`,
-              x: zGD.x + 70 + c * 98, y: baseY + r * 48,
+              x: zGD.x + 65 + c * stepX, y: baseY + r * 50,
               r: 7, priority: 5, fixed: true
             });
           });
@@ -3061,17 +3577,27 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
     const scholarMap = new Map(DATA.scholars.map(s => [s.id, s]));
 
     if (layout === "debate") {
-      // 5 debate arenas arranged cleanly in 2 rows (top 2 large + bottom 3) or single centered arena if filtered
-      const debList = state.l4Debate === "ALL" ? DATA.debates : DATA.debates.filter(d => d.id === state.l4Debate);
+      // Arrange debate arenas dynamically by volume (2 large flagship rows top, remaining 4 below)
+      const countByDeb = new Map(DATA.debates.map(d => [d.id, filtered.filter(c => c.debate === d.id).length]));
+      const debList = state.l4Debate === "ALL"
+        ? [...DATA.debates].sort((a, b) => (countByDeb.get(b.id) - countByDeb.get(a.id)))
+        : DATA.debates.filter(d => d.id === state.l4Debate);
+
+      const boxSpecs6 = [
+        { x: 40,   y: 40,  w: 1220, h: 520 },
+        { x: 1300, y: 40,  w: 960,  h: 520 },
+        { x: 40,   y: 600, w: 640,  h: 460 },
+        { x: 720,  y: 600, w: 580,  h: 460 },
+        { x: 1340, y: 600, w: 560,  h: 460 },
+        { x: 1940, y: 600, w: 320,  h: 460 }
+      ];
       const arenas = debList.length === 1
         ? [{ deb: debList[0], x: 60, y: 50, w: 1700, h: 980 }]
-        : [
-            { deb: debList[0], x: 40,   y: 40,  w: 1180, h: 520 },
-            { deb: debList[1], x: 1260, y: 40,  w: 980,  h: 520 },
-            { deb: debList[2], x: 40,   y: 600, w: 720,  h: 440 },
-            { deb: debList[3], x: 800,  y: 600, w: 700,  h: 440 },
-            { deb: debList[4], x: 1540, y: 600, w: 700,  h: 440 }
-          ];
+        : debList.map((d, i) => {
+            const spec = boxSpecs6[i] || { x: 40 + (i - 2) * 560, y: 1100, w: 520, h: 400 };
+            return { deb: d, ...spec };
+          });
+
       arenas.forEach(ar => {
         const list = filtered.filter(c => c.debate === ar.deb.id)
           .sort((a, b) => (a.year - b.year) || a.tier.localeCompare(b.tier));
@@ -3080,11 +3606,13 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
           title: `${ar.deb.title.split("：")[0]}（${list.length} 条论断）`
         });
         if (!list.length) return;
-        const cols = Math.max(4, Math.ceil(Math.sqrt(list.length * (ar.w / ar.h))));
+        const cols = list.length <= 4
+          ? Math.max(2, list.length)
+          : Math.max(4, Math.ceil(Math.sqrt(list.length * (ar.w / ar.h))));
         const rows = Math.ceil(list.length / cols);
-        const padX = 100;
-        const stepX = (ar.w - padX * 2) / Math.max(1, cols - 1);
-        const stepY = Math.min(72, (ar.h - 116) / Math.max(1, rows - 1));
+        const padX = ar.w < 420 ? 78 : 100;
+        const stepX = cols > 1 ? (ar.w - padX * 2) / (cols - 1) : 0;
+        const stepY = rows > 1 ? Math.min(72, (ar.h - 116) / (rows - 1)) : 0;
         list.forEach((cl, idx) => {
           const r = Math.floor(idx / cols), c = idx % cols;
           const sch = scholarMap.get(cl.scholar);
@@ -3094,36 +3622,33 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
             label: `${sName}(${cl.year}): ${cl.short_title}`,
             compactLabel: `${sName}(${cl.year})`,
             subLabel: `${cl.tier}级 · ${cl.year}`,
-            x: ar.x + padX + c * stepX,
-            y: ar.y + 74 + r * stepY,
+            x: cols > 1 ? ar.x + padX + c * stepX : ar.x + ar.w / 2,
+            y: rows > 1 ? ar.y + 74 + r * stepY : ar.y + 135,
             r: cl.tier === "S" ? 7.5 : (cl.tier === "A" ? 6 : 5.5),
-            priority: debList.length === 1 ? 6 : (cl.supports.length + cl.rebuts.length > 3 ? 6 : 3),
+            priority: debList.length === 1 || list.length <= 6 ? 6 : (cl.supports.length + cl.rebuts.length > 3 ? 6 : 3),
             fixed: true, vx: 0, vy: 0
           });
         });
       });
     } else if (layout === "chrono") {
-      // X = publication year (1776..2026), Y = 5 debate lanes
-      const X0 = 120, W = 2100;
-      const ticks = [1776, 1812, 1821, 1835, 1848, 1867, 1919, 1944, 1963, 1979, 1995, 2006, 2019, 2024, 2026];
-      state.axisTicks = ticks.map(yr => {
-        const r = Math.max(0, Math.min(1, (yr - 1770) / (2028 - 1770)));
-        return { x: X0 + r * W, label: String(yr) };
-      });
-      const laneH = 210;
-      DATA.debates.forEach((deb, di) => {
-        const ly = 140 + di * laneH;
+      // X = piecewise publication year (1770..2028), Y = 6 debate lanes
+      const X0 = 120, W = 2180;
+      const ticks = [1776, 1812, 1848, 1885, 1920, 1960, 1980, 1995, 2006, 2018, 2023, 2026];
+      state.axisTicks = ticks.map(yr => ({ x: X0 + pubYearToRatio(yr) * W, label: String(yr) }));
+      let curY = 48;
+      DATA.debates.forEach(deb => {
+        const laneH = deb.is_subdebate ? 130 : 196;
+        const ly = curY + laneH / 2;
         const list = filtered.filter(c => c.debate === deb.id)
           .sort((a, b) => a.year - b.year);
         state.zones.push({
-          x: 40, y: ly - laneH / 2 + 12, w: W + 160, h: laneH - 18,
+          x: 40, y: curY, w: W + 160, h: laneH - 16,
           title: `${deb.title.split("：")[0]}（${list.length}）`
         });
-        const stagger = [-55, 55, -25, 25, -75, 75, 0];
+        const stagger = deb.is_subdebate ? [-12, 18, -24, 24] : [-52, 52, -22, 22, -72, 72, 0];
         let prevX = -999, stIdx = 0;
         list.forEach(cl => {
-          const r = Math.max(0, Math.min(1, (cl.year - 1770) / (2028 - 1770)));
-          let x = X0 + r * W;
+          let x = X0 + pubYearToRatio(cl.year) * W;
           if (Math.abs(x - prevX) < 30) stIdx = (stIdx + 1) % stagger.length;
           else stIdx = 0;
           prevX = x;
@@ -3134,11 +3659,12 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
             label: `${sName}(${cl.year}): ${cl.short_title}`,
             compactLabel: `${sName}(${cl.year})`,
             subLabel: `${cl.tier}级`,
-            x, y: ly + 10 + stagger[stIdx],
+            x, y: ly + 8 + stagger[stIdx],
             r: cl.tier === "S" ? 7 : 5.5,
-            priority: 4, fixed: true
+            priority: deb.is_subdebate ? 6 : 4, fixed: true
           });
         });
+        curY += laneH;
       });
     } else {
       // Force layout seeded by debate clusters
@@ -3543,17 +4069,19 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
       ctx.globalAlpha = alpha;
       ctx.fillStyle = isSelected ? "#FFFFFF" : pal.fill;
       ctx.strokeStyle = (isSelected || isHovered) ? "#1F1E1C" : pal.stroke;
-      ctx.lineWidth = isSelected ? 2.4 : (isHovered ? 2.0 : 1.35);
+      ctx.lineWidth = isSelected ? 2.4 : (isHovered ? 2.0 : (n.isSub ? 1.05 : 1.35));
+      if (n.isSub && !isSelected && !isHovered) ctx.setLineDash([3, 2]);
 
       drawShape(sx, sy, pal.shape, rr, rw, rh);
       ctx.fill();
       ctx.stroke();
 
       if (pal.shape === "doublecircle") {
+        ctx.setLineDash([]);
         ctx.beginPath();
         ctx.arc(sx, sy, Math.max(2, rr - 4), 0, Math.PI * 2);
         ctx.strokeStyle = pal.stroke;
-        ctx.lineWidth = 0.9;
+        ctx.lineWidth = n.isSub ? 0.7 : 0.9;
         ctx.stroke();
       }
       ctx.restore();
@@ -3895,6 +4423,7 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
       if (state.l4Debate !== "ALL" && state.l4Debate !== entry.data.debate) state.l4Debate = "ALL";
     } else if (k === "card") {
       state.l2Groups[cardGroup(entry.data.type)] = true;
+      if (entry.data.display_tier === "extended") state.l2ShowExtended = true;
     } else if (k === "debate") {
       state.l2Groups.debate = true;
     }
@@ -4026,7 +4555,7 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
     } else if (lv === 2) {
       const grpMeta = [
         ["eventcase", "事件与案例", "#8C3B2B"],
-        ["actor", "人物·机构·地区", "#5E4668"],
+        ["actor", "人物·组织·地区", "#5E4668"],
         ["policy", "法律与政策", "#7C5C24"],
         ["concept", "概念与理论", "#2E4A62"],
         ["debate", "学术争鸣", "#7D2E2E"]
@@ -4034,9 +4563,14 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
       grpMeta.forEach(([k, lbl, col]) => {
         rightHtml += `<button class="chip ${state.l2Groups[k] ? "active" : ""}" data-l2grp="${k}"><span class="chip-dot" style="background:${col}"></span>${lbl}</button>`;
       });
+      const extCnt = DATA.cards.filter(c => c.display_tier === "extended").length;
+      if (extCnt > 0) {
+        rightHtml += `<button class="chip ${state.l2ShowExtended ? "active" : ""}" id="btnL2Ext" title="展开或收起细分行业组织与延伸个案条目"><span class="chip-dot" style="background:#8A867E"></span>延伸细目 (${state.l2ShowExtended ? "全 " + DATA.cards.length : "+" + extCnt})</button>`;
+      }
     } else if (lv === 3) {
       const coreSchCnt = DATA.scholars.filter(s => s.claim_count >= 3).length;
-      const tlLbl = state.l3Layers.tlMode === "all" ? `全部事件 (${DATA.timeline.length})` : (state.l3Layers.tlMode === "l1" ? `主干事件 (${DATA.timeline.filter(t => t.level === 1).length})` : "事件 (关)");
+      const mainTlCnt = DATA.timeline.filter(t => (t.display_level || t.level) === 1).length;
+      const tlLbl = state.l3Layers.tlMode === "all" ? `全部事件 (${DATA.timeline.length})` : (state.l3Layers.tlMode === "l1" ? `主干事件 (${mainTlCnt})` : "事件 (关)");
       const schLbl = state.l3Layers.schMode === "all" ? `全部学者 (${DATA.scholars.length})` : (state.l3Layers.schMode === "core" ? `主要学者 (${coreSchCnt})` : "学者 (关)");
       rightHtml += `
         <button class="chip ${state.l3Layers.tlMode !== "none" ? "active" : ""}" data-l3="tl"><span class="chip-dot" style="background:#8C3B2B"></span>${tlLbl}</button>
@@ -4050,7 +4584,8 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
         "DEB-luddism-economic-vs-political": "经济vs政治",
         "DEB-luddism-to-neo-luddism-continuity": "新卢德连续性",
         "DEB-luddite-ideology-and-rhetoric": "话语与法权",
-        "DEB-rural-vs-industrial-luddism": "城乡与劳作空间"
+        "DEB-rural-vs-industrial-luddism": "城乡与劳作空间",
+        "DEB-chartism-property-socialism-and-suffrage": "宪章运动专题"
       };
       rightHtml += `<button class="seg-btn ${state.l4Debate === "ALL" ? "active" : ""}" data-l4deb="ALL">全部 (${DATA.claims.length})</button>`;
       DATA.debates.forEach(d => {
@@ -4075,6 +4610,8 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
     subbar.querySelectorAll("[data-l2grp]").forEach(btn => {
       btn.onclick = () => { state.l2Groups[btn.dataset.l2grp] = !state.l2Groups[btn.dataset.l2grp]; buildGraph({ fit: false }); };
     });
+    const bExt = document.getElementById("btnL2Ext");
+    if (bExt) bExt.onclick = () => { state.l2ShowExtended = !state.l2ShowExtended; buildGraph(); };
     subbar.querySelectorAll("[data-l3]").forEach(btn => {
       btn.onclick = () => {
         const k = btn.dataset.l3;
@@ -4247,7 +4784,7 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
       badge = `${d.type_zh}${d.start_year ? " · " + d.start_year + (d.end_year && d.end_year !== d.start_year ? "–" + d.end_year : "") : ""}`;
       aliases = (d.aliases || []).join(" / ");
     } else if (k === "debate") {
-      badge = `学术争鸣 · ${d.era}`;
+      badge = `${d.is_subdebate ? "学术争鸣（延伸专题）" : "学术争鸣"} · ${d.era}`;
     } else if (k === "era") {
       badge = `历史分期 · ${d.span}`;
     } else if (k === "domain") {
@@ -4255,7 +4792,9 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
     } else if (k === "timeline") {
       badge = `编年事件 L${d.level} · ${d.display_date || d.date_ns} (${d.era})`;
     } else if (k === "scholar") {
-      badge = `学者 / 档案 · ${d.claim_count} 论断 · ${d.reading_notes.length} 札记`;
+      const relCnt = (d.related_claims || []).length;
+      const noteCnt = d.reading_notes.length + (d.related_notes || []).length;
+      badge = `学者 / 档案 · ${d.claim_count} 论断${relCnt ? " (含关联 " + relCnt + ")" : ""} · ${noteCnt} 札记`;
       aliases = (d.aliases || []).join(" / ");
     } else if (k === "claim") {
       const sch = BY_ID.get(d.scholar);
@@ -4389,7 +4928,7 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
     } else if (k === "domain") {
       html += `<div class="sec-title">板块说明</div><p class="prose">${esc(d.summary)}</p>`;
       const memberIds = [];
-      if (d.types.includes("scholar")) DATA.scholars.slice(0, 20).forEach(s => memberIds.push(s.id));
+      if (d.types.includes("scholar")) [...DATA.scholars].sort((a, b) => b.claim_count - a.claim_count).slice(0, 20).forEach(s => memberIds.push(s.id));
       else if (d.types.includes("genealogy")) DATA.datasets.forEach(ds => memberIds.push(ds.id));
       else DATA.cards.filter(c => d.types.includes(c.type)).forEach(c => memberIds.push(c.id));
       html += `<div class="sec-title">代表条目（点击跳转）</div>` + renderJumpTags(memberIds);
@@ -4426,10 +4965,13 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
       html += `<div class="sec-title">参与争鸣</div>` + renderJumpTags(d.debates);
     } else if (k === "claim") {
       html += `<div class="sec-title">主要观点</div><p class="prose">${esc(d.thesis)}</p>`;
-      if (d.quote) html += `<div class="sec-title">原文摘引</div><div class="quote-box">${esc(d.quote)}</div>`;
+      if (d.quote) {
+        const qTitle = d.quote_kind === "evidence" ? "经验依据摘录" : "原文摘引";
+        html += `<div class="sec-title">${qTitle}</div><div class="quote-box">${esc(d.quote)}</div>`;
+      }
       html += `<div class="sec-title">原典页码与文件路径</div>`;
       if (d.pages) html += `<p class="prose" style="color:var(--text-sub);font-size:13px;">页码：<code>${esc(d.pages)}</code></p>`;
-      if (d.local_source_path) html += renderSourceBox("原典章节", d.local_source_path);
+      if (d.local_source_path) html += renderSourceBox(d.local_source_path.startsWith("reading-notes/") ? "精读札记" : "原典章节", d.local_source_path);
       html += renderSourceBox("论断文件", d.path);
       html += `<div class="sec-title">所属学者与争鸣</div>` + renderJumpTags([d.scholar, d.debate].filter(Boolean));
       html += `<div class="sec-title">涉及条目</div>` + renderJumpTags(d.targets);
@@ -4613,13 +5155,14 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
         </div>`;
       });
     } else if (k === "scholar") {
-      if (d.reading_notes.length) {
-        html += `<div class="sec-title">精读札记与简报（${d.reading_notes.length} 篇）</div>`;
-        d.reading_notes.forEach(rid => {
+      const allNotes = [...d.reading_notes, ...(d.related_notes || [])];
+      if (allNotes.length) {
+        html += `<div class="sec-title">精读札记与简报（${allNotes.length} 篇）</div>`;
+        allNotes.forEach(rid => {
           const rn = RN_BY_ID.get(rid);
           if (!rn) return;
           html += `<div class="rel-card" data-jump="${esc(rn.id)}">
-            <div class="rel-card-hd"><span class="rel-type">${esc(rn.year || "未知年份")}</span><span class="tier-pill tier-${rn.tier}">${esc(rn.tier)}级</span></div>
+            <div class="rel-card-hd"><span class="rel-type">${esc(rn.year || "综合")}</span><span class="tier-pill tier-${rn.tier}">${esc(rn.tier)}级</span></div>
             <div class="rel-target">${esc(rn.title)}</div>
             <div class="source-loc" style="margin:4px 0 0 0;">
               <span>${esc(rn.path)}</span>
@@ -4628,16 +5171,30 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
           </div>`;
         });
       }
-      html += `<div class="sec-title">名下论断（${d.claims.length} 条）</div>`;
-      d.claims.forEach(cid => {
-        const cl = BY_ID.get(cid);
-        if (!cl) return;
-        html += `<div class="rel-card" data-jump="${esc(cid)}">
-          <div class="rel-card-hd"><span class="rel-type">${cl.data.year} · ${esc(cl.data.work)}</span><span class="tier-pill tier-${cl.data.tier}">${cl.data.tier}级</span></div>
-          <div class="rel-target">${esc(cl.data.short_title)}</div>
-          <div class="rel-digest">${esc(cl.data.thesis.slice(0, 140))}…</div>
-        </div>`;
-      });
+      if (d.claims.length || !(d.related_claims && d.related_claims.length)) {
+        html += `<div class="sec-title">名下论断（${d.claims.length} 条）</div>`;
+        d.claims.forEach(cid => {
+          const cl = BY_ID.get(cid);
+          if (!cl) return;
+          html += `<div class="rel-card" data-jump="${esc(cid)}">
+            <div class="rel-card-hd"><span class="rel-type">${cl.data.year} · ${esc(cl.data.work)}</span><span class="tier-pill tier-${cl.data.tier}">${cl.data.tier}级</span></div>
+            <div class="rel-target">${esc(cl.data.short_title)}</div>
+            <div class="rel-digest">${esc(cl.data.thesis.slice(0, 140))}…</div>
+          </div>`;
+        });
+      }
+      if (d.related_claims && d.related_claims.length) {
+        html += `<div class="sec-title">合著与关联论断（${d.related_claims.length} 条）</div>`;
+        d.related_claims.forEach(cid => {
+          const cl = BY_ID.get(cid);
+          if (!cl) return;
+          html += `<div class="rel-card" data-jump="${esc(cid)}">
+            <div class="rel-card-hd"><span class="rel-type">${cl.data.year} · ${esc(cl.data.work)}</span><span class="tier-pill tier-${cl.data.tier}">${cl.data.tier}级</span></div>
+            <div class="rel-target">${esc(cl.data.short_title)}</div>
+            <div class="rel-digest">${esc(cl.data.thesis.slice(0, 140))}…</div>
+          </div>`;
+        });
+      }
     } else if (k === "genealogy") {
       if (d.drift_items && d.drift_items.length) {
         html += `<div class="sec-title">不同时期 / 立场下的语义演变</div>
@@ -4670,10 +5227,10 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
   function buildIndexDrawer() {
     const groups = [
       { title: "历史分期（含 1663–1750 前史）", items: DATA.eras.map(e => ({ id: e.id, name: `${e.id} · ${e.title}`, meta: e.span })), open: true },
-      { title: "五个主要学术争鸣", items: DATA.debates.map(d => ({ id: d.id, name: d.title.split("：")[0], meta: d.era })), open: true },
+      { title: "学术争鸣（5 主干 + 1 专题）", items: DATA.debates.map(d => ({ id: d.id, name: d.title.split("：")[0], meta: d.era })), open: true },
       { title: "概念与理论模型", items: DATA.cards.filter(c => cardGroup(c.type) === "concept").map(c => ({ id: c.id, name: c.title, meta: c.type_zh })) },
       { title: "历史事件与比较案例", items: DATA.cards.filter(c => cardGroup(c.type) === "eventcase").map(c => ({ id: c.id, name: c.title, meta: String(c.start_year || "") })) },
-      { title: "人物·行会·机构·地区", items: DATA.cards.filter(c => cardGroup(c.type) === "actor").map(c => ({ id: c.id, name: c.title, meta: c.type_zh })) },
+      { title: "人物·组织·机构·地区", items: DATA.cards.filter(c => cardGroup(c.type) === "actor").map(c => ({ id: c.id, name: c.title, meta: c.type_zh })) },
       { title: "法律与政策", items: DATA.cards.filter(c => cardGroup(c.type) === "policy").map(c => ({ id: c.id, name: c.title, meta: String(c.start_year || "") })) },
       { title: "编年事件索引", items: DATA.timeline.map(t => ({ id: t.id, name: t.title, meta: t.display_date || t.date_ns })) },
       { title: "学者与档案源", items: [...DATA.scholars].sort((a, b) => b.claim_count - a.claim_count).map(s => ({ id: s.id, name: s.title, meta: `${s.claim_count} 论断` })) },
