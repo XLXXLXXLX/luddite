@@ -136,3 +136,168 @@ entities:
     canonical_zh: "圈地法案与旧济贫法体制"
     en: "Parliamentary Enclosure Acts and the Old Poor Law"
     aliases: ["圈地法案", "议会圈地", "旧济贫法", "霍伯里圈地法", "Enclosure Acts", "Old Poor Law"]
+
+  CAS-1844-silesian-weavers-uprising:
+    canonical_zh: "1844年普鲁士西里西亚织工起义"
+    en: "Silesian Weavers' Uprising of 1844"
+    aliases: ["西里西亚织工起义", "Weberaufstand 1844", "Schlesischer Weberaufstand", "Peterswaldau-Langenbielau uprising", "焚毁商人账簿"]
+
+  CAS-1970s-sedaka-combine-harvester-sabotage:
+    canonical_zh: "1970年代马来西亚塞达卡联合收割机隐蔽破坏案"
+    en: "Sedaka Combine Harvester Sabotage (Muda, Kedah, 1970s)"
+    aliases: ["塞达卡", "Sedaka", "穆达灌溉区联合收割机抵制", "弱者的武器个案", "Weapons of the Weak case"]
+
+  CAS-2022-2024-nairobi-ai-data-labor-and-moderation:
+    canonical_zh: "2022–2024年内罗毕AI数据标注与内容审核劳工抗争案"
+    en: "Nairobi AI Data Labelling and Content Moderation Labour Disputes (2022–2024)"
+    aliases: ["内罗毕数据劳工", "OpenAI–Sama 标注案", "Meta–Sama 审核员诉讼", "Kenyan content moderators case", "非洲内容审核员工会"]
+
+  EVT-1830-1832-captain-swing-riots:
+    canonical_zh: "斯温船长农业抗议（1830–1832）"
+    en: "Captain Swing riots"
+    aliases: ["斯温暴动", "Swing riots"]
+
+  EVT-1831-1834-lyon-canut-revolts:
+    canonical_zh: "里昂丝织工起义（1831、1834）"
+    en: "Lyon Canut revolts, 1831 and 1834"
+    aliases: ["里昂织工起义", "Révoltes des canuts"]
+
+  EVT-1842-plug-plot-general-strike:
+    canonical_zh: "1842年拔塞大罢工"
+    en: "Plug Plot / General Strike of 1842"
+    aliases: ["拔塞暴动", "Plug Riots"]
+
+  EVT-2023-hollywood-wga-sag-aftra-strikes:
+    canonical_zh: "2023年好莱坞编剧与演员工会双罢工"
+    en: "2023 Hollywood WGA and SAG-AFTRA strikes"
+    aliases: ["好莱坞双罢工", "2023 Hollywood labor disputes"]
+
+  POL-1814-statute-of-artificers-repeal:
+    canonical_zh: "1813–1814年废除《工匠法》工资评定与学徒条款"
+    en: "Repeal of the Wage-Assessment and Apprenticeship Clauses of the Statute of Artificers (1813–1814)"
+    aliases: ["废除学徒法", "工匠法废除", "Statute of Artificers repeal", "5 Eliz. 1 c. 4 repeal", "53 Geo. 3 c. 40", "54 Geo. 3 c. 96"]
+
+  POL-2024-eu-platform-work-directive:
+    canonical_zh: "2024年欧盟《平台工作指令》"
+    en: "Directive (EU) 2024/2831 on Improving Working Conditions in Platform Work"
+    aliases: ["平台工作指令", "Platform Work Directive", "Directive (EU) 2024/2831", "欧盟算法管理指令", "PWD"]
+
+  THE-babbage-principle:
+    canonical_zh: "巴贝奇原则"
+    en: "Babbage Principle"
+    aliases: ["巴贝奇原理", "Babbage Principle", "精确购劳原理", "分工降价原则", "Gioja–Babbage principle"]
+
+  THE-social-shaping-of-technology:
+    canonical_zh: "技术的社会形成与人造物政治"
+    en: "Social Shaping of Technology (SST) and the Politics of Artifacts"
+    aliases: ["技术的社会形成", "SST", "人造物政治", "Do Artifacts Have Politics?", "技术的社会塑形"]
+
+  THE-task-displacement-and-reinstatement:
+    canonical_zh: "自动化任务置换与复归模型"
+    en: "Task-Based Model of Automation (Displacement and Reinstatement)"
+    aliases: ["任务模型", "替代效应与复归效应", "Task-based framework", "Displacement vs Reinstatement", "Acemoglu–Restrepo framework"]
+
+  CAS-2025-2026-southaven-xai-turbines-and-tucson-project-blue:
+    canonical_zh: "2025–2026年美国地方超算阻击战：Southaven xAI燃气轮机诉讼、图森Project Blue水权否决与路易维尔暂停令"
+    en: "US Local Hyperscale Data Center Resistance Cases: Southaven xAI Turbines Lawsuit, Tucson Project Blue Water Veto, and Louisville Moratorium (2025–2026)"
+    aliases: ["Southaven xAI燃气轮机案", "图森Project Blue案", "路易维尔Rubbertown暂停令", "NAACP v. xAI", "Project Blue Tucson", "Delete Data Centers Louisville"]
+
+  CON-ai-infrastructure-and-resource-extraction:
+    canonical_zh: "AI算力基础设施与资源外部性转嫁"
+    en: "AI Compute Infrastructure and Resource Externality Shifting"
+    aliases: ["AI基础设施榨取", "超算资源外部性", "AI算力政治经济学", "AI Megacampus", "Planetary Extraction of AI", "Compute Externality Shifting"]
+
+  EVT-2024-2026-us-data-center-backlash-and-moratoriums:
+    canonical_zh: "2024–2026年美国反数据中心扩张、公用事业费率抗争与AI遏制议程"
+    en: "2024-2026 US anti-data-center backlash, ratepayer mobilization, and AI moratorium agenda"
+    aliases: ["美国反数据中心运动", "AI数据中心暂停令争议", "US data center moratoriums and ratepayer backlash"]
+
+  POL-2025-2026-us-ai-moratorium-and-ratepayer-acts:
+    canonical_zh: "2025–2026年美国联邦与州级AI数据中心暂停令、反抢占与电费分摊立法群"
+    en: "US Federal and State AI Data Center Moratorium, Anti-Preemption, and Ratepayer Protection Acts and Orders (2025–2026)"
+    aliases: ["S.4214", "H.R.9442", "EO 14365", "H.R.9340", "Ratepayer Protection Act", "NY EO 62", "CA SB 53", "CA SB 57", "CA SB 886", "NJ Data Center Fair Share", "AI Data Center Moratorium Act"]
+
+  CON-chartist-radicalism:
+    canonical_zh: "宪章激进主义：财产权、社会主义与普选权语义结构"
+    en: "Chartist Radicalism (Property, Socialism & Suffrage)"
+    aliases: ["宪章激进主义", "宪章派政治经济学", "宪章派财产权与普选权观", "Chartism", "Charter Socialism", "宪章社会主义"]
+
+  EVT-1802-wiltshire-shearmen-outrages:
+    canonical_zh: "1802年威尔特郡剪绒工抗机风潮与赫利克案"
+    en: "1802 Wiltshire Shearmen Outrages & Thomas Helliker Case"
+    aliases: ["威尔特郡剪绒工暴动", "1802年威尔特郡抗机风潮", "Wiltshire Outrages", "Thomas Helliker Case", "赫利克案"]
+
+  ORG-london-corresponding-society-and-hampden-clubs:
+    canonical_zh: "伦敦通讯会与平民汉普登俱乐部网络"
+    en: "London Corresponding Society and Plebeian Hampden Clubs"
+    aliases: ["伦敦通讯会", "LCS", "汉普登俱乐部", "平民汉普登俱乐部", "工人汉普登俱乐部", "London Corresponding Society", "Hampden Clubs"]
+
+  ORG-mechanics-institutes:
+    canonical_zh: "英国技工讲习所运动"
+    en: "Mechanics' Institutes Movement"
+    aliases: ["英国技工讲习所运动", "技工讲习所", "技工学校", "伦敦技工讲习所", "伦敦技校", "Mechanics' Institutes", "London Mechanics' Institution", "New Mechanics' Institution"]
+
+  PER-mellor-george:
+    canonical_zh: "乔治·梅勒"
+    en: "George Mellor"
+    aliases: ["乔治·梅勒", "梅勒", "George Mellor", "General Ludd (West Riding)"]
+
+  PER-oliver-the-spy:
+    canonical_zh: "密探奥利弗（W. J. 理查兹）"
+    en: "Oliver the Spy (W. J. Richards)"
+    aliases: ["密探奥利弗", "奥利弗", "W. J. 理查兹", "William Oliver", "W. J. Richards", "Oliver the Spy", "Hollis", "Maule"]
+
+  PER-wiener-norbert:
+    canonical_zh: "诺伯特·维纳"
+    en: "Norbert Wiener"
+    aliases: ["诺伯特·维纳", "维纳", "Norbert Wiener", "控制论之父"]
+
+  THE-automate-vs-informate:
+    canonical_zh: "自动化与信息化二重性理论"
+    en: "Automate vs. Informate Duality"
+    aliases: ["自动化与信息化二重性", "Automate vs. Informate", "信息化理论", "行动中心技能与智力技能", "信息全景敞视监狱"]
+
+  THE-contentious-repertoire-and-wunc:
+    canonical_zh: "抗争剧目转型与WUNC展演理论"
+    en: "Contentious Repertoires and WUNC Displays"
+    aliases: ["抗争剧目理论", "Repertoires of Contention", "WUNC展演", "社会运动剧目", "抗争性集会目录", "议会化与全国化"]
+
+  CON-mass-petitioning-and-subscriptional-culture:
+    canonical_zh: "英国大众联署请愿与签名政治文化"
+    en: "British Mass Petitioning and Subscriptional Culture"
+    aliases: ["大众联署请愿", "签名请愿文化", "请愿政治", "Mass Petitioning", "Subscriptional Culture", "议会请愿剧目", "全国大请愿"]
+
+  EVT-2024-2025-sag-aftra-video-game-strike:
+    canonical_zh: "2024–2025年SAG-AFTRA电子游戏（IMA）罢工与语音AI谈判"
+    en: "2024-2025 SAG-AFTRA Interactive Media Agreement (IMA) video game strike"
+    aliases: ["2024–2025年电子游戏罢工", "SAG-AFTRA IMA strike", "电子游戏配音与动捕罢工"]
+
+  ORG-amptp:
+    canonical_zh: "美国电影和电视制片人联盟"
+    en: "Alliance of Motion Picture and Television Producers (AMPTP)"
+    aliases: ["AMPTP", "AMPP", "ATFP", "The Alliance", "美国影视制片人联盟"]
+
+  ORG-sag-aftra:
+    canonical_zh: "美国演员工会—电视与广播艺人联合会"
+    en: "Screen Actors Guild–American Federation of Television and Radio Artists (SAG-AFTRA)"
+    aliases: ["SAG-AFTRA", "SAG", "AFTRA", "AFRA", "美国演员工会", "Screen Actors Guild"]
+
+  ORG-wga:
+    canonical_zh: "美国编剧工会（西部与东部联合体）"
+    en: "Writers Guild of America (WGAW & WGAE)"
+    aliases: ["WGA", "WGAW", "WGAE", "美国编剧工会", "Screen Writers Guild", "SWG"]
+
+  INS-local-magistracy:
+    canonical_zh: "英国地方治安官（工资与价格监管职能）"
+    en: "English Local Magistracy (Justices of the Peace: Wage and Price Regulation)"
+    aliases: ["地方治安官", "治安法官", "Justices of the Peace", "JPs", "Quarter Sessions", "季审法庭"]
+
+  POL-1815-1846-corn-laws:
+    canonical_zh: "英国《谷物法》（1815–1846）"
+    en: "Corn Laws (Importation Acts, 1815–1846)"
+    aliases: ["谷物法", "玉米法", "1815年谷物法", "1828年滑动税率法", "废除谷物法", "反谷物法同盟", "Corn Laws", "Importation Act 1815", "Importation Act 1846", "Anti-Corn Law League"]
+
+  CON-industrial-revolution-machinery-genealogy:
+    canonical_zh: "第一次工业革命机器演进与扩散时序"
+    en: "Machinery Genealogy and Diffusion Sequence of the First Industrial Revolution"
+    aliases: ["工业革命机器时间线", "第一次工业革命技术演进", "瓶颈传导链", "发明与扩散时滞", "工作机—原动机—工作母机", "Industrial Revolution Machinery Sequence", "Invention-to-Diffusion Lag"]

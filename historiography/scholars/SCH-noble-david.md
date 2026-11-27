@@ -6,7 +6,7 @@ names:
   en: David F. Noble
   aliases: ["David Noble", "大卫·诺布尔"]
 tradition: ["marxist-labor-process", "sts-technopolitics", "historical-comparative"]
-updated_at: "2026-11-22"
+updated_at: "2026-11-27"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -29,5 +29,5 @@ updated_at: "2026-11-22"
   - **版本与方法边界**：（1）*Forces of Production* 档案集中于战后美国军工—航空航天—大型垄断复合体，其“国家人工市场”与成本漠视机制推演至充分竞争民用制造时须结合国际市场滞后惩罚（如日本开环 CNC 反攻美国）；GE 林恩试点终结亦夹杂 1973–75 宏观衰退与计件废除后的会计基线争议；（2）1984 序言脚注对性别维度审慎克制，而 1995 书 Part Two 附带的工程师“产翁制/男性创生情结”属作者自注的推测性假说，学术引用时宜与 MIT/GE/福特/军工硬档案严格区隔。
 - **主要关联争鸣、札记与论断**：
   - 争鸣：`DEB-luddism-to-neo-luddism-continuity`、`DEB-luddite-ideology-and-rhetoric`、`DEB-automation-productivity-bandwagon`。
-  - 精读札记：`RN-noble-1984-forces-of-production`、`RN-noble-1995-progress-without-people`。
-  - 论断：`CLM-noble-1984-nc-vs-record-playback-road-not-taken`、`CLM-noble-1984-shopfloor-struggle-and-ge-lynn-pilot`、`CLM-noble-1984-anti-determinism-and-social-choice-of-technology`、`CLM-noble-1995-ideology-of-progress-and-luddite-stigmatization`、`CLM-noble-1995-present-tense-luddism`、`CLM-noble-1995-political-choice-in-automation-design`、`CLM-noble-1995-postwar-labor-subordination-and-union-paralysis`。
+  - 精读札记：`RN-noble-1984-forces-of-production`、`RN-noble-1984-cybernetics-and-wiener-deep-breakdown`、`RN-noble-1995-progress-without-people`。
+  - 论断：`CLM-noble-1984-nc-vs-record-playback-road-not-taken`、`CLM-noble-1984-shopfloor-struggle-and-ge-lynn-pilot`、`CLM-noble-1984-anti-determinism-and-social-choice-of-technology`、`CLM-noble-1984-wiener-cybernetics-and-reuther-warning`、`CLM-noble-1995-ideology-of-progress-and-luddite-stigmatization`、`CLM-noble-1995-present-tense-luddism`、`CLM-noble-1995-political-choice-in-automation-design`、`CLM-noble-1995-postwar-labor-subordination-and-union-paralysis`。

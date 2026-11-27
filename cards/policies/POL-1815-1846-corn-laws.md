@@ -1,0 +1,71 @@
+---
+id: POL-1815-1846-corn-laws
+type: policy
+title: 英国《谷物法》（1815–1846）
+names:
+  en: Corn Laws (Importation Acts, 1815–1846)
+  aliases: ["谷物法", "玉米法", "1815年谷物法", "1828年滑动税率法", "废除谷物法", "反谷物法同盟", "Corn Laws", "Importation Act 1815", "Importation Act 1846", "Anti-Corn Law League"]
+dates:
+  start_ns: "1815-03-23"
+  end_ns: "1849-02-01"
+coverage_status: multi-perspective
+perspectives_present: ["weberian-institutional", "marxist-labor-process", "moral-economy-labor-history", "contentious-politics", "historical-comparative"]
+perspectives_missing: ["quantitative-cliometric", "ethnographic-micro", "sts-technopolitics"]
+related_debates: ["DEB-chartism-property-socialism-and-suffrage", "DEB-luddism-economic-vs-political", "DEB-automation-productivity-bandwagon"]
+updated_at: "2026-11-27"
+---
+
+## [T1] 60秒定性微摘要
+
+1815至1846年英国议会限制谷物进口的保护性关税体系。1815年以80先令/夸脱禁止进口，1828年改行滑动税率。围绕面包价、工资底线与自由贸易，该法成为土地贵族、曼彻斯特反谷物法同盟与宪章派三方博弈焦点，1846年因爱尔兰饥荒与工业施压废除。
+
+## [T2] 核心脉络、时效关系边表与学术争鸣光谱
+
+### 2.1 核心演化脉络 / 结构特征
+
+- **立法周期与税制演变（1689–1849）**：英伦语境中 *corn* 泛指小麦、大麦、燕麦等各类谷物。重商主义前史（1689 年出口补贴、1773/1791/1804 年渐进抬高进口门槛）之后，拿破仑战争结束触发农价回落危机，托利党控制的议会于 **1815-03-23** 获御准通过《进口法案》（`55 Geo. 3 c. 26`），规定国内小麦均价低于 **80 先令/夸脱** 时完全禁止外国小麦进口（爱尔兰谷物享免税入英垄断权）。1822 年微调后，威灵顿政府于 **1828-07-15** 改行滑动税率（`9 Geo. 4 c. 60`），取消绝对禁令而使关税随国内麦价反向浮动（升至 **73 先令/夸脱** 时关税降至名义 **1 先令**）。1842 年皮尔政府下调滑动税上限并复征所得税；1845 年爱尔兰马铃薯晚疫病大饥荒打破僵局，皮尔联合辉格党于 **1846-06-26** 通过《进口法案》（`9 & 10 Vict. c. 22`），经三年过渡期于 **1849-02-01** 将关税降至 1 先令/夸脱名义税并终结保护体系。
+- **地主防御逻辑与古典政治经济学批判**：在“大土地所有者—租地农场主—无地雇工”三元体制下，1815 年立法旨在锁定战时高地租与农场抵押偿债能力，而非单纯挽救衰落农业（Hobsbawm 1968）。亚当·斯密（1776）早先已指出谷物货币价格调节工资与制成品名义成本，补贴与壁垒实质向全民征双重税并削弱制造业竞争力；李嘉图（1815–1821）则以劣等地扩展推高地租与货币工资、压低工业利润率直至“静止状态”的分配模型，提供反谷物法最锋利的理论武器。
+- **反谷物法同盟与宪章派三方博弈（1815–1846）**：1815 年立法引发街头抗议并使“不要谷物法”成为 1819 彼得卢集会与 1826 兰开夏秘密织工会议的核心诉求。但 1838/1839 年曼彻斯特棉纺资本成立**反谷物法同盟**（科布登、布莱特领导）后，将其塑造为压低货币工资生理底线与拓宽海外农产品换汇出口的自由贸易十字军；而宪章派（1838《人民宪章》刻意未纳废法）与恩格斯（1845）普遍质疑：在过剩劳动力（含爱尔兰移民）压迫下，廉价面包只会让厂主顺势压低名义工资，且未经普选改革的议会仍会以“阶级立法”截留利益，遂频现宪章派抢占同盟会场与 1842 年“拔塞罢工”归因冲突，直至 1845–1846 年奥康诺为推行土地计划方转向支持废法。
+- **滞后经济后果与制度遗产**：因越洋汽船与新大陆草原铁路尚未成熟，1846 年废法后近四分之一世纪英国本土农业反凭运费天然屏障迎来“精耕农业（High Farming）”黄金期（1846–1856 耕地净增 46.4 万英亩），真正冲击迟至 1870 年代末美洲廉价谷物洪流（迪斯雷利拒复关税，而欧陆重设谷物税）；爱尔兰则因骤失对英谷物垄断加速耕转牧与驱逐佃农（Marx 1867）。
+
+### 2.2 时效关系摘要边表（Typed & Temporalized Edges）
+
+| 关联节点 ID | 关系类型 | 有效时段 / 情境 | 一句话关系实质摘要（防 N+1 盲跳） | 核心依据/争鸣 |
+| :--- | :--- | :--- | :--- | :--- |
+| `PER-ricardo-david` | `theoretical-assault` | 1815–1823 | 李嘉图以谷物禁运推高劣等地地租与名义工资、压缩利润率并诱发“静止状态”模型抨击该法 | `DEB-automation-productivity-bandwagon`, `CLM-berg-1980-machinery-question-and-political-economy` |
+| `LOC-lancashire` | `mobilization-epicenter` | 1815–1846 | 既是 1819 彼得卢与 1826 手织工反谷物法抗争中心，也是 1838–1846 曼彻斯特反谷物法同盟总部所在 | `DEB-luddism-economic-vs-political`, `CLM-hobsbawm-1962-cotton-takeoff-and-early-industrial-crisis`, `CLM-tilly-1995-1826-powerloom-discipline-and-swing-arson-cycle` |
+| `CON-chartist-radicalism` | `strategic-cleavage` | 1838–1846 | 宪章派以“普选先行”防雇主借廉价面包压薪而拒纳废法，直至 1845–46 奥康诺为土地计划始转态 | `DEB-chartism-property-socialism-and-suffrage`, `CLM-engels-1845-anti-corn-law-league-and-wages`, `CLM-stedman-jones-1983-rethinking-chartism-political-language` |
+| `EVT-1842-plug-plot-general-strike` | `contested-attribution` | 1842-08 | 奥康诺派指控同盟厂主纵容停工逼宫废法，Reid（1979）据斯托克波特档案证伪为萧条护机停产 | `DEB-luddism-economic-vs-political`, `CLM-reid-1979-stockport-manufacturers-and-chartist-divide`, `CLM-engels-1845-chartism-social-character-vs-owenism` |
+| `POL-enclosure-acts` | `market-utopia-triad` | 1815–1846 | 与圈地及 1834《新济贫法》、1844《皮尔银行法》合流，波兰尼视其共同完成自由市场三支柱建构 | `DEB-luddism-economic-vs-political`, `CLM-polanyi-1944-double-movement-and-social-protection`, `CLM-hobsbawm-1968-corn-laws-and-high-farming` |
+| `CON-mass-petitioning-and-subscriptional-culture` | `campaign-repertoire` | 1838–1846 | 反谷物法同盟将其与选民登记、印刷小册子结合，把单议题请愿推向职业化全国压力集团形态 | `CLM-hobsbawm-1962-cotton-takeoff-and-early-industrial-crisis`, `CON-mass-petitioning-and-subscriptional-culture` |
+| `CON-luddism` | `postwar-grievance-nexus` | 1815–1826 | 1815 法案叠加战后退伍失业与 1816 灾荒触发诺丁汉残潮与汉普登转化，1826 织工仍将毁机与废法绑定 | `DEB-luddism-economic-vs-political`, `CLM-qian-1988-hampden-club-1817-revolt-and-plebeian-autonomy`, `CLM-tilly-1995-1826-powerloom-discipline-and-swing-arson-cycle` |
+| `POL-1799-1800-combination-acts` | `cost-of-living-amplification` | 1815–1825 | 1825 年议会复限工会辩论中，休谟反指《谷物法》人为推涨工人生活必需品达 30%–60% | `DEB-luddism-economic-vs-political`, `CLM-combination-acts-1824-1825-repeal-and-reconstraint` |
+| `CON-moral-economy` | `liberal-redefinition` | 1776–1846 | 自由贸易派在废法宣传中以“廉价面包”取代传统道德经济公平价格，同时以“审慎人”伦理回绝保护 | `DEB-luddite-ideology-and-rhetoric`, `CLM-hammond-1917-mind-of-the-rich-and-two-nations`, `CLM-smith-1776-corn-bounties-and-monopoly` |
+
+### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
+
+- **经验共识**：1815 年《谷物法》旨在锁定拿破仑战争时期的异常高农价与地租；1838–1846 年废法运动并未立即压低英国粮价，农业竞争冲击迟至 1870 年代末越洋运输成熟后才全面兑现；工人宪章派主流在 1845 年前与曼彻斯特中产阶级废法派长期保持警惕与战略分歧。
+- **主要解释分歧**（详参 `DEB-chartism-property-socialism-and-suffrage`、`DEB-luddism-economic-vs-political`）：
+  - **[自律市场整体建构派 / Karl Polanyi (1944)]**：将 1846 废除《谷物法》（国际自由贸易）与 1834《新济贫法》（劳动力市场）及 1844《皮尔银行法》（金本位）视为不可分割的“全有或全无”制度套件——金本位通缩压力迫使制造业必须借廉价谷物向下压低名义工资并扩张世界市场（`CLM-polanyi-1944-double-movement-and-social-protection`）。
+  - **[贵族霸权同化与收益多元化派 / Perry Anderson (1964), Eric Hobsbawm (1968)]**：安德森称 1846 年废法仅是工业资产阶级独立行动的“短暂顶点”，此后迅速放弃“土地自由贸易”并被同化进大贵族绅士霸权（`CLM-anderson-1964-early-industrialization-aristocratic-hegemony`）；霍布斯鲍姆补充，约 4,000 家大贵族早凭城市地产、矿山与铁路多元化收入对冲农业风险，遂可在 1846 年体面退让，而 1870s 危机才终结英国谷物农业（`CLM-hobsbawm-1968-corn-laws-and-high-farming`）。
+  - **[阶级博弈与工资规律批判派 / Friedrich Engels (1845 `S级`), Karl Marx (1867 `S级`), T. D. W. Reid (1979)]**：恩格斯揭露同盟“英美面包对比”宣传掩盖过剩人口下名义工资同步下调机制，指出废法是无产阶级与资产阶级激进派决裂的试金石（`CLM-engels-1845-anti-corn-law-league-and-wages`）；马克思记录 1846 后英国耕地集中与爱尔兰耕转牧驱逐佃农；Reid 则以斯托克波特档案证伪“1842 罢工系同盟故意纵容逼宫”阴谋论（`CLM-reid-1979-stockport-manufacturers-and-chartist-divide`）。
+  - **[政治语言与国家自主重构派 / Gareth Stedman Jones (1983)]**：论证皮尔政府借 1842 降消费税、1844 银行法、1846 废除《谷物法》与 1847《十小时法》证明未经普选的议会亦可超脱单一利益集团推行惠民改革，率先从内部削弱了宪章派反“阶级立法”话语的说服力（`CLM-stedman-jones-1983-rethinking-chartism-political-language`）。
+
+## [T3] 深度考证、田野/档案细节与原文引证库
+
+1. **主要立法与税率核心节点核验（本地书目 + 英国议会档案外部核对，待补入 `sources/web-archive/parliament-and-law/` 制定法全文）**：
+   - `1815-03-23`（`55 Geo. 3 c. 26` 御准）：国内小麦低于 **80 先令/夸脱** 禁止外国进口。Thompson（1963 第十章）记议会通过时不得不调动军队防备群众。
+   - `1828-07-15`（`9 Geo. 4 c. 60` 御准）：确立滑动税率制，国内麦价达 **73 先令/夸脱** 时降至名义税 1 先令，价格走低则关税陡增。
+   - `1838–1839`：曼彻斯特反谷物法协会（1838）升级为全国反谷物法同盟（1839），理查德·科布登与约翰·布莱特领衔。
+   - `1842`：罗伯特·皮尔修订滑动税上限并同步削减消费关税、复征所得税。
+   - `1846-06-26`（`9 & 10 Vict. c. 22` 御准）：借爱尔兰饥荒契机通过废法，经三年过渡期于 `1849-02-01` 降至 1 先令/夸脱名义税（1869 年最终废除）。
+2. **关键定量与实证细节**：
+   - **运费保护与 1846–1856 精耕农业（Marx 1867 Ch. 25；Hobsbawm 1968 Ch. 5 & Ch. 10）**：1830 年代英国消费粮食逾 90% 为本岛自产；废法后 `1846–1856` 年间英格兰耕地面积仍净增 **464,119 英亩**（不含东郡兔场荒地改良田），而男女农工总人数由 1851 年 **1,241,396** 降至 1861 年 **1,163,217**；至 1872 年农业黄金期峰值英国仍有 960 万英亩谷物田与 1,710 万英亩牧场，随后大萧条令谷物田至 1913 年缩水至 650 万英亩、1932 年 470 万英亩（60 年减半）。
+   - **议会阶层基础**：1851 年约 4,000 名大地主控制全国约七分之四耕地，1885 年前土地所有者仍占下议院绝对多数（Hobsbawm 1968 Ch. 10）。
+   - **棉纺业成本挤压（Hobsbawm 1962 Ch. 2）**：一磅细纱售价与原棉差价由 1784 年 8s11d 跌至 1812 年 1s、1832 年约 3.75d（中译另作 4d），博尔顿手织工周薪由 1795 年 33s 跌至 1815 年 14s、1829–1834 年 5s6d（净 4s1.5d），制造出曼彻斯特出口商对“压低生活费与换取农产品国出口购买力”的刚性需求。
+3. **核心原文直引**：
+   - Adam Smith (1776, Book IV Ch. V `ch30_v.md#L39-L43`): `"The money price of labour, and of everything that is the produce either of land or labour, must necessarily either rise or fall in proportion to the money price of corn."`
+   - Friedrich Engels (1845, Ch. 11 `ch15_the_attitude_of_the_bourgeoisie_towards.md#L27`): `"The Corn Laws being repealed, the price of bread falls, and wages gradually approach those of other European countries... The 'surplus population' of England, and especially of Ireland, is sufficient to supply English manufacture with the necessary operatives, even if it were doubled..."`
+   - *Northern Star*, 17 Jan. 1846（转引自 Stedman Jones 1983, Book p. 168 `ch07_pages_176-200.md#L11-L15`）: `"Now had free trade been proposed in the Whig style - had it been granted as a boon to the increasing power of the League and a sop to the monied interest, unaccompanied with those wise, salutary and statesmanlike adjustments proposed by SIR ROBERT PEEL, not all the power at the disposal of the government could have averted the horrors of a revolution."`
+   - Eric Hobsbawm (1968, Ch. 10 `ch15_10.md#L19`): `"The Corn Laws which the farming interest imposed upon the country in 1815 were not designed to save a tottering sector of the economy, but rather to preserve the abnormally high profits of the Napoleonic war-years, and to safeguard farmers from the consequences of their temporary wartime euphoria, when farms had changed hands at the fanciest prices, loans and mortgages had been accepted on impossible terms."`
+4. **全量论断挂载索引**：`CLM-smith-1776-corn-bounties-and-monopoly`, `CLM-engels-1845-anti-corn-law-league-and-wages`, `CLM-engels-1845-chartism-social-character-vs-owenism`, `CLM-polanyi-1944-double-movement-and-social-protection`, `CLM-anderson-1964-early-industrialization-aristocratic-hegemony`, `CLM-hobsbawm-1962-cotton-takeoff-and-early-industrial-crisis`, `CLM-hobsbawm-1968-corn-laws-and-high-farming`, `CLM-reid-1979-stockport-manufacturers-and-chartist-divide`, `CLM-berg-1980-machinery-question-and-political-economy`, `CLM-stedman-jones-1983-rethinking-chartism-political-language`, `CLM-qian-1988-hampden-club-1817-revolt-and-plebeian-autonomy`, `CLM-tilly-1995-1826-powerloom-discipline-and-swing-arson-cycle`, `CLM-hammond-1917-mind-of-the-rich-and-two-nations`, `CLM-combination-acts-1824-1825-repeal-and-reconstraint`。

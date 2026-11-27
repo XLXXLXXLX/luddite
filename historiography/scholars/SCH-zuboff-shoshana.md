@@ -6,7 +6,7 @@ names:
   en: Shoshana Zuboff
   aliases: ["祖博夫", "Zuboff, Shoshana"]
 tradition: ["ethnographic-micro", "sts-technopolitics", "weberian-institutional"]
-updated_at: "2026-11-23"
+updated_at: "2026-11-27"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -25,5 +25,5 @@ updated_at: "2026-11-23"
   - **边界**：结语“对整体主义的异议”已警告，没有工会契约与正当程序的学习共同体，会滑向智力超额者与新的认知等级；样本集中在资本密集、流程含大量未知数的连续流纸浆厂，低利润、可即时替换的平台与仓储更易选择纯自动化与监控。她对水平共享数据的寄望偏重企业内部领导，轻于金融化与压制工会的结构性激励。
 - **主要关联争鸣、札记与论断**：
   - 争鸣：`DEB-automation-productivity-bandwagon`。
-  - 精读札记：`RN-zuboff-1988-age-of-smart-machine`。
-  - 论断：`CLM-zuboff-1988-automate-vs-informate-duality`、`CLM-zuboff-1988-information-panopticon-and-managerial-authority`。
+  - 精读札记：`RN-zuboff-1988-age-of-smart-machine`、`RN-zuboff-1988-smart-machine-deep-breakdown`。
+  - 论断：`CLM-zuboff-1988-automate-vs-informate-duality`、`CLM-zuboff-1988-information-panopticon-and-managerial-authority`、`CLM-zuboff-1988-pulp-mills-action-centered-to-intellective-skill`、`CLM-zuboff-1988-clerical-abstraction-and-cost-of-boredom`、`CLM-zuboff-1988-concentric-authority-vs-hierarchical-defense`。

@@ -25,7 +25,7 @@ updated_at: "2026-11-24"
 - **跨三大战区的修辞与组织功能分化（Binfield 模型）**：
   - **东米德兰兹（同名化词 eponym）**：从针织行会亚文化与 1663 年查理二世皇家特许状有机生发，自称“舍伍德森林内德·卢德办公室”，借拟官方令状与宣判死刑的黑色幽默构建“道德-经济政体”；
   - **兰开夏与柴郡（外来转喻 metonym）**：在缺乏百年行会的新兴移民棉纺区，“卢德”充当跨群体压缩符号，衍生“Eliza Ludd”（唯一女性署名信 N8）、“面包寻求者军团”与抬稻草人游行（1812-04 米德尔顿），用以整合手织工、矿工与激进改革派；
-  - **约克郡西区（诺丁汉修辞 Nottingham trope）**：1809 年毛纺保护法被废后，剪绒工虚构“诺丁汉卢德法庭（依衡平法裁决）”与“老/小卢德将军”上下级通信（Y7、Y14），借壳嫁接诺丁汉尚未失效的法权权威。
+  - **约克郡西区（诺丁汉修辞 Nottingham trope）**：1809 年毛纺保护法被废后，剪绒工虚构“诺丁汉卢德法庭（依衡平法裁决）”与“老/小卢德将军”上下级通信（Y7、Y14），援引并借用诺丁汉尚未失效的法权权威。
 - **神话学双向共构、战时军事化与跨期符号对照（Navickas 2005 / Hobsbawm & Rudé 1969）**：Navickas（2005）指出“卢德将军”是由抗争者与当局（治安官 Fletcher/Lloyd、密探、内政部）双向共构的“卢德主义神话学”与修正“普遍化信念”（Raynes 1817 与梅特兰 1812-05-09 报告作冷静校标），并在 1807 年卡斯尔雷解散志愿兵团改组集权地方民兵的反弹与 1811 年 Joseph Hanson 中校病逝领袖真空下，颠覆官方爱国符号 `John Bull` 及方言英雄 `Jone O'Grinfilt` / `Bob Cranky`，落脚为斯托克波特 Edgeley 两男扮女装者引领的 `General Ludd's wives` 与奔宁三郡交界荒原“文本化地理”操练（`CLM-navickas-2005-general-ludd-mythology-and-regional-variation`, `CLM-navickas-2005-militarization-and-luddite-self-fashioning`）。对照 Hobsbawm & Rudé（1969）揭示的 1830 年“Captain Swing”实为城市报刊建构的外部标签（除肯特局部外雇农并无追随“斯温”信念，`CLM-hobsbawm-rude-1969-swing-pattern-and-rural-machine-breaking`），更凸显“内德·卢德”的工匠自我命名特质。
 - **狂欢节亚文化与后世符号漂移**：原始行动频繁混融“粗野音乐（rough music）”、易装抗议（“General Ludd's wives”“Lady Ludd”）、罗宾汉歌谣与行会仪式；19 世纪小说化与 20 世纪冷战“液态技术”语境则将其逐步转译为当代反抽象技术的“新卢德主义”图腾。
 

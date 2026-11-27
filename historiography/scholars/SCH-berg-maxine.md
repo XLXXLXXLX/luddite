@@ -6,7 +6,7 @@ names:
   en: Maxine Berg
   aliases: ["Maxine L. Berg", "马克辛·伯格"]
 tradition: ["historical-comparative", "marxist-labor-process", "sts-technopolitics", "moral-economy-labor-history"]
-updated_at: "2026-11-22"
+updated_at: "2026-11-27"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -24,5 +24,5 @@ updated_at: "2026-11-22"
   - 提前四十余年为 Acemoglu & Johnson（2024）的“李嘉图—汤普森综合”补全了 1821–1848 年的思想史与阶级政治中介链条；为 Braverman（1974）与 Marglin（1974）提供 19 世纪原典语境并细腻区分了巴贝奇（保留分级技能、倡议利润分享）与尤尔（敌视一切熟练工）的重大分歧；将 E. P. Thompson（1963）的道德经济叙事推进至 1820–1840s 劳工对政治经济学概念工具的正面夺取。伯格亦冷静指出激进反政治经济学并未直接回应李嘉图机器章、亦缺乏工厂内部生产重组的替代蓝图；全书侧重 1815–1848 年印刷文本、议会证词与社团档案，对 1811–1816 年卢德暴力毁机现场的微观考证着墨较少。
 - **主要关联争鸣、札记与论断**：
   - 争鸣：`DEB-automation-productivity-bandwagon`、`DEB-luddite-ideology-and-rhetoric`。
-  - 精读札记：`RN-berg-1980-machinery-question`。
-  - 论断：`CLM-berg-1980-machinery-question-and-political-economy`、`CLM-berg-1980-ricardo-babbage-ure-ideological-turn`、`CLM-berg-1980-artisan-radical-counter-economics`。
+  - 精读札记：`RN-berg-1980-machinery-question`、`RN-berg-1980-machinery-question-deep-breakdown`。
+  - 论断：`CLM-berg-1980-machinery-question-and-political-economy`、`CLM-berg-1980-ricardo-babbage-ure-ideological-turn`、`CLM-berg-1980-artisan-radical-counter-economics`、`CLM-berg-1980-mechanics-institutes-hodgskin-vs-brougham`、`CLM-berg-1980-machinery-export-repeal-and-handloom-commissions`。

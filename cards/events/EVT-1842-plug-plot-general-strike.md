@@ -1,0 +1,57 @@
+---
+id: EVT-1842-plug-plot-general-strike
+type: event
+title: 1842年拔塞大罢工
+names:
+  en: Plug Plot / General Strike of 1842
+  aliases: ["拔塞暴动", "Plug Riots"]
+dates:
+  start_ns: "1842-08-01"
+  end_ns: "1842-08-31"
+  precision: month
+coverage_status: multi-perspective
+perspectives_present: ["archival-micro", "oral-history", "labor-history", "class-formation"]
+perspectives_missing: ["national-plant-level-series", "women-participant-register"]
+related_debates: ["DEB-luddism-economic-vs-political", "DEB-rural-vs-industrial-luddism", "DEB-chartism-property-socialism-and-suffrage"]
+updated_at: "2026-11-26"
+---
+
+## [T1] 60秒定性微摘要
+
+1842年8月，英格兰工业区因降薪出现跨镇停工。罢工者迫使使用蒸汽动力的工厂停产。斯托克波特工人围绕复薪与宪章分裂，部分厂主在萧条中容许停机；西约克郡的宪章动员更突出，也有在职工人护厂。
+
+## [T2] 核心脉络、时效关系边表与学术争鸣光谱
+
+### 2.1 核心演化脉络 / 结构特征
+
+- 斯塔利布里奇降薪和解雇引发停工，队伍经阿什顿、海德等地扩展。8 月 11 日跨镇队伍进入斯托克波特。Reid 与 Reid 记当地多通过熄灭锅炉炉火停工，Peel 的西约克郡记述则出现拔塞停汽。两种做法都利用集中动力使整厂停产。
+- 斯托克波特宪章派 8 月 13 日推动支持《人民宪章》的表决。8 月 15 日，工头、监工及其他行业代表成立“唯工资”委员会，要求恢复 1840 年工资标准。Reid 与 Reid 认为订单萎缩和开工成本使多家厂主接受短暂停工，Bradshaw 厂的冲突表明资方反应并不一致。
+- Peel 记 8 月中旬西约克郡有女工领行并齐唱工会赞美诗，若干镇共放掉 36 座锅炉。8 月 16 日，Cleckheaton 的 Anderton 厂在职工人与居民击退外来队伍。宪章动员、在职者分歧与国家镇压同时存在。
+
+### 2.2 时效关系摘要边表（Typed & Temporalized Edges）
+
+| 关联节点 ID | 关系类型 | 有效时段 / 情境 | 一句话关系实质摘要（防 N+1 盲跳） | 核心依据/争鸣 |
+| :--- | :--- | :--- | :--- | :--- |
+| `LOC-lancashire` | regional-spread | 1842-08 | 周边棉纺城镇的降薪罢工经阿什顿等地扩展并波及斯托克波特。 | `CLM-reid-1979-plug-drawing-tactical-evolution` |
+| `LOC-west-riding` | regional-arena | 1842-08 | 西约克郡多个市镇出现政治化停工动员，也出现本地在职者护厂。 | `CLM-peel-1880-plug-riots-continuity` |
+| `CON-machine-breaking` | tactical-transformation | 1812、1842 | 部分行动的目标转为中断集中动力以迫使停产，降低保全设备与施加停工压力之间的冲突。 | `CLM-reid-1979-plug-drawing-tactical-evolution` |
+| `CON-collective-bargaining-by-riot` | comparative-repertoire | 1842-08 | 跨厂停工可为工资议价施压，但复工条件是否包含宪章引发当地分裂。 | `CLM-hobsbawm-1952-collective-bargaining-by-riot` |
+| `EVT-1811-1816-luddite-risings` | historical-comparison | 1811–1816、1842 | 比较选择性毁机与停机施压，可见集中动力改变了抗争手段。 | `CLM-peel-1880-plug-riots-continuity` |
+| `CON-luddism` | qualifies-continuity | 1810年代至1842 | 社区组织和职业利益可以支撑局部动员，也可以阻止跨行业、跨镇联合。 | `CLM-calhoun-1982-critique-of-thompson-continuous-class-making` |
+| `CON-chartist-radicalism` | `political-ideology` | 1842-08 | 1842 停工潮集中折射宪章“普选先行”诉求与工厂工会/工头“唯工资”路线之间的策略张力及区域分化。 | `CLM-engels-1845-chartism-social-character-vs-owenism`, `CLM-reid-1979-stockport-manufacturers-and-chartist-divide` |
+
+### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
+
+- **档案微观史**：Reid 与 Reid（1979）以报刊、地方布告和起诉材料检验宪章派与反谷物法同盟两种“幕后策划”说。斯托克波特的资料指向外来停工压力、地方宪章派事后介入及厂主对萧条的经济判断。该地“唯工资”优势不能代表整个北部工业区。
+- **地方口述与女性参与**：Peel 记录女工在队列前方、赤脚齐唱，补入地方档案较难呈现的行动者。其出版距事件数十年，人数、呼喊和动机须按回忆层处理。Cleckheaton 护厂也打破了整个地区行动一致的印象。
+- **劳工史与阶级形成**：Hobsbawm（1952）的“以骚动进行集体谈判”有助于解释停产怎样构成议价筹码。Calhoun（1982）关于社区动员与职业利益的解释进一步提示，地方行动强度与跨地区的阶级统一须分别检验。Calhoun 在此提供解释框架，地方事实另据 Reid 与 Peel。
+
+## [T3] 深度考证、田野/档案细节与原文引证库
+
+| 材料 | 可支持的判断 | 来源锚点 |
+| :--- | :--- | :--- |
+| 斯托克波特史料 | Reid 与 Reid 在职业可考的72名当地宪章派中识别49名棉纺从业者。“唯工资”委员会另有监工、手织工及其他行业成员。两个阵营的社会基础不能从称呼直接推断。 | Reid & Reid，pp. 63–73，尤见pp. 69–72 |
+| 地方回忆 | 36座锅炉是 Peel 对 Dewsbury、Batley、Heckmondwike 一带的合计。赤脚女工领行歌唱与 Anderton 厂在职者护厂是西约克郡记述。 | Peel，第40章，ch50#L90–L120、L121–L196、L216–L221 |
+| 月范围 | 元数据的8月1日至31日是月精度上下界。8月11日、15日与16日是下钻锚点。英国更广范围停工、复工和司法后续另有时间序列。 | Reid & Reid，pp. 63–79；Peel，第40章 |
+
+[Reid 与 Reid 精读](../../reading-notes/RN-reid-1979-1842-plug-plot-stockport.md) · [Peel 精读](../../reading-notes/RN-peel-1880-risings-of-the-luddites.md) · [Hobsbawm 精读](../../reading-notes/RN-hobsbawm-1952-machine-breakers.md) · [Calhoun 精读](../../reading-notes/RN-calhoun-1982-question-of-class-struggle.md) · [西约克郡与斯托克波特微编年](../../timeline/L3_daily/L3_1842_08_plug_strikes.md)

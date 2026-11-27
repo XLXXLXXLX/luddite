@@ -22,7 +22,7 @@ updated_at: "2026-11-24"
 
 ### 2.1 核心演化脉络 / 结构特征
 - **以法律反制雇主与 1812 年全国宪政请愿**：1811 年亨森曾试图反向援引《反结社法》起诉公开联合压价的袜商，遭地方治安官拒绝受理。1812 年 2 月议会拟将毁机定为死罪之际，亨森（2 月 11 日发布具名集会启事 M17）与托马斯·拉奇（Latham）等组建半合法“针织工联合委员会”，横向联络莱斯特、德比、伦敦、都柏林、图克斯伯里与格拉斯哥，至 4 月底征集逾 10,000 个男性签名（其中诺丁汉市 2,629、诺丁汉郡 2,078、莱斯特郡 2,057、德比郡 1,809）。
-- **现实主义立法策略与上院受挫**：亨森深知“亚当·斯密博士的书已改变上流社会观念”，主动放弃易遭否决的最低工资诉求，改推《防止针织与花边业欺诈陋习法案》（主张规定规格插杆、强制质地标记、公布工资表、禁用实物工资与裁片袜）。4–7 月亨森赴伦敦向议会委员会作证并游说摄政王与西德默思，虽一度乐观，但 7 月中旬法案遭袜商请愿及休谟反对而被阉割，7 月 25 日在西德默思强烈反对下遭上院否决。
+- **现实主义立法策略与上院受挫**：亨森深知“亚当·斯密博士的书已改变上流社会观念”，主动放弃易遭否决的最低工资诉求，改推《防止针织与花边业欺诈陋习法案》（主张规定规格插杆、强制质地标记、公布工资表、禁用实物工资与裁片袜）。4–7 月亨森赴伦敦向议会委员会作证并游说摄政王与西德默思，虽一度乐观，但 7 月中旬法案因袜商请愿与休谟反对而被删去核心管制条款，7 月 25 日在西德默思强烈反对下遭上院否决。
 - **准工会延续、1817 年入狱与 1823–1824 年废法之争**：1812 年请愿流产后，委员会改组为“争取议会救助、鼓励机匠改进机械的协会”（实为存在约两年的互助与罢工工会），1814 年夏在袜商与市政团秘密委员会动用《反结社法》起诉下瓦解；1817 年 4 月亨森赴伦敦为拉夫巴勒案死囚呈递赦免请愿时反遭逮捕监禁 18 个月；1823 年他与议员彼得·穆尔拟定保护性工会/计件工资规范法案，却在 1824 年废除《反结社法》进程中被自由放任激进派弗朗西斯·普雷斯（Francis Place）与约瑟夫·休谟刻意边缘化。
 
 ### 2.2 时效关系摘要边表（Typed & Temporalized Edges）
@@ -32,7 +32,7 @@ updated_at: "2026-11-24"
 | `EVT-1811-1816-luddite-risings` | `tactical-distance` | 1812-02 至 1816-06 | 1812年请愿期间极力压制毁机以免破坏议会游说，但1814年准工会与毁机复燃关系微妙 | `DEB-luddism-economic-vs-political`, `CLM-thomis-1970-trade-union-substitute-and-henson`, `CLM-thompson-1963-paternalism-vs-laissez-faire` |
 | `POL-1812-frame-breaking-act` | `opposed-via-petition` | 1812-02 至 1812-07 | 死刑法案刺激亨森紧急组建跨郡委员会游说议会，试图以行业规范立法替代暴力与严刑 | `DEB-luddism-economic-vs-political`, `CLM-thompson-1963-paternalism-vs-laissez-faire`, `CLM-binfield-2004-midlands-charter-legality` |
 | `POL-1799-1800-combination-acts` | `challenged-and-targeted` | 1811–1824 | 1811年试图反诉雇主联合失败，1814年其工会遭该法起诉瓦解，1823年推动保护性替代立法遭排挤 | `DEB-luddism-economic-vs-political`, `CLM-thompson-1963-illegal-underground-oathing-tradition`, `CLM-thomis-1970-trade-union-substitute-and-henson` |
-| `INS-home-office` | `monitored-and-jailed-by` | 1812–1817 | 遭西德默思在上院扼杀提案，纽卡斯尔公爵疑其跨郡联络为卢德串连，1817年赴京请愿被关押18个月 | `DEB-luddism-economic-vs-political`, `CLM-thomis-1970-decentralized-local-organization`, `CLM-thompson-1963-spies-archives-york-trials` |
+| `INS-home-office` | `monitored-and-jailed-by` | 1812–1817 | 在上院遭到否决，纽卡斯尔公爵疑其跨郡联络为卢德串连，1817年赴京请愿被关押18个月 | `DEB-luddism-economic-vs-political`, `CLM-thomis-1970-decentralized-local-organization`, `CLM-thompson-1963-spies-archives-york-trials` |
 | `CON-moral-economy` | `constitutional-advocate` | 1812–1823 | 以防止欺诈、规范品质与反对实物工资将道德经济转译为务实的议会行业规范法案 | `DEB-luddite-ideology-and-rhetoric`, `CLM-thompson-1963-paternalism-vs-laissez-faire`, `CLM-randall-1995-selective-restraint-and-moral-economy` |
 | `CON-collective-bargaining-by-riot` | `constitutional-counterpart` | 1812–1816 | 代表合法请愿与正规工会路线，与暴力毁机形成既交替互补又内在紧张的双轨博弈 | `DEB-luddism-economic-vs-political`, `CLM-thomis-1970-trade-union-substitute-and-henson` |
 
@@ -51,7 +51,7 @@ updated_at: "2026-11-24"
 - **关键一手书信与档案直引**：
   - 1812 年 2 月 11 日亨森具名和平集会启事（M17，Binfield 2004 `ch10#L337-L390`）：动员各村选派代表向议会陈述苦情，标志诺丁汉主阶段毁机暂歇与合法请愿启动。
   - 1812 年 6 月 30 日亨森在三读前夕致诺丁汉信（引自 Thompson 1963 `ch20#L413`）：“我们有理由（认为）摄政王也是赞成的。我们只需要和亚当·斯密博士的信徒去拼斗了，他们的原则在全国到处受诅咒。”
-  - 1812 年 7 月法案被小组委员会阉割后亨森愤怒附言（Thompson `ch20#L415`）：“又及：现在他们可以心满意足地裁减工人，做裁剪袜、收买、用单股棉线、偷、窃、扒、拿和压迫别人了。”
+  - 1812 年 7 月法案在小组委员会审议中被大幅删削核心条款后亨森愤怒附言（Thompson `ch20#L415`）：“又及：现在他们可以心满意足地裁减工人，做裁剪袜、收买、用单股棉线、偷、窃、扒、拿和压迫别人了。”
   - 诺丁汉委员会论放弃最低工资条款（Thompson `ch20#L397`）：“政府的确在很久很久以前插手调节过工资，但亚当·斯密博士的书把上流社会对这个问题的看法改变了。所以，想靠议会的影响增加工资，就如同想调节风向一样荒唐。”
   - 亨森将《反结社法》、习惯法密谋罪与《伊丽莎白工匠法令》离职条款统称为压在工人脖颈上的“巨大磨盘石”（Thompson `ch20`，见 `CLM-thompson-1963-illegal-underground-oathing-tradition`）；又曾向 Francis Place 戏称卢德运动系“政府自导自演”（遭 Thomis 1970 第二章驳斥）。
 - **Wave 13B 1824–1825 议会废法与重限一手议事录对照（`S级`）**：1824 年 5 月 21 日 Hume 特别委员会决议（正式压过亨森与彼得·穆尔 1823 年保护性管制法案路线）以官方口吻确认旧法下工人屡依成文法与普通法入狱而雇主“无一例受罚”，推动全面废法与修改普通法；但仅一年后，1825 年 6 月 27 日 Wallace 与 7 月 4 日首相 Liverpool（当庭自承此前不知 1824 法细则）即在休会前两日仓促强推“双重废除+普通法复归”并否决 Denman 陪审团动议（53:78），以捍卫资本管理权收紧合法结社至纯工资协商（`CLM-combination-acts-1824-1825-repeal-and-reconstraint`）。

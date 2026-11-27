@@ -5,7 +5,7 @@ title: 阿德里安·兰德尔
 names:
   en: Adrian Randall
 tradition: ["moral-economy-labor-history", "historical-comparative", "contentious-politics"]
-updated_at: "2026-11-22"
+updated_at: "2026-11-27"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -26,6 +26,6 @@ updated_at: "2026-11-22"
 - **学术界后续批评与修正**：
   - Matthew Roberts（2017）纠偏了 Randall 与 Charlesworth（1996）对东米德兰卢德空间分布的估计，指出诺丁汉市区仅占诺丁汉郡独立事件的 13% 而非“逾四分之一”，核心实为周边乡村。
 - **主要关联争鸣、札记与论断**：
-  - 争鸣：`DEB-luddism-economic-vs-political`、`DEB-rural-vs-industrial-luddism`、`DEB-luddite-ideology-and-rhetoric`。
-  - 精读札记：`RN-randall-1991-before-the-luddites`、`RN-randall-2006-riotous-assemblies`。
-  - 论断：`CLM-randall-1991-pre-luddite-continuity`、`CLM-randall-1991-regional-structure-divergence`、`CLM-randall-1991-industrial-moral-economy`、`CLM-randall-1995-work-structure-and-community-tradition`、`CLM-randall-1995-selective-restraint-and-moral-economy`、`CLM-randall-1995-state-shift-1809-defeat`、`CLM-randall-2006-hanoverian-crowd-law-and-negotiation`、`CLM-randall-2006-enclosure-food-and-industrial-protest-continuum`、`CLM-randall-2006-1790s-to-luddism-breakdown-of-paternalism`。
+  - 争鸣：`DEB-luddism-economic-vs-political`、`DEB-rural-vs-industrial-luddism`、`DEB-luddite-ideology-and-rhetoric`、`DEB-automation-productivity-bandwagon`。
+  - 精读札记：`RN-randall-1991-before-the-luddites`、`RN-randall-1991-before-the-luddites-deep-breakdown`、`RN-randall-2006-riotous-assemblies`。
+  - 论断：`CLM-randall-1991-pre-luddite-continuity`、`CLM-randall-1991-regional-structure-divergence`、`CLM-randall-1991-industrial-moral-economy`、`CLM-randall-1991-superfine-broadcloth-displacement-and-gig-mill`、`CLM-randall-1991-brief-institution-and-1802-wiltshire-outrages`、`CLM-randall-1991-weavers-statute-campaign-and-1806-committee`、`CLM-randall-1995-work-structure-and-community-tradition`、`CLM-randall-1995-selective-restraint-and-moral-economy`、`CLM-randall-1995-state-shift-1809-defeat`、`CLM-randall-2006-hanoverian-crowd-law-and-negotiation`、`CLM-randall-2006-enclosure-food-and-industrial-protest-continuum`、`CLM-randall-2006-1790s-to-luddism-breakdown-of-paternalism`。

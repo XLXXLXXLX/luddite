@@ -5,7 +5,7 @@ title: E. P. 汤普森
 names:
   en: Edward Palmer Thompson
 tradition: ["moral-economy-labor-history", "marxist-labor-process", "historical-comparative"]
-updated_at: "2026-11-24"
+updated_at: "2026-11-27"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -28,5 +28,5 @@ updated_at: "2026-11-24"
   - **档案与区域劳工史修正**：Malcolm Thomis（1970）质疑其高估地下革命密谋与跨郡协调并依赖 Peel 口述传统；Kevin Binfield（2004）通过校勘手稿原件指出其在引述约克郡致史密斯先生信（Y5）时存在补字 `[till]` 偏差；Katrina Navickas（2011）与 Matthew Roberts（2017）指出其叙事偏重工人阶级形成的目的论张力与城市宪政框架，低估了半乡村“劳作景观”、权宜生计收缩与乡村“粗糙文化”。
 - **主要关联争鸣、札记与论断**：
   - 争鸣：`DEB-luddism-economic-vs-political`、`DEB-luddite-ideology-and-rhetoric`、`DEB-rural-vs-industrial-luddism`、`DEB-automation-productivity-bandwagon`。
-  - 精读札记：`RN-thompson-1963-making-working-class-luddism`、`RN-peel-1880-risings-of-the-luddites`、`RN-thompson-1975-whigs-and-hunters`、`RN-thompson-1991-customs-in-common`。
-  - 论断：`CLM-thompson-1963-class-as-historical-relationship`、`CLM-thompson-1963-handloom-weavers-crisis-not-mere-powerloom`、`CLM-thompson-1963-illegal-underground-oathing-tradition`、`CLM-thompson-1963-paternalism-vs-laissez-faire`、`CLM-thompson-1963-quasi-insurrectionary-luddism`、`CLM-thompson-1963-spies-archives-york-trials`、`CLM-thompson-1968-peel-oral-tradition-historiography`、`CLM-thompson-1975-black-act-customary-rights-and-enclosure`、`CLM-thompson-1975-rule-of-law-ideology-and-double-edge`、`CLM-thompson-1991-custom-arena-of-contestation`、`CLM-thompson-1991-moral-economy-legitimation`、`CLM-thompson-1991-moral-economy-boundaries`、`CLM-thompson-1991-time-work-discipline`。
+  - 精读札记：`RN-thompson-1963-making-working-class-luddism`、`RN-thompson-1963-ch14-and-artisans-deep-breakdown`、`RN-peel-1880-risings-of-the-luddites`、`RN-thompson-1975-whigs-and-hunters`、`RN-thompson-1991-customs-in-common`。
+  - 论断：`CLM-thompson-1963-class-as-historical-relationship`、`CLM-thompson-1963-handloom-weavers-crisis-not-mere-powerloom`、`CLM-thompson-1963-illegal-underground-oathing-tradition`、`CLM-thompson-1963-paternalism-vs-laissez-faire`、`CLM-thompson-1963-quasi-insurrectionary-luddism`、`CLM-thompson-1963-spies-archives-york-trials`、`CLM-thompson-1963-three-county-luddite-organizational-differentiation`、`CLM-thompson-1963-mellor-rawfolds-horsfall-and-moral-consensus`、`CLM-thompson-1963-oliver-spy-and-pentrich-provocation-controversy`、`CLM-thompson-1968-peel-oral-tradition-historiography`、`CLM-thompson-1975-black-act-customary-rights-and-enclosure`、`CLM-thompson-1975-rule-of-law-ideology-and-double-edge`、`CLM-thompson-1991-custom-arena-of-contestation`、`CLM-thompson-1991-moral-economy-legitimation`、`CLM-thompson-1991-moral-economy-boundaries`、`CLM-thompson-1991-time-work-discipline`。

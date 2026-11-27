@@ -16,7 +16,7 @@ updated_at: "2026-11-24"
 ---
 
 ## [T1] 60秒定性微摘要
-1811–1817年统筹英国国内治安、情报汇集与卢德镇压的中央部委（先后由莱德与西德默思执掌），通过郡守、地方治安官（如拉德克利夫、弗莱彻）及密探汇集情报。其留存的HO 40/42档案兼具史料价值与严重采样失真，被称为观察历史的“哈哈镜”。
+1811–1817年统筹英国国内治安、情报汇集与卢德镇压的中央部委（先后由莱德与西德默思执掌），通过郡守、地方治安官（如拉德克利夫、弗莱彻）及密探汇集情报。其留存的HO 40/42档案兼具史料价值与严重采样失真，具有严重采样偏差，解读时须多方交叉核对。
 
 ## [T2] 核心脉络、时效关系边表与学术争鸣光谱
 
@@ -26,14 +26,14 @@ updated_at: "2026-11-24"
 ### 2.2 时效关系摘要边表（Typed & Temporalized Edges）
 | 关联节点 ID | 关系类型 | 有效时段 / 情境 | 一句话关系实质摘要（防 N+1 盲跳） | 核心依据/争鸣 |
 | :--- | :--- | :--- | :--- | :--- |
-| `EVT-1811-1816-luddite-risings` | `suppression-hub` | 1811-11 至 1817-04 | 统筹驻军、死刑法、特别法庭与密探网，同时其 `HO 40/42` 卷宗原样存藏了卢德足价诉求与精准毁机一手铁证 | `DEB-luddism-economic-vs-political`, `CLM-tna-ho42-luddite-primary-demands-and-surveillance`, `CLM-thompson-1963-spies-archives-york-trials`, `CLM-thomis-1970-law-order-and-suppression-limits` |
+| `EVT-1811-1816-luddite-risings` | `suppression-hub` | 1811-11 至 1817-04 | 统筹驻军、死刑法、特别法庭与密探网，同时其 `HO 40/42` 卷宗原样存藏了卢德足价诉求与精准毁机直接档案证据 | `DEB-luddism-economic-vs-political`, `CLM-tna-ho42-luddite-primary-demands-and-surveillance`, `CLM-thompson-1963-spies-archives-york-trials`, `CLM-thomis-1970-law-order-and-suppression-limits` |
 | `INS-british-army` | `civil-authority-over` | 1811-11 至 1813-01 | 在文官控军与高国家能力体制下审批调派 12,000 名正规军进驻工业区，填补地方治安真空 | `DEB-luddism-economic-vs-political`, `CLM-thomis-1970-law-order-and-suppression-limits`, `CLM-tilly-2004-british-state-capacity-and-contention` |
 | `PER-maitland-thomas` | `command-and-reporting` | 1812-05 至 1813-01 | 依赖梅特兰将军在一线甄别密探情报与统筹军务，借其冷静研判抵消地方治安官恐慌警报 | `DEB-luddism-economic-vs-political`, `CLM-thomis-1970-no-revolutionary-conspiracy` |
 | `LOC-lancashire` | `spy-distortion-zone` | 1808 至 1812-08 | 既存 1808 Royton 合宪传单（`HO 42/95`）与 1812 机器辩护传单（`HO 40/1/1 f.108`），又因弗莱彻/纳丁重金雇探制造 38 人案败局 | `DEB-luddism-economic-vs-political`, `CLM-tna-ho42-luddite-primary-demands-and-surveillance`, `CLM-tna-ho40-1812-old-weaver-machinery-apologetics`, `CLM-thompson-1963-spies-archives-york-trials` |
 | `LOC-west-riding` | `magistracy-split` | 1812-01 至 1813-01 | 郡守菲茨威廉审慎克制与治安官拉德克利夫铁腕缉捕并存，后者录存 Linthwaite 宣誓证词与 Walker 供词 | `DEB-luddism-economic-vs-political`, `CLM-tna-ho42-luddite-primary-demands-and-surveillance`, `CLM-thompson-1968-peel-oral-tradition-historiography` |
 | `EVT-1813-york-trials` | `orchestrated-by` | 1813-01 | 由内政部与财政部律师设计起诉策略：避控叛逆罪、专攻谋杀/毁机/宣誓立威后迅速大赦 | `DEB-luddism-economic-vs-political`, `CLM-thompson-1963-spies-archives-york-trials`, `CLM-thompson-1968-peel-oral-tradition-historiography` |
 | `POL-1812-frame-breaking-act` | `sponsored-by` | 1812-03 至 1813-12 | 推动议会通过毁机死刑法与秘密宣誓死刑法，折射官方对传统行会盟誓的颠覆误读及民间拒告密反噬 | `DEB-luddism-economic-vs-political`, `CLM-thomis-1970-law-order-and-suppression-limits`, `CLM-hobsbawm-1959-ritual-and-secret-oaths` |
-| `PER-henson-gravener` | `surveilled-and-blocked` | 1812–1817 | 西德默思在上院誓言扼杀亨森行业规范法案，并于1817年将其赴伦敦请愿行为定性羁押18个月 | `DEB-luddism-economic-vs-political`, `CLM-thompson-1963-paternalism-vs-laissez-faire` |
+| `PER-henson-gravener` | `surveilled-and-blocked` | 1812–1817 | 西德默思在上院誓言压制亨森行业规范法案，并于1817年将其赴伦敦请愿行为定性羁押18个月 | `DEB-luddism-economic-vs-political`, `CLM-thompson-1963-paternalism-vs-laissez-faire` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - `HO 40/42` 须交叉核验；TNA OGL 精勘、密探偏斜与全量 `CLM-*` 详见 [T3]。

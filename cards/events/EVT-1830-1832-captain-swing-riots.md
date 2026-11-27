@@ -1,0 +1,57 @@
+---
+id: EVT-1830-1832-captain-swing-riots
+type: event
+title: 斯温船长农业抗议（1830–1832）
+names:
+  en: Captain Swing riots
+  aliases: ["斯温暴动", "Swing riots"]
+dates:
+  start_ns: "1830-08-28"
+  end_ns: "1832-09-03"
+  precision: day
+coverage_status: multi-perspective
+perspectives_present: ["archival-social-history", "institutional", "quantitative-economic-history"]
+perspectives_missing: ["participant-complete-series", "household-employment-panel"]
+related_debates: ["DEB-rural-vs-industrial-luddism", "DEB-luddism-economic-vs-political"]
+updated_at: "2026-11-26"
+---
+
+## [T1] 60秒定性微摘要
+
+1830–1832年，英格兰农业雇工以毁坏脱粒机、集体请愿和施压争取工资与冬季生计。霍布斯鲍姆与鲁德统计至少387台脱粒机被毁。农场主的停机选择、司法镇压及制造业就业退路，分别解释抗议的持续、代价和地理差异。
+
+## [T2] 核心脉络、时效关系边表与学术争鸣光谱
+
+### 2.1 核心演化脉络 / 结构特征
+
+- 1830-08-28，东肯特 Lower Hardres 的脱粒机遭破坏。运动扩及南部和东部诸郡，工资、冬季就业、济贫与什一税诉求的组合随地方而变。行动者包括农业雇工和村镇工匠，部分中小农场主加入减税减租诉求或默许停机。
+- 1830-11-22，Norwich Union 董事会拒保拥有或使用脱粒机的农场并停止续保。Hobsbawm 与 Rudé 将部分农场主主动弃机或拆机称作 *auto-Luddism*，以抢先售粮的竞争、小农场节本有限、失业后的教区济贫负担和保险条件解释这一选择。
+- 两位作者将已知毁脱粒机序列计至 1832-09-03 剑桥郡，合计 22 郡至少 387 台脱粒机、26 台其他农机。部分南部郡的脱粒机械化约二十年未恢复到原有规模，东盎格利亚在 1840 年代已广泛恢复机打。
+
+### 2.2 时效关系摘要边表（Typed & Temporalized Edges）
+
+| 关联节点 ID | 关系类型 | 有效时段 / 情境 | 一句话关系实质摘要（防 N+1 盲跳） | 核心依据/争鸣 |
+| :--- | :--- | :--- | :--- | :--- |
+| `CON-machine-breaking` | targeted-tactic | 1830–1832 | 脱粒机因取代冬季手工脱粒成为选择性目标，骚乱还包括工资行动及其他财产攻击。 | `CLM-hobsbawm-rude-1969-swing-pattern-and-rural-machine-breaking` |
+| `CON-moral-economy` | subsistence-claims | 1830–1832 | 工资与济贫诉求将机器投资的收益和失业成本放到同一地方政治过程中。 | `CLM-hammond-1911-last-labourers-revolt-1830-swing` |
+| `POL-enclosure-acts` | prior-institutional-change | 1830–1832（既往圈地） | Caprettini 与 Voth 在登记区层级（N=6,715）观察到高圈地地区机器与骚乱的关联更强，但该子样本一阶段 F 仅 2.6，只报告 OLS 分组，属启发性证据；Hobsbawm 与 Rudé 也反对把圈地当单一原因。 | `CLM-caprettini-voth-2020-alternative-employment-and-unrest-buffer` |
+| `EVT-1811-1816-luddite-risings` | historical-comparison | 1811–1816、1830–1832 | 两案均有选择性毁机，斯温的季节就业、农场规模和济贫税机制须单独分析。 | `DEB-rural-vs-industrial-luddism` |
+| `INS-home-office` | documented-by | 1830–1832 | 内政部档案提供地方治安与司法线索，完整受审规模依赖多地法庭与澳洲记录补证。 | `CLM-hobsbawm-rude-1969-swing-social-composition-and-repression` |
+| `CON-technological-determinism` | qualifies | 1830–1832（2020年检验） | 近制造业中心的教区中机器与骚乱的关系较弱，劳动力市场改变冲击后果。 | `CLM-caprettini-voth-2020-alternative-employment-and-unrest-buffer` |
+
+### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
+
+- **社会史与司法史**：Hammond 夫妇（1911）从圈地、乡村权利流失与司法压制追问农业雇工何以失去议价资源。Hobsbawm 与 Rudé（1969）沿用其内政部档案开拓，增加地方职业、租约、用工、济贫和跨郡司法材料，并对圈地单因解释与较窄的惩罚统计作出修订。
+- **识别策略与机制**：Caprettini 与 Voth（2020）用教区土壤差异估计机械采用对骚乱的影响，另用制造业距离检验就业退路。该研究解释采用机器为何与更多骚乱相关，间接就业机制与停机持续二十年的历史解释仍需各自证据。
+
+## [T3] 深度考证、田野/档案细节与原文引证库
+
+| 口径 | 数据与解释边界 | 来源锚点 |
+| :--- | :--- | :--- |
+| 毁机对象 | 22郡至少387台脱粒机、26台其他农机。单位是机器，档案不全使其成为下限。 | Hobsbawm & Rudé，ch16#L22–L24、L196–L197 |
+| 司法处理 | 34郡90处法庭汇总1,976人受审，252人判死、19人实际处决（16人因纵火），505人判流放、481人实际启航。Hammond 夫妇列三艘流放船的13郡457人，另有部分常规法庭材料，两组覆盖范围有别。 | Hobsbawm & Rudé，ch19#L65–L117；Hammond，ch13，原书p. 324 |
+| 机器观测与骚乱 | 最多9,674教区。有脱粒机观测组的骚乱比例26.1%，无观测组13.6%。这是无条件对照，报刊漏报使“无观测”与实际未装机不能画等号。 | Caprettini & Voth，p. 306、ch01#L25–L35 |
+| 2SLS与替代就业 | 以重质黏土占比为工具变量。重土降低小麦种植适宜度和早期脱粒机采用，排除限制依赖土壤没有经其他渠道直接影响骚乱。邻近15个制造业中心的教区，分组OLS系数约为远离组的三分之一。全样本一阶段 F 为 17.7（加区域固定效应后 15.9）；近工业子样本加区域固定效应后一阶段 F 仅 2.3，故分组只报告 OLS，这一差异只是替代就业的启发性佐证，不是 IV 因果估计。320 个发生毁机的教区中仅 36 个（11%）此前有报刊广告记录，测量误差是 2SLS 系数（6.361–6.557）远大于 OLS（0.353–0.389）的主要原因之一。 | Caprettini & Voth，ch03#L410–L491、ch04#L57–L72、图3 |
+| “自发弃机”与复装 | *Auto-Luddism* 指向部分农场主的行为。约二十年是南部若干郡复装迟缓的历史判断，适用范围须保留东盎格利亚的例外。 | Hobsbawm & Rudé，ch21#L244–L284、附录IV（ch25） |
+
+[《斯温船长》精读](../../reading-notes/RN-hobsbawm-rude-1969-captain-swing.md) · [《乡村劳工》精读](../../reading-notes/RN-hammond-1911-village-labourer.md) · [Caprettini 与 Voth 精读](../../reading-notes/RN-caprettini-voth-2020-rage-against-the-machines.md) · [期刊论文](https://www.aeaweb.org/articles?id=10.1257/aeri.20190385) · [欧洲比较编年](../../timeline/L2_chronicles/L2_1830_1844_european_labor_conflicts.md)

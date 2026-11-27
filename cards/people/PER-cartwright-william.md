@@ -29,7 +29,7 @@ updated_at: "2026-11-21"
 | 关联节点 ID | 关系类型 | 有效时段 / 情境 | 一句话关系实质摘要（防 N+1 盲跳） | 核心依据/争鸣 |
 | :--- | :--- | :--- | :--- | :--- |
 | `EVT-1812-rawfolds-mill` | `defender-of` | 1812-04-11 | 武装要塞化罗福尔兹厂并击退约150名卢德分子，击毙2人，扭转约克郡攻厂态势 | `DEB-luddism-economic-vs-political`, `CLM-thompson-1963-spies-archives-york-trials`, `CLM-thomis-1970-historical-efficacy-and-class-realignment` |
-| `LOC-west-riding` | `flashpoint-owner` | 1812-02 至 1812-06 | 在斯彭谷地坚持运营剪切机与起毛机，打破当地作坊主妥协停机格局并引爆武装对抗 | `DEB-luddism-economic-vs-political`, `CLM-randall-1995-selective-restraint-and-moral-economy`, `CLM-navickas-2011-moorland-topography-and-enclosure-reclamation` |
+| `LOC-west-riding` | `flashpoint-owner` | 1812-02 至 1812-06 | 在斯彭谷地坚持运营剪切机与起毛机，打破当地作坊主妥协停机格局并激化为武装对抗 | `DEB-luddism-economic-vs-political`, `CLM-randall-1995-selective-restraint-and-moral-economy`, `CLM-navickas-2011-moorland-topography-and-enclosure-reclamation` |
 | `EVT-1813-york-trials` | `key-prosecution-symbol` | 1813-01 | 罗福尔兹夜袭幸存者供词成为约克特别法庭定罪关键，直接导致5名攻厂者被判处绞刑 | `DEB-luddism-economic-vs-political`, `CLM-thompson-1963-spies-archives-york-trials` |
 | `INS-british-army` | `military-collaboration` | 1812-03 至 1812-05 | 依托驻厂士兵协同守御，同时其警钟响彻全夜而两英里内援军迟至散场暴露正规军机动短板 | `DEB-luddism-economic-vs-political`, `CLM-thomis-1970-law-order-and-suppression-limits` |
 | `INS-home-office` | `elite-realignment` | 1812-04 起 | 与托利党乡绅、教士及约克郡治安官哈蒙德·罗伯森/拉德克利夫结成反卢德治安同盟 | `DEB-luddism-economic-vs-political`, `CLM-thompson-1963-spies-archives-york-trials`, `CLM-thomis-1970-historical-efficacy-and-class-realignment` |
@@ -37,7 +37,7 @@ updated_at: "2026-11-21"
 | `CON-moral-economy` | `violator-in-discourse` | 1812-02 至 1812-05 | 在剪绒工道德经济话语中被定性为背叛行业互惠伦理的“无约束革新资本家” | `DEB-luddite-ideology-and-rhetoric`, `CLM-thompson-1963-paternalism-vs-laissez-faire`, `CLM-randall-1995-selective-restraint-and-moral-economy` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
-- **经验共识**：卡特赖特是 1812 年约克郡工业抗争的核心转折人物——罗福尔兹保卫战不仅粉碎了剪绒工对大工厂的心理威慑，也成为整个英国工业革命早期资本方武装自卫的标志事件（后来亦成为夏洛蒂·勃朗特小说《雪莉》中厂主罗伯特·摩尔的历史原型）。
+- **经验共识**：卡特赖特是 1812 年约克郡工业抗争的核心转折人物——罗福尔兹保卫战不仅系统反驳剪绒工对大工厂的心理威慑，也成为整个英国工业革命早期资本方武装自卫的标志事件（后来亦成为夏洛蒂·勃朗特小说《雪莉》中厂主罗伯特·摩尔的历史原型）。
 - **主要解释分歧**（详参 `DEB-luddism-economic-vs-political`）：
   - **[统治阶级情感和解论 / E. P. Thompson & Malcolm I. Thomis（罕见局部合流）]**：汤普森指出“罗福尔兹的枪声标志着大工厂主和当局在感情上的根本和解”，制造商在面对工人阶级雅各宾主义威胁时向国家效忠；Thomis 虽全面反驳汤普森的革命论，却高度认同此政治重构结论，指出卡特赖特接受激进托利牧师罗伯森援助标志着“秩序价值”与“经济自由价值”联手夹击工人（参见 `CLM-thompson-1963-spies-archives-york-trials`, `CLM-thomis-1970-historical-efficacy-and-class-realignment`）。
   - **[暴力升级的道德经济边界论 / Adrian Randall]**：强调 1812 年针对卡特赖特的暗杀未遂与针对霍斯福尔的成功暗杀，均发生在传统请愿、威慑与毁机受挫之后，且此类人身暴力明显丧失了原本环绕拆机行动的广泛社区与中小雇主同情（参见 `CLM-randall-1995-selective-restraint-and-moral-economy`）。
