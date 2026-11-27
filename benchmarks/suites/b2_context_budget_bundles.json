@@ -2,7 +2,7 @@
   "suite_id": "B2_context_budget_and_skew",
   "version": "1.0.0",
   "created_at": "2026-11-21",
-  "last_reviewed": "2026-11-22",
+  "last_reviewed": "2026-11-27",
   "author": "coordinator",
   "description": "多卡防偏斜上下文编译预算与边缘行动者/案例零丢失基准。",
   "thresholds": {
@@ -17,46 +17,165 @@
       "id": "B2-01",
       "split": "dev",
       "name": "经典卢德枢纽三联包（概念+诺丁汉+死刑法）",
-      "card_ids": ["CON-luddism", "LOC-nottinghamshire", "POL-1812-frame-breaking-act"],
+      "card_ids": [
+        "CON-luddism",
+        "LOC-nottinghamshire",
+        "POL-1812-frame-breaking-act"
+      ],
       "max_compiled_chars": 53500,
-      "must_retain_neighbors": ["PER-henson-gravener", "CON-task-scape", "INS-british-army"],
-      "must_retain_debates": ["DEB-luddism-economic-vs-political", "DEB-rural-vs-industrial-luddism"]
+      "must_retain_neighbors": [
+        "PER-henson-gravener",
+        "CON-task-scape",
+        "INS-british-army"
+      ],
+      "must_retain_debates": [
+        "DEB-luddism-economic-vs-political",
+        "DEB-rural-vs-industrial-luddism"
+      ]
     },
     {
       "id": "B2-02",
       "split": "dev",
       "name": "约克郡西区与罗福尔兹危机三联包",
-      "card_ids": ["EVT-1812-rawfolds-mill", "LOC-west-riding", "ORG-croppers-institution"],
+      "card_ids": [
+        "EVT-1812-rawfolds-mill",
+        "LOC-west-riding",
+        "ORG-croppers-institution"
+      ],
       "max_compiled_chars": 53500,
-      "must_retain_neighbors": ["PER-cartwright-william", "POL-1809-woollen-repeal-act"],
-      "must_retain_debates": ["DEB-luddism-economic-vs-political"]
+      "must_retain_neighbors": [
+        "PER-cartwright-william",
+        "POL-1809-woollen-repeal-act"
+      ],
+      "must_retain_debates": [
+        "DEB-luddism-economic-vs-political"
+      ]
     },
     {
       "id": "B2-03",
       "split": "dev",
       "name": "新卢德主义、去技能化与算法管理跨世纪三联包",
-      "card_ids": ["CON-neo-luddism", "CON-deskilling-labor-process", "CON-algorithmic-management"],
+      "card_ids": [
+        "CON-neo-luddism",
+        "CON-deskilling-labor-process",
+        "CON-algorithmic-management"
+      ],
       "max_compiled_chars": 53500,
-      "must_retain_neighbors": ["PER-ricardo-david", "CON-technological-determinism"],
-      "must_retain_debates": ["DEB-luddism-to-neo-luddism-continuity", "DEB-automation-productivity-bandwagon"]
+      "must_retain_neighbors": [
+        "PER-ricardo-david",
+        "CON-technological-determinism"
+      ],
+      "must_retain_debates": [
+        "DEB-luddism-to-neo-luddism-continuity",
+        "DEB-automation-productivity-bandwagon"
+      ]
     },
     {
       "id": "B2-04",
       "split": "dev",
       "name": "道德经济与反结社法双卡包",
-      "card_ids": ["CON-moral-economy", "POL-1799-1800-combination-acts"],
+      "card_ids": [
+        "CON-moral-economy",
+        "POL-1799-1800-combination-acts"
+      ],
       "max_compiled_chars": 53500,
-      "must_retain_neighbors": ["CON-collective-bargaining-by-riot", "LOC-lancashire"],
-      "must_retain_debates": ["DEB-luddite-ideology-and-rhetoric"]
+      "must_retain_neighbors": [
+        "CON-collective-bargaining-by-riot",
+        "LOC-lancashire"
+      ],
+      "must_retain_debates": [
+        "DEB-luddite-ideology-and-rhetoric"
+      ]
     },
     {
       "id": "B2-05",
       "split": "holdout",
       "name": "国家镇压与卢德起义四卡全景留出包",
-      "card_ids": ["CON-luddism", "EVT-1811-1816-luddite-risings", "CON-machine-breaking", "INS-home-office"],
+      "card_ids": [
+        "CON-luddism",
+        "EVT-1811-1816-luddite-risings",
+        "CON-machine-breaking",
+        "INS-home-office"
+      ],
       "max_compiled_chars": 63500,
-      "must_retain_neighbors": ["PER-maitland-thomas", "EVT-1813-york-trials"],
-      "must_retain_debates": ["DEB-luddism-economic-vs-political"]
+      "must_retain_neighbors": [
+        "PER-maitland-thomas",
+        "EVT-1813-york-trials"
+      ],
+      "must_retain_debates": [
+        "DEB-luddism-economic-vs-political"
+      ]
+    },
+    {
+      "id": "B2-06",
+      "split": "holdout",
+      "name": "美国反数据中心扩张、暂停令立法与算力外部性三联包",
+      "card_ids": [
+        "EVT-2024-2026-us-data-center-backlash-and-moratoriums",
+        "POL-2025-2026-us-ai-moratorium-and-ratepayer-acts",
+        "CON-ai-infrastructure-and-resource-extraction"
+      ],
+      "max_compiled_chars": 53500,
+      "must_retain_neighbors": [
+        "CAS-2025-2026-southaven-xai-turbines-and-tucson-project-blue",
+        "CAS-2022-2024-nairobi-ai-data-labor-and-moderation"
+      ],
+      "must_retain_debates": [
+        "DEB-luddism-to-neo-luddism-continuity",
+        "DEB-automation-productivity-bandwagon"
+      ]
+    },
+    {
+      "id": "B2-07",
+      "split": "holdout",
+      "name": "好莱坞编剧与演员工会组织、2023–2026双罢工与AI集体谈判三联包",
+      "card_ids": [
+        "ORG-wga",
+        "ORG-sag-aftra",
+        "EVT-2023-hollywood-wga-sag-aftra-strikes"
+      ],
+      "max_compiled_chars": 55000,
+      "must_retain_neighbors": [
+        "ORG-amptp",
+        "EVT-2024-2025-sag-aftra-video-game-strike"
+      ],
+      "must_retain_debates": [
+        "DEB-luddism-to-neo-luddism-continuity"
+      ]
+    },
+    {
+      "id": "B2-08",
+      "split": "dev",
+      "name": "英国早期工匠激进社团与抗争剧目转型双卡包",
+      "card_ids": [
+        "ORG-london-corresponding-society-and-hampden-clubs",
+        "THE-contentious-repertoire-and-wunc"
+      ],
+      "max_compiled_chars": 53500,
+      "must_retain_neighbors": [
+        "CON-luddism",
+        "POL-1799-1800-combination-acts"
+      ],
+      "must_retain_debates": [
+        "DEB-luddism-economic-vs-political"
+      ]
+    },
+    {
+      "id": "B2-09",
+      "split": "holdout",
+      "name": "自动化/信息化二重性与维纳控制论预警双卡包",
+      "card_ids": [
+        "THE-automate-vs-informate",
+        "PER-wiener-norbert"
+      ],
+      "max_compiled_chars": 53500,
+      "must_retain_neighbors": [
+        "CON-deskilling-labor-process",
+        "CON-algorithmic-management"
+      ],
+      "must_retain_debates": [
+        "DEB-automation-productivity-bandwagon"
+      ]
     }
   ]
 }

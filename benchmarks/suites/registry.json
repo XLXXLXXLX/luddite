@@ -1,7 +1,7 @@
 {
   "benchmark_system_version": "1.0.0",
   "created_at": "2026-11-21",
-  "last_maintained_at": "2026-11-22",
+  "last_maintained_at": "2026-11-27",
   "maintenance_policy": {
     "review_sla_days": 14,
     "min_holdout_ratio": 0.2,
@@ -17,7 +17,7 @@
       "format": "json",
       "mode": "deterministic",
       "author": "coordinator",
-      "last_reviewed": "2026-11-22"
+      "last_reviewed": "2026-11-27"
     },
     {
       "id": "B2",
@@ -26,7 +26,7 @@
       "format": "json",
       "mode": "deterministic",
       "author": "coordinator",
-      "last_reviewed": "2026-11-22"
+      "last_reviewed": "2026-11-27"
     },
     {
       "id": "B3",
@@ -35,7 +35,7 @@
       "format": "jsonl",
       "mode": "deterministic",
       "author": "coordinator",
-      "last_reviewed": "2026-11-22"
+      "last_reviewed": "2026-11-27"
     },
     {
       "id": "B4",
@@ -44,7 +44,7 @@
       "format": "jsonl",
       "mode": "hybrid_canary_and_qa",
       "author": "coordinator",
-      "last_reviewed": "2026-11-22"
+      "last_reviewed": "2026-11-27"
     },
     {
       "id": "B5",
@@ -53,7 +53,7 @@
       "format": "jsonl",
       "mode": "two_stage_hygiene_and_blind_judge",
       "author": "coordinator",
-      "last_reviewed": "2026-11-22"
+      "last_reviewed": "2026-11-27"
     }
   ]
 }
