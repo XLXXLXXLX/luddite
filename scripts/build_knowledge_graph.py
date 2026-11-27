@@ -1,0 +1,4935 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Compile the Luddism & Neo-Luddism Knowledge Base (1750-2030) into a
+self-contained, multi-scale interactive HTML knowledge graph.
+
+Usage:
+    .venv/Scripts/python scripts/build_knowledge_graph.py
+"""
+
+from __future__ import annotations
+
+import collections
+import glob
+import json
+import os
+import re
+from pathlib import Path
+from typing import Any
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT_HTML = ROOT / "graph" / "knowledge_graph.html"
+
+# ---------------------------------------------------------------------------
+# Taxonomies & Chinese Mappings
+# ---------------------------------------------------------------------------
+
+TYPE_ZH = {
+    "concept": "概念",
+    "theory": "理论模型",
+    "event": "历史事件",
+    "case": "比较案例",
+    "person": "历史人物",
+    "policy": "法律与政策",
+    "location": "地区",
+    "institution": "国家机构",
+    "organization": "劳工组织",
+    "debate": "学术争鸣",
+    "era": "历史分期",
+    "timeline": "编年事件",
+    "scholar": "学者 / 档案源",
+    "claim": "学者论断",
+    "genealogy": "概念谱系",
+    "dataset": "定量数据",
+    "reading_note": "精读札记",
+}
+
+PERSPECTIVE_ZH = {
+    "marxist-labor-process": "马克思主义与劳动过程派",
+    "moral-economy-labor-history": "道德经济与劳工社会史",
+    "weberian-institutional": "韦伯式与历史制度主义",
+    "contentious-politics": "抗争政治与社会运动派",
+    "sts-technopolitics": "STS 与技术政治派",
+    "neo-luddite-ecological": "新卢德与生态技术批判",
+    "structural-functionalist": "结构功能主义视角",
+    "bourdieusian-field": "布迪厄场域与习惯视角",
+    "ethnographic-micro": "微观民族志与田野视角",
+    "quantitative-cliometric": "计量经济史与实证经济学",
+    "historical-comparative": "比较历史社会学",
+    "classical-political-economy": "古典政治经济学",
+    "digital-labor-economics": "数字劳动经济学",
+    "ai-productivity-empirics": "AI 生产率实证研究",
+    "quasi-experimental-economics": "准实验计量经济学",
+    "evolutionary-tech-critique": "演化技术批判",
+    "cultural-criticism": "文化批判与接受史",
+    "neo-luddism": "新卢德研究",
+    "workerist-inquiry": "工人主义与阶级构成调查",
+    "platform-labor-studies": "平台劳动研究",
+    "feminist-sts": "女性主义科学技术研究",
+    "technology-history": "技术史",
+    "critical-media-studies": "批判媒介研究",
+    "critical-tech-commentary": "批判技术评论",
+    "platform-political-economy": "平台政治经济学",
+    "labor-process-theory": "劳动过程理论",
+    "critical-legal-studies": "批判法学与劳工法研究",
+    "marxist-political-economy": "马克思主义政治经济学",
+    "classical-social-investigation": "经典社会调查",
+    "primary-statutory-archive": "一手制定法档案",
+    "labor-law-regulation": "劳动法与平台规制",
+    "marxist-feminism": "马克思主义女性主义",
+    "autonomist-marxism": "自治主义马克思主义",
+    "syndicalism-iww": "工团主义原典",
+    "international-labor-economics": "国际劳工经济学",
+    "ilo-policy-research": "国际劳工组织政策研究",
+    "task-exposure-methodology": "AI 任务暴露方法论",
+    "british-social-history": "英国社会史",
+    "archival-empiricism": "档案实证主义",
+    "critical-geography": "批判地理学",
+    "cultural-history": "社会文化史",
+    "anti-work-socialism": "反工作社会主义",
+    "historical-materialism": "历史唯物主义",
+    "liberal-social-philosophy": "自由主义社会哲学",
+    "machinery-question": "机器问题思想史",
+    "arts-and-crafts-socialism": "工艺美术社会主义",
+    "institutional-political-economy": "制度政治经济学",
+    "economic-history": "经济史",
+    "intellectual-history": "思想史",
+    "world-systems-analysis": "世界体系分析",
+    "scottish-enlightenment": "苏格兰启蒙政治经济学",
+    "linguistic-turn-historiography": "语言学转向史学",
+    "scientific-management": "科学管理原典",
+    "industrial-engineering": "工业工程",
+    "labor-process-origin": "劳动过程源流",
+    "primary-state-archive": "一手国家档案",
+    "magistrate-correspondence": "治安官通信档案",
+    "luddite-primary-sources": "卢德一手文告档案",
+    "primary-parliamentary-archive": "一手议会辩论档案",
+    "legal-history": "法制史",
+    "labor-law-history": "劳工法史",
+    "state-formation": "国家建构研究",
+    "union-collective-bargaining": "工会集体谈判",
+    "archival-micro": "微观档案研究",
+    "archival-social-history": "档案社会史",
+    "class-formation": "阶级形成研究",
+    "collective-bargaining": "集体谈判研究",
+    "comparative-gender-history": "比较性别史",
+    "conflict-critical": "冲突与批判视角",
+    "contract-text": "合同文本档案",
+    "iconographic": "图像史研究",
+    "institutional": "制度分析",
+    "labor-history": "劳工史",
+    "labor-press": "工人报刊研究",
+    "labor-process": "劳动过程研究",
+    "oral-history": "口述史",
+    "public-commentary": "公共评论",
+    "quantitative-economic-history": "计量经济史",
+    "rhetorical-cultural": "修辞与文化史",
+    "spatial-rural": "乡村与空间社会史",
+}
+
+RELATION_ZH = {
+    "manifested-in": "历史体现为",
+    "eponym-symbol": "名称来源",
+    "core-tactic": "主要手段",
+    "normative-frame": "正当性框架",
+    "spatial-grounding": "空间与社会基础",
+    "reception-divergence": "后世接受分流",
+    "institutional-catalyst": "制度诱因",
+    "state-repression": "国家镇压",
+    "defining-practice": "典型实践",
+    "functional-role": "功能作用",
+    "moral-constraint": "道德经济约束",
+    "structural-trigger": "结构诱因",
+    "ancillary-continuum": "辅助抗争连续谱",
+    "amplifying-condition": "放大条件",
+    "tactical-shift-site": "手段转型地",
+    "criminalization": "重刑定罪",
+    "tactical-turning-point": "策略转折点",
+    "legitimacy-core": "合法性核心",
+    "normative-restraint": "规范克制",
+    "theoretical-tension": "理论张力",
+    "spatial-counterpart": "空间对应物",
+    "institutional-rupture": "制度断裂",
+    "legal-collision": "法权碰撞",
+    "charter-anchor": "特许状法权依据",
+    "back-formation-or-lineage": "逆向构词或谱系延续",
+    "mirror-or-critique": "镜像或批判",
+    "contemporary-target": "当代抗争对象",
+    "structural-driver": "结构驱动力",
+    "tactical-translation": "手段转译",
+    "spatial-social-matrix": "空间与社会基础",
+    "exogenous-squeeze": "外部挤压",
+    "ancillary-embedding": "嵌入辅助抗争",
+    "temporal-enclosure": "时间规训",
+    "use-value-ally": "使用价值同盟",
+    "pennine-exemplar": "奔宁山区样本",
+    "makeshift-exemplar": "权宜生计样本",
+    "cross-regional-echo": "跨区呼应",
+    "stigmatizing-frame": "污名化框架",
+    "inverted-mirror": "倒置镜像",
+    "critical-refutation": "批判反驳",
+    "classical-critique": "古典经济学批判",
+    "contemporary-testbed": "当代检验案例",
+    "political-construction": "政治建构",
+    "regional-arena": "主要发生地区",
+    "constrained-by": "受制于",
+    "institutional-precondition": "制度前提",
+    "criminalized-by": "被其入罪",
+    "monitored-and-prosecuted-by": "受其监控与起诉",
+    "suppressed-by": "遭其镇压",
+    "petition-route": "请愿路线",
+    "symbolic-coordination": "符号协调",
+    "includes-turning-point": "包含转折点",
+    "judicial-aftermath": "司法善后",
+    "later-reappropriation": "后世挪用",
+    "part-of": "隶属于",
+    "historical-comparison": "历史比较",
+    "structural-contrast": "结构对照",
+    "typological-contrast": "类型学对照",
+    "comparative-instance": "比较个案",
+    "cross-national-comparison": "跨国比较",
+    "contested-frame": "争鸣框架",
+    "repression-contrast": "镇压路径对照",
+    "covert-variant": "隐蔽变体",
+    "broken-reciprocity": "互惠断裂",
+    "failed-precondition": "前提条件失效",
+    "displacement-not-deskilling": "直接置换而非去技能化",
+    "analytical-bridge": "分析桥梁",
+    "outsourced-extension": "外包延伸",
+    "microtask-fragmentation": "微任务碎片化",
+    "contemporary-application": "当代应用",
+    "low-quality-reinstatement": "低质量复归",
+    "jurisdictional-boundary": "管辖权边界",
+    "label-boundary": "命名边界",
+    "structural-continuity": "结构连续性",
+    "resistance-catalyst": "反抗催化剂",
+    "ideological-mask": "意识形态掩饰",
+    "historical-analogy": "历史类比",
+    "tactical-counterpart": "手段对应",
+    "functional-interpretation": "功能解释",
+    "explanatory-model": "解释模型",
+    "conceptual-complement": "概念互补",
+    "empirical-test-case": "经验检验样本",
+    "tactical-contrast": "手段对照",
+    "structural-cause": "结构动因",
+    "resistance-trigger": "反抗触发",
+    "theoretical-antonym": "理论反义",
+    "digital-extension": "数字延伸",
+    "economic-complement": "经济学互补",
+    "empirical-crucible": "经验检验场",
+    "comparative-case": "比较案例",
+    "core-mechanism": "核心机制",
+    "counter-argument": "反论据",
+    "contemporaneous-political-economy": "同期政治经济学",
+    "analytical-complement": "分析互补",
+    "comparative-repertoire": "比较抗争剧目",
+    "theater-of": "主要发生地",
+    "regional-asymmetry": "区域不对称",
+    "regulatory-pincer": "双重规制挤压",
+    "reinterpretation": "重新阐释",
+    "convergent-claim": "汇流命题",
+    "site-of": "发生地点",
+    "located-in": "位于",
+    "triggered-by": "由其触发",
+    "prosecuted-in": "在此受审",
+    "enacted-against": "针对立法",
+    "garrisoned": "派兵驻防",
+    "garrisoned-by": "由其驻防",
+    "orchestrated-by": "统筹协调",
+    "targeted-by": "成为针对目标",
+    "targeted-employer": "受袭厂主",
+    "defended-against-attack": "防御袭击",
+    "constitutional-advocate": "宪政请愿倡导",
+    "opposed-via-petition": "请愿反对",
+    "dismantled-legal-shield": "废除法律保护",
+    "enclosure-assault": "圈地侵蚀",
+    "economic-vindication": "经济学平反",
+    "qualifies": "限定边界",
+    "contests": "提出质疑",
+    "embodies": "具体体现",
+    "documented-by": "档案记录",
+    "design-politics": "设计政治",
+    "task-unit-lineage": "任务单元谱系",
+    "intellectual-ancestor": "思想先驱",
+    "intellectual-resource": "理论资源",
+    "adjudicated-at": "审判地点",
+    "adversary-of": "对立阵营",
+    "ai-application": "AI 场景应用",
+    "armed-protection-context": "武装护厂情境",
+    "asymmetric-enforcement": "不对称执法",
+    "bargaining-disempowerment": "削弱议价权",
+    "boundary-dispute": "边界争议",
+    "capital-framework": "资本分析框架",
+    "challenged-and-targeted": "受到挑战与针对",
+    "civil-authority-over": "文官统辖",
+    "co-constructed-myth": "共同建构神话",
+    "collective-governance": "集体治理",
+    "command-and-reporting": "指挥与汇报",
+    "command-theater": "驻防区",
+    "commanded-by": "受其指挥",
+    "commander-of": "统率指挥",
+    "complementary-constraint": "互补约束",
+    "constitutional-counterpart": "宪政对照路径",
+    "contemporary-instance": "当代例证",
+    "contemporary-reappropriation": "当代话语挪用",
+    "contrasting-case": "对比个案",
+    "counter-insurgency": "反叛乱镇压",
+    "craft-resistance": "工匠技艺反抗",
+    "cross-national-contrast": "跨国对照",
+    "customary-erosion": "习惯法权侵蚀",
+    "decapitated-at": "骨干受刑地",
+    "defendants-and-case-origins": "被告与案源",
+    "defended-space": "防卫空间",
+    "defender-of": "防卫者",
+    "deployed-by": "部署调动",
+    "dialogue-breaker": "终结失序对话",
+    "elite-realignment": "精英阵营重组",
+    "empirical-basis": "经验基础",
+    "empirical-catalyst": "经验催化",
+    "enforcement-background": "执法背景",
+    "enforcer-persona": "执法化身",
+    "entry-barrier-removal": "拆除准入壁垒",
+    "epicenter-of": "主要爆发地",
+    "eponymous-core": "命名来源",
+    "escalated-repression": "镇压升级",
+    "failed-attempt": "受挫尝试",
+    "field-assessment": "实地评估",
+    "flashpoint-actor": "冲突关键人物",
+    "flashpoint-owner": "冲突厂主",
+    "forced-underground": "迫入地下",
+    "heavy-garrison": "重兵驻防",
+    "heavy-occupation": "重兵占领",
+    "historical-precedent": "历史先例",
+    "hybrid-repertoire": "混合抗争剧目",
+    "institutional-background": "制度背景",
+    "institutional-end": "制度终结",
+    "institutional-trigger": "制度触发",
+    "institutionalized-demand": "制度化诉求",
+    "intelligence-coordinator": "情报协调机构",
+    "judicial-suppression-of": "司法镇压",
+    "key-prosecution-symbol": "核心起诉象征",
+    "labor-entrapment": "劳工诱陷",
+    "labor-process-comparison": "劳动过程比较",
+    "legal-shock": "法律冲击",
+    "legislative-instrument": "立法工具",
+    "legitimacy-clash": "合法性冲突",
+    "legitimacy-erosion": "合法性侵蚀",
+    "limits-downgrading": "限制降级",
+    "long-run-contrast": "长时段对照",
+    "magistracy-split": "治安官分化",
+    "measurement-bridge": "测度桥梁",
+    "metonymic-adoption": "转喻借用",
+    "metonymic-bridge": "转喻桥梁",
+    "military-collaboration": "军警协同",
+    "military-containment": "军事遏制",
+    "minimum-rate-claims": "最低工资诉求",
+    "modern-extension": "现代延伸",
+    "monitored-and-jailed-by": "监控与收押",
+    "official-assessment-context": "官方评估情境",
+    "operational-base": "行动基地",
+    "origin-of": "起源地",
+    "originated-in": "发端于",
+    "pacification-theater": "镇压驻防区",
+    "parallel-legislative-response": "平行立法回应",
+    "partial-check": "局部制衡",
+    "partial-precursor": "部分先声",
+    "post-trial-rhetorical-continuation": "审后修辞延续",
+    "precursor-pacification": "早期镇压先声",
+    "prior-institutional-change": "前置制度变革",
+    "prosecution-coordination-context": "起诉协调情境",
+    "provocateur-and-repression": "密探挑唆与镇压",
+    "pushed-underground": "压入地下",
+    "qualified-critique": "限定性批判",
+    "qualifies-continuity": "限定连续性",
+    "radicalization-driver": "激进化动因",
+    "regional-spread": "跨区扩散",
+    "repertoire-fusion": "抗争剧目融合",
+    "repressive-counterpart": "镇压对照",
+    "retroactive-totem": "事后追溯象征",
+    "rhetorical-adoption": "修辞借用",
+    "rhetorical-catalyst": "修辞催化",
+    "rhetorical-charter": "修辞法权",
+    "rural-ecology": "乡村生态",
+    "sectoral-precedent": "行业先例",
+    "spatial-conflict": "空间冲突",
+    "spatial-context": "空间情境",
+    "spatial-privatization": "空间私有化",
+    "sponsored-by": "受其资助",
+    "spy-distortion-zone": "密探报告失真区",
+    "state-repudiation": "国家废止契约",
+    "statutory-regulation": "制定法管制",
+    "stripped-by": "被其废除",
+    "structural-background": "结构背景",
+    "structural-catalyst": "结构诱因",
+    "structural-laboratory": "典型结构样本",
+    "subsistence-claims": "生计诉求",
+    "subsistence-shock": "生计冲击",
+    "subsistence-squeeze": "生计挤压",
+    "suppression-hub": "镇压中心",
+    "suppressor-and-analyst": "镇压与研判者",
+    "surveilled-and-blocked": "监控与阻断",
+    "symbolic-unifier": "共同象征",
+    "tactical-distance": "策略距离",
+    "tactical-participation": "策略参与",
+    "tactical-transformation": "手段转型",
+    "targeted-tactic": "定向手段",
+    "theoretical-rebuttal": "理论反驳",
+    "tried-attack-cases": "涉袭审理案",
+    "underground-catalyst": "地下催化因素",
+    "unrest-amplifier": "加剧动荡",
+    "urban-leader-of": "城市请愿领袖",
+    "urban-rural-tension": "城乡张力",
+    "violator-in-discourse": "话语违宪者",
+    "bottom-up-catalyst": "自下而上推动",
+    "coalition-divergence": "联盟分化",
+    "commodity-chain-counterpart": "产业链对照",
+    "contested-by": "受到质疑",
+    "ecological-frontier": "生态与资源延伸",
+    "empirical-exemplar": "经验样本",
+    "flagship-local-arenas": "代表性地方案例",
+    "flagship-local-cases": "代表性地方案例",
+    "global-value-chain-parallel": "全球价值链对照",
+    "governance-contestation": "治理博弈",
+    "ideological-cover": "意识形态遮蔽",
+    "infrastructural-substrate": "基础设施底座",
+    "infrastructural-turn": "转向基础设施",
+    "institutional-arena": "制度博弈场",
+    "institutional-selection": "制度筛选",
+    "institutionalizes-contest": "制度化博弈",
+    "labor-extraction-twin": "劳工与资源并存",
+    "legislative-translation": "立法转化",
+    "material-flashpoint": "物质冲突焦点",
+    "material-trigger": "物质诱因",
+    "multi-level-interaction": "多层级互动",
+    "regulatory-contrast": "规制对照",
+    "regulatory-response": "规制回应",
+    "sectoral-extension": "跨行业延伸",
+    "spatial-manifestation": "地方具体表现",
+    "tactical-evolution": "手段演变",
+    "transatlantic-contrast": "欧美规制对照",
+}
+
+ERA_TITLES = {
+    "E00": "前史：行会特许状时期",
+    "E01": "前史与制度断裂期",
+    "E02": "经典卢德运动高峰期",
+    "E03": "机器问题与后卢德转型",
+    "E04": "泰罗制、去技能与污名固化",
+    "E05": "新卢德主义与史学重估",
+    "E06": "平台算法、生成式 AI 与新抗争",
+}
+
+# ---------------------------------------------------------------------------
+# Text Cleaning & Helpers
+# ---------------------------------------------------------------------------
+
+
+def parse_fm_and_body(path: Path) -> tuple[dict[str, Any], str]:
+    text = path.read_text(encoding="utf-8")
+    m = re.match(r"^---\s*\r?\n(.*?)\r?\n---", text, re.S)
+    if m:
+        try:
+            fm = yaml.safe_load(m.group(1)) or {}
+        except Exception:
+            fm = {}
+        body = text[m.end() :]
+    else:
+        fm = {}
+        body = text
+    return fm, body
+
+
+_LATEX_EXACT = (
+    (r"$\hat{\rho}=0.35$", "ρ̂ = 0.35"),
+    (r"$\pi=30\%$", "π = 30%"),
+    (r"$\rho=20\%$", "ρ = 20%"),
+    (r"$\rho=35\%$", "ρ = 35%"),
+    (r"$\rho=50\%$", "ρ = 50%"),
+    (r"$\Gamma(I,N)$", "Γ(I, N)"),
+    (r"$Y=F(A_K K, A_L L)$", "Y = F(A_K·K, A_L·L)"),
+    (r"$Y = F(A_K K, A_L L)$", "Y = F(A_K·K, A_L·L)"),
+    (r"$\Delta O - \Delta P = \Delta E$", "ΔO − ΔP = ΔE"),
+    (r"$\mu_{gx} \ge 1$", "μ_gx ≥ 1"),
+    (r"$\mu_{gx}$", "μ_gx"),
+    (r"$\zeta_{gx}$", "ζ_gx"),
+    (r"$\sigma < 1$", "σ < 1"),
+    (r"$\sigma<1$", "σ < 1"),
+    (r"$\sigma$", "σ"),
+    (r"$F=15.9\text{–}17.7$", "F = 15.9–17.7"),
+    (r"$F=2.3/2.6$", "F = 2.3/2.6"),
+    (r"$F=2.3$", "F = 2.3"),
+    (r"$F=2.6$", "F = 2.6"),
+    (r"$K/L$", "K/L"),
+    (r"$N$", "N"),
+    (r"$353+48+101+55+13+2+3=575$", "353+48+101+55+13+2+3=575"),
+)
+
+
+def clean_inline_latex(s: str) -> str:
+    for pat, rep in _LATEX_EXACT:
+        if pat in s:
+            s = s.replace(pat, rep)
+    return s
+
+
+def clean_prose(text: str) -> str:
+    if not text:
+        return ""
+    s = clean_inline_latex(text.strip())
+    s = re.sub(r"`([^`]*)`", r"\1", s)
+    s = re.sub(r"\*\*([^*]+)\*\*", r"\1", s)
+    s = re.sub(r"(?<!\w)\*([^*\n]+)\*(?!\w)", r"\1", s)
+    # Remove trailing local file line citations and internal KB scaffolding markers
+    s = re.sub(r"\s*\[[^\]]*\.md(?:#L[^\]]*)?\]", "", s)
+    s = re.sub(r"[（(]\s*ch\d+[^）)]*#L\d+[^）)]*[)）]", "", s)
+    s = re.sub(r"\s*ch\d+[^\s；;。，,）)]*#L\d+(?:-L?\d+)?(?:,\s*L\d+(?:-L?\d+)?)?", "", s)
+    s = re.sub(r"\s*（?sources/[^）\s\n]+）?", "", s)
+    s = re.sub(r"[（(]\s*(?:参见|详参|见|参)\s*(?:CLM|DEB|CON|EVT|POL|PER|ORG|INS|LOC|CAS|THE|RN|SCH)-[a-z0-9-]+(?:\s*[、,，]\s*(?:CLM|DEB|CON|EVT|POL|PER|ORG|INS|LOC|CAS|THE|RN|SCH)-[a-z0-9-]+)*\s*[)）]", "", s)
+    s = re.sub(r"[（(]\s*(?:完整|全量)?\s*(?:CLM|DEB|CON|EVT|POL|PER|ORG|INS|LOC|CAS|THE|RN|SCH)-\*[^）)]*[）)]?", "", s)
+    s = re.sub(r"[（(]\s*[、,，]\s*全量\s*CLM-\*\s*[：:][^）)]*[）)]", "", s)
+    s = re.sub(r"(?:、|，|及|与)?\s*(?:完整|全量)?\s*CLM-\*\s*(?:挂载|与细节)?", "", s)
+    s = re.sub(r"（?(?:见|详见)\s*\[?T[123]\]?）?", "", s)
+    s = re.sub(r"及全量\s*CLM-\*\s*见\s*2\.2\s*与\s*\[?T3\]?", "", s)
+    s = re.sub(r"见\s*2\.2\s*与\s*\[?T3\]?", "", s)
+    s = re.sub(r"\[?T[123]\]?", "", s)
+    s = re.sub(r"(?:CLM|DEB|CON|EVT|POL|PER|ORG|INS|LOC|CAS|THE|SCH)-[a-z0-9-]+", "", s)
+    s = re.sub(r"[（(]\s*[、,，；;]*\s*[)）]", "", s)
+    s = re.sub(r"[（(][、,，；;\s]*[：:]", "：", s)
+    s = re.sub(r"^>\s*", "", s, flags=re.M)
+    s = re.sub(r"\s*；\s*。", "。", s)
+    s = re.sub(r"\s+", " ", s).strip()
+    return s
+
+
+def extract_year(date_str: Any) -> int | None:
+    if not date_str:
+        return None
+    m = re.search(r"(\d{4})", str(date_str))
+    return int(m.group(1)) if m else None
+
+
+def format_date_by_precision(date_ns: str, precision: str) -> str:
+    if not date_ns:
+        return ""
+    m = re.match(r"^(\d{4})(?:-(\d{2})(?:-(\d{2}))?)?", str(date_ns).strip())
+    if not m:
+        return str(date_ns)
+    yr, mo, dy = m.group(1), m.group(2), m.group(3)
+    if precision == "year":
+        return f"{yr}年"
+    if precision == "month" and mo:
+        return f"{yr}年{int(mo)}月"
+    if precision == "day" and mo and dy:
+        return f"{yr}-{mo}-{dy}"
+    return str(date_ns)
+
+
+def map_eras_for_span(sy: int | None, ey: int | None) -> list[str]:
+    if sy is None and ey is None:
+        return []
+    if sy is None:
+        sy = ey
+    if ey is None:
+        ey = sy
+    ranges = [
+        ("E00", 1600, 1749),
+        ("E01", 1750, 1810),
+        ("E02", 1811, 1817),
+        ("E03", 1818, 1848),
+        ("E04", 1849, 1960),
+        ("E05", 1961, 2005),
+        ("E06", 2006, 2030),
+    ]
+    return [eid for eid, a, b in ranges if sy <= b and ey >= a]
+
+
+def rel_to_zh(rel: str) -> str:
+    if rel in RELATION_ZH:
+        return RELATION_ZH[rel]
+    return rel.replace("-", " ")
+
+
+def rel_group(rel: str) -> str:
+    r = rel.lower()
+    if any(k in r for k in ("contrast", "comparison", "antonym", "rebut", "contest", "collision", "mirror", "tension", "rupture", "diverg")):
+        return "contrast"
+    if any(k in r for k in ("repress", "suppress", "garrison", "criminal", "prosecut", "monitor", "jail", "spy", "assault", "enclosure", "squeeze")):
+        return "repression"
+    if any(k in r for k in ("theory", "analyt", "model", "complement", "mechanism", "critique", "vindication", "interpret", "determin")):
+        return "theory"
+    if any(k in r for k in ("institut", "policy", "legal", "charter", "petition", "regul", "statut", "jurisdict")):
+        return "institution"
+    if any(k in r for k in ("spatial", "arena", "site", "located", "theater", "pennine", "rural", "regional")):
+        return "space"
+    return "lineage"
+
+
+# ---------------------------------------------------------------------------
+# 1. Macro Epochs (L0)
+# ---------------------------------------------------------------------------
+
+
+def parse_eras() -> list[dict[str, Any]]:
+    path = ROOT / "timeline" / "L0_macro_epochs.md"
+    txt = path.read_text(encoding="utf-8")
+    eras: list[dict[str, Any]] = [
+        {
+            "id": "E00",
+            "span": "1663",
+            "start_year": 1663,
+            "end_year": 1749,
+            "title": ERA_TITLES["E00"],
+            "anchors": "1663 年查理二世授予针织工公司皇家特许状，赋予其行业稽查与处理劣质品的权力；1812 年卢德宣言再次援引这份特许状。",
+            "boundary": "作为 1750 年前的制度背景单列，不计入主研究分期。",
+            "is_prehistory": True,
+        }
+    ]
+    for line in txt.splitlines():
+        if not line.startswith("| E"):
+            continue
+        parts = [p.strip() for p in line.strip("|").split("|")]
+        if len(parts) < 4:
+            continue
+        eid, span, anchors, boundary = parts[0], parts[1], parts[2], parts[3]
+        yrs = re.findall(r"\d{4}", span)
+        sy = int(yrs[0]) if yrs else 1750
+        ey = int(yrs[-1]) if len(yrs) > 1 else sy
+        eras.append(
+            {
+                "id": eid,
+                "span": span,
+                "start_year": sy,
+                "end_year": ey,
+                "title": ERA_TITLES.get(eid, eid),
+                "anchors": clean_prose(anchors),
+                "boundary": clean_prose(boundary),
+                "is_prehistory": False,
+            }
+        )
+    return eras
+
+
+# ---------------------------------------------------------------------------
+# 2. Debates (5)
+# ---------------------------------------------------------------------------
+
+
+def parse_debates() -> list[dict[str, Any]]:
+    debates = []
+    for f in sorted((ROOT / "historiography" / "debates").glob("DEB-*.md")):
+        fm, body = parse_fm_and_body(f)
+        m_t1 = re.search(r"##\s*\[T1\][^\n]*\n+(.*?)(?=\n##\s|\Z)", body, re.S)
+        t1 = clean_prose(m_t1.group(1)) if m_t1 else ""
+
+        m_t2 = re.search(r"##\s*\[T2\][^\n]*\n+(.*?)(?=\n##\s|\Z)", body, re.S)
+        positions = []
+        if m_t2:
+            for line in m_t2.group(1).splitlines():
+                if not line.startswith("|"):
+                    continue
+                if line.startswith("| 学派") or line.startswith("| :---"):
+                    continue
+                cols = [c.strip() for c in line.strip("|").split("|")]
+                if len(cols) >= 5:
+                    clms = re.findall(r"CLM-[a-z0-9-]+", cols[3])
+                    positions.append(
+                        {
+                            "school": clean_prose(cols[0]),
+                            "representative": clean_prose(cols[1]),
+                            "summary": clean_prose(cols[2]),
+                            "claims": clms,
+                            "blindspots": clean_prose(cols[4]),
+                        }
+                    )
+
+        era_str = str(fm.get("era", "1811-2030"))
+        yrs = re.findall(r"\d{4}", era_str)
+        sy = int(yrs[0]) if yrs else 1811
+        ey = int(yrs[-1]) if yrs else 2030
+        debates.append(
+            {
+                "id": fm.get("id", f.stem),
+                "title": clean_prose(str(fm.get("title", f.stem))),
+                "era": era_str,
+                "start_year": sy,
+                "end_year": ey,
+                "eras": map_eras_for_span(sy, ey),
+                "core_cards": fm.get("core_cards", []),
+                "perspectives": fm.get("perspectives_present", []),
+                "t1": t1,
+                "positions": positions,
+            }
+        )
+    return debates
+
+
+# ---------------------------------------------------------------------------
+# 3. Cards (39) + Aliases
+# ---------------------------------------------------------------------------
+
+
+def parse_aliases() -> dict[str, Any]:
+    path = ROOT / "graph" / "aliases.yaml"
+    data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+    return data.get("entities", {})
+
+
+def parse_cards(aliases_map: dict[str, Any]) -> list[dict[str, Any]]:
+    cards = []
+    for f in sorted((ROOT / "cards").glob("*/*.md")):
+        fm, body = parse_fm_and_body(f)
+        cid = fm.get("id", f.stem)
+        ctype = fm.get("type", f.parent.name.rstrip("s"))
+        title = str(fm.get("title", cid))
+        names = fm.get("names") or {}
+        alias_entry = aliases_map.get(cid, {})
+        en = names.get("en") or alias_entry.get("en") or ""
+        aliases = list(dict.fromkeys((names.get("aliases") or []) + (alias_entry.get("aliases") or [])))
+
+        dates = fm.get("dates") or {}
+        start_ns = str(dates.get("start_ns") or "")
+        end_ns = str(dates.get("end_ns") or "")
+        sy = extract_year(start_ns)
+        ey = extract_year(end_ns)
+
+        m_t1 = re.search(r"##\s*\[T1\][^\n]*\n+(.*?)(?=\n##\s|\Z)", body, re.S)
+        t1 = clean_prose(m_t1.group(1)) if m_t1 else ""
+
+        m_21 = re.search(r"###\s*2\.1[^\n]*\n+(.*?)(?=\n###\s|\n##\s|\Z)", body, re.S)
+        t21_bullets = []
+        if m_21:
+            for ln in m_21.group(1).splitlines():
+                ln_s = ln.strip()
+                if ln_s.startswith("- "):
+                    cleaned = clean_prose(ln_s[2:])
+                    if len(cleaned) > 6:
+                        t21_bullets.append(cleaned)
+            if not t21_bullets and m_21.group(1).strip():
+                cleaned = clean_prose(m_21.group(1))
+                if len(cleaned) > 6:
+                    t21_bullets.append(cleaned)
+
+        m_23 = re.search(r"###\s*2\.3[^\n]*\n+(.*?)(?=\n##\s|\Z)", body, re.S)
+        t23_bullets = []
+        if m_23:
+            for ln in m_23.group(1).splitlines():
+                ln_s = ln.strip()
+                if ln_s.startswith("- ") or ln_s.startswith("  - "):
+                    raw = re.sub(r"^\s*-\s*", "", ln)
+                    if "2.2" in raw and ("[T3]" in raw or "CLM-*" in raw):
+                        # Remove trailing scaffolding clause
+                        raw = re.sub(r"[；;]?[^；;。]*(?:CLM-\*|2\.2|\[T3\])[^。]*", "", raw)
+                    cleaned = clean_prose(raw)
+                    if len(cleaned) > 6:
+                        t23_bullets.append(cleaned)
+            if not t23_bullets and m_23.group(1).strip():
+                cleaned = clean_prose(m_23.group(1))
+                if len(cleaned) > 6:
+                    t23_bullets.append(cleaned)
+
+        claims_ref = sorted(set(re.findall(r"CLM-[a-z0-9-]+", body)))
+        debates_ref = sorted(
+            set(fm.get("related_debates") or []) | set(re.findall(r"DEB-[a-z0-9-]+", body))
+        )
+
+        # Remove internal card IDs from prose bullets where tidy, keeping readability
+        cards.append(
+            {
+                "id": cid,
+                "type": ctype,
+                "type_zh": TYPE_ZH.get(ctype, ctype),
+                "title": title,
+                "en": en,
+                "aliases": aliases,
+                "path": str(f.relative_to(ROOT)).replace("\\", "/"),
+                "start_ns": start_ns,
+                "end_ns": end_ns,
+                "start_year": sy,
+                "end_year": ey,
+                "eras": map_eras_for_span(sy, ey),
+                "perspectives": fm.get("perspectives_present") or [],
+                "t1": t1,
+                "t21": t21_bullets[:8],
+                "t23": t23_bullets[:8],
+                "claims_ref": claims_ref,
+                "debates_ref": debates_ref,
+            }
+        )
+    return cards
+
+
+# ---------------------------------------------------------------------------
+# 4. Graph Edges (273 directed -> 190 undirected pairs, preserving direction)
+# ---------------------------------------------------------------------------
+
+
+def parse_edges() -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    path = ROOT / "graph" / "edges.jsonl"
+    directed = []
+    pair_map: dict[tuple[str, str], list[dict[str, Any]]] = collections.defaultdict(list)
+    with path.open("r", encoding="utf-8") as f:
+        for line in f:
+            if not line.strip():
+                continue
+            obj = json.loads(line)
+            item = {
+                "source": obj["source"],
+                "target": obj["target"],
+                "relation": obj["relation"],
+                "relation_zh": rel_to_zh(obj["relation"]),
+                "rel_group": rel_group(obj["relation"]),
+                "period": str(obj.get("period") or ""),
+                "digest": clean_prose(str(obj.get("digest") or "")),
+                "evidence": obj.get("evidence") or [],
+            }
+            directed.append(item)
+            pair = tuple(sorted((obj["source"], obj["target"])))
+            pair_map[pair].append(item)
+
+    pairs = []
+    for (u, v), items in sorted(pair_map.items()):
+        has_uv = any(x["source"] == u and x["target"] == v for x in items)
+        has_vu = any(x["source"] == v and x["target"] == u for x in items)
+        primary = items[0]
+        if len(items) == 1:
+            src, tgt = primary["source"], primary["target"]
+            bidir = False
+            multi = False
+            label = primary["relation_zh"]
+        else:
+            src, tgt = u, v
+            bidir = has_uv and has_vu
+            multi = True
+            if not bidir and has_vu and not has_uv:
+                src, tgt = v, u
+            label = f"{'双向' if bidir else '多项'}关系({len(items)})"
+        pairs.append(
+            {
+                "u": src,
+                "v": tgt,
+                "bidirectional": bidir,
+                "multi": multi,
+                "rel_group": primary["rel_group"],
+                "label": label,
+                "items": items,
+            }
+        )
+    return directed, pairs
+
+
+# ---------------------------------------------------------------------------
+# 5. Timeline Ledger (136)
+# ---------------------------------------------------------------------------
+
+
+def parse_source_ref(raw: str) -> dict[str, Any]:
+    raw_s = str(raw or "").strip()
+    m_clm = re.search(r"(CLM-[a-z0-9-]+)", raw_s)
+    m_rn = re.search(r"((?:RN|WB)-[a-z0-9-]+)", raw_s)
+    if m_clm:
+        kind = "claim"
+    elif m_rn:
+        kind = "reading-note"
+    elif "sources/" in raw_s:
+        kind = "source"
+    else:
+        kind = "other"
+    return {
+        "raw": raw_s,
+        "kind": kind,
+        "ref_id": m_clm.group(1) if m_clm else "",
+        "rn_id": m_rn.group(1) if m_rn else "",
+    }
+
+
+def parse_timeline() -> list[dict[str, Any]]:
+    path = ROOT / "timeline" / "events_ledger.jsonl"
+    items = []
+    with path.open("r", encoding="utf-8") as f:
+        for line in f:
+            if not line.strip():
+                continue
+            obj = json.loads(line)
+            date_ns = obj.get("date_ns", "")
+            prec = obj.get("precision", "year")
+            sy = extract_year(date_ns)
+            items.append(
+                {
+                    "id": obj["id"],
+                    "date_ns": date_ns,
+                    "display_date": format_date_by_precision(date_ns, prec),
+                    "year": sy,
+                    "precision": prec,
+                    "level": int(obj.get("level", 1)),
+                    "era": obj.get("era", "E02"),
+                    "title": clean_prose(obj.get("title", "")),
+                    "summary": clean_prose(obj.get("summary", "")),
+                    "actors": obj.get("actors") or [],
+                    "cards": obj.get("cards") or [],
+                    "debates": obj.get("debates") or [],
+                    "sources": [parse_source_ref(s) for s in (obj.get("sources") or []) if str(s).strip()],
+                }
+            )
+    return items
+
+
+# ---------------------------------------------------------------------------
+# 6. Scholars (92)
+# ---------------------------------------------------------------------------
+
+
+def parse_scholars() -> list[dict[str, Any]]:
+    scholars = []
+    for f in sorted((ROOT / "historiography" / "scholars").glob("SCH-*.md")):
+        fm, body = parse_fm_and_body(f)
+        sid = fm.get("id", f.stem)
+        names = fm.get("names") or {}
+        trads = fm.get("tradition") or []
+        if isinstance(trads, str):
+            trads = [trads]
+        m_t1 = re.search(r"##\s*\[T1\][^\n]*\n+(.*?)(?=\n##\s|\Z)", body, re.S)
+        t1 = clean_prose(m_t1.group(1)) if m_t1 else ""
+        scholars.append(
+            {
+                "id": sid,
+                "title": str(fm.get("title", sid)),
+                "en": str(names.get("en", "")),
+                "aliases": names.get("aliases") or [],
+                "traditions": trads,
+                "traditions_zh": [PERSPECTIVE_ZH.get(t, t) for t in trads],
+                "t1": t1,
+                "claims": [],
+                "reading_notes": [],
+                "top_cards": [],
+                "debates": [],
+            }
+        )
+    return scholars
+
+
+# ---------------------------------------------------------------------------
+# 7. Claims (307)
+# ---------------------------------------------------------------------------
+
+
+def make_short_title(h1_text: str | None, thesis: str, fallback: str) -> str:
+    if h1_text:
+        t = re.sub(r"^核心论断[：:]\s*", "", h1_text).strip()
+        if t:
+            return t[:34] + ("…" if len(t) > 34 else "")
+    if thesis:
+        # Take first clause/sentence up to 30 chars
+        first = re.split(r"[。；;！!\n]", thesis)[0].strip()
+        if len(first) > 32:
+            # try comma split if reasonably long
+            sub = re.split(r"[，,：:]", first)[0].strip()
+            if 10 <= len(sub) <= 32:
+                return sub
+            return first[:30] + "…"
+        return first or fallback
+    return fallback
+
+
+def parse_claims() -> tuple[list[dict[str, Any]], int, int]:
+    claims = []
+    miss_thesis = 0
+    miss_quote = 0
+    for f in sorted((ROOT / "historiography" / "claims").glob("CLM-*.md")):
+        fm, body = parse_fm_and_body(f)
+        cid = fm.get("id", f.stem)
+        m_h1 = re.search(r"^#\s+(.+)$", body, re.M)
+        h1 = clean_prose(m_h1.group(1)) if m_h1 else None
+
+        m_t = re.search(
+            r"##\s*(?:\d+\.\s*)?(?:核心论断|命题陈述)[^\n]*\n+(.*?)(?=\n##\s|\Z)",
+            body,
+            re.S,
+        )
+        m_q = re.search(
+            r"##\s*(?:\d+\.\s*)?原文直引[^\n]*\n+(.*?)(?=\n##\s|\Z)",
+            body,
+            re.S,
+        )
+        thesis = clean_prose(m_t.group(1)) if m_t else ""
+        quote_raw = m_q.group(1).strip() if m_q else ""
+        # Keep first 1-2 quote paragraphs trimmed cleanly
+        quote_paras = [clean_prose(p) for p in re.split(r"\n\s*\n", quote_raw) if clean_prose(p)]
+        quote = " / ".join(quote_paras[:2])
+        if len(quote) > 420:
+            quote = quote[:417] + "…"
+
+        if not thesis:
+            miss_thesis += 1
+        if not quote:
+            miss_quote += 1
+
+        persp = fm.get("perspectives") or fm.get("perspective") or []
+        if isinstance(persp, str):
+            persp = [persp]
+        deb = fm.get("debate") or ""
+        if isinstance(deb, list):
+            deb = deb[0] if deb else ""
+
+        pub_year = fm.get("publication_year")
+        try:
+            year_int = int(str(pub_year)[:4]) if pub_year is not None else 1900
+        except Exception:
+            year_int = 1900
+
+        claims.append(
+            {
+                "id": cid,
+                "scholar": fm.get("scholar", ""),
+                "work": clean_prose(str(fm.get("work_title", ""))),
+                "year": year_int,
+                "pub_eras": map_eras_for_span(year_int, year_int),
+                "tier": str(fm.get("source_tier", "A")),
+                "pages": str(fm.get("original_pages", "")).strip(),
+                "local_source_path": str(fm.get("local_source_path", "")).strip(),
+                "path": str(f.relative_to(ROOT)).replace("\\", "/"),
+                "debate": deb,
+                "perspectives": persp,
+                "targets": fm.get("targets_cards") or [],
+                "supports": fm.get("supports") or [],
+                "rebuts": fm.get("rebuts") or [],
+                "qualifies": fm.get("qualifies") or [],
+                "short_title": make_short_title(h1, thesis, cid),
+                "thesis": thesis,
+                "quote": quote,
+            }
+        )
+    return claims, miss_thesis, miss_quote
+
+
+# ---------------------------------------------------------------------------
+# 8. Concept Genealogy (82 rows + 77 drift rows)
+# ---------------------------------------------------------------------------
+
+
+def split_drift_cell(txt: str, fallback_label: str) -> dict[str, str]:
+    m = re.match(r"^([^：:]{2,42})[：:]\s*(.+)$", txt)
+    if m:
+        return {"label": m.group(1).strip(), "body": m.group(2).strip()}
+    return {"label": fallback_label, "body": txt}
+
+
+def parse_genealogy() -> list[dict[str, Any]]:
+    path = ROOT / "glossary" / "CONCEPT_GENEALOGY_INDEX.md"
+    txt = path.read_text(encoding="utf-8")
+
+    # Section 1: 82 concepts (preserve table card order instead of alphabetical sort)
+    s1 = txt.split("## 二、", 1)[0]
+    entries = []
+    for m in re.finditer(r"^\|\s*(\d+)\s*\|(.+?)\|(.+?)\|(.+?)\|(.+?)\|$", s1, re.M):
+        num = int(m.group(1))
+        en = clean_prose(m.group(2))
+        zh = clean_prose(m.group(3))
+        cards = list(dict.fromkeys(re.findall(r"(?:CON|PER|ORG|INS|LOC|POL|EVT|CAS|THE)-[a-z0-9-]+", m.group(4))))
+        debates = list(dict.fromkeys(re.findall(r"DEB-[a-z0-9-]+", m.group(5))))
+        entries.append(
+            {
+                "id": f"GEN-{num:02d}",
+                "num": num,
+                "en": en,
+                "zh": zh,
+                "cards": cards,
+                "debates": debates,
+                "drift_items": [],
+                "pitfall": "",
+            }
+        )
+
+    # Section 2: 77 semantic drift & pitfall rows
+    s2 = txt.split("## 二、", 1)[1] if "## 二、" in txt else ""
+    s2_rows = []
+    for line in s2.splitlines():
+        if not line.startswith("|") or line.startswith("| 概念") or line.startswith("| :---"):
+            continue
+        cols = [c.strip() for c in line.strip("|").split("|")]
+        if len(cols) >= 5:
+            concept_cell = cols[0]
+            en_head = clean_prose(concept_cell.split("(")[0])
+            s2_rows.append(
+                {
+                    "head_lower": en_head.lower(),
+                    "cards": set(re.findall(r"(?:CON|PER|ORG|INS|LOC|POL|EVT|CAS|THE)-[a-z0-9-]+", concept_cell)),
+                    "a": clean_prose(cols[1]),
+                    "b": clean_prose(cols[2]),
+                    "c": clean_prose(cols[3]),
+                    "pitfall": clean_prose(cols[4]),
+                }
+            )
+
+    # Match S2 rows onto S1 entries by normalized token overlap / substring
+    for row in s2_rows:
+        best_entry = None
+        best_score = 0
+        r_tokens = set(re.findall(r"[a-z0-9]+", row["head_lower"]))
+        for ent in entries:
+            e_lower = ent["en"].lower()
+            e_tokens = set(re.findall(r"[a-z0-9]+", e_lower))
+            overlap = len(r_tokens & e_tokens)
+            score = overlap * 10
+            if row["head_lower"] in e_lower or e_lower.split("/")[0].strip() in row["head_lower"]:
+                score += 50
+            if row["cards"] & set(ent["cards"]):
+                score += 5
+            if score > best_score and not ent["pitfall"]:
+                best_score = score
+                best_entry = ent
+        if best_entry and best_score >= 15:
+            items = []
+            if row["a"]:
+                items.append(split_drift_cell(row["a"], "语境 / 立场一"))
+            if row["b"]:
+                items.append(split_drift_cell(row["b"], "语境 / 立场二"))
+            if row["c"]:
+                items.append(split_drift_cell(row["c"], "语境 / 立场三"))
+            best_entry["drift_items"] = items
+            best_entry["pitfall"] = re.sub(
+                r"^(?:高频误读与)?排雷(?:警示)?[：:]\s*", "", row["pitfall"]
+            ).strip()
+
+    return entries
+
+
+# ---------------------------------------------------------------------------
+# 9. Quantitative Datasets (DATA-01, 15 tables with curated metadata)
+# ---------------------------------------------------------------------------
+
+DATASET_CURATED_META: dict[int, dict[str, Any]] = {
+    1: {
+        "obs_period": "1787–1817",
+        "pub_years": "2017",
+        "eras": ["E01", "E02"],
+        "cards": ["LOC-nottinghamshire", "EVT-1811-1816-luddite-risings", "CON-task-scape", "POL-enclosure-acts", "CON-luddism"],
+        "debates": ["DEB-rural-vs-industrial-luddism", "DEB-luddism-economic-vs-political"],
+    },
+    2: {
+        "obs_period": "1770–1833",
+        "pub_years": "2024",
+        "eras": ["E01", "E02", "E03"],
+        "cards": ["CON-deskilling-labor-process", "CON-technological-determinism", "PER-ricardo-david", "LOC-lancashire"],
+        "debates": ["DEB-automation-productivity-bandwagon"],
+    },
+    3: {
+        "obs_period": "1806–1817",
+        "pub_years": "1963 / 1970",
+        "eras": ["E01", "E02"],
+        "cards": ["LOC-west-riding", "ORG-croppers-institution", "EVT-1811-1816-luddite-risings", "CON-machine-breaking"],
+        "debates": ["DEB-luddism-economic-vs-political"],
+    },
+    4: {
+        "obs_period": "1758–1834",
+        "pub_years": "1995",
+        "eras": ["E01", "E02", "E03"],
+        "cards": ["CON-machine-breaking", "CON-collective-bargaining-by-riot", "CON-luddism"],
+        "debates": ["DEB-luddism-economic-vs-political", "DEB-rural-vs-industrial-luddism"],
+    },
+    5: {
+        "obs_period": "1850–2017",
+        "pub_years": "2019",
+        "eras": ["E04", "E05", "E06"],
+        "cards": ["THE-task-displacement-and-reinstatement", "CON-technological-determinism", "CON-deskilling-labor-process"],
+        "debates": ["DEB-automation-productivity-bandwagon"],
+    },
+    6: {
+        "obs_period": "1784–1848",
+        "pub_years": "1962",
+        "eras": ["E01", "E02", "E03"],
+        "cards": ["LOC-lancashire", "CON-deskilling-labor-process", "CON-luddism"],
+        "debates": ["DEB-automation-productivity-bandwagon", "DEB-luddism-economic-vs-political"],
+    },
+    7: {
+        "obs_period": "1980–2016",
+        "pub_years": "2024 / 2025",
+        "eras": ["E05", "E06"],
+        "cards": ["THE-task-displacement-and-reinstatement", "CON-deskilling-labor-process", "CON-technological-determinism"],
+        "debates": ["DEB-automation-productivity-bandwagon"],
+    },
+    8: {
+        "obs_period": "1800–1834",
+        "pub_years": "1969 / 2020",
+        "eras": ["E01", "E02", "E03"],
+        "cards": ["EVT-1830-1832-captain-swing-riots", "CON-machine-breaking", "CON-task-scape", "POL-enclosure-acts"],
+        "debates": ["DEB-rural-vs-industrial-luddism", "DEB-automation-productivity-bandwagon"],
+    },
+    9: {
+        "obs_period": "1820–2017（跨期独立对照）",
+        "pub_years": "1982–2020",
+        "eras": ["E03", "E05", "E06"],
+        "cards": ["CON-technological-determinism", "CON-deskilling-labor-process", "CON-luddism", "CON-neo-luddism"],
+        "debates": ["DEB-automation-productivity-bandwagon", "DEB-luddism-to-neo-luddism-continuity"],
+    },
+    10: {
+        "obs_period": "1790–1919",
+        "pub_years": "1832–1986",
+        "eras": ["E01", "E02", "E03", "E04"],
+        "cards": ["THE-babbage-principle", "CON-deskilling-labor-process", "CON-moral-economy", "POL-1814-statute-of-artificers-repeal", "LOC-lancashire"],
+        "debates": ["DEB-automation-productivity-bandwagon", "DEB-luddism-economic-vs-political"],
+    },
+    11: {
+        "obs_period": "2005–2026",
+        "pub_years": "2018–2026",
+        "eras": ["E05", "E06"],
+        "cards": ["CON-algorithmic-management", "EVT-2023-hollywood-wga-sag-aftra-strikes", "CON-neo-luddism", "CON-deskilling-labor-process"],
+        "debates": ["DEB-luddism-to-neo-luddism-continuity", "DEB-automation-productivity-bandwagon"],
+    },
+    12: {
+        "obs_period": "1833–2026（多源分列）",
+        "pub_years": "1965–2025",
+        "eras": ["E03", "E04", "E05", "E06"],
+        "cards": ["CON-algorithmic-management", "CAS-2022-2024-nairobi-ai-data-labor-and-moderation", "POL-2024-eu-platform-work-directive", "THE-task-displacement-and-reinstatement", "CON-deskilling-labor-process"],
+        "debates": ["DEB-automation-productivity-bandwagon", "DEB-luddism-to-neo-luddism-continuity"],
+    },
+    13: {
+        "obs_period": "1750–2018（多源分列）",
+        "pub_years": "1845–2022",
+        "eras": ["E01", "E02", "E03", "E04", "E05", "E06"],
+        "cards": ["CON-technological-determinism", "CON-deskilling-labor-process", "EVT-1830-1832-captain-swing-riots", "EVT-1831-1834-lyon-canut-revolts", "CON-algorithmic-management", "LOC-lancashire"],
+        "debates": ["DEB-automation-productivity-bandwagon", "DEB-luddism-economic-vs-political", "DEB-rural-vs-industrial-luddism"],
+    },
+    14: {
+        "obs_period": "1814–2024（算例与实证分列）",
+        "pub_years": "1814–2024",
+        "eras": ["E02", "E03", "E04", "E06"],
+        "cards": ["PER-ricardo-david", "POL-1814-statute-of-artificers-repeal", "CON-deskilling-labor-process", "THE-task-displacement-and-reinstatement", "CON-algorithmic-management"],
+        "debates": ["DEB-automation-productivity-bandwagon", "DEB-luddism-economic-vs-political"],
+    },
+    15: {
+        "obs_period": "1789–2021",
+        "pub_years": "2004–2023",
+        "eras": ["E01", "E03", "E04", "E05", "E06"],
+        "cards": ["EVT-1831-1834-lyon-canut-revolts", "THE-social-shaping-of-technology", "THE-babbage-principle", "CON-algorithmic-management", "CON-deskilling-labor-process"],
+        "debates": ["DEB-luddism-economic-vs-political", "DEB-automation-productivity-bandwagon", "DEB-luddism-to-neo-luddism-continuity"],
+    },
+    16: {
+        "obs_period": "2013–2026（多源分列）",
+        "pub_years": "2024–2026",
+        "eras": ["E06"],
+        "cards": [
+            "CON-ai-infrastructure-and-resource-extraction",
+            "EVT-2024-2026-us-data-center-backlash-and-moratoriums",
+            "CAS-2025-2026-southaven-xai-turbines-and-tucson-project-blue",
+            "POL-2025-2026-us-ai-moratorium-and-ratepayer-acts",
+            "CON-neo-luddism",
+            "CON-technological-determinism",
+        ],
+        "debates": ["DEB-automation-productivity-bandwagon", "DEB-luddism-to-neo-luddism-continuity"],
+    },
+}
+
+
+def parse_markdown_table(lines: list[str]) -> tuple[list[str], list[list[str]]]:
+    headers: list[str] = []
+    rows: list[list[str]] = []
+    for idx, ln in enumerate(lines):
+        if not ln.startswith("|"):
+            continue
+        cells = [clean_prose(c) for c in ln.strip("|").split("|")]
+        if not headers:
+            headers = cells
+        elif re.match(r"^\|\s*:?---", ln):
+            continue
+        else:
+            rows.append(cells)
+    return headers, rows
+
+
+def clean_dataset_title(raw_title: str) -> str:
+    s = clean_prose(raw_title)
+    s = re.sub(r"\s*Wave\s*\d+[A-Z]?(?:[–-]\d+[A-Z]?)?\s*", "", s)
+    s = re.sub(r"（严格分母隔离）", "", s)
+    s = re.sub(r"量化微序列", "定量数据", s)
+    s = re.sub(r"微序列", "数据", s)
+    s = re.sub(r"(?<=[\u4e00-\u9fff])\s+(?=[\u4e00-\u9fff])", "", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def clean_dataset_cell(cell: str) -> str:
+    s = re.sub(r"量化微序列", "定量数据", cell)
+    s = re.sub(r"微序列", "定量序列", s)
+    s = re.sub(r"\s*\(ch\d{2}(?:[–-]\s*ch\d{2}|,\s*ch\d{2})+\)", "", s)
+    return s
+
+
+def clean_dataset_note(raw_lines: list[str]) -> str:
+    cleaned = []
+    for raw in raw_lines:
+        ln = re.sub(r"^\s*-\s+", "", raw.strip())
+        s = clean_prose(ln)
+        s = re.sub(r"[（(]\s*(?:本地(?:规整|中译)[^）)]*|札记\s*RN-[^）)]*)[)）]", "", s)
+        s = re.sub(r"；\s*(?:本地(?:规整|中译)|全经济四组涨幅另见|札记\s*RN-)[^）)]*(?=[)）])", "", s)
+        s = re.sub(
+            r"本表(?:是|在)文末(?:干净)?追加[。；;]\s*表\s*1[–-]表\s*\d+\s*的(?:全部)?(?:既有)?(?:文本、|字节、)?(?:数字|数值)与(?:分母|口径)(?:维持(?:原样、)?)?(?:零改动|不在这里改写)(?:（[^）]*SHA256[^）]*）)?(?:，也不能与下面任何一行首尾拼接)?[。；;]?\s*",
+            "",
+            s,
+        )
+        s = re.sub(r"\s*Wave\s*\d+[A-Z]?(?:[–-]\d+[A-Z]?)?\s*全文精读核准的\s*", "", s)
+        s = re.sub(r"量化微序列", "定量数据", s)
+        s = re.sub(r"微序列", "数据", s)
+        s = re.sub(r"[（(]\s*[)）]", "", s)
+        s = re.sub(r"\s+([）)])", r"\1", s)
+        s = re.sub(r"；\s*([。)])", r"\1", s)
+        s = re.sub(r"(?<=[\u4e00-\u9fff])\s+(?=[\u4e00-\u9fff])", "", s)
+        s = re.sub(r"\s+", " ", s).strip()
+        if s:
+            cleaned.append(s)
+    return " ".join(cleaned)
+
+
+def parse_datasets() -> list[dict[str, Any]]:
+    path = ROOT / "data" / "DATA-01-luddism-wages-and-automation-series.md"
+    txt = path.read_text(encoding="utf-8")
+    sections = re.split(r"(?=^##\s+表\s*\d+)", txt, flags=re.M)
+    datasets = []
+    for sec in sections:
+        m = re.match(r"^##\s+(表\s*(\d+)[：:]\s*([^\n]+))", sec)
+        if not m:
+            continue
+        num = int(m.group(2))
+        short_title = clean_dataset_title(m.group(3))
+
+        pre_lines = []
+        for ln in sec.splitlines()[1:]:
+            if ln.startswith("|") or ln.startswith("### "):
+                break
+            if ln.strip() and not ln.strip() == "---":
+                pre_lines.append(ln)
+        note = clean_dataset_note(pre_lines)
+
+        subtables = []
+        sub_splits = re.split(r"(?=^###\s+)", sec, flags=re.M)
+        if len(sub_splits) > 1:
+            for sp in sub_splits:
+                sm = re.match(r"^###\s+([^\n]+)", sp)
+                if sm:
+                    headers, rows = parse_markdown_table(sp.splitlines())
+                    if rows:
+                        subtables.append(
+                            {
+                                "subtitle": clean_prose(sm.group(1)),
+                                "headers": headers,
+                                "rows": [[clean_dataset_cell(c) for c in r] for r in rows],
+                            }
+                        )
+        else:
+            headers, rows = parse_markdown_table(sec.splitlines())
+            if rows:
+                subtables.append({"subtitle": "", "headers": headers, "rows": [[clean_dataset_cell(c) for c in r] for r in rows]})
+
+        meta = DATASET_CURATED_META[num]
+        pub_yrs = [int(y) for y in re.findall(r"\d{4}", meta["pub_years"])]
+        pub_eras = map_eras_for_span(min(pub_yrs), max(pub_yrs)) if pub_yrs else []
+        total_rows = sum(len(st["rows"]) for st in subtables)
+        datasets.append(
+            {
+                "id": f"DATA-T{num:02d}",
+                "num": num,
+                "title": f"表 {num}：{short_title}",
+                "short_title": re.sub(r"（[^）]+）$", "", short_title).strip(),
+                "note": note,
+                "obs_period": meta["obs_period"],
+                "pub_years": meta["pub_years"],
+                "subtables": subtables,
+                "row_count": total_rows,
+                "cards": meta["cards"],
+                "debates": meta["debates"],
+                "eras": meta["eras"],
+                "pub_eras": pub_eras,
+            }
+        )
+    return datasets
+
+
+# ---------------------------------------------------------------------------
+# 10. Reading Notes & Web Briefs (135)
+# ---------------------------------------------------------------------------
+
+RN_SCHOLAR_OVERRIDES = {
+    "RN-bauer-1995-reinterpreting-luddism": "SCH-randall-adrian",
+}
+
+
+def parse_reading_notes(scholar_ids: set[str], scholars_by_name: dict[str, str]) -> list[dict[str, Any]]:
+    notes = []
+    files = sorted((ROOT / "reading-notes").glob("*.md")) + sorted(
+        (ROOT / "reading-notes" / "web-briefs").glob("*.md")
+    )
+    for f in files:
+        is_wb = f.parent.name == "web-briefs"
+        fm, body = parse_fm_and_body(f)
+        rid = str(fm.get("id") or f.stem)
+        m_h1 = re.search(r"^#\s+(.+)$", body, re.M)
+        h1 = clean_prose(m_h1.group(1)) if m_h1 else f.stem
+
+        title = str(fm.get("work_title") or fm.get("title") or "")
+        if not title:
+            title = re.sub(r"^(?:精读札记|WB(?:-[A-Z])?)[：:]\s*", "", h1)
+
+        scholar = fm.get("scholar") or RN_SCHOLAR_OVERRIDES.get(rid, "")
+        if isinstance(scholar, list):
+            scholar = scholar[0] if scholar else ""
+        if not scholar and not is_wb:
+            stem_parts = f.stem.split("-")
+            if len(stem_parts) >= 3:
+                key = stem_parts[1].lower()
+                scholar = scholars_by_name.get(key, "")
+
+        tier = str(fm.get("source_tier") or "")
+        if not tier:
+            m_tier = re.search(r"信源等级[：:]\s*([SAB])级?", body)
+            if m_tier:
+                tier = m_tier.group(1)
+            elif is_wb:
+                tier = "B"
+            else:
+                tier = "A"
+
+        year = fm.get("publication_year")
+        if not year:
+            m_yr = re.search(r"\b(1[789]\d{2}|20[0-2]\d)\b", f.stem + " " + title)
+            year = m_yr.group(1) if m_yr else ""
+
+        notes.append(
+            {
+                "id": rid,
+                "kind": "web-brief" if is_wb else "reading-note",
+                "title": clean_prose(title),
+                "scholar": scholar if scholar in scholar_ids else "",
+                "year": str(year),
+                "tier": tier,
+                "path": str(f.relative_to(ROOT)).replace("\\", "/"),
+            }
+        )
+    return notes
+
+
+# ---------------------------------------------------------------------------
+# Assemble & Cross-link Entire Knowledge Graph Payload
+# ---------------------------------------------------------------------------
+
+
+def build_payload() -> tuple[dict[str, Any], dict[str, int]]:
+    eras = parse_eras()
+    debates = parse_debates()
+    aliases_map = parse_aliases()
+    cards = parse_cards(aliases_map)
+    directed_edges, edge_pairs = parse_edges()
+    timeline = parse_timeline()
+    scholars = parse_scholars()
+    claims, miss_t, miss_q = parse_claims()
+    genealogy = parse_genealogy()
+    datasets = parse_datasets()
+
+    scholar_ids = {s["id"] for s in scholars}
+    scholars_by_surname: dict[str, str] = {}
+    for s in scholars:
+        parts = s["id"].split("-")
+        if len(parts) >= 2:
+            scholars_by_surname.setdefault(parts[1].lower(), s["id"])
+    reading_notes = parse_reading_notes(scholar_ids, scholars_by_surname)
+
+    scholar_map = {s["id"]: s for s in scholars}
+    card_map = {c["id"]: c for c in cards}
+    deb_map = {d["id"]: d for d in debates}
+
+    sch_card_cnt: dict[str, collections.Counter] = collections.defaultdict(collections.Counter)
+    sch_deb_cnt: dict[str, set[str]] = collections.defaultdict(set)
+    for clm in claims:
+        sid = clm["scholar"]
+        if sid in scholar_map:
+            scholar_map[sid]["claims"].append(clm["id"])
+            for c in clm["targets"]:
+                sch_card_cnt[sid][c] += 1
+            if clm["debate"]:
+                sch_deb_cnt[sid].add(clm["debate"])
+    for rn in reading_notes:
+        sid = rn["scholar"]
+        if sid in scholar_map:
+            scholar_map[sid]["reading_notes"].append(rn["id"])
+
+    for sid, s in scholar_map.items():
+        s["top_cards"] = [c for c, _ in sch_card_cnt[sid].most_common(6)]
+        s["debates"] = sorted(sch_deb_cnt[sid])
+        s_years = [c["year"] for c in claims if c["scholar"] == sid and c["year"]]
+        s["claim_count"] = len(s["claims"])
+        s["primary_card"] = s["top_cards"][0] if s["top_cards"] else ""
+        s["latest_year"] = max(s_years) if s_years else 2000
+        # Separate publication eras vs historical object eras
+        s["pub_eras"] = sorted({e for yr in s_years for e in map_eras_for_span(yr, yr)})
+        obj_eras: set[str] = set()
+        for did in s["debates"]:
+            if did in deb_map:
+                obj_eras.update(deb_map[did]["eras"])
+        for cid in s["top_cards"]:
+            if cid in card_map:
+                obj_eras.update(card_map[cid]["eras"])
+        s["eras"] = sorted(obj_eras)
+
+    ct = {}
+    for c in cards:
+        ct[c["type"]] = ct.get(c["type"], 0) + 1
+    gen_drift_cnt = sum(1 for g in genealogy if g.get("pitfall"))
+
+    domains = [
+        {
+            "id": "DOM-concepts-theories",
+            "title": "概念与理论模型",
+            "en": "Concepts & Theoretical Models",
+            "types": ["concept", "theory"],
+            "count_label": f"{ct.get('concept', 0)} 个概念 · {ct.get('theory', 0)} 个模型",
+            "summary": f"收录卢德主义、道德经济、暴动集体谈判、去技能化、技术决定论、算法管理、劳作景观、新卢德主义、AI 算力与资源外部性等 {ct.get('concept', 0)} 个概念，以及巴贝奇原则、技术的社会形成（SST）、任务置换与复归 {ct.get('theory', 0)} 个理论模型。",
+        },
+        {
+            "id": "DOM-events-cases",
+            "title": "历史事件与比较案例",
+            "en": "Historical Events & Comparative Cases",
+            "types": ["event", "case"],
+            "count_label": f"{ct.get('event', 0)} 件史事 · {ct.get('case', 0)} 个案例",
+            "summary": f"收录 1811–1816 年经典卢德起义、罗福尔兹夜袭、约克审判、斯温暴动、里昂丝织工起义、1842 年拔塞罢工、2023 年好莱坞双罢工、2024–2026 年美国反数据中心抗争等 {ct.get('event', 0)} 件史事，以及西里西亚、马来西亚塞达卡、肯尼亚内罗毕与美国 Southaven/图森 {ct.get('case', 0)} 个比较案例。",
+        },
+        {
+            "id": "DOM-actors-orgs",
+            "title": "人物、行会与国家机构",
+            "en": "Actors, Guilds & State Institutions",
+            "types": ["person", "organization", "institution"],
+            "count_label": f"{ct.get('person', 0)} 位人物 · {ct.get('organization', 0)} 个行会 · {ct.get('institution', 0)} 个机构",
+            "summary": "收录象征人物内德·卢德，历史人物亨森、卡特赖特、梅特兰与李嘉图，约克郡剪绒工秘密行会，以及英国内政部密探网与英国陆军国内驻防军团。",
+        },
+        {
+            "id": "DOM-policies-locations",
+            "title": "法律政策与主要地区",
+            "en": "Statutes, Policies & Regional Arenas",
+            "types": ["policy", "location"],
+            "count_label": f"{ct.get('policy', 0)} 项法规 · {ct.get('location', 0)} 个地区",
+            "summary": f"收录《反结社法》、1809 年毛纺保护废除案、《破坏织机法》、废除学徒条款、圈地法、欧盟《平台工作指令》及美国 AI 暂停与电价立法等 {ct.get('policy', 0)} 项法规，以及诺丁汉郡、约克郡西区和兰开夏 {ct.get('location', 0)} 个主要地区。",
+        },
+        {
+            "id": "DOM-scholars-notes",
+            "title": "学者、札记与论断",
+            "en": "Scholars, Primary Archives & Reading Notes",
+            "types": ["scholar"],
+            "count_label": f"{len(scholars)} 位学者/档案 · {len(reading_notes)} 篇札记 · {len(claims)} 条论断",
+            "summary": f"收录汤普森、霍布斯鲍姆、兰德尔、蒂利、布雷弗曼、诺布尔、阿西莫格鲁等 {len(scholars)} 位学者与一手档案源、{len(reading_notes)} 篇读书札记与外网简报，以及 {len(claims)} 条带页码原文引证的学者论断。",
+        },
+        {
+            "id": "DOM-genealogy-data",
+            "title": "概念谱系与定量数据",
+            "en": "Concept Genealogy & Quantitative Series",
+            "types": ["genealogy", "dataset"],
+            "count_label": f"{len(genealogy)} 条词条 · {len(datasets)} 组数据表",
+            "summary": f"收录 {len(genealogy)} 组术语的跨期语义演变与常见误读辨析（其中 {gen_drift_cnt} 组附学派对照），以及 {len(datasets)} 组按各自统计口径独立分列的定量数据表（涉及毁机频次、实际工资、自动化份额、平台工时与算力基建外溢效应）。",
+        },
+    ]
+
+    # Compute macro links cleanly separating real counts vs thematic span links
+    era_deb_counts: dict[tuple[str, str], int] = collections.defaultdict(int)
+    for tl in timeline:
+        if tl["era"] == "E00":
+            continue
+        for d in tl["debates"]:
+            era_deb_counts[(tl["era"], d)] += 1
+
+    macro_links = []
+    for deb in debates:
+        for eid in deb["eras"]:
+            if eid == "E00":
+                continue
+            cnt = era_deb_counts.get((eid, deb["id"]), 0)
+            if cnt > 0:
+                macro_links.append({
+                    "source": eid,
+                    "target": deb["id"],
+                    "kind": "era-debate",
+                    "count": cnt,
+                    "is_thematic": False,
+                    "visual_weight": min(3.2, 1.1 + 0.5 * (cnt ** 0.5)),
+                    "label": f"{cnt} 条事件",
+                })
+            else:
+                macro_links.append({
+                    "source": eid,
+                    "target": deb["id"],
+                    "kind": "era-debate",
+                    "count": 0,
+                    "is_thematic": True,
+                    "visual_weight": 1.0,
+                    "label": "主题关联",
+                })
+
+        # Debate -> Core Entity Domains (exact core card count per domain)
+        dom_card_cnt: dict[str, int] = collections.defaultdict(int)
+        for cid in deb["core_cards"]:
+            c = card_map.get(cid)
+            if not c:
+                continue
+            for dom in domains:
+                if c["type"] in dom["types"]:
+                    dom_card_cnt[dom["id"]] += 1
+        for dom_id, cnt in sorted(dom_card_cnt.items()):
+            macro_links.append({
+                "source": deb["id"],
+                "target": dom_id,
+                "kind": "debate-domain",
+                "count": cnt,
+                "is_thematic": False,
+                "visual_weight": min(3.0, 1.0 + 0.55 * (cnt ** 0.5)),
+                "label": f"{cnt} 个条目",
+            })
+
+        # Debate -> Scholars & Notes (exact claim count)
+        clm_cnt = sum(1 for cl in claims if cl["debate"] == deb["id"])
+        macro_links.append({
+            "source": deb["id"],
+            "target": "DOM-scholars-notes",
+            "kind": "debate-domain",
+            "count": clm_cnt,
+            "is_thematic": False,
+            "visual_weight": min(3.2, 1.1 + 0.16 * (clm_cnt ** 0.5)),
+            "label": f"{clm_cnt} 条论断",
+        })
+
+        # Debate -> Genealogy & Datasets (explicit multi-unit label)
+        gen_cnt = sum(1 for g in genealogy if deb["id"] in g["debates"])
+        ds_cnt = sum(1 for ds in datasets if deb["id"] in ds["debates"])
+        macro_links.append({
+            "source": deb["id"],
+            "target": "DOM-genealogy-data",
+            "kind": "debate-domain",
+            "count": gen_cnt + ds_cnt,
+            "is_thematic": False,
+            "visual_weight": min(2.8, 1.0 + 0.25 * ((gen_cnt + ds_cnt * 2) ** 0.5)),
+            "label": f"{gen_cnt} 词条·{ds_cnt} 表",
+        })
+
+    # Compute dataset links per card & debate for quick lookup
+    payload = {
+        "meta": {
+            "project": "卢德运动与卢德主义（1750–2030）知识图谱",
+            "time_span": "1750–2030",
+            "counts": {
+                "eras": len([e for e in eras if not e["is_prehistory"]]),
+                "debates": len(debates),
+                "cards": len(cards),
+                "edges_directed": len(directed_edges),
+                "edges_undirected": len(edge_pairs),
+                "timeline": len(timeline),
+                "scholars": len(scholars),
+                "claims": len(claims),
+                "genealogy": len(genealogy),
+                "datasets": len(datasets),
+                "reading_notes": len(reading_notes),
+            },
+            "type_zh": TYPE_ZH,
+            "perspective_zh": PERSPECTIVE_ZH,
+        },
+        "eras": eras,
+        "debates": debates,
+        "domains": domains,
+        "macro_links": macro_links,
+        "cards": cards,
+        "edges": directed_edges,
+        "edge_pairs": edge_pairs,
+        "timeline": timeline,
+        "scholars": scholars,
+        "claims": claims,
+        "genealogy": genealogy,
+        "datasets": datasets,
+        "reading_notes": reading_notes,
+    }
+    stats = {
+        **payload["meta"]["counts"],
+        "claims_missing_thesis": miss_t,
+        "claims_missing_quote": miss_q,
+        "genealogy_with_drift": sum(1 for g in genealogy if g["pitfall"]),
+        "timeline_l1": sum(1 for t in timeline if t["level"] == 1),
+        "timeline_l2": sum(1 for t in timeline if t["level"] == 2),
+        "timeline_l3": sum(1 for t in timeline if t["level"] == 3),
+        "claims_attack_edges": sum(
+            len(c["supports"]) + len(c["rebuts"]) + len(c["qualifies"]) for c in claims
+        ),
+    }
+    return payload, stats
+
+
+# ---------------------------------------------------------------------------
+# Self-Contained HTML Template (Plain Light Scholarly Palette)
+# ---------------------------------------------------------------------------
+
+HTML_TEMPLATE = r"""<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>卢德运动与卢德主义（1750–2030）· 知识图谱</title>
+<style>
+  :root {
+    --bg-canvas: #FAF9F6;
+    --bg-panel: #FFFFFF;
+    --bg-subtle: #F4F1EA;
+    --bg-hover: #EFECE3;
+    --border: #E5E2DC;
+    --border-strong: #CFCAC0;
+    --text-main: #1F1E1C;
+    --text-sub: #5C5953;
+    --text-muted: #8A867E;
+    --accent: #2E4A62;
+    --accent-soft: #EDF2F6;
+    --warn: #8C3B2B;
+    --warn-soft: #F8EDE9;
+    --ok: #3D6346;
+    --ok-soft: #ECF3EE;
+    --font-serif: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "SimSun", Georgia, serif;
+    --font-sans: "PingFang SC", "Microsoft YaHei UI", "Noto Sans SC", system-ui, -apple-system, sans-serif;
+    --font-mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0; width: 100%; height: 100%;
+    background: var(--bg-canvas); color: var(--text-main);
+    font-family: var(--font-sans); font-size: 13px; line-height: 1.5;
+    overflow: hidden; user-select: none;
+  }
+  button, input { font-family: inherit; font-size: inherit; color: inherit; }
+  .app { display: flex; flex-direction: column; width: 100%; height: 100%; }
+
+  /* Top Bar */
+  .topbar {
+    height: 48px; min-height: 48px; background: var(--bg-panel);
+    border-bottom: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 14px; gap: 12px; z-index: 20;
+  }
+  .brand { display: flex; align-items: baseline; gap: 8px; min-width: 0; flex-shrink: 0; }
+  .brand-title {
+    font-family: var(--font-serif); font-size: 16px; font-weight: 700;
+    letter-spacing: 0.02em; color: var(--text-main); white-space: nowrap;
+  }
+  .brand-span {
+    font-family: var(--font-mono); font-size: 11px; color: var(--text-muted);
+    font-variant-numeric: tabular-nums; white-space: nowrap;
+  }
+  .brand-stats {
+    font-family: var(--font-mono); font-size: 11px; color: var(--text-sub);
+    background: var(--bg-subtle); border: 1px solid var(--border);
+    padding: 1px 7px; border-radius: 3px; font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+
+  /* 4-Level Coarse-to-Fine Switcher */
+  .level-tabs {
+    display: flex; align-items: center; background: var(--bg-subtle);
+    border: 1px solid var(--border); border-radius: 4px; padding: 2px; gap: 2px;
+  }
+  .level-tab {
+    border: none; background: transparent; padding: 4px 10px; border-radius: 3px;
+    cursor: pointer; font-size: 12px; color: var(--text-sub);
+    display: flex; align-items: center; gap: 5px; white-space: nowrap;
+    transition: background 0.12s, color 0.12s;
+  }
+  .level-tab:hover { background: var(--bg-hover); color: var(--text-main); }
+  .level-tab.active {
+    background: var(--bg-panel); color: var(--text-main); font-weight: 600;
+    box-shadow: 0 1px 2px rgba(31, 30, 28, 0.06);
+  }
+  .level-num {
+    font-family: var(--font-mono); font-size: 10px; color: var(--text-muted);
+    border: 1px solid var(--border); border-radius: 2px; padding: 0 4px; line-height: 1.3;
+  }
+  .level-tab.active .level-num { border-color: var(--accent); color: var(--accent); }
+
+  /* Right Controls */
+  .top-actions { display: flex; align-items: center; gap: 6px; position: relative; }
+  .search-wrap { position: relative; width: 210px; }
+  .search-input {
+    width: 100%; height: 30px; padding: 0 26px 0 9px;
+    border: 1px solid var(--border); border-radius: 4px;
+    background: var(--bg-canvas); font-size: 12px; outline: none;
+  }
+  .search-input:focus { border-color: var(--accent); background: var(--bg-panel); }
+  .search-kbd {
+    position: absolute; right: 7px; top: 50%; transform: translateY(-50%);
+    font-family: var(--font-mono); font-size: 10px; color: var(--text-muted);
+    border: 1px solid var(--border); border-radius: 2px; padding: 0 4px; pointer-events: none;
+  }
+  .search-dropdown {
+    position: absolute; top: 34px; right: 0; width: 380px; max-height: 440px;
+    overflow-y: auto; background: var(--bg-panel); border: 1px solid var(--border-strong);
+    border-radius: 4px; box-shadow: 0 6px 20px rgba(31, 30, 28, 0.08);
+    z-index: 60; display: none; user-select: text;
+  }
+  .search-dropdown.open { display: block; }
+  .search-group-hd {
+    padding: 5px 10px; font-size: 11px; font-weight: 600; color: var(--text-muted);
+    background: var(--bg-subtle); border-bottom: 1px solid var(--border);
+  }
+  .search-item {
+    padding: 7px 10px; border-bottom: 1px solid var(--border); cursor: pointer;
+    display: flex; flex-direction: column; gap: 2px;
+  }
+  .search-item:hover { background: var(--bg-subtle); }
+  .search-item-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .search-item-title { font-weight: 600; color: var(--text-main); font-size: 12px; }
+  .search-item-tag {
+    font-size: 10px; color: var(--text-sub); background: var(--bg-subtle);
+    border: 1px solid var(--border); padding: 0 5px; border-radius: 2px; white-space: nowrap;
+  }
+  .search-item-sub { font-size: 11px; color: var(--text-muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+  .btn {
+    height: 30px; padding: 0 10px; border: 1px solid var(--border);
+    background: var(--bg-panel); border-radius: 4px; cursor: pointer;
+    font-size: 12px; color: var(--text-sub); white-space: nowrap;
+    display: inline-flex; align-items: center; gap: 4px;
+  }
+  .btn:hover { background: var(--bg-subtle); color: var(--text-main); border-color: var(--border-strong); }
+  .btn.active { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); font-weight: 600; }
+
+  /* Subbar (Layout & Granularity Filters) */
+  .subbar {
+    height: 36px; min-height: 36px; background: var(--bg-canvas);
+    border-bottom: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 14px; gap: 12px; overflow-x: auto; z-index: 15;
+  }
+  .subbar-group { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+  .subbar-label { font-size: 11px; color: var(--text-muted); margin-right: 2px; white-space: nowrap; flex-shrink: 0; }
+  .seg-btn {
+    height: 24px; padding: 0 9px; border: 1px solid var(--border);
+    background: var(--bg-panel); border-radius: 3px; cursor: pointer;
+    font-size: 11.5px; color: var(--text-sub); white-space: nowrap;
+  }
+  .seg-btn:hover { border-color: var(--border-strong); color: var(--text-main); }
+  .seg-btn.active { background: var(--text-main); color: #FFFFFF; border-color: var(--text-main); }
+
+  .chip {
+    height: 24px; padding: 0 8px; border: 1px solid var(--border);
+    background: var(--bg-panel); border-radius: 12px; cursor: pointer;
+    font-size: 11.5px; color: var(--text-sub); display: inline-flex; align-items: center; gap: 5px;
+    white-space: nowrap;
+  }
+  .chip:hover { border-color: var(--border-strong); color: var(--text-main); }
+  .chip.active { background: var(--accent-soft); border-color: #9EB1C2; color: var(--accent); font-weight: 500; }
+  .chip-dot { width: 7px; height: 7px; border-radius: 50%; display: inline-block; flex-shrink: 0; }
+
+  /* Main Body */
+  .main { flex: 1; display: flex; min-height: 0; position: relative; }
+
+  /* Left Index Drawer */
+  .left-drawer {
+    width: 280px; min-width: 280px; background: var(--bg-panel);
+    border-right: 1px solid var(--border); display: flex; flex-direction: column;
+    overflow: hidden; transition: margin-left 0.16s ease;
+  }
+  .left-drawer.collapsed { margin-left: -280px; display: none; }
+  .drawer-head {
+    padding: 9px 12px; border-bottom: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: space-between;
+    font-weight: 600; font-size: 12px; background: var(--bg-subtle);
+  }
+  .drawer-scroll { flex: 1; overflow-y: auto; padding: 6px 0; user-select: text; }
+  .cat-block { border-bottom: 1px solid var(--border); }
+  .cat-hd {
+    padding: 7px 12px; cursor: pointer; display: flex; align-items: center;
+    justify-content: space-between; font-size: 12px; font-weight: 600; color: var(--text-main);
+  }
+  .cat-hd:hover { background: var(--bg-subtle); }
+  .cat-cnt { font-family: var(--font-mono); font-size: 11px; color: var(--text-muted); font-weight: 400; }
+  .cat-list { display: none; padding: 2px 0 6px 0; }
+  .cat-block.open .cat-list { display: block; }
+  .cat-item {
+    padding: 4px 12px 4px 20px; cursor: pointer; font-size: 12px; color: var(--text-sub);
+    display: flex; align-items: center; justify-content: space-between; gap: 6px;
+  }
+  .cat-item:hover { background: var(--bg-subtle); color: var(--text-main); }
+  .cat-item.selected { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+  .cat-item-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .cat-item-meta { font-family: var(--font-mono); font-size: 10px; color: var(--text-muted); flex-shrink: 0; }
+
+  /* Center Canvas Stage */
+  .stage {
+    flex: 1; display: flex; flex-direction: column; min-width: 0; min-height: 0;
+    position: relative; background: var(--bg-canvas);
+  }
+  .canvas-wrap { flex: 1; position: relative; min-height: 0; overflow: hidden; }
+  canvas#graphCanvas { display: block; width: 100%; height: 100%; cursor: grab; touch-action: none; }
+  canvas#graphCanvas.grabbing { cursor: grabbing; }
+  canvas#graphCanvas.pointer { cursor: pointer; }
+
+  /* Overlays */
+  .breadcrumb-bar {
+    position: absolute; top: 10px; left: 12px;
+    background: rgba(255, 255, 255, 0.94); border: 1px solid var(--border);
+    border-radius: 4px; padding: 4px 10px; display: none; align-items: center;
+    gap: 8px; font-size: 12px; color: var(--text-sub); z-index: 8;
+  }
+  .breadcrumb-bar.visible { display: flex; }
+  .crumb-link { cursor: pointer; color: var(--accent); }
+  .crumb-link:hover { text-decoration: underline; }
+  .crumb-exit {
+    border: 1px solid var(--border); background: var(--bg-subtle);
+    border-radius: 3px; padding: 1px 6px; font-size: 11px; cursor: pointer;
+  }
+  .crumb-exit:hover { background: var(--bg-hover); color: var(--text-main); }
+
+  .legend-box {
+    position: absolute; bottom: 12px; left: 12px;
+    background: rgba(255, 255, 255, 0.92); border: 1px solid var(--border);
+    border-radius: 4px; padding: 6px 9px; font-size: 11px; color: var(--text-sub);
+    display: flex; flex-wrap: wrap; gap: 6px 12px; max-width: 560px; z-index: 6;
+    pointer-events: none;
+  }
+  .legend-item { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
+  .legend-swatch { width: 9px; height: 9px; display: inline-block; border: 1.2px solid; }
+
+  .zoom-controls {
+    position: absolute; bottom: 12px; right: 12px; display: flex; flex-direction: column;
+    gap: 3px; z-index: 6;
+  }
+  .zoom-btn {
+    width: 28px; height: 28px; border: 1px solid var(--border);
+    background: rgba(255, 255, 255, 0.95); border-radius: 4px; cursor: pointer;
+    font-family: var(--font-mono); font-size: 13px; color: var(--text-sub);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .zoom-btn:hover { background: var(--bg-subtle); color: var(--text-main); }
+
+  /* Hover Tooltip */
+  .tooltip {
+    position: absolute; pointer-events: none; z-index: 30; display: none;
+    max-width: 310px; background: var(--bg-panel); border: 1px solid var(--border-strong);
+    border-radius: 4px; padding: 8px 10px; box-shadow: 0 3px 12px rgba(31, 30, 28, 0.08);
+    font-size: 12px; color: var(--text-main);
+  }
+  .tooltip-hd { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 3px; }
+  .tooltip-type { font-size: 10.5px; color: var(--text-muted); }
+  .tooltip-title { font-family: var(--font-serif); font-weight: 700; font-size: 13px; margin-bottom: 2px; }
+  .tooltip-sub { font-size: 11px; color: var(--text-muted); margin-bottom: 4px; }
+  .tooltip-body { font-size: 11.5px; color: var(--text-sub); line-height: 1.45; }
+  .tooltip-hint { font-size: 10.5px; color: var(--accent); margin-top: 5px; border-top: 1px solid var(--border); padding-top: 3px; }
+
+  /* Bottom Era Filter Strip */
+  .erabar {
+    min-height: 36px; background: var(--bg-panel);
+    border-top: 1px solid var(--border); display: flex; align-items: center;
+    padding: 4px 10px; gap: 5px; overflow-x: auto; z-index: 10;
+  }
+  .era-pill {
+    height: 24px; padding: 0 7px; border: 1px solid var(--border);
+    background: var(--bg-canvas); border-radius: 3px; cursor: pointer;
+    font-size: 11.5px; color: var(--text-sub); white-space: nowrap; flex-shrink: 0;
+    display: inline-flex; align-items: center; gap: 4px;
+  }
+  .era-pill:hover { border-color: var(--border-strong); color: var(--text-main); }
+  .era-pill.active { background: var(--accent); color: #FFFFFF; border-color: var(--accent); }
+  .era-yr { font-family: var(--font-mono); font-size: 10.5px; opacity: 0.85; }
+  .era-mode-group {
+    display: inline-flex; border: 1px solid var(--border); border-radius: 3px;
+    background: var(--bg-subtle); padding: 1px; gap: 1px; flex-shrink: 0; margin-right: 4px;
+  }
+  .era-mode-btn {
+    border: none; background: transparent; padding: 2px 6px; font-size: 11px;
+    color: var(--text-sub); border-radius: 2px; cursor: pointer; white-space: nowrap;
+  }
+  .era-mode-btn.active { background: var(--bg-panel); color: var(--accent); font-weight: 600; }
+  .era-window-note {
+    margin-left: auto; padding-left: 10px; font-size: 11px; color: var(--text-muted);
+    white-space: nowrap; flex-shrink: 0;
+  }
+
+  /* Right Detail Drawer */
+  .right-drawer {
+    width: 400px; min-width: 400px; background: var(--bg-panel);
+    border-left: 1px solid var(--border); display: flex; flex-direction: column;
+    overflow: hidden; user-select: text;
+  }
+  .right-drawer.collapsed { display: none; }
+  .detail-header {
+    padding: 12px 14px 10px 14px; border-bottom: 1px solid var(--border);
+    background: var(--bg-canvas);
+  }
+  .detail-meta-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    margin-bottom: 5px;
+  }
+  .detail-badge {
+    font-size: 11px; padding: 1px 7px; border-radius: 3px; border: 1px solid var(--border);
+    background: var(--bg-panel); color: var(--text-sub); font-weight: 500;
+  }
+  .detail-close {
+    border: none; background: transparent; cursor: pointer; color: var(--text-muted);
+    font-size: 16px; line-height: 1; padding: 2px 5px; border-radius: 3px;
+  }
+  .detail-close:hover { background: var(--bg-hover); color: var(--text-main); }
+  .detail-title {
+    font-family: var(--font-serif); font-size: 17px; font-weight: 700;
+    color: var(--text-main); line-height: 1.35; margin: 0 0 3px 0;
+  }
+  .detail-en { font-size: 12px; color: var(--text-sub); font-style: italic; margin-bottom: 4px; }
+  .detail-aliases { font-size: 11px; color: var(--text-muted); line-height: 1.4; }
+  .detail-actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 9px; }
+
+  .detail-tabs {
+    display: flex; border-bottom: 1px solid var(--border); background: var(--bg-panel);
+    padding: 0 14px; gap: 14px;
+  }
+  .detail-tab {
+    border: none; background: transparent; padding: 8px 2px; cursor: pointer;
+    font-size: 12px; color: var(--text-muted); border-bottom: 2px solid transparent;
+  }
+  .detail-tab:hover { color: var(--text-main); }
+  .detail-tab.active { color: var(--accent); font-weight: 600; border-bottom-color: var(--accent); }
+
+  .detail-body { flex: 1; overflow-y: auto; padding: 12px 14px 20px 14px; }
+  .sec-title {
+    font-size: 11.5px; font-weight: 700; color: var(--text-sub);
+    text-transform: uppercase; letter-spacing: 0.04em;
+    margin: 14px 0 6px 0; padding-bottom: 4px; border-bottom: 1px solid var(--border);
+  }
+  .sec-title:first-child { margin-top: 0; }
+  .prose { font-size: 14px; color: var(--text-main); line-height: 1.72; margin: 0 0 9px 0; }
+  .bullet-list { margin: 0; padding-left: 18px; color: var(--text-main); font-size: 13.5px; line-height: 1.65; }
+  .bullet-list li { margin-bottom: 6px; }
+  .tag-row { display: flex; flex-wrap: wrap; gap: 5px; margin: 6px 0; }
+  .tag {
+    font-size: 11.5px; color: var(--text-sub); background: var(--bg-subtle);
+    border: 1px solid var(--border); border-radius: 3px; padding: 2px 7px;
+  }
+  .tag.clickable { cursor: pointer; }
+  .tag.clickable:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+
+  .rel-card {
+    border-bottom: 1px solid var(--border); padding: 9px 4px;
+    margin-bottom: 0; background: transparent; cursor: pointer;
+    transition: background 0.1s;
+  }
+  .rel-card:hover { background: var(--bg-subtle); }
+  .rel-card:last-child { border-bottom: none; }
+  .rel-card-hd { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-bottom: 3px; }
+  .rel-type { font-size: 12px; font-weight: 600; color: var(--accent); }
+  .rel-period { font-family: var(--font-mono); font-size: 11px; color: var(--text-muted); }
+  .rel-target { font-size: 13.5px; font-weight: 600; color: var(--text-main); margin-bottom: 3px; }
+  .rel-digest { font-size: 12.5px; color: var(--text-sub); line-height: 1.55; }
+
+  .quote-box {
+    border-left: 3px solid var(--accent); background: var(--bg-subtle);
+    padding: 9px 11px; font-size: 13px; color: var(--text-main);
+    line-height: 1.65; margin: 6px 0 10px 0; border-radius: 0 3px 3px 0;
+  }
+  .warn-box {
+    border-left: 3px solid var(--warn); background: var(--warn-soft);
+    padding: 9px 11px; font-size: 13px; color: var(--text-main);
+    line-height: 1.6; margin: 6px 0 10px 0; border-radius: 0 3px 3px 0;
+  }
+  .source-loc {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 3px;
+    padding: 5px 8px; margin: 5px 0; font-family: var(--font-mono); font-size: 11px;
+    color: var(--text-sub); word-break: break-all;
+  }
+  .copy-btn {
+    flex-shrink: 0; border: 1px solid var(--border); background: var(--bg-panel);
+    color: var(--accent); border-radius: 3px; padding: 2px 7px; font-size: 11px;
+    font-family: var(--font-sans); cursor: pointer;
+  }
+  .copy-btn:hover { background: var(--accent-soft); border-color: var(--accent); }
+  .list-more-btn {
+    width: 100%; margin: 8px 0 4px 0; padding: 6px 10px;
+    border: 1px solid var(--border); background: var(--bg-subtle);
+    color: var(--accent); border-radius: 3px; cursor: pointer; font-size: 12px;
+  }
+  .list-more-btn:hover { background: var(--bg-hover); border-color: var(--accent); }
+  .mini-table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 4px; margin: 6px 0 10px 0; }
+  table.mini-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  table.mini-table th, table.mini-table td {
+    padding: 6px 8px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top;
+  }
+  table.mini-table th { background: var(--bg-subtle); font-weight: 600; color: var(--text-sub); }
+  table.mini-table tr:last-child td { border-bottom: none; }
+  .tier-pill {
+    font-family: var(--font-mono); font-size: 10px; padding: 0 4px; border-radius: 2px;
+    border: 1px solid var(--border); background: var(--bg-panel);
+  }
+  .tier-S { border-color: #8C3B2B; color: #8C3B2B; background: #F8EDE9; }
+  .tier-A { border-color: #2E4A62; color: #2E4A62; background: #EDF2F6; }
+  .tier-B { border-color: #5C665E; color: #5C665E; background: #EFF2EF; }
+
+  @media (max-width: 960px) {
+    .topbar { flex-wrap: wrap; height: auto; min-height: 44px; padding: 6px 10px; gap: 6px; }
+    .brand-span, .brand-stats, .search-kbd { display: none; }
+    .level-tabs { order: 3; width: 100%; overflow-x: auto; }
+    .top-actions { flex: 1; justify-content: flex-end; min-width: 0; }
+    .search-wrap { flex: 1; min-width: 110px; max-width: 240px; }
+    .search-dropdown { width: min(360px, calc(100vw - 20px)); }
+    .left-drawer, .right-drawer {
+      position: absolute; top: 0; bottom: 0; z-index: 35;
+      width: min(390px, 92vw); min-width: 0; max-width: 92vw;
+      box-shadow: 0 4px 20px rgba(31, 30, 28, 0.14);
+    }
+    .left-drawer { left: 0; margin-left: 0; }
+    .right-drawer { right: 0; }
+    .legend-box { max-width: calc(100vw - 64px); font-size: 10.5px; padding: 5px 7px; gap: 5px 8px; }
+  }
+  @media (max-width: 640px) {
+    .brand { width: 100%; }
+    .brand-title { font-size: 14.5px; overflow: hidden; text-overflow: ellipsis; }
+    .top-actions { width: 100%; justify-content: space-between; }
+    .search-wrap { flex: 1; max-width: none; }
+    .breadcrumb-bar { left: 8px; right: 8px; flex-wrap: wrap; gap: 4px 6px; font-size: 11px; padding: 4px 8px; }
+  }
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-title">卢德运动与卢德主义 · 知识图谱</span>
+      <span class="brand-span">1750–2030</span>
+      <span class="brand-stats" id="topStats">加载中…</span>
+    </div>
+    <nav class="level-tabs" id="levelTabs" aria-label="图谱层级">
+      <button class="level-tab active" data-level="1"><span class="level-num">1</span>宏观总览</button>
+      <button class="level-tab" data-level="2"><span class="level-num">2</span>核心网络</button>
+      <button class="level-tab" data-level="3"><span class="level-num">3</span>细部展开</button>
+      <button class="level-tab" data-level="4"><span class="level-num">4</span>观点交锋</button>
+    </nav>
+    <div class="top-actions">
+      <div class="search-wrap">
+        <input class="search-input" id="searchInput" type="text" placeholder="搜索事件、概念、学者、论断、札记…" autocomplete="off">
+        <span class="search-kbd">/</span>
+        <div class="search-dropdown" id="searchDropdown"></div>
+      </div>
+      <button class="btn" id="btnIndex" title="展开或收起目录">目录</button>
+      <button class="btn" id="btnExport" title="导出当前视图为 PNG">导出 PNG</button>
+      <button class="btn" id="btnReset" title="重置视图与缩放 (快捷键 0)">重置</button>
+    </div>
+  </header>
+
+  <div class="subbar" id="subbar"></div>
+
+  <div class="main">
+    <aside class="left-drawer collapsed" id="leftDrawer">
+      <div class="drawer-head">
+        <span>全库目录</span>
+        <button class="detail-close" id="btnCloseIndex" title="收起目录">×</button>
+      </div>
+      <div class="drawer-scroll" id="indexBody"></div>
+    </aside>
+
+    <section class="stage">
+      <div class="canvas-wrap" id="canvasWrap">
+        <canvas id="graphCanvas"></canvas>
+        <div class="breadcrumb-bar" id="breadcrumbBar"></div>
+        <div class="legend-box" id="legendBox"></div>
+        <div class="zoom-controls">
+          <button class="zoom-btn" id="btnZoomIn" title="放大">+</button>
+          <button class="zoom-btn" id="btnZoomOut" title="缩小">−</button>
+          <button class="zoom-btn" id="btnFit" title="适配画布 (0)">⊡</button>
+        </div>
+        <div class="tooltip" id="tooltip"></div>
+      </div>
+      <div class="erabar" id="eraBar"></div>
+    </section>
+
+    <aside class="right-drawer collapsed" id="rightDrawer">
+      <div class="detail-header" id="detailHeader"></div>
+      <div class="detail-tabs" id="detailTabs">
+        <button class="detail-tab active" data-tab="overview">概览</button>
+        <button class="detail-tab" data-tab="relations">关联关系</button>
+        <button class="detail-tab" data-tab="details">详细资料</button>
+      </div>
+      <div class="detail-body" id="detailBody"></div>
+    </aside>
+  </div>
+</div>
+
+<script>
+window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
+</script>
+<script>
+(function () {
+  "use strict";
+  const DATA = window.KB_GRAPH_DATA;
+
+  // -------------------------------------------------------------------------
+  // Muted Scholarly Print Palette (Plain Bright Light Theme)
+  // -------------------------------------------------------------------------
+  const PALETTE = {
+    era:         { fill: "#F5F1E6", stroke: "#6E5D38", text: "#1F1E1C", shape: "roundrect", label: "历史分期" },
+    debate:      { fill: "#F8EAEA", stroke: "#7D2E2E", text: "#5C1E1E", shape: "doublecircle", label: "学术争鸣" },
+    domain:      { fill: "#F1EFEA", stroke: "#4A463F", text: "#1F1E1C", shape: "roundrect", label: "知识板块" },
+    concept:     { fill: "#EDF2F6", stroke: "#2E4A62", text: "#1F1E1C", shape: "circle", label: "概念" },
+    theory:      { fill: "#EAF3F1", stroke: "#2F615A", text: "#1F1E1C", shape: "hex", label: "理论模型" },
+    event:       { fill: "#F8EDE9", stroke: "#8C3B2B", text: "#1F1E1C", shape: "diamond", label: "历史事件" },
+    case:        { fill: "#F9EFE5", stroke: "#9A5B25", text: "#1F1E1C", shape: "diamond", label: "比较案例" },
+    person:      { fill: "#F2EDF5", stroke: "#5E4668", text: "#1F1E1C", shape: "circle", label: "历史人物" },
+    policy:      { fill: "#F7F1E3", stroke: "#7C5C24", text: "#1F1E1C", shape: "square", label: "法律政策" },
+    location:    { fill: "#ECF3EE", stroke: "#3D6346", text: "#1F1E1C", shape: "square", label: "地区" },
+    institution: { fill: "#EEF1F3", stroke: "#4A555C", text: "#1F1E1C", shape: "hex", label: "国家机构" },
+    organization:{ fill: "#EEF1F3", stroke: "#4A555C", text: "#1F1E1C", shape: "hex", label: "劳工组织" },
+    timeline:    { fill: "#FAF1ED", stroke: "#8C3B2B", text: "#2B2623", shape: "dot", label: "编年事件" },
+    scholar:     { fill: "#EEF2F6", stroke: "#4E5E73", text: "#232A33", shape: "dot", label: "学者 / 档案源" },
+    genealogy:   { fill: "#EEF1F5", stroke: "#536B82", text: "#252B33", shape: "dot", label: "概念谱系" },
+    dataset:     { fill: "#F4EFE6", stroke: "#6E5835", text: "#2B2418", shape: "square", label: "定量数据" },
+    claimS:      { fill: "#F8EAEA", stroke: "#7D2E2E", text: "#1F1E1C", shape: "dot", label: "一手史料论断 (S)" },
+    claimA:      { fill: "#EDF2F6", stroke: "#2E4A62", text: "#1F1E1C", shape: "dot", label: "同行评议论断 (A)" },
+    claimB:      { fill: "#EFF2EF", stroke: "#5C665E", text: "#1F1E1C", shape: "dot", label: "综述与二手论断 (B)" }
+  };
+
+  const REL_COLORS = {
+    lineage:     "#9C968B",
+    contrast:    "#A65544",
+    repression:  "#8C4A3E",
+    theory:      "#3F6E67",
+    institution: "#7A6238",
+    space:       "#4D7356",
+    supports:    "#4A7856",
+    rebuts:      "#A63F33",
+    qualifies:   "#9E7530",
+    macro:       "#B5AFA3"
+  };
+
+  // -------------------------------------------------------------------------
+  // Indexes & Lookups
+  // -------------------------------------------------------------------------
+  const BY_ID = new Map();
+  DATA.eras.forEach(x => BY_ID.set(x.id, { kind: "era", data: x }));
+  DATA.debates.forEach(x => BY_ID.set(x.id, { kind: "debate", data: x }));
+  DATA.domains.forEach(x => BY_ID.set(x.id, { kind: "domain", data: x }));
+  DATA.cards.forEach(x => BY_ID.set(x.id, { kind: "card", data: x }));
+  DATA.timeline.forEach(x => BY_ID.set(x.id, { kind: "timeline", data: x }));
+  DATA.scholars.forEach(x => BY_ID.set(x.id, { kind: "scholar", data: x }));
+  DATA.claims.forEach(x => BY_ID.set(x.id, { kind: "claim", data: x }));
+  DATA.genealogy.forEach(x => BY_ID.set(x.id, { kind: "genealogy", data: x }));
+  DATA.datasets.forEach(x => BY_ID.set(x.id, { kind: "dataset", data: x }));
+  DATA.reading_notes.forEach(x => BY_ID.set(x.id, { kind: "reading_note", data: x }));
+  const RN_BY_ID = new Map(DATA.reading_notes.map(r => [r.id, r]));
+
+  // Precompute reverse indexes for fast lookup & details
+  const CARD_TIMELINE = new Map();
+  const CARD_CLAIMS = new Map();
+  const CARD_GENEALOGY = new Map();
+  const CARD_DATASETS = new Map();
+  const CARD_EDGES = new Map();
+  const DEBATE_CLAIMS = new Map();
+  const DEBATE_TIMELINE = new Map();
+  const CLAIM_IN_ATTACKS = new Map(); // claimId -> {supports:[], rebuts:[], qualifies:[]}
+
+  DATA.cards.forEach(c => {
+    CARD_TIMELINE.set(c.id, []);
+    CARD_CLAIMS.set(c.id, []);
+    CARD_GENEALOGY.set(c.id, []);
+    CARD_DATASETS.set(c.id, []);
+    CARD_EDGES.set(c.id, []);
+  });
+  DATA.debates.forEach(d => {
+    DEBATE_CLAIMS.set(d.id, []);
+    DEBATE_TIMELINE.set(d.id, []);
+  });
+  DATA.claims.forEach(cl => {
+    CLAIM_IN_ATTACKS.set(cl.id, { supports: [], rebuts: [], qualifies: [] });
+  });
+
+  DATA.timeline.forEach(tl => {
+    tl.cards.forEach(cid => { if (CARD_TIMELINE.has(cid)) CARD_TIMELINE.get(cid).push(tl); });
+    tl.debates.forEach(did => { if (DEBATE_TIMELINE.has(did)) DEBATE_TIMELINE.get(did).push(tl); });
+  });
+  DATA.claims.forEach(cl => {
+    cl.targets.forEach(cid => { if (CARD_CLAIMS.has(cid)) CARD_CLAIMS.get(cid).push(cl); });
+    if (DEBATE_CLAIMS.has(cl.debate)) DEBATE_CLAIMS.get(cl.debate).push(cl);
+    cl.supports.forEach(t => { if (CLAIM_IN_ATTACKS.has(t)) CLAIM_IN_ATTACKS.get(t).supports.push(cl.id); });
+    cl.rebuts.forEach(t => { if (CLAIM_IN_ATTACKS.has(t)) CLAIM_IN_ATTACKS.get(t).rebuts.push(cl.id); });
+    cl.qualifies.forEach(t => { if (CLAIM_IN_ATTACKS.has(t)) CLAIM_IN_ATTACKS.get(t).qualifies.push(cl.id); });
+  });
+  DATA.genealogy.forEach(g => {
+    g.cards.forEach(cid => { if (CARD_GENEALOGY.has(cid)) CARD_GENEALOGY.get(cid).push(g); });
+  });
+  DATA.datasets.forEach(ds => {
+    ds.cards.forEach(cid => { if (CARD_DATASETS.has(cid)) CARD_DATASETS.get(cid).push(ds); });
+  });
+  DATA.edges.forEach(e => {
+    if (CARD_EDGES.has(e.source)) CARD_EDGES.get(e.source).push({ dir: "out", edge: e, peer: e.target });
+    if (CARD_EDGES.has(e.target)) CARD_EDGES.get(e.target).push({ dir: "in", edge: e, peer: e.source });
+  });
+
+  // -------------------------------------------------------------------------
+  // State
+  // -------------------------------------------------------------------------
+  const state = {
+    level: 1, // 1, 2, 3, 4
+    layouts: { 1: "tripart", 2: "domain", 3: "domain", 4: "debate" },
+    eraFilter: null, // "E00", "E01" .. "E06" or null
+    eraMode: "object", // "object" | "pub"
+    focusNodeId: null, // isolated focus mode
+    navHistory: [], // parent view history for back navigation
+    selectedId: null,
+    hoveredId: null,
+    detailTab: "overview",
+    l2Groups: { eventcase: true, actor: true, policy: true, concept: true, debate: true },
+    l3Layers: { tlMode: "l1", schMode: "core", genealogy: false, datasets: false },
+    l4Debate: "ALL",
+    l4Tiers: { S: true, A: true, B: true },
+    l4Attacks: { supports: true, rebuts: true, qualifies: true },
+    expandedLists: new Set(),
+    // Graph render buffer
+    nodes: [],
+    nodeMap: new Map(),
+    edges: [],
+    zones: [],
+    axisTicks: [],
+    // Camera
+    cam: { x: 0, y: 0, scale: 1 },
+    // Force simulation & dirty render state
+    simActive: false,
+    simTick: 0,
+    renderQueued: false,
+    dragNode: null,
+    isPanning: false,
+    panStart: null,
+    dragMoved: false
+  };
+
+  // -------------------------------------------------------------------------
+  // DOM Refs
+  // -------------------------------------------------------------------------
+  const canvas = document.getElementById("graphCanvas");
+  const ctx = canvas.getContext("2d");
+  const canvasWrap = document.getElementById("canvasWrap");
+  const topStats = document.getElementById("topStats");
+  const subbar = document.getElementById("subbar");
+  const eraBar = document.getElementById("eraBar");
+  const legendBox = document.getElementById("legendBox");
+  const breadcrumbBar = document.getElementById("breadcrumbBar");
+  const tooltip = document.getElementById("tooltip");
+  const leftDrawer = document.getElementById("leftDrawer");
+  const indexBody = document.getElementById("indexBody");
+  const rightDrawer = document.getElementById("rightDrawer");
+  const detailHeader = document.getElementById("detailHeader");
+  const detailTabs = document.getElementById("detailTabs");
+  const detailBody = document.getElementById("detailBody");
+  const searchInput = document.getElementById("searchInput");
+  const searchDropdown = document.getElementById("searchDropdown");
+
+  // -------------------------------------------------------------------------
+  // Utility Functions
+  // -------------------------------------------------------------------------
+  function esc(s) {
+    return String(s || "").replace(/[&<>"']/g, ch => ({
+      "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;"
+    }[ch]));
+  }
+
+  function cardGroup(type) {
+    if (type === "event" || type === "case") return "eventcase";
+    if (type === "person" || type === "organization" || type === "institution" || type === "location") return "actor";
+    if (type === "policy") return "policy";
+    return "concept";
+  }
+
+  // Piecewise nonlinear year -> [0, 1] scale giving 1811-1817 generous room
+  function yearToRatio(yr) {
+    const y = Math.max(1663, Math.min(2030, yr || 1812));
+    const knots = [
+      [1663, 0.00],
+      [1750, 0.06],
+      [1810, 0.22],
+      [1817, 0.48],
+      [1848, 0.64],
+      [1960, 0.77],
+      [2005, 0.89],
+      [2030, 1.00]
+    ];
+    for (let i = 0; i < knots.length - 1; i++) {
+      const [y0, r0] = knots[i];
+      const [y1, r1] = knots[i + 1];
+      if (y <= y1) {
+        return r0 + ((y - y0) / (y1 - y0)) * (r1 - r0);
+      }
+    }
+    return 1;
+  }
+
+  function getPaletteForNode(n) {
+    if (n.kind === "claim") return PALETTE["claim" + (n.tier || "A")] || PALETTE.claimA;
+    if (n.kind === "card") return PALETTE[n.subType] || PALETTE.concept;
+    return PALETTE[n.kind] || PALETTE.concept;
+  }
+
+  function getTitle(id) {
+    const entry = BY_ID.get(id);
+    if (!entry) return id;
+    if (entry.kind === "claim") {
+      const sch = BY_ID.get(entry.data.scholar);
+      const sName = sch ? sch.data.title : "";
+      return `${sName} (${entry.data.year}) · ${entry.data.short_title}`;
+    }
+    return entry.data.title || entry.data.zh || id;
+  }
+
+  function nodeMatchesEra(n, eraId) {
+    if (!eraId) return true;
+    const entry = BY_ID.get(n.id);
+    if (!entry) return true;
+    const k = entry.kind, d = entry.data;
+    if (k === "era") return d.id === eraId;
+    if (k === "domain") return true;
+
+    if (state.eraMode === "pub") {
+      if (k === "claim" || k === "scholar" || k === "dataset") {
+        return (d.pub_eras || []).includes(eraId);
+      }
+      if (k === "debate") {
+        return (DEBATE_CLAIMS.get(d.id) || []).some(cl => (cl.pub_eras || []).includes(eraId));
+      }
+      if (k === "card") {
+        return (CARD_CLAIMS.get(d.id) || []).some(cl => (cl.pub_eras || []).includes(eraId));
+      }
+      if (k === "genealogy") {
+        return (d.cards || []).some(cid => (CARD_CLAIMS.get(cid) || []).some(cl => (cl.pub_eras || []).includes(eraId)));
+      }
+      if (k === "timeline") return false;
+      return true;
+    }
+
+    if (k === "timeline") return d.era === eraId;
+    if (k === "card" || k === "debate" || k === "dataset" || k === "scholar") return (d.eras || []).includes(eraId);
+    if (k === "genealogy") {
+      return d.cards.some(cid => {
+        const c = BY_ID.get(cid);
+        return c && (c.data.eras || []).includes(eraId);
+      });
+    }
+    if (k === "claim") {
+      if ((d.targets || []).some(cid => {
+        const c = BY_ID.get(cid);
+        return c && (c.data.eras || []).includes(eraId);
+      })) return true;
+      const deb = BY_ID.get(d.debate);
+      return deb ? (deb.data.eras || []).includes(eraId) : false;
+    }
+    return true;
+  }
+
+  // Compute direct neighbors across entire KB for Focus mode
+  function getUniversalNeighbors(id) {
+    const entry = BY_ID.get(id);
+    if (!entry) return new Set();
+    const res = new Set([id]);
+    const k = entry.kind, d = entry.data;
+    if (k === "era") {
+      DATA.timeline.forEach(tl => { if (tl.era === d.id) res.add(tl.id); });
+      DATA.cards.forEach(c => { if ((c.eras || []).includes(d.id)) res.add(c.id); });
+      DATA.debates.forEach(db => { if ((db.eras || []).includes(d.id)) res.add(db.id); });
+    } else if (k === "debate") {
+      (d.core_cards || []).forEach(x => res.add(x));
+      (DEBATE_TIMELINE.get(d.id) || []).forEach(t => res.add(t.id));
+      (DEBATE_CLAIMS.get(d.id) || []).forEach(c => {
+        res.add(c.id);
+        if (c.scholar) res.add(c.scholar);
+      });
+      DATA.genealogy.forEach(g => { if (g.debates.includes(d.id)) res.add(g.id); });
+      DATA.datasets.forEach(ds => { if (ds.debates.includes(d.id)) res.add(ds.id); });
+    } else if (k === "card") {
+      (CARD_EDGES.get(d.id) || []).forEach(it => res.add(it.peer));
+      (d.debates_ref || []).forEach(x => res.add(x));
+      (CARD_TIMELINE.get(d.id) || []).forEach(t => res.add(t.id));
+      (CARD_GENEALOGY.get(d.id) || []).forEach(g => res.add(g.id));
+      (CARD_DATASETS.get(d.id) || []).forEach(ds => res.add(ds.id));
+      (CARD_CLAIMS.get(d.id) || []).forEach(cl => {
+        res.add(cl.id);
+        if (cl.scholar) res.add(cl.scholar);
+      });
+      (d.debates_ref || []).forEach(x => res.add(x));
+      (CARD_TIMELINE.get(d.id) || []).forEach(t => res.add(t.id));
+      (CARD_GENEALOGY.get(d.id) || []).forEach(g => res.add(g.id));
+      (CARD_DATASETS.get(d.id) || []).forEach(ds => res.add(ds.id));
+      (CARD_CLAIMS.get(d.id) || []).forEach(cl => {
+        if (cl.scholar) res.add(cl.scholar);
+      });
+    } else if (k === "timeline") {
+      (d.cards || []).forEach(x => res.add(x));
+      (d.debates || []).forEach(x => res.add(x));
+      (d.actors || []).forEach(x => res.add(x));
+    } else if (k === "scholar") {
+      (d.top_cards || []).forEach(x => res.add(x));
+      (d.debates || []).forEach(x => res.add(x));
+      (d.claims || []).forEach(x => res.add(x));
+    } else if (k === "genealogy" || k === "dataset") {
+      (d.cards || []).forEach(x => res.add(x));
+      (d.debates || []).forEach(x => res.add(x));
+    } else if (k === "claim") {
+      (d.targets || []).forEach(x => res.add(x));
+      if (d.debate) res.add(d.debate);
+      if (d.scholar) res.add(d.scholar);
+      (d.supports || []).forEach(x => res.add(x));
+      (d.rebuts || []).forEach(x => res.add(x));
+      (d.qualifies || []).forEach(x => res.add(x));
+      const inc = CLAIM_IN_ATTACKS.get(d.id);
+      if (inc) {
+        inc.supports.forEach(x => res.add(x));
+        inc.rebuts.forEach(x => res.add(x));
+        inc.qualifies.forEach(x => res.add(x));
+      }
+    }
+    return res;
+  }
+
+  // -------------------------------------------------------------------------
+  // Build Active Graph Nodes & Edges for Each Level (1..4)
+  // -------------------------------------------------------------------------
+  function buildGraph(opts = {}) {
+    const fit = opts.fit !== false;
+    state.simActive = false;
+    state.zones = [];
+    state.axisTicks = [];
+    const nodes = [];
+    const edges = [];
+    const layout = state.layouts[state.level];
+
+    if (state.level === 1) {
+      buildLevel1(nodes, edges, layout);
+    } else if (state.level === 2) {
+      buildLevel2(nodes, edges, layout);
+    } else if (state.level === 3) {
+      buildLevel3(nodes, edges, layout);
+    } else if (state.level === 4) {
+      buildLevel4(nodes, edges, layout);
+    }
+
+    // Apply focus isolation if active and relevant
+    if (state.focusNodeId) {
+      const allowed = getUniversalNeighbors(state.focusNodeId);
+      const keepNodes = nodes.filter(n => allowed.has(n.id));
+      if (keepNodes.length > 0) {
+        const keepIds = new Set(keepNodes.map(n => n.id));
+        state.nodes = keepNodes;
+        state.edges = edges.filter(e => keepIds.has(e.source) && keepIds.has(e.target));
+      } else {
+        state.nodes = nodes;
+        state.edges = edges;
+      }
+    } else {
+      state.nodes = nodes;
+      state.edges = edges;
+    }
+
+    state.nodeMap = new Map(state.nodes.map(n => [n.id, n]));
+    topStats.textContent = `${state.nodes.length} 节点 · ${state.edges.length} 关系`;
+    renderSubbar();
+    renderEraBar();
+    renderLegend();
+    renderBreadcrumb();
+    if (fit) fitView();
+    else requestRender();
+  }
+
+  function buildLevel1(nodes, edges, layout) {
+    const mainEras = DATA.eras.filter(e => !e.is_prehistory);
+    if (layout === "tripart") {
+      const W = 1360, H = 760;
+      state.zones = [
+        { x: 30, y: 26, w: W - 60, h: 175, title: "一 · 历史分期（1750–2030）" },
+        { x: 30, y: 245, w: W - 60, h: 205, title: "二 · 五个主要学术争鸣" },
+        { x: 30, y: 494, w: W - 60, h: 215, title: "三 · 六个主题板块（双击展开）" }
+      ];
+      mainEras.forEach((e, i) => {
+        const x = 140 + i * ((W - 280) / (mainEras.length - 1));
+        nodes.push({
+          id: e.id, kind: "era", label: `${e.id} · ${e.title}`, subLabel: e.span,
+          x, y: 122, w: 184, h: 58, r: 28, priority: 10, fixed: true
+        });
+      });
+      DATA.debates.forEach((d, i) => {
+        const x = 165 + i * ((W - 330) / (DATA.debates.length - 1));
+        const short = d.title.split("：")[0];
+        nodes.push({
+          id: d.id, kind: "debate", label: short, subLabel: d.era,
+          x, y: 355, r: 30, priority: 10, fixed: true
+        });
+      });
+      DATA.domains.forEach((dom, i) => {
+        const x = 140 + i * ((W - 280) / (DATA.domains.length - 1));
+        nodes.push({
+          id: dom.id, kind: "domain", label: dom.title, subLabel: dom.count_label,
+          x, y: 615, w: 186, h: 60, r: 28, priority: 10, fixed: true
+        });
+      });
+    } else {
+      // radial layout
+      const cx = 680, cy = 420;
+      DATA.debates.forEach((d, i) => {
+        const ang = -Math.PI / 2 + (i * 2 * Math.PI) / DATA.debates.length;
+        nodes.push({
+          id: d.id, kind: "debate", label: d.title.split("：")[0], subLabel: d.era,
+          x: cx + Math.cos(ang) * 165, y: cy + Math.sin(ang) * 145, r: 28, priority: 10, fixed: true
+        });
+      });
+      mainEras.forEach((e, i) => {
+        const ang = Math.PI * 1.12 + (i / (mainEras.length - 1)) * Math.PI * 0.76;
+        nodes.push({
+          id: e.id, kind: "era", label: `${e.id} · ${e.title}`, subLabel: e.span,
+          x: cx + Math.cos(ang) * 440, y: cy + Math.sin(ang) * 330, w: 182, h: 54, r: 26, priority: 10, fixed: true
+        });
+      });
+      DATA.domains.forEach((dom, i) => {
+        const ang = Math.PI * 0.12 + (i / (DATA.domains.length - 1)) * Math.PI * 0.76;
+        nodes.push({
+          id: dom.id, kind: "domain", label: dom.title, subLabel: dom.count_label,
+          x: cx + Math.cos(ang) * 440, y: cy + Math.sin(ang) * 330, w: 182, h: 54, r: 26, priority: 10, fixed: true
+        });
+      });
+    }
+
+    DATA.macro_links.forEach(ml => {
+      edges.push({
+        source: ml.source, target: ml.target, kind: "macro",
+        weight: ml.visual_weight || 1.2,
+        count: ml.count || 0,
+        isThematic: !!ml.is_thematic,
+        dashed: !!ml.is_thematic,
+        label: ml.label,
+        bidirectional: false,
+        directed: false
+      });
+    });
+    // Sequential arrows between eras
+    for (let i = 0; i < mainEras.length - 1; i++) {
+      edges.push({
+        source: mainEras[i].id, target: mainEras[i + 1].id, kind: "lineage",
+        weight: 1.8, label: "分期先后", bidirectional: false, directed: true, seq: true
+      });
+    }
+  }
+
+  function buildLevel2(nodes, edges, layout) {
+    const activeCards = DATA.cards.filter(c => state.l2Groups[cardGroup(c.type)]);
+    const activeDebates = state.l2Groups.debate ? DATA.debates : [];
+
+    if (layout === "domain") {
+      const gEv = activeCards.filter(c => cardGroup(c.type) === "eventcase")
+        .sort((a, b) => (a.start_year || 1800) - (b.start_year || 1800));
+      const gAc = activeCards.filter(c => cardGroup(c.type) === "actor")
+        .sort((a, b) => a.type.localeCompare(b.type) || a.title.localeCompare(b.title));
+      const gPo = activeCards.filter(c => cardGroup(c.type) === "policy")
+        .sort((a, b) => (a.start_year || 1800) - (b.start_year || 1800));
+      const gCo = activeCards.filter(c => cardGroup(c.type) === "concept")
+        .sort((a, b) => (a.type === "theory" ? 1 : 0) - (b.type === "theory" ? 1 : 0));
+
+      // 5 clean well-spaced zones across 2100x1380 world
+      const zEvent = { x: 40, y: 40, w: 940, h: 380, title: `一 · 历史事件与比较案例（${gEv.length}）` };
+      const zActor = { x: 1020, y: 40, w: 1040, h: 380, title: `二 · 人物、行会、机构与地区（${gAc.length}）` };
+      const zPolicy = { x: 40, y: 460, w: 760, h: 420, title: `三 · 法律与政策（${gPo.length}）` };
+      const zConcept = { x: 840, y: 460, w: 1220, h: 420, title: `四 · 概念与理论模型（${gCo.length}）` };
+      const zDebate = { x: 40, y: 920, w: 2020, h: 280, title: `五 · 学术争鸣（${DATA.debates.length}）` };
+
+      if (state.l2Groups.eventcase) state.zones.push(zEvent);
+      if (state.l2Groups.actor) state.zones.push(zActor);
+      if (state.l2Groups.policy) state.zones.push(zPolicy);
+      if (state.l2Groups.concept) state.zones.push(zConcept);
+      if (state.l2Groups.debate) state.zones.push(zDebate);
+
+      const placeGrid = (items, zone, cols, maker) => {
+        if (!items.length) return;
+        const rows = Math.ceil(items.length / cols);
+        const padX = 128, padTop = 76, padBot = 54;
+        const stepX = cols > 1 ? (zone.w - padX * 2) / (cols - 1) : 0;
+        const stepY = rows > 1 ? (zone.h - padTop - padBot) / (rows - 1) : 0;
+        items.forEach((item, idx) => {
+          const r = Math.floor(idx / cols);
+          const c = idx % cols;
+          const x = cols > 1 ? zone.x + padX + c * stepX : zone.x + zone.w / 2;
+          const y = rows > 1 ? zone.y + padTop + r * stepY : zone.y + zone.h / 2 + 10;
+          nodes.push(maker(item, x, y));
+        });
+      };
+
+      placeGrid(gEv, zEvent, 4, (c, x, y) => makeCardNode(c, x, y));
+      placeGrid(gAc, zActor, 4, (c, x, y) => makeCardNode(c, x, y));
+      placeGrid(gPo, zPolicy, 2, (c, x, y) => makeCardNode(c, x, y));
+      placeGrid(gCo, zConcept, 4, (c, x, y) => makeCardNode(c, x, y));
+      placeGrid(activeDebates, zDebate, 5, (d, x, y) => ({
+        id: d.id, kind: "debate", label: d.title.split("：")[0], subLabel: d.era,
+        x, y, r: 22, priority: 9, fixed: true
+      }));
+    } else if (layout === "timeline") {
+      const X0 = 120, W = 2000;
+      const ticks = [1663, 1750, 1780, 1811, 1817, 1830, 1848, 1900, 1960, 1995, 2006, 2024, 2030];
+      state.axisTicks = ticks.map(yr => ({ x: X0 + yearToRatio(yr) * W, label: String(yr) }));
+      const lanes = [
+        { key: "eventcase", y: 170, h: 210, title: "历史事件与比较案例" },
+        { key: "actor",     y: 410, h: 210, title: "人物·行会·机构·地区" },
+        { key: "policy",    y: 650, h: 190, title: "法律与政策" },
+        { key: "concept",   y: 870, h: 220, title: "概念与理论模型" },
+        { key: "debate",    y: 1120, h: 170, title: "学术争鸣" }
+      ];
+      lanes.forEach(ln => {
+        if (state.l2Groups[ln.key]) {
+          state.zones.push({ x: 40, y: ln.y - ln.h / 2, w: W + 160, h: ln.h, title: ln.title });
+        }
+      });
+      const placeLane = (items, laneY, laneH, maker) => {
+        const sorted = [...items].sort((a, b) => (a.start_year || 1812) - (b.start_year || 1812));
+        const slots = [-0.36, 0.28, -0.06, 0.42, -0.44, 0.12];
+        let prevX = -999, slotIdx = 0;
+        sorted.forEach(it => {
+          let x = X0 + yearToRatio(it.start_year || 1812) * W;
+          if (Math.abs(x - prevX) < 195) {
+            slotIdx = (slotIdx + 1) % slots.length;
+            if (slotIdx === 0) x = prevX + 185;
+          } else {
+            slotIdx = 0;
+          }
+          prevX = x;
+          const y = laneY + slots[slotIdx] * laneH;
+          nodes.push(maker(it, x, y));
+        });
+      };
+      placeLane(activeCards.filter(c => cardGroup(c.type) === "eventcase"), 170, 210, makeCardNode);
+      placeLane(activeCards.filter(c => cardGroup(c.type) === "actor"), 410, 210, makeCardNode);
+      placeLane(activeCards.filter(c => cardGroup(c.type) === "policy"), 650, 190, makeCardNode);
+      placeLane(activeCards.filter(c => cardGroup(c.type) === "concept"), 870, 220, makeCardNode);
+      placeLane(activeDebates, 1120, 170, (d, x, y) => ({
+        id: d.id, kind: "debate", label: d.title.split("：")[0], subLabel: d.era,
+        x, y, r: 20, priority: 9
+      }));
+    } else {
+      // force layout seeded cleanly by domain centers
+      const centers = {
+        eventcase: [520, 290], actor: [1480, 290],
+        policy: [450, 820], concept: [1450, 820], debate: [980, 560]
+      };
+      activeCards.forEach((c, i) => {
+        const [cx, cy] = centers[cardGroup(c.type)];
+        const ang = (i * 2.39996);
+        const rad = 80 + (i % 6) * 48;
+        nodes.push(makeCardNode(c, cx + Math.cos(ang) * rad, cy + Math.sin(ang) * rad, false));
+      });
+      activeDebates.forEach((d, i) => {
+        const ang = (i * 2 * Math.PI) / Math.max(1, activeDebates.length);
+        nodes.push({
+          id: d.id, kind: "debate", label: d.title.split("：")[0], subLabel: d.era,
+          x: 980 + Math.cos(ang) * 210, y: 560 + Math.sin(ang) * 160, r: 22, priority: 9, vx: 0, vy: 0
+        });
+      });
+      state.simActive = true;
+      state.simTick = 0;
+    }
+
+    const activeIds = new Set(nodes.map(n => n.id));
+    // Entity-entity edges
+    DATA.edge_pairs.forEach(ep => {
+      if (activeIds.has(ep.u) && activeIds.has(ep.v)) {
+        edges.push({
+          source: ep.u, target: ep.v, kind: ep.rel_group,
+          label: ep.label, bidirectional: ep.bidirectional, directed: true,
+          multi: !!ep.multi, items: ep.items, weight: ep.items.length
+        });
+      }
+    });
+    // Debate-core card links (lighter dashed)
+    activeDebates.forEach(d => {
+      (d.core_cards || []).forEach(cid => {
+        if (activeIds.has(cid)) {
+          edges.push({
+            source: d.id, target: cid, kind: "debate-link",
+            label: "核心议题", bidirectional: false, directed: true, weight: 1, dashed: true
+          });
+        }
+      });
+    });
+  }
+
+  const CARD_SHORT_TITLES = {
+    "CAS-1844-silesian-weavers-uprising": "1844 西里西亚织工起义",
+    "CAS-1970s-sedaka-combine-harvester-sabotage": "1970s 塞达卡收割机破坏",
+    "CAS-2022-2024-nairobi-ai-data-labor-and-moderation": "2022–24 内罗毕 AI 标注",
+    "EVT-1813-york-trials": "1813 约克特别审判",
+    "EVT-1830-1832-captain-swing-riots": "1830–32 斯温船长抗议",
+    "EVT-2023-hollywood-wga-sag-aftra-strikes": "2023 好莱坞双罢工",
+    "CON-task-scape": "半乡村劳作景观与权宜生计",
+    "THE-social-shaping-of-technology": "技术的社会形成 (SST)",
+    "THE-task-displacement-and-reinstatement": "任务置换与复归模型",
+    "POL-1814-statute-of-artificers-repeal": "1813–14 废除《工匠法》条款",
+    "LOC-west-riding": "约克郡西区与斯彭谷地",
+    "LOC-nottinghamshire": "诺丁汉郡与东米德兰兹",
+    "INS-home-office": "英国内政部与密探网",
+    "ORG-croppers-institution": "约克郡剪绒工秘密行会",
+    "PER-ludd-ned": "内德·卢德 (卢德将军)",
+    "CON-ai-infrastructure-and-resource-extraction": "AI 算力与资源外部性",
+    "EVT-2024-2026-us-data-center-backlash-and-moratoriums": "2024–26 美国反数据中心抗争",
+    "CAS-2025-2026-southaven-xai-turbines-and-tucson-project-blue": "2025–26 Southaven 与图森案",
+    "POL-2025-2026-us-ai-moratorium-and-ratepayer-acts": "2025–26 美国 AI 暂停与电价法"
+  };
+
+  function makeCardNode(c, x, y, fixed = true) {
+    return {
+      id: c.id, kind: "card", subType: c.type, label: CARD_SHORT_TITLES[c.id] || c.title,
+      subLabel: c.start_year ? (c.end_year && c.end_year !== c.start_year ? `${c.start_year}–${c.end_year}` : `${c.start_year}`) : "",
+      x, y, r: c.type === "concept" || c.type === "event" ? 18 : 15,
+      priority: 8, fixed, vx: 0, vy: 0
+    };
+  }
+
+  function buildLevel3(nodes, edges, layout) {
+    const tlMode = state.l3Layers.tlMode; // "none" | "l1" | "all"
+    const schMode = state.l3Layers.schMode; // "none" | "core" | "all"
+    const showGen = state.l3Layers.genealogy;
+    const showData = state.l3Layers.datasets;
+
+    const tlItems = tlMode === "none" ? [] : (tlMode === "l1" ? DATA.timeline.filter(t => t.level === 1) : DATA.timeline);
+    const schItems = schMode === "none" ? [] : (schMode === "core" ? DATA.scholars.filter(s => s.claim_count >= 3) : DATA.scholars);
+    const genItems = showGen ? DATA.genealogy : [];
+    const dsItems = showData ? DATA.datasets : [];
+
+    if (layout === "timeline") {
+      // Chronological view: Top band L1/L2/L3 timeline events along 1663-2030, bottom band core cards & datasets
+      const X0 = 120, W = 2500;
+      const ticks = [1663, 1750, 1780, 1799, 1811, 1813, 1817, 1830, 1842, 1848, 1880, 1914, 1963, 1985, 2005, 2019, 2024, 2030];
+      state.axisTicks = ticks.map(yr => ({ x: X0 + yearToRatio(yr) * W, label: String(yr) }));
+      state.zones = [
+        { x: 40, y: 50, w: W + 160, h: 640, title: "一 · 编年事件（1663–2026 · 上行主干 / 中行区域 / 下行细目）" },
+        { x: 40, y: 730, w: W + 160, h: 420, title: "二 · 相关概念、政策、地区与数据表" }
+      ];
+      // Place timeline items by year + level row + anti-collision stagger
+      const levelY = { 1: 210, 2: 430, 3: 600 };
+      const sortedTl = [...tlItems].sort((a, b) => (a.date_ns || "").localeCompare(b.date_ns || ""));
+      const stagger = [0, -58, 58, -116, 116, -29, 29];
+      const lastX = { 1: -999, 2: -999, 3: -999 };
+      const idxMap = { 1: 0, 2: 0, 3: 0 };
+      sortedTl.forEach(tl => {
+        const lv = tl.level || 1;
+        let x = X0 + yearToRatio(tl.year || 1812) * W;
+        if (Math.abs(x - lastX[lv]) < 70) {
+          idxMap[lv] = (idxMap[lv] + 1) % stagger.length;
+        } else {
+          idxMap[lv] = 0;
+        }
+        lastX[lv] = x;
+        const y = levelY[lv] + stagger[idxMap[lv]] * (lv === 3 ? 0.5 : 1);
+        nodes.push({
+          id: tl.id, kind: "timeline", tlLevel: lv, label: tl.title, subLabel: tl.display_date || tl.date_ns,
+          x, y, r: lv === 1 ? 8 : (lv === 2 ? 6.5 : 5), priority: lv === 1 ? 6 : 4, fixed: true
+        });
+      });
+
+      // Place core cards along bottom band by start_year
+      const sortedCards = [...DATA.cards].sort((a, b) => (a.start_year || 1812) - (b.start_year || 1812));
+      const cSlots = [-130, 120, -40, 50, -180, 170];
+      let prevCX = -999, cIdx = 0;
+      sortedCards.forEach(c => {
+        let x = X0 + yearToRatio(c.start_year || 1812) * W;
+        if (Math.abs(x - prevCX) < 130) cIdx = (cIdx + 1) % cSlots.length;
+        else cIdx = 0;
+        prevCX = x;
+        nodes.push(makeCardNode(c, x, 930 + cSlots[cIdx]));
+      });
+
+      if (showData) {
+        dsItems.forEach((ds, i) => {
+          nodes.push({
+            id: ds.id, kind: "dataset", label: ds.short_title, subLabel: `${ds.row_count} 指标行`,
+            x: 160 + i * ((W - 80) / Math.max(1, dsItems.length - 1)), y: 1210, r: 9, priority: 6, fixed: true
+          });
+        });
+      }
+    } else if (layout === "ego") {
+      // Radial ego network around selectedId (or CON-luddism)
+      const centerId = state.selectedId && BY_ID.has(state.selectedId) ? state.selectedId : "CON-luddism";
+      const allowed = getUniversalNeighbors(centerId);
+      const cx = 900, cy = 580;
+      const centerEntry = BY_ID.get(centerId);
+      nodes.push(makeGenericNode(centerId, centerEntry, cx, cy, 10));
+
+      const ring1 = [], ring2 = [];
+      allowed.forEach(id => {
+        if (id === centerId) return;
+        const e = BY_ID.get(id);
+        if (!e) return;
+        if (e.kind === "card" || e.kind === "debate") ring1.push([id, e]);
+        else ring2.push([id, e]);
+      });
+      ring1.forEach(([id, e], i) => {
+        const ang = (i * 2 * Math.PI) / Math.max(1, ring1.length);
+        const rad = 250 + (i % 2) * 55;
+        nodes.push(makeGenericNode(id, e, cx + Math.cos(ang) * rad, cy + Math.sin(ang) * rad, 8));
+      });
+      ring2.forEach(([id, e], i) => {
+        const ang = (i * 2 * Math.PI) / Math.max(1, ring2.length);
+        const rad = 460 + (i % 3) * 75;
+        nodes.push(makeGenericNode(id, e, cx + Math.cos(ang) * rad, cy + Math.sin(ang) * rad, 5));
+      });
+    } else {
+      // Domain-clustered fine-grained map (default L3)
+      // Left/Center-Top: 39 cards + 5 debates in crisp structured grid
+      // Right Band: Scholars; Bottom-Left: Timeline; Bottom-Right: Genealogy & Datasets
+      const coreCols = 8;
+      const allCore = [
+        ...DATA.debates.map(d => ({ k: "debate", obj: d })),
+        ...DATA.cards.map(c => ({ k: "card", obj: c }))
+      ];
+      const zCore = { x: 40, y: 40, w: 1460, h: 720, title: `一 · 核心条目与学术争鸣（${allCore.length}）` };
+      state.zones.push(zCore);
+      allCore.forEach((it, idx) => {
+        const r = Math.floor(idx / coreCols);
+        const c = idx % coreCols;
+        const x = zCore.x + 115 + c * 175;
+        const y = zCore.y + 95 + r * 114;
+        if (it.k === "debate") {
+          nodes.push({
+            id: it.obj.id, kind: "debate", label: it.obj.title.split("：")[0], subLabel: it.obj.era,
+            x, y, r: 19, priority: 9, fixed: true
+          });
+        } else {
+          nodes.push(makeCardNode(it.obj, x, y));
+        }
+      });
+
+      if (tlItems.length) {
+        const zTl = { x: 40, y: 800, w: 1460, h: 520, title: `二 · 历史事件编年（${tlItems.length} 条）` };
+        state.zones.push(zTl);
+        const cols = 12;
+        const rows = Math.ceil(tlItems.length / cols);
+        const stepX = (zTl.w - 130) / Math.max(1, cols - 1);
+        const stepY = Math.min(72, (zTl.h - 110) / Math.max(1, rows - 1));
+        tlItems.forEach((tl, idx) => {
+          const r = Math.floor(idx / cols), c = idx % cols;
+          nodes.push({
+            id: tl.id, kind: "timeline", tlLevel: tl.level, label: tl.title, subLabel: tl.display_date || tl.date_ns,
+            x: zTl.x + 65 + c * stepX, y: zTl.y + 72 + r * stepY,
+            r: tl.level === 1 ? 7 : 5, priority: tl.level === 1 ? 5 : 3, fixed: true
+          });
+        });
+      }
+
+      if (schItems.length) {
+        const zSch = { x: 1540, y: 40, w: 840, h: 720, title: `三 · 学者与档案源（${schItems.length} 位）` };
+        state.zones.push(zSch);
+        const cols = schItems.length > 45 ? 8 : 5;
+        const rows = Math.ceil(schItems.length / cols);
+        const stepX = (zSch.w - 120) / Math.max(1, cols - 1);
+        const stepY = Math.min(82, (zSch.h - 110) / Math.max(1, rows - 1));
+        schItems.forEach((s, idx) => {
+          const r = Math.floor(idx / cols), c = idx % cols;
+          nodes.push({
+            id: s.id, kind: "scholar", label: s.title, subLabel: `${s.claim_count} 论断`,
+            x: zSch.x + 60 + c * stepX, y: zSch.y + 75 + r * stepY,
+            r: Math.min(12, 5.5 + Math.sqrt(s.claim_count)),
+            priority: s.claim_count >= 5 ? 7 : 4, fixed: true
+          });
+        });
+      }
+
+      if (genItems.length || dsItems.length) {
+        const zGD = {
+          x: 1540, y: 800, w: 840, h: 520,
+          title: `四 · 概念谱系（${genItems.length}）与定量数据表（${dsItems.length}）`
+        };
+        state.zones.push(zGD);
+        if (genItems.length) {
+          const cols = 9;
+          const rows = Math.ceil(genItems.length / cols);
+          const stepX = (zGD.w - 110) / (cols - 1);
+          const stepY = Math.min(42, (dsItems.length ? 330 : 420) / Math.max(1, rows - 1));
+          genItems.forEach((g, idx) => {
+            const r = Math.floor(idx / cols), c = idx % cols;
+            nodes.push({
+              id: g.id, kind: "genealogy", label: g.zh.split("/")[0].trim(), subLabel: g.en,
+              x: zGD.x + 55 + c * stepX, y: zGD.y + 68 + r * stepY,
+              r: g.pitfall ? 5.5 : 4.5, priority: 3, fixed: true
+            });
+          });
+        }
+        if (dsItems.length) {
+          const baseY = genItems.length ? zGD.y + 445 : zGD.y + 160;
+          const cols = 8;
+          dsItems.forEach((ds, idx) => {
+            const r = Math.floor(idx / cols), c = idx % cols;
+            nodes.push({
+              id: ds.id, kind: "dataset", label: `表${ds.num}: ${ds.short_title.slice(0, 10)}`,
+              subLabel: `${ds.row_count} 行`,
+              x: zGD.x + 70 + c * 98, y: baseY + r * 48,
+              r: 7, priority: 5, fixed: true
+            });
+          });
+        }
+      }
+    }
+
+    // Connect edges among active nodes in Level 3
+    const activeIds = new Set(nodes.map(n => n.id));
+    const isFocal = !!state.focusNodeId || layout === "ego";
+    const focalSrcs = isFocal ? [state.focusNodeId || (state.selectedId && BY_ID.has(state.selectedId) ? state.selectedId : "CON-luddism")] : [];
+
+    DATA.edge_pairs.forEach(ep => {
+      if (activeIds.has(ep.u) && activeIds.has(ep.v)) {
+        edges.push({
+          source: ep.u, target: ep.v, kind: ep.rel_group,
+          label: ep.label, bidirectional: ep.bidirectional, directed: true,
+          multi: !!ep.multi, items: ep.items, weight: ep.items.length
+        });
+      }
+    });
+    tlItems.forEach(tl => {
+      if (!activeIds.has(tl.id) || !(tl.cards || []).length) return;
+      const targets = isFocal ? tl.cards : [tl.cards[0]];
+      targets.forEach(target => {
+        if (activeIds.has(target)) {
+          edges.push({ source: tl.id, target, kind: "lineage", label: "相关条目", directed: true, weight: 1, subtle: true });
+        }
+      });
+    });
+    schItems.forEach(s => {
+      if (!activeIds.has(s.id)) return;
+      const targets = isFocal ? (s.top_cards || []) : (s.primary_card ? [s.primary_card] : []);
+      targets.forEach(cid => {
+        if (activeIds.has(cid)) {
+          edges.push({ source: s.id, target: cid, kind: "theory", label: "研究主题", directed: true, weight: 1, subtle: true });
+        }
+      });
+    });
+    genItems.forEach(g => {
+      if (!activeIds.has(g.id) || !(g.cards || []).length) return;
+      const targets = isFocal ? g.cards : [g.cards[0]];
+      targets.forEach(cid => {
+        if (activeIds.has(cid)) {
+          edges.push({ source: g.id, target: cid, kind: "theory", label: "对应条目", directed: true, weight: 1, subtle: true });
+        }
+      });
+    });
+    dsItems.forEach(ds => {
+      if (!activeIds.has(ds.id) || !(ds.cards || []).length) return;
+      const targets = isFocal ? ds.cards : [ds.cards[0]];
+      targets.forEach(cid => {
+        if (activeIds.has(cid)) {
+          edges.push({ source: ds.id, target: cid, kind: "theory", label: "定量对照", directed: true, weight: 1, subtle: true });
+        }
+      });
+    });
+    if (isFocal) {
+      DATA.claims.forEach(cl => {
+        if (!activeIds.has(cl.id)) return;
+        if (cl.scholar && activeIds.has(cl.scholar)) {
+          edges.push({ source: cl.scholar, target: cl.id, kind: "supports", label: "提出", directed: true, weight: 1, subtle: true });
+        }
+        (cl.targets || []).forEach(cid => {
+          if (activeIds.has(cid)) {
+            edges.push({ source: cl.id, target: cid, kind: "debate-link", label: "涉及条目", directed: true, weight: 1, dashed: true });
+          }
+        });
+      });
+    }
+    if (focalSrcs.length && layout === "ego") {
+      // Ensure ego center debate/timeline/claim cross-links also surface if both endpoints exist
+      DATA.debates.forEach(db => {
+        if (!activeIds.has(db.id)) return;
+        (db.core_cards || []).forEach(cid => {
+          if (activeIds.has(cid)) {
+            edges.push({ source: db.id, target: cid, kind: "debate-link", label: "核心议题", directed: true, weight: 1, dashed: true });
+          }
+        });
+      });
+    }
+  }
+
+  function makeGenericNode(id, entry, x, y, prio) {
+    const k = entry.kind, d = entry.data;
+    if (k === "card") return makeCardNode(d, x, y);
+    if (k === "debate") return { id, kind: "debate", label: d.title.split("：")[0], subLabel: d.era, x, y, r: 20, priority: prio, fixed: true };
+    if (k === "timeline") return { id, kind: "timeline", tlLevel: d.level, label: d.title, subLabel: d.display_date || d.date_ns, x, y, r: 7, priority: prio, fixed: true };
+    if (k === "scholar") return { id, kind: "scholar", label: d.title, subLabel: `${d.claim_count} 论断`, x, y, r: 9, priority: prio, fixed: true };
+    if (k === "genealogy") return { id, kind: "genealogy", label: d.zh.split("/")[0].trim(), subLabel: d.en, x, y, r: 6, priority: prio, fixed: true };
+    if (k === "dataset") return { id, kind: "dataset", label: d.short_title, subLabel: `${d.row_count} 行`, x, y, r: 8, priority: prio, fixed: true };
+    if (k === "claim") return { id, kind: "claim", tier: d.tier, label: d.short_title, subLabel: `${d.year}`, x, y, r: 6, priority: prio, fixed: true };
+    return { id, kind: k, label: d.title || id, x, y, r: 12, priority: prio, fixed: true };
+  }
+
+  function shortScholarName(s) {
+    if (!s) return "";
+    const parts = s.title.split("·");
+    return parts.length > 1 ? parts[parts.length - 1] : s.title;
+  }
+
+  function buildLevel4(nodes, edges, layout) {
+    const filtered = DATA.claims.filter(cl => {
+      if (state.l4Debate !== "ALL" && cl.debate !== state.l4Debate) return false;
+      if (!state.l4Tiers[cl.tier]) return false;
+      return true;
+    });
+    const scholarMap = new Map(DATA.scholars.map(s => [s.id, s]));
+
+    if (layout === "debate") {
+      // 5 debate arenas arranged cleanly in 2 rows (top 2 large + bottom 3) or single centered arena if filtered
+      const debList = state.l4Debate === "ALL" ? DATA.debates : DATA.debates.filter(d => d.id === state.l4Debate);
+      const arenas = debList.length === 1
+        ? [{ deb: debList[0], x: 60, y: 50, w: 1700, h: 980 }]
+        : [
+            { deb: debList[0], x: 40,   y: 40,  w: 1180, h: 520 },
+            { deb: debList[1], x: 1260, y: 40,  w: 980,  h: 520 },
+            { deb: debList[2], x: 40,   y: 600, w: 720,  h: 440 },
+            { deb: debList[3], x: 800,  y: 600, w: 700,  h: 440 },
+            { deb: debList[4], x: 1540, y: 600, w: 700,  h: 440 }
+          ];
+      arenas.forEach(ar => {
+        const list = filtered.filter(c => c.debate === ar.deb.id)
+          .sort((a, b) => (a.year - b.year) || a.tier.localeCompare(b.tier));
+        state.zones.push({
+          x: ar.x, y: ar.y, w: ar.w, h: ar.h,
+          title: `${ar.deb.title.split("：")[0]}（${list.length} 条论断）`
+        });
+        if (!list.length) return;
+        const cols = Math.max(4, Math.ceil(Math.sqrt(list.length * (ar.w / ar.h))));
+        const rows = Math.ceil(list.length / cols);
+        const padX = 100;
+        const stepX = (ar.w - padX * 2) / Math.max(1, cols - 1);
+        const stepY = Math.min(72, (ar.h - 116) / Math.max(1, rows - 1));
+        list.forEach((cl, idx) => {
+          const r = Math.floor(idx / cols), c = idx % cols;
+          const sch = scholarMap.get(cl.scholar);
+          const sName = shortScholarName(sch) || cl.scholar;
+          nodes.push({
+            id: cl.id, kind: "claim", tier: cl.tier,
+            label: `${sName}(${cl.year}): ${cl.short_title}`,
+            compactLabel: `${sName}(${cl.year})`,
+            subLabel: `${cl.tier}级 · ${cl.year}`,
+            x: ar.x + padX + c * stepX,
+            y: ar.y + 74 + r * stepY,
+            r: cl.tier === "S" ? 7.5 : (cl.tier === "A" ? 6 : 5.5),
+            priority: debList.length === 1 ? 6 : (cl.supports.length + cl.rebuts.length > 3 ? 6 : 3),
+            fixed: true, vx: 0, vy: 0
+          });
+        });
+      });
+    } else if (layout === "chrono") {
+      // X = publication year (1776..2026), Y = 5 debate lanes
+      const X0 = 120, W = 2100;
+      const ticks = [1776, 1812, 1821, 1835, 1848, 1867, 1919, 1944, 1963, 1979, 1995, 2006, 2019, 2024, 2026];
+      state.axisTicks = ticks.map(yr => {
+        const r = Math.max(0, Math.min(1, (yr - 1770) / (2028 - 1770)));
+        return { x: X0 + r * W, label: String(yr) };
+      });
+      const laneH = 210;
+      DATA.debates.forEach((deb, di) => {
+        const ly = 140 + di * laneH;
+        const list = filtered.filter(c => c.debate === deb.id)
+          .sort((a, b) => a.year - b.year);
+        state.zones.push({
+          x: 40, y: ly - laneH / 2 + 12, w: W + 160, h: laneH - 18,
+          title: `${deb.title.split("：")[0]}（${list.length}）`
+        });
+        const stagger = [-55, 55, -25, 25, -75, 75, 0];
+        let prevX = -999, stIdx = 0;
+        list.forEach(cl => {
+          const r = Math.max(0, Math.min(1, (cl.year - 1770) / (2028 - 1770)));
+          let x = X0 + r * W;
+          if (Math.abs(x - prevX) < 30) stIdx = (stIdx + 1) % stagger.length;
+          else stIdx = 0;
+          prevX = x;
+          const sch = scholarMap.get(cl.scholar);
+          const sName = shortScholarName(sch) || cl.scholar;
+          nodes.push({
+            id: cl.id, kind: "claim", tier: cl.tier,
+            label: `${sName}(${cl.year}): ${cl.short_title}`,
+            compactLabel: `${sName}(${cl.year})`,
+            subLabel: `${cl.tier}级`,
+            x, y: ly + 10 + stagger[stIdx],
+            r: cl.tier === "S" ? 7 : 5.5,
+            priority: 4, fixed: true
+          });
+        });
+      });
+    } else {
+      // Force layout seeded by debate clusters
+      const dCenter = {};
+      DATA.debates.forEach((d, i) => {
+        const ang = (i * 2 * Math.PI) / DATA.debates.length;
+        dCenter[d.id] = [950 + Math.cos(ang) * 420, 560 + Math.sin(ang) * 320];
+      });
+      filtered.forEach((cl, i) => {
+        const [cx, cy] = dCenter[cl.debate] || [950, 560];
+        const ang = i * 2.39996;
+        const rad = 35 + (i % 9) * 26;
+        const sch = scholarMap.get(cl.scholar);
+        const sName = shortScholarName(sch) || cl.scholar;
+        nodes.push({
+          id: cl.id, kind: "claim", tier: cl.tier,
+          label: `${sName}(${cl.year}): ${cl.short_title}`,
+          compactLabel: `${sName}(${cl.year})`,
+          subLabel: `${cl.tier}级`,
+          x: cx + Math.cos(ang) * rad, y: cy + Math.sin(ang) * rad,
+          r: cl.tier === "S" ? 7 : 5.5, priority: 4, fixed: false, vx: 0, vy: 0
+        });
+      });
+      state.simActive = true;
+      state.simTick = 0;
+    }
+
+    const activeIds = new Set(nodes.map(n => n.id));
+    filtered.forEach(cl => {
+      if (state.l4Attacks.supports) {
+        cl.supports.forEach(t => {
+          if (activeIds.has(t)) edges.push({ source: cl.id, target: t, kind: "supports", label: "支持", directed: true, weight: 1 });
+        });
+      }
+      if (state.l4Attacks.rebuts) {
+        cl.rebuts.forEach(t => {
+          if (activeIds.has(t)) edges.push({ source: cl.id, target: t, kind: "rebuts", label: "反驳", directed: true, weight: 1, dashed: true });
+        });
+      }
+      if (state.l4Attacks.qualifies) {
+        cl.qualifies.forEach(t => {
+          if (activeIds.has(t)) edges.push({ source: cl.id, target: t, kind: "qualifies", label: "限定", directed: true, weight: 1, dotted: true });
+        });
+      }
+    });
+  }
+
+  // -------------------------------------------------------------------------
+  // Damped Force Simulation (auto-terminates cleanly)
+  // -------------------------------------------------------------------------
+  function stepSimulation() {
+    if (!state.simActive) return;
+    const nodes = state.nodes;
+    const n = nodes.length;
+    if (n === 0 || state.simTick > 210) {
+      state.simActive = false;
+      return;
+    }
+    state.simTick++;
+    const repulse = state.level === 4 ? 2600 : 12000;
+    const springLen = state.level === 4 ? 110 : 185;
+    const springK = 0.015;
+    const damping = 0.80;
+
+    // Repulsion
+    for (let i = 0; i < n; i++) {
+      const a = nodes[i];
+      if (a.fixed || a === state.dragNode) continue;
+      let fx = 0, fy = 0;
+      for (let j = 0; j < n; j++) {
+        if (i === j) continue;
+        const b = nodes[j];
+        const dx = a.x - b.x;
+        const dy = a.y - b.y;
+        const d2 = dx * dx + dy * dy + 16;
+        if (d2 > 420000) continue;
+        const f = repulse / d2;
+        fx += dx * f;
+        fy += dy * f;
+      }
+      // gentle gravity toward canvas center
+      fx += (950 - a.x) * 0.004;
+      fy += (560 - a.y) * 0.004;
+      a.vx = (a.vx + fx) * damping;
+      a.vy = (a.vy + fy) * damping;
+    }
+
+    // Spring attraction
+    state.edges.forEach(e => {
+      const a = state.nodeMap.get(e.source);
+      const b = state.nodeMap.get(e.target);
+      if (!a || !b) return;
+      const dx = b.x - a.x;
+      const dy = b.y - a.y;
+      const d = Math.sqrt(dx * dx + dy * dy) || 1;
+      const f = (d - springLen) * springK;
+      const fx = (dx / d) * f;
+      const fy = (dy / d) * f;
+      if (!a.fixed && a !== state.dragNode) { a.vx += fx; a.vy += fy; }
+      if (!b.fixed && b !== state.dragNode) { b.vx -= fx; b.vy -= fy; }
+    });
+
+    let energy = 0;
+    for (let i = 0; i < n; i++) {
+      const a = nodes[i];
+      if (a.fixed || a === state.dragNode) continue;
+      a.vx = Math.max(-22, Math.min(22, a.vx));
+      a.vy = Math.max(-22, Math.min(22, a.vy));
+      a.x += a.vx;
+      a.y += a.vy;
+      energy += Math.abs(a.vx) + Math.abs(a.vy);
+    }
+    if (energy / Math.max(1, n) < 0.08 && state.simTick > 30) {
+      state.simActive = false;
+    }
+  }
+
+  // -------------------------------------------------------------------------
+  // Canvas Rendering (Crisp DPR, Label Collision Avoidance, Plain Bright Style)
+  // -------------------------------------------------------------------------
+  function resizeCanvas() {
+    const rect = canvasWrap.getBoundingClientRect();
+    const dpr = window.devicePixelRatio || 1;
+    canvas.width = Math.max(1, Math.floor(rect.width * dpr));
+    canvas.height = Math.max(1, Math.floor(rect.height * dpr));
+    canvas.style.width = rect.width + "px";
+    canvas.style.height = rect.height + "px";
+    requestRender();
+  }
+
+  function fitView() {
+    if (!state.nodes.length) return;
+    const rect = canvasWrap.getBoundingClientRect();
+    let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+    state.nodes.forEach(n => {
+      const padX = n.w ? n.w / 2 : 95;
+      const padY = n.h ? n.h / 2 : 46;
+      minX = Math.min(minX, n.x - padX);
+      maxX = Math.max(maxX, n.x + padX);
+      minY = Math.min(minY, n.y - padY);
+      maxY = Math.max(maxY, n.y + padY);
+    });
+    state.zones.forEach(z => {
+      minX = Math.min(minX, z.x);
+      maxX = Math.max(maxX, z.x + z.w);
+      minY = Math.min(minY, z.y);
+      maxY = Math.max(maxY, z.y + z.h);
+    });
+    const bw = Math.max(100, maxX - minX);
+    const bh = Math.max(100, maxY - minY);
+    const padX = 44, padTop = 36, padBottom = 86;
+    const sx = (rect.width - padX * 2) / bw;
+    const sy = (rect.height - padTop - padBottom) / bh;
+    state.cam.scale = Math.max(0.18, Math.min(1.35, Math.min(sx, sy)));
+    state.cam.x = rect.width / 2 - ((minX + maxX) / 2) * state.cam.scale;
+    state.cam.y = (rect.height - padBottom + padTop) / 2 - ((minY + maxY) / 2) * state.cam.scale;
+    requestRender();
+  }
+
+  function nodeScreenRadius(n, sc) {
+    return Math.max(3.5, n.r * Math.min(1.18, Math.max(0.58, sc)));
+  }
+
+  function edgePullback(node, ang, sc) {
+    if (node.w && node.h) {
+      const hw = (node.w * sc) / 2, hh = (node.h * sc) / 2;
+      const ca = Math.abs(Math.cos(ang)), sa = Math.abs(Math.sin(ang));
+      return Math.min(ca > 1e-4 ? hw / ca : 9999, sa > 1e-4 ? hh / sa : 9999) + 2;
+    }
+    return nodeScreenRadius(node, sc) + 2.5;
+  }
+
+  function drawArrowhead(tx, ty, ang, size, col) {
+    ctx.save();
+    ctx.fillStyle = col;
+    ctx.beginPath();
+    ctx.moveTo(tx, ty);
+    ctx.lineTo(tx - Math.cos(ang - 0.36) * size, ty - Math.sin(ang - 0.36) * size);
+    ctx.lineTo(tx - Math.cos(ang + 0.36) * size, ty - Math.sin(ang + 0.36) * size);
+    ctx.closePath();
+    ctx.fill();
+    ctx.restore();
+  }
+
+  function worldToScreen(wx, wy) {
+    return [wx * state.cam.scale + state.cam.x, wy * state.cam.scale + state.cam.y];
+  }
+
+  function screenToWorld(sx, sy) {
+    return [(sx - state.cam.x) / state.cam.scale, (sy - state.cam.y) / state.cam.scale];
+  }
+
+  function drawShape(x, y, shape, r, w, h) {
+    ctx.beginPath();
+    if (shape === "roundrect") {
+      const rw = w || r * 2.4, rh = h || r * 1.4;
+      const rad = 6;
+      const x0 = x - rw / 2, y0 = y - rh / 2;
+      ctx.moveTo(x0 + rad, y0);
+      ctx.lineTo(x0 + rw - rad, y0);
+      ctx.quadraticCurveTo(x0 + rw, y0, x0 + rw, y0 + rad);
+      ctx.lineTo(x0 + rw, y0 + rh - rad);
+      ctx.quadraticCurveTo(x0 + rw, y0 + rh, x0 + rw - rad, y0 + rh);
+      ctx.lineTo(x0 + rad, y0 + rh);
+      ctx.quadraticCurveTo(x0, y0 + rh, x0, y0 + rh - rad);
+      ctx.lineTo(x0, y0 + rad);
+      ctx.quadraticCurveTo(x0, y0, x0 + rad, y0);
+      ctx.closePath();
+    } else if (shape === "diamond") {
+      const d = r * 1.15;
+      ctx.moveTo(x, y - d);
+      ctx.lineTo(x + d, y);
+      ctx.lineTo(x, y + d);
+      ctx.lineTo(x - d, y);
+      ctx.closePath();
+    } else if (shape === "square") {
+      const s = r * 1.75;
+      ctx.rect(x - s / 2, y - s / 2, s, s);
+    } else if (shape === "hex") {
+      for (let i = 0; i < 6; i++) {
+        const a = (Math.PI / 3) * i - Math.PI / 6;
+        const px = x + Math.cos(a) * r * 1.08;
+        const py = y + Math.sin(a) * r * 1.08;
+        if (i === 0) ctx.moveTo(px, py);
+        else ctx.lineTo(px, py);
+      }
+      ctx.closePath();
+    } else {
+      ctx.arc(x, y, r, 0, Math.PI * 2);
+    }
+  }
+
+  function render() {
+    const dpr = window.devicePixelRatio || 1;
+    const W = canvas.width / dpr;
+    const H = canvas.height / dpr;
+
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.fillStyle = "#FAF9F6";
+    ctx.fillRect(0, 0, W, H);
+
+    const activeFocus = state.hoveredId || state.selectedId;
+    const neighbors = new Set();
+    if (activeFocus) {
+      neighbors.add(activeFocus);
+      state.edges.forEach(e => {
+        if (e.source === activeFocus) neighbors.add(e.target);
+        if (e.target === activeFocus) neighbors.add(e.source);
+      });
+    }
+
+    const sc = state.cam.scale;
+
+    // 1. Zones (world space transformed cleanly)
+    state.zones.forEach(z => {
+      const [sx, sy] = worldToScreen(z.x, z.y);
+      const sw = z.w * sc, sh = z.h * sc;
+      ctx.save();
+      ctx.fillStyle = "rgba(255, 255, 255, 0.55)";
+      ctx.strokeStyle = "#E2DFD7";
+      ctx.lineWidth = 1;
+      ctx.fillRect(sx, sy, sw, sh);
+      ctx.strokeRect(sx, sy, sw, sh);
+      ctx.fillStyle = "#7D786F";
+      ctx.font = `600 ${Math.max(10, Math.min(13, 12 * Math.sqrt(sc)))}px "PingFang SC", "Microsoft YaHei UI", sans-serif`;
+      ctx.textAlign = "left";
+      ctx.textBaseline = "top";
+      ctx.fillText(z.title, sx + 10, sy + 8);
+      ctx.restore();
+    });
+
+    // 2. Time Axis Ticks (when in timeline layout)
+    if (state.axisTicks.length) {
+      ctx.save();
+      const topY = 32;
+      ctx.strokeStyle = "#DCD8CE";
+      ctx.lineWidth = 1;
+      state.axisTicks.forEach(tk => {
+        const [tx] = worldToScreen(tk.x, 0);
+        if (tx < -40 || tx > W + 40) return;
+        ctx.beginPath();
+        ctx.setLineDash([3, 4]);
+        ctx.moveTo(tx, topY);
+        ctx.lineTo(tx, H - 14);
+        ctx.stroke();
+        ctx.setLineDash([]);
+        ctx.fillStyle = "#6B675E";
+        ctx.font = `600 11px ui-monospace, Consolas, monospace`;
+        ctx.textAlign = "center";
+        ctx.textBaseline = "top";
+        ctx.fillText(tk.label, tx, 10);
+      });
+      ctx.restore();
+    }
+
+    // 3. Edges
+    const isDenseL4 = state.level === 4 && !activeFocus && state.l4Debate === "ALL";
+    const isDenseL3 = state.level === 3 && !activeFocus && state.nodes.length > 90;
+    const pendingEdgeLabels = [];
+
+    state.edges.forEach(e => {
+      const a = state.nodeMap.get(e.source);
+      const b = state.nodeMap.get(e.target);
+      if (!a || !b) return;
+      const [ax, ay] = worldToScreen(a.x, a.y);
+      const [bx, by] = worldToScreen(b.x, b.y);
+      if ((ax < -80 && bx < -80) || (ax > W + 80 && bx > W + 80)) return;
+      if ((ay < -80 && by < -80) || (ay > H + 80 && by > H + 80)) return;
+
+      const eraOk = !state.eraFilter || (nodeMatchesEra(a, state.eraFilter) && nodeMatchesEra(b, state.eraFilter));
+      const isActiveEdge = activeFocus && (e.source === activeFocus || e.target === activeFocus);
+
+      let alpha = 0.45;
+      let lw = 1.05;
+      if (activeFocus) {
+        alpha = isActiveEdge ? 0.92 : 0.06;
+        lw = isActiveEdge ? 1.8 : 0.8;
+      } else if (!eraOk) {
+        alpha = 0.07;
+      } else if (isDenseL4) {
+        alpha = 0.10;
+        lw = 0.75;
+      } else if (isDenseL3 && e.subtle) {
+        alpha = 0.14;
+        lw = 0.75;
+      } else if (e.kind === "debate-link") {
+        alpha = 0.24;
+      } else if (state.level === 1) {
+        alpha = e.isThematic ? 0.30 : 0.48;
+        lw = e.isThematic ? 1.1 : Math.min(3.5, Number(e.weight) || 1.4);
+      }
+
+      const col = REL_COLORS[e.kind] || "#B5AFA3";
+      ctx.save();
+      ctx.globalAlpha = alpha;
+      const strokeCol = isActiveEdge ? col : (e.kind === "supports" || e.kind === "rebuts" || e.kind === "qualifies" ? col : "#BFB9AE");
+      ctx.strokeStyle = strokeCol;
+      if (isActiveEdge && (e.kind === "lineage" || e.kind === "macro" || e.kind === "debate-link")) {
+        ctx.strokeStyle = "#4A5A6A";
+      }
+      ctx.lineWidth = lw;
+      if (e.dashed) ctx.setLineDash([4, 3]);
+      else if (e.dotted) ctx.setLineDash([2, 3]);
+
+      // Gentle quadratic curve
+      const mx = (ax + bx) / 2;
+      const my = (ay + by) / 2;
+      const dx = bx - ax, dy = by - ay;
+      const dist = Math.sqrt(dx * dx + dy * dy) || 1;
+      const curve = e.seq ? 0 : Math.min(24, dist * 0.07);
+      const cx = mx - (dy / dist) * curve;
+      const cy = my + (dx / dist) * curve;
+
+      ctx.beginPath();
+      ctx.moveTo(ax, ay);
+      ctx.quadraticCurveTo(cx, cy, bx, by);
+      ctx.stroke();
+
+      const showArrow = e.directed && dist > 24 && (e.seq || isActiveEdge || !!state.focusNodeId || (state.level === 4 && state.l4Debate !== "ALL"));
+      if (showArrow) {
+        ctx.setLineDash([]);
+        const arrSize = isActiveEdge ? 8 : 6.5;
+        const angEnd = Math.atan2(by - cy, bx - cx);
+        const pullB = edgePullback(b, angEnd, sc);
+        drawArrowhead(bx - Math.cos(angEnd) * pullB, by - Math.sin(angEnd) * pullB, angEnd, arrSize, ctx.strokeStyle);
+        if (e.bidirectional) {
+          const angStart = Math.atan2(ay - cy, ax - cx);
+          const pullA = edgePullback(a, angStart, sc);
+          drawArrowhead(ax - Math.cos(angStart) * pullA, ay - Math.sin(angStart) * pullA, angStart, arrSize, ctx.strokeStyle);
+        }
+      }
+
+      // Queue edge labels only when hovered/selected to avoid clutter & overlap
+      if (isActiveEdge && e.label && state.edges.length < 1500) {
+        const lx = 0.25 * ax + 0.5 * cx + 0.25 * bx;
+        const ly = 0.25 * ay + 0.5 * cy + 0.25 * by;
+        pendingEdgeLabels.push({ lx, ly, lbl: e.label });
+      }
+      ctx.restore();
+    });
+
+    // 4. Nodes
+    const sortedForLabels = [];
+    state.nodes.forEach(n => {
+      const [sx, sy] = worldToScreen(n.x, n.y);
+      if (sx < -160 || sx > W + 160 || sy < -80 || sy > H + 80) return;
+      const pal = getPaletteForNode(n);
+      const eraOk = nodeMatchesEra(n, state.eraFilter);
+      const isSelected = n.id === state.selectedId;
+      const isHovered = n.id === state.hoveredId;
+      const isNeighbor = activeFocus ? neighbors.has(n.id) : true;
+
+      let alpha = 1;
+      if (activeFocus && !isNeighbor) alpha = 0.16;
+      else if (!eraOk) alpha = 0.18;
+
+      const rr = nodeScreenRadius(n, sc);
+      const rw = n.w ? n.w * sc : undefined;
+      const rh = n.h ? n.h * sc : undefined;
+
+      ctx.save();
+      ctx.globalAlpha = alpha;
+      ctx.fillStyle = isSelected ? "#FFFFFF" : pal.fill;
+      ctx.strokeStyle = (isSelected || isHovered) ? "#1F1E1C" : pal.stroke;
+      ctx.lineWidth = isSelected ? 2.4 : (isHovered ? 2.0 : 1.35);
+
+      drawShape(sx, sy, pal.shape, rr, rw, rh);
+      ctx.fill();
+      ctx.stroke();
+
+      if (pal.shape === "doublecircle") {
+        ctx.beginPath();
+        ctx.arc(sx, sy, Math.max(2, rr - 4), 0, Math.PI * 2);
+        ctx.strokeStyle = pal.stroke;
+        ctx.lineWidth = 0.9;
+        ctx.stroke();
+      }
+      ctx.restore();
+
+      // Priority for label collision avoidance
+      let lp = n.priority || 3;
+      if (isSelected) lp = 100;
+      else if (isHovered) lp = 99;
+      else if (activeFocus && isNeighbor) lp = 80 + lp;
+      else if (!eraOk) lp = -1;
+
+      sortedForLabels.push({ n, sx, sy, rr, rw, rh, pal, alpha, lp });
+    });
+
+    // 5. Labels with Screen-Space Collision Avoidance
+    sortedForLabels.sort((a, b) => b.lp - a.lp);
+    const placedBoxes = [];
+    const overlaps = (b) => {
+      for (let i = 0; i < placedBoxes.length; i++) {
+        const o = placedBoxes[i];
+        if (!(b.x2 < o.x1 || b.x1 > o.x2 || b.y2 < o.y1 || b.y1 > o.y2)) return true;
+      }
+      return false;
+    };
+
+    sortedForLabels.forEach(item => {
+      if (item.lp < 0) return;
+      const { n, sx, sy, rr, rw, rh, pal, alpha, lp } = item;
+      const isBoxed = pal.shape === "roundrect";
+      const text = n.label;
+      ctx.save();
+      ctx.globalAlpha = alpha;
+
+      if (isBoxed && rw && rw > 90) {
+        // Draw centered inside wide Era / Domain card
+        ctx.fillStyle = pal.text;
+        ctx.font = `600 ${Math.max(10, Math.min(13, 12.5 * sc))}px "PingFang SC", "Microsoft YaHei UI", sans-serif`;
+        ctx.textAlign = "center";
+        ctx.textBaseline = "middle";
+        ctx.fillText(text, sx, sy - (n.subLabel ? 7 * sc : 0), rw - 14);
+        if (n.subLabel && rh > 38) {
+          ctx.fillStyle = "#6B675E";
+          ctx.font = `${Math.max(9, Math.min(11, 10.5 * sc))}px ui-monospace, Consolas, monospace`;
+          ctx.fillText(n.subLabel, sx, sy + 10 * sc, rw - 14);
+        }
+        placedBoxes.push({ x1: sx - rw / 2, y1: sy - rh / 2, x2: sx + rw / 2, y2: sy + rh / 2 });
+        ctx.restore();
+        return;
+      }
+
+      // Label below or beside small node
+      const fontSize = n.kind === "debate" || n.kind === "card"
+        ? Math.max(10, Math.min(12.5, 11.5 * Math.max(0.85, Math.sqrt(sc))))
+        : Math.max(9.5, Math.min(11.5, 10.5 * Math.max(0.85, Math.sqrt(sc))));
+      const weight = (n.kind === "debate" || n.kind === "card") ? "600 " : "";
+      ctx.font = `${weight}${fontSize}px "PingFang SC", "Microsoft YaHei UI", sans-serif`;
+      const useCompact = state.level === 4 && lp < 80 && state.l4Debate === "ALL" && n.compactLabel;
+      const rawText = useCompact ? n.compactLabel : text;
+      const maxLen = lp >= 99 ? 26 : (lp >= 80 ? (state.level === 4 ? 15 : 22) : (state.level >= 3 && state.nodes.length > 60 ? 12 : 18));
+      const disp = rawText.length > maxLen ? rawText.slice(0, maxLen - 1) + "…" : rawText;
+      const tw = ctx.measureText(disp).width;
+      const th = fontSize + 4;
+      const ly = sy + rr + 4 + th / 2;
+      const padH = state.level >= 3 ? 9 : 5;
+      const box = { x1: sx - tw / 2 - padH, y1: ly - th / 2 - 2, x2: sx + tw / 2 + padH, y2: ly + th / 2 + 2 };
+
+      const forceDraw = lp >= 99;
+      if (!forceDraw && overlaps(box)) {
+        ctx.restore();
+        return;
+      }
+      placedBoxes.push(box);
+
+      // Subtle paper halo behind text for legibility over edges
+      ctx.fillStyle = "rgba(250, 249, 246, 0.88)";
+      ctx.fillRect(box.x1 + 2, box.y1 + 1, box.x2 - box.x1 - 4, box.y2 - box.y1 - 2);
+      ctx.fillStyle = lp >= 80 ? "#1F1E1C" : pal.text;
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.fillText(disp, sx, ly);
+      ctx.restore();
+    });
+
+    // 6. Active edge labels (placed cleanly avoiding node labels & other edge labels)
+    pendingEdgeLabels.slice(0, 24).forEach(({ lx, ly, lbl }) => {
+      ctx.save();
+      ctx.font = `10px "PingFang SC", "Microsoft YaHei UI", sans-serif`;
+      const tw = ctx.measureText(lbl).width + 8;
+      const box = { x1: lx - tw / 2, y1: ly - 8, x2: lx + tw / 2, y2: ly + 8 };
+      if (!overlaps(box)) {
+        placedBoxes.push(box);
+        ctx.fillStyle = "rgba(250, 249, 246, 0.94)";
+        ctx.fillRect(box.x1, box.y1 + 1, tw, 14);
+        ctx.fillStyle = "#2E4A62";
+        ctx.textAlign = "center";
+        ctx.textBaseline = "middle";
+        ctx.fillText(lbl, lx, ly);
+      }
+      ctx.restore();
+    });
+  }
+
+  function requestRender() {
+    if (state.renderQueued) return;
+    state.renderQueued = true;
+    requestAnimationFrame(renderFrame);
+  }
+
+  function renderFrame() {
+    state.renderQueued = false;
+    if (state.simActive) stepSimulation();
+    render();
+    if (state.simActive) requestRender();
+  }
+
+  // -------------------------------------------------------------------------
+  // Hit Testing & Pointer / Keyboard Interactions
+  // -------------------------------------------------------------------------
+  function hitTest(sx, sy) {
+    const sc = state.cam.scale;
+    for (let i = state.nodes.length - 1; i >= 0; i--) {
+      const n = state.nodes[i];
+      const [nsx, nsy] = worldToScreen(n.x, n.y);
+      if (n.w && n.h) {
+        if (Math.abs(sx - nsx) <= (n.w * sc) / 2 && Math.abs(sy - nsy) <= (n.h * sc) / 2) return n;
+      } else {
+        const hitR = Math.max(11, nodeScreenRadius(n, sc) + 5);
+        const dx = sx - nsx, dy = sy - nsy;
+        if (dx * dx + dy * dy <= hitR * hitR) return n;
+      }
+    }
+    return null;
+  }
+
+  canvas.addEventListener("pointerdown", (ev) => {
+    if (ev.button && ev.button !== 0) return;
+    const rect = canvas.getBoundingClientRect();
+    const sx = ev.clientX - rect.left, sy = ev.clientY - rect.top;
+    const hit = hitTest(sx, sy);
+    state.dragMoved = false;
+    if (hit) {
+      state.dragNode = hit;
+      state.panStart = { sx, sy, nx: hit.x, ny: hit.y, pointerId: ev.pointerId };
+      canvas.classList.add("grabbing");
+    } else {
+      state.isPanning = true;
+      state.panStart = { sx, sy, cx: state.cam.x, cy: state.cam.y, pointerId: ev.pointerId };
+      canvas.classList.add("grabbing");
+    }
+    if (canvas.setPointerCapture) {
+      try { canvas.setPointerCapture(ev.pointerId); } catch (_) {}
+    }
+    requestRender();
+  });
+
+  window.addEventListener("pointermove", (ev) => {
+    const rect = canvas.getBoundingClientRect();
+    const sx = ev.clientX - rect.left, sy = ev.clientY - rect.top;
+    if (state.dragNode) {
+      const dx = sx - state.panStart.sx, dy = sy - state.panStart.sy;
+      if (Math.abs(dx) > 3 || Math.abs(dy) > 3) state.dragMoved = true;
+      state.dragNode.x = state.panStart.nx + dx / state.cam.scale;
+      state.dragNode.y = state.panStart.ny + dy / state.cam.scale;
+      requestRender();
+      return;
+    }
+    if (state.isPanning) {
+      const dx = sx - state.panStart.sx, dy = sy - state.panStart.sy;
+      if (Math.abs(dx) > 3 || Math.abs(dy) > 3) state.dragMoved = true;
+      state.cam.x = state.panStart.cx + dx;
+      state.cam.y = state.panStart.cy + dy;
+      requestRender();
+      return;
+    }
+    if (sx >= 0 && sy >= 0 && sx <= rect.width && sy <= rect.height) {
+      const hit = hitTest(sx, sy);
+      const nextId = hit ? hit.id : null;
+      if (state.hoveredId !== nextId) {
+        state.hoveredId = nextId;
+        requestRender();
+      }
+      canvas.classList.toggle("pointer", !!hit);
+      updateTooltip(hit, sx, sy);
+    } else {
+      if (state.hoveredId !== null) {
+        state.hoveredId = null;
+        requestRender();
+      }
+      tooltip.style.display = "none";
+    }
+  });
+
+  function endPointerDrag(ev) {
+    if (state.dragNode && !state.dragMoved) {
+      selectNode(state.dragNode.id);
+    }
+    if (canvas.releasePointerCapture && ev && ev.pointerId != null) {
+      try { canvas.releasePointerCapture(ev.pointerId); } catch (_) {}
+    }
+    state.dragNode = null;
+    state.isPanning = false;
+    canvas.classList.remove("grabbing");
+    requestRender();
+  }
+  window.addEventListener("pointerup", endPointerDrag);
+  window.addEventListener("pointercancel", endPointerDrag);
+
+  canvas.addEventListener("dblclick", (ev) => {
+    const rect = canvas.getBoundingClientRect();
+    const hit = hitTest(ev.clientX - rect.left, ev.clientY - rect.top);
+    if (hit) drillDown(hit.id);
+    else fitView();
+  });
+
+  canvas.addEventListener("wheel", (ev) => {
+    ev.preventDefault();
+    const rect = canvas.getBoundingClientRect();
+    const sx = ev.clientX - rect.left, sy = ev.clientY - rect.top;
+    const factor = ev.deltaY < 0 ? 1.12 : 0.89;
+    const nextScale = Math.max(0.15, Math.min(3.5, state.cam.scale * factor));
+    const wx = (sx - state.cam.x) / state.cam.scale;
+    const wy = (sy - state.cam.y) / state.cam.scale;
+    state.cam.scale = nextScale;
+    state.cam.x = sx - wx * nextScale;
+    state.cam.y = sy - wy * nextScale;
+    requestRender();
+  }, { passive: false });
+
+  function updateTooltip(hit, sx, sy) {
+    if (!hit) { tooltip.style.display = "none"; return; }
+    const entry = BY_ID.get(hit.id);
+    if (!entry) { tooltip.style.display = "none"; return; }
+    const k = entry.kind, d = entry.data;
+    let badge = DATA.meta.type_zh[k] || k;
+    let title = d.title || d.zh || hit.label;
+    let sub = d.en || hit.subLabel || "";
+    let body = "";
+    if (k === "era") { badge = `历史分期 · ${d.span}`; body = d.anchors; }
+    else if (k === "debate") { badge = `学术争鸣 · ${d.era}`; body = d.t1; }
+    else if (k === "domain") { badge = d.count_label; body = d.summary; }
+    else if (k === "card") { badge = d.type_zh; body = d.t1; }
+    else if (k === "timeline") { badge = `编年事件 · ${d.display_date || d.date_ns}`; body = d.summary; }
+    else if (k === "scholar") { badge = `学者/档案 · ${d.claim_count} 论断`; body = d.t1; }
+    else if (k === "genealogy") { badge = `概念词条 #${d.num}`; title = d.zh; body = d.pitfall || `关联条目：${d.cards.map(getTitle).join("、")}`; }
+    else if (k === "dataset") { badge = `定量数据 · 观测 ${d.obs_period || ""} · ${d.row_count} 行`; body = d.note; }
+    else if (k === "claim") {
+      const sch = BY_ID.get(d.scholar);
+      badge = `${d.tier}级论断 · ${d.year}`;
+      title = `${sch ? sch.data.title : ""}：${d.short_title}`;
+      sub = d.work;
+      body = d.thesis;
+    }
+    if (body.length > 130) body = body.slice(0, 128) + "…";
+    const hint = (k === "era" || k === "debate" || k === "domain" || k === "card")
+      ? "单击看详情 · 双击展开" : "单击看详情";
+    tooltip.innerHTML = `
+      <div class="tooltip-hd"><span class="tooltip-type">${esc(badge)}</span></div>
+      <div class="tooltip-title">${esc(title)}</div>
+      ${sub ? `<div class="tooltip-sub">${esc(sub)}</div>` : ""}
+      <div class="tooltip-body">${esc(body)}</div>
+      <div class="tooltip-hint">${esc(hint)}</div>`;
+    tooltip.style.display = "block";
+    const wrapW = canvasWrap.clientWidth, wrapH = canvasWrap.clientHeight;
+    const left = Math.min(wrapW - 320, sx + 14);
+    const top = Math.min(wrapH - 170, sy + 14);
+    tooltip.style.left = Math.max(8, left) + "px";
+    tooltip.style.top = Math.max(8, top) + "px";
+  }
+
+  // -------------------------------------------------------------------------
+  // Navigation, Drilling Down & Cross-Level Jumping
+  // -------------------------------------------------------------------------
+  function setLevel(lv) {
+    state.level = lv;
+    document.querySelectorAll(".level-tab").forEach(btn => {
+      btn.classList.toggle("active", Number(btn.dataset.level) === lv);
+    });
+    buildGraph();
+  }
+
+  function pushNavState() {
+    state.navHistory.push({
+      level: state.level,
+      layout: state.layouts[state.level],
+      eraFilter: state.eraFilter,
+      eraMode: state.eraMode,
+      focusNodeId: state.focusNodeId,
+      selectedId: state.selectedId,
+      l4Debate: state.l4Debate,
+    });
+    if (state.navHistory.length > 16) state.navHistory.shift();
+  }
+
+  function popNavState() {
+    const snap = state.navHistory.pop();
+    if (!snap) return;
+    state.level = snap.level;
+    state.layouts[snap.level] = snap.layout;
+    state.eraFilter = snap.eraFilter;
+    state.eraMode = snap.eraMode || "object";
+    state.focusNodeId = snap.focusNodeId;
+    state.l4Debate = snap.l4Debate || "ALL";
+    document.querySelectorAll(".level-tab").forEach(btn => {
+      btn.classList.toggle("active", Number(btn.dataset.level) === state.level);
+    });
+    buildGraph();
+    if (snap.selectedId && BY_ID.has(snap.selectedId)) {
+      selectNode(snap.selectedId);
+    }
+  }
+
+  function jumpToNode(id, preferredLevel = null) {
+    const entry = BY_ID.get(id);
+    if (!entry) return;
+    const k = entry.kind;
+    pushNavState();
+    let targetLv = preferredLevel;
+    if (!targetLv) {
+      if (k === "era" || k === "domain") targetLv = 1;
+      else if (k === "card" || k === "debate") targetLv = state.level === 3 ? 3 : 2;
+      else if (k === "claim") targetLv = 4;
+      else targetLv = 3;
+    }
+
+    if (k === "timeline") {
+      if (entry.data.level > 1) state.l3Layers.tlMode = "all";
+      else if (state.l3Layers.tlMode === "none") state.l3Layers.tlMode = "l1";
+    } else if (k === "scholar") {
+      if (entry.data.claim_count < 3) state.l3Layers.schMode = "all";
+      else if (state.l3Layers.schMode === "none") state.l3Layers.schMode = "core";
+    } else if (k === "reading_note") {
+      state.l3Layers.schMode = "all";
+    } else if (k === "genealogy") {
+      state.l3Layers.genealogy = true;
+    } else if (k === "dataset") {
+      state.l3Layers.datasets = true;
+    } else if (k === "claim") {
+      state.l4Tiers[entry.data.tier] = true;
+      if (state.l4Debate !== "ALL" && state.l4Debate !== entry.data.debate) state.l4Debate = "ALL";
+    } else if (k === "card") {
+      state.l2Groups[cardGroup(entry.data.type)] = true;
+    } else if (k === "debate") {
+      state.l2Groups.debate = true;
+    }
+
+    if (state.focusNodeId && !getUniversalNeighbors(state.focusNodeId).has(id)) {
+      state.focusNodeId = null;
+    }
+    state.level = targetLv;
+    document.querySelectorAll(".level-tab").forEach(btn => {
+      btn.classList.toggle("active", Number(btn.dataset.level) === targetLv);
+    });
+    buildGraph();
+    selectNode(id);
+    if (k === "reading_note" && entry.data.scholar && state.nodeMap.has(entry.data.scholar)) {
+      centerOnNode(entry.data.scholar);
+    } else {
+      centerOnNode(id);
+    }
+  }
+
+  function centerOnNode(id) {
+    const n = state.nodeMap.get(id);
+    if (!n) return;
+    const rect = canvasWrap.getBoundingClientRect();
+    state.cam.scale = Math.max(state.cam.scale, state.level >= 3 ? 0.95 : 0.85);
+    state.cam.x = rect.width / 2 - n.x * state.cam.scale;
+    state.cam.y = rect.height / 2 - n.y * state.cam.scale;
+    requestRender();
+  }
+
+  function drillDown(id) {
+    const entry = BY_ID.get(id);
+    if (!entry) return;
+    const k = entry.kind;
+    pushNavState();
+    if (k === "era") {
+      state.eraFilter = entry.data.id;
+      state.eraMode = "object";
+      state.focusNodeId = null;
+      if (state.level === 1) {
+        setLevel(2);
+      } else {
+        state.l3Layers.tlMode = "all";
+        state.layouts[3] = "timeline";
+        setLevel(3);
+      }
+      selectNode(id);
+    } else if (k === "domain") {
+      state.focusNodeId = null;
+      if (id === "DOM-scholars-notes") {
+        state.l3Layers.schMode = "all";
+        setLevel(3);
+      } else if (id === "DOM-genealogy-data") {
+        state.l3Layers.genealogy = true;
+        state.l3Layers.datasets = true;
+        setLevel(3);
+      } else {
+        Object.keys(state.l2Groups).forEach(gk => state.l2Groups[gk] = false);
+        if (id === "DOM-concepts-theories") state.l2Groups.concept = true;
+        else if (id === "DOM-events-cases") state.l2Groups.eventcase = true;
+        else if (id === "DOM-actors-orgs") state.l2Groups.actor = true;
+        else if (id === "DOM-policies-locations") { state.l2Groups.policy = true; state.l2Groups.actor = true; }
+        state.l2Groups.debate = true;
+        setLevel(2);
+      }
+      selectNode(id);
+    } else if (k === "debate") {
+      if (state.level === 1) {
+        state.focusNodeId = id;
+        setLevel(2);
+        selectNode(id);
+      } else if (state.level === 2) {
+        state.focusNodeId = id;
+        state.l3Layers.tlMode = "all";
+        state.l3Layers.schMode = "all";
+        state.layouts[3] = "domain";
+        setLevel(3);
+        selectNode(id);
+      } else {
+        state.focusNodeId = null;
+        state.l4Debate = id;
+        setLevel(4);
+        selectNode(id);
+      }
+    } else if (k === "card") {
+      if (state.level === 3 && state.layouts[3] === "ego" && (entry.data.debates_ref || []).length) {
+        state.focusNodeId = null;
+        state.l4Debate = entry.data.debates_ref[0];
+        setLevel(4);
+        selectNode(id);
+      } else {
+        state.focusNodeId = id;
+        state.l3Layers.tlMode = "all";
+        state.l3Layers.schMode = "all";
+        state.l3Layers.genealogy = true;
+        state.l3Layers.datasets = true;
+        state.layouts[3] = "ego";
+        setLevel(3);
+        selectNode(id);
+      }
+    } else {
+      state.focusNodeId = id;
+      buildGraph();
+      selectNode(id);
+    }
+  }
+
+  // -------------------------------------------------------------------------
+  // Subbar, Era Bar, Breadcrumb & Legend
+  // -------------------------------------------------------------------------
+  function renderSubbar() {
+    const lv = state.level;
+    const ly = state.layouts[lv];
+    let leftHtml = `<div class="subbar-group"><span class="subbar-label">布局</span>`;
+    const layoutOpts = {
+      1: [["tripart", "三层结构"], ["radial", "环形布局"]],
+      2: [["domain", "分区排列"], ["timeline", "时间轴"], ["force", "力导向"]],
+      3: [["domain", "分区展开"], ["timeline", "编年时间轴"], ["ego", "单点关系网"]],
+      4: [["debate", "按争鸣分区"], ["chrono", "按发表年代"], ["force", "力导向"]]
+    }[lv];
+    layoutOpts.forEach(([k, lbl]) => {
+      leftHtml += `<button class="seg-btn ${ly === k ? "active" : ""}" data-layout="${k}">${lbl}</button>`;
+    });
+    leftHtml += `</div>`;
+
+    let rightHtml = `<div class="subbar-group">`;
+    if (lv === 1) {
+      rightHtml += `<span class="subbar-label">双击分期、争鸣或板块可逐层展开</span>`;
+    } else if (lv === 2) {
+      const grpMeta = [
+        ["eventcase", "事件与案例", "#8C3B2B"],
+        ["actor", "人物·机构·地区", "#5E4668"],
+        ["policy", "法律与政策", "#7C5C24"],
+        ["concept", "概念与理论", "#2E4A62"],
+        ["debate", "学术争鸣", "#7D2E2E"]
+      ];
+      grpMeta.forEach(([k, lbl, col]) => {
+        rightHtml += `<button class="chip ${state.l2Groups[k] ? "active" : ""}" data-l2grp="${k}"><span class="chip-dot" style="background:${col}"></span>${lbl}</button>`;
+      });
+    } else if (lv === 3) {
+      const coreSchCnt = DATA.scholars.filter(s => s.claim_count >= 3).length;
+      const tlLbl = state.l3Layers.tlMode === "all" ? `全部事件 (${DATA.timeline.length})` : (state.l3Layers.tlMode === "l1" ? `主干事件 (${DATA.timeline.filter(t => t.level === 1).length})` : "事件 (关)");
+      const schLbl = state.l3Layers.schMode === "all" ? `全部学者 (${DATA.scholars.length})` : (state.l3Layers.schMode === "core" ? `主要学者 (${coreSchCnt})` : "学者 (关)");
+      rightHtml += `
+        <button class="chip ${state.l3Layers.tlMode !== "none" ? "active" : ""}" data-l3="tl"><span class="chip-dot" style="background:#8C3B2B"></span>${tlLbl}</button>
+        <button class="chip ${state.l3Layers.schMode !== "none" ? "active" : ""}" data-l3="sch"><span class="chip-dot" style="background:#4E5E73"></span>${schLbl}</button>
+        <button class="chip ${state.l3Layers.genealogy ? "active" : ""}" data-l3="gen"><span class="chip-dot" style="background:#536B82"></span>概念谱系 (${DATA.genealogy.length})</button>
+        <button class="chip ${state.l3Layers.datasets ? "active" : ""}" data-l3="ds"><span class="chip-dot" style="background:#6E5835"></span>定量数据 (${DATA.datasets.length})</button>
+      `;
+    } else if (lv === 4) {
+      const DEB_SHORT = {
+        "DEB-automation-productivity-bandwagon": "自动化与生产力",
+        "DEB-luddism-economic-vs-political": "经济vs政治",
+        "DEB-luddism-to-neo-luddism-continuity": "新卢德连续性",
+        "DEB-luddite-ideology-and-rhetoric": "话语与法权",
+        "DEB-rural-vs-industrial-luddism": "城乡与劳作空间"
+      };
+      rightHtml += `<button class="seg-btn ${state.l4Debate === "ALL" ? "active" : ""}" data-l4deb="ALL">全部 (${DATA.claims.length})</button>`;
+      DATA.debates.forEach(d => {
+        const short = DEB_SHORT[d.id] || d.title.slice(0, 6);
+        rightHtml += `<button class="seg-btn ${state.l4Debate === d.id ? "active" : ""}" data-l4deb="${d.id}">${short}</button>`;
+      });
+      rightHtml += `<span class="subbar-label" style="margin-left:6px;">信源</span>`;
+      [["S", "#7D2E2E"], ["A", "#2E4A62"], ["B", "#5C665E"]].forEach(([t, col]) => {
+        rightHtml += `<button class="chip ${state.l4Tiers[t] ? "active" : ""}" data-l4tier="${t}"><span class="chip-dot" style="background:${col}"></span>${t}级</button>`;
+      });
+      rightHtml += `<span class="subbar-label" style="margin-left:4px;">关系</span>`;
+      [["supports", "支持", "#4A7856"], ["rebuts", "反驳", "#A63F33"], ["qualifies", "限定", "#9E7530"]].forEach(([k, lbl, col]) => {
+        rightHtml += `<button class="chip ${state.l4Attacks[k] ? "active" : ""}" data-l4att="${k}"><span class="chip-dot" style="background:${col}"></span>${lbl}</button>`;
+      });
+    }
+    rightHtml += `</div>`;
+    subbar.innerHTML = leftHtml + rightHtml;
+
+    subbar.querySelectorAll("[data-layout]").forEach(btn => {
+      btn.onclick = () => { state.layouts[state.level] = btn.dataset.layout; buildGraph(); };
+    });
+    subbar.querySelectorAll("[data-l2grp]").forEach(btn => {
+      btn.onclick = () => { state.l2Groups[btn.dataset.l2grp] = !state.l2Groups[btn.dataset.l2grp]; buildGraph({ fit: false }); };
+    });
+    subbar.querySelectorAll("[data-l3]").forEach(btn => {
+      btn.onclick = () => {
+        const k = btn.dataset.l3;
+        if (k === "tl") state.l3Layers.tlMode = state.l3Layers.tlMode === "l1" ? "all" : (state.l3Layers.tlMode === "all" ? "none" : "l1");
+        else if (k === "sch") state.l3Layers.schMode = state.l3Layers.schMode === "core" ? "all" : (state.l3Layers.schMode === "all" ? "none" : "core");
+        else if (k === "gen") state.l3Layers.genealogy = !state.l3Layers.genealogy;
+        else if (k === "ds") state.l3Layers.datasets = !state.l3Layers.datasets;
+        buildGraph();
+      };
+    });
+    subbar.querySelectorAll("[data-l4deb]").forEach(btn => {
+      btn.onclick = () => { state.l4Debate = btn.dataset.l4deb; buildGraph(); };
+    });
+    subbar.querySelectorAll("[data-l4tier]").forEach(btn => {
+      btn.onclick = () => { state.l4Tiers[btn.dataset.l4tier] = !state.l4Tiers[btn.dataset.l4tier]; buildGraph({ fit: false }); };
+    });
+    subbar.querySelectorAll("[data-l4att]").forEach(btn => {
+      btn.onclick = () => { state.l4Attacks[btn.dataset.l4att] = !state.l4Attacks[btn.dataset.l4att]; buildGraph({ fit: false }); };
+    });
+  }
+
+  function renderEraBar() {
+    eraBar.style.display = "flex";
+    const ERA_SHORT = { E00: "前史", E01: "制度断裂", E02: "经典卢德", E03: "后卢德", E04: "去技能化", E05: "新卢德", E06: "AI与平台" };
+    let html = `<span class="subbar-label">时段高亮</span>
+      <div class="era-mode-group" title="区分研究对象的历史时期与学界论断的发表年代">
+        <button class="era-mode-btn ${state.eraMode === "object" ? "active" : ""}" data-eramode="object">对象时期</button>
+        <button class="era-mode-btn ${state.eraMode === "pub" ? "active" : ""}" data-eramode="pub">发表时期</button>
+      </div>
+      <button class="era-pill ${!state.eraFilter ? "active" : ""}" data-era="">全部</button>`;
+    DATA.eras.forEach(e => {
+      const fullLbl = `${e.id} · ${e.title} (${e.span})`;
+      const shortLbl = ERA_SHORT[e.id] || e.title;
+      html += `<button class="era-pill ${state.eraFilter === e.id ? "active" : ""}" data-era="${e.id}" title="${esc(fullLbl)}">
+        <span class="era-yr">${e.id}</span>${esc(shortLbl)}<span class="era-yr">${esc(e.span)}</span>
+      </button>`;
+    });
+    html += `<span class="era-window-note">经验记录截至 2026-11 · 2027–2030 为研究窗口</span>`;
+    eraBar.innerHTML = html;
+    eraBar.querySelectorAll("[data-era]").forEach(btn => {
+      btn.onclick = () => {
+        const val = btn.dataset.era || null;
+        state.eraFilter = state.eraFilter === val ? null : val;
+        renderEraBar();
+        renderBreadcrumb();
+        requestRender();
+      };
+    });
+    eraBar.querySelectorAll("[data-eramode]").forEach(btn => {
+      btn.onclick = () => {
+        state.eraMode = btn.dataset.eramode;
+        renderEraBar();
+        renderBreadcrumb();
+        requestRender();
+      };
+    });
+  }
+
+  function renderLegend() {
+    const seen = new Set();
+    state.nodes.forEach(n => {
+      const key = n.kind === "claim" ? ("claim" + (n.tier || "A")) : (n.kind === "card" ? n.subType : n.kind);
+      seen.add(key);
+    });
+    let html = "";
+    seen.forEach(k => {
+      const p = PALETTE[k];
+      if (!p) return;
+      const rad = p.shape === "circle" || p.shape === "doublecircle" || p.shape === "dot" ? "50%" : "2px";
+      html += `<span class="legend-item"><span class="legend-swatch" style="background:${p.fill};border-color:${p.stroke};border-radius:${rad}"></span>${esc(p.label)}</span>`;
+    });
+    legendBox.innerHTML = html;
+  }
+
+  function renderBreadcrumb() {
+    const parts = [];
+    const lvNames = { 1: "1 宏观总览", 2: "2 核心网络", 3: "3 细部展开", 4: "4 观点交锋" };
+    parts.push(`<span class="crumb-link" id="crumbHome">全库总览</span> › <span>${lvNames[state.level]}</span>`);
+    if (state.eraFilter) {
+      const er = BY_ID.get(state.eraFilter);
+      const modeLbl = state.eraMode === "pub" ? "发表时期" : "对象时期";
+      parts.push(` › <span>高亮(${modeLbl})：${esc(er ? er.data.title : state.eraFilter)}</span>`);
+    }
+    if (state.focusNodeId) {
+      parts.push(` › <strong>聚焦：${esc(getTitle(state.focusNodeId))}</strong>`);
+    }
+    if (state.navHistory.length || state.focusNodeId || state.eraFilter) {
+      breadcrumbBar.classList.add("visible");
+      const backBtn = state.navHistory.length ? `<button class="crumb-exit" id="crumbBack">← 返回</button>` : "";
+      const exitBtn = (state.focusNodeId || state.eraFilter) ? `<button class="crumb-exit" id="crumbExit">清除聚焦/高亮</button>` : "";
+      breadcrumbBar.innerHTML = backBtn + parts.join("") + exitBtn;
+      const bBack = document.getElementById("crumbBack");
+      if (bBack) bBack.onclick = popNavState;
+      document.getElementById("crumbHome").onclick = () => {
+        state.focusNodeId = null; state.eraFilter = null; state.navHistory = []; setLevel(1);
+      };
+      const bExit = document.getElementById("crumbExit");
+      if (bExit) bExit.onclick = () => {
+        state.focusNodeId = null; state.eraFilter = null;
+        if (state.level === 3 && state.layouts[3] === "ego") state.layouts[3] = "domain";
+        buildGraph();
+      };
+    } else {
+      breadcrumbBar.classList.remove("visible");
+    }
+  }
+
+  function copyText(txt, btn) {
+    const done = () => {
+      if (!btn) return;
+      const prev = btn.textContent;
+      btn.textContent = "已复制";
+      setTimeout(() => { btn.textContent = prev; }, 1200);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).then(done).catch(() => fallbackCopy(txt, done));
+    } else {
+      fallbackCopy(txt, done);
+    }
+  }
+
+  function fallbackCopy(txt, cb) {
+    const ta = document.createElement("textarea");
+    ta.value = txt;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); } catch (_) {}
+    document.body.removeChild(ta);
+    if (cb) cb();
+  }
+
+  function renderSourceBox(label, pathStr) {
+    if (!pathStr) return "";
+    return `<div class="source-loc">
+      <span><strong>${esc(label)}：</strong>${esc(pathStr)}</span>
+      <button class="copy-btn" data-copy="${esc(pathStr)}">复制路径</button>
+    </div>`;
+  }
+
+  // -------------------------------------------------------------------------
+  // Right Detail Drawer (Coarse-to-Fine 3 Tabs)
+  // -------------------------------------------------------------------------
+  function selectNode(id) {
+    state.selectedId = id;
+    const entry = BY_ID.get(id);
+    if (!entry) return;
+    if (window.innerWidth <= 960 && !leftDrawer.classList.contains("collapsed")) {
+      leftDrawer.classList.add("collapsed");
+      document.getElementById("btnIndex").classList.remove("active");
+    }
+    rightDrawer.classList.remove("collapsed");
+    renderDetailHeader(entry);
+    renderDetailBody(entry);
+    indexBody.querySelectorAll(".cat-item").forEach(el => {
+      el.classList.toggle("selected", el.dataset.id === id);
+    });
+    requestRender();
+  }
+
+  function renderDetailHeader(entry) {
+    const k = entry.kind, d = entry.data;
+    let badge = DATA.meta.type_zh[k] || k;
+    let title = d.title || d.zh || d.id;
+    let en = d.en || "";
+    let aliases = "";
+
+    if (k === "card") {
+      badge = `${d.type_zh}${d.start_year ? " · " + d.start_year + (d.end_year && d.end_year !== d.start_year ? "–" + d.end_year : "") : ""}`;
+      aliases = (d.aliases || []).join(" / ");
+    } else if (k === "debate") {
+      badge = `学术争鸣 · ${d.era}`;
+    } else if (k === "era") {
+      badge = `历史分期 · ${d.span}`;
+    } else if (k === "domain") {
+      badge = d.count_label;
+    } else if (k === "timeline") {
+      badge = `编年事件 L${d.level} · ${d.display_date || d.date_ns} (${d.era})`;
+    } else if (k === "scholar") {
+      badge = `学者 / 档案 · ${d.claim_count} 论断 · ${d.reading_notes.length} 札记`;
+      aliases = (d.aliases || []).join(" / ");
+    } else if (k === "claim") {
+      const sch = BY_ID.get(d.scholar);
+      badge = `${d.tier}级论断 · ${d.year}`;
+      title = `${sch ? sch.data.title : d.scholar}（${d.year}）：${d.short_title}`;
+      en = d.work;
+    } else if (k === "genealogy") {
+      badge = `概念谱系 #${d.num}`;
+      title = d.zh;
+    } else if (k === "dataset") {
+      badge = `定量数据 · 观测 ${d.obs_period || ""} · ${d.row_count} 行`;
+    } else if (k === "reading_note") {
+      badge = `${d.kind === "web-brief" ? "外网简报" : "精读札记"} · ${d.tier}级${d.year ? " · " + d.year : ""}`;
+    }
+
+    const canFocus = k !== "domain" && k !== "reading_note";
+    const canDrill = ["era", "debate", "domain", "card"].includes(k);
+
+    detailHeader.innerHTML = `
+      <div class="detail-meta-row">
+        <span class="detail-badge">${esc(badge)}</span>
+        <button class="detail-close" id="btnCloseDetail" title="关闭详情 (Esc)">×</button>
+      </div>
+      <h2 class="detail-title">${esc(title)}</h2>
+      ${en ? `<div class="detail-en">${esc(en)}</div>` : ""}
+      ${aliases ? `<div class="detail-aliases">别名：${esc(aliases)}</div>` : ""}
+      <div class="detail-actions">
+        ${canFocus ? `<button class="btn ${state.focusNodeId === d.id ? "active" : ""}" id="btnActFocus">${state.focusNodeId === d.id ? "退出聚焦" : "只看关联节点"}</button>` : ""}
+        ${canDrill ? `<button class="btn" id="btnActDrill">展开下层</button>` : ""}
+        <button class="btn" id="btnActCenter">居中定位</button>
+      </div>
+    `;
+    document.getElementById("btnCloseDetail").onclick = () => {
+      rightDrawer.classList.add("collapsed");
+      state.selectedId = null;
+      requestRender();
+    };
+    const bf = document.getElementById("btnActFocus");
+    if (bf) bf.onclick = () => {
+      state.focusNodeId = state.focusNodeId === d.id ? null : d.id;
+      buildGraph();
+      renderDetailHeader(entry);
+    };
+    const bd = document.getElementById("btnActDrill");
+    if (bd) bd.onclick = () => drillDown(d.id);
+    document.getElementById("btnActCenter").onclick = () => {
+      if (!state.nodeMap.has(d.id)) jumpToNode(d.id);
+      else centerOnNode(d.id);
+    };
+  }
+
+  function renderDetailBody(entry) {
+    const k = entry.kind, d = entry.data, tab = state.detailTab;
+    let html = "";
+
+    if (tab === "overview") {
+      html += renderOverviewTab(k, d);
+    } else if (tab === "relations") {
+      html += renderRelationsTab(k, d);
+    } else {
+      html += renderDetailsTab(k, d);
+    }
+
+    detailBody.innerHTML = html;
+    detailBody.querySelectorAll("[data-jump]").forEach(el => {
+      el.onclick = () => jumpToNode(el.dataset.jump);
+    });
+    detailBody.querySelectorAll("[data-evjump]").forEach(el => {
+      el.onclick = (ev) => { ev.stopPropagation(); jumpToNode(el.dataset.evjump); };
+    });
+    detailBody.querySelectorAll("[data-copy]").forEach(el => {
+      el.onclick = (ev) => { ev.stopPropagation(); copyText(el.dataset.copy, el); };
+    });
+    detailBody.querySelectorAll("[data-expand-key]").forEach(el => {
+      el.onclick = () => {
+        const key = el.dataset.expandKey;
+        if (state.expandedLists.has(key)) state.expandedLists.delete(key);
+        else state.expandedLists.add(key);
+        renderDetailBody(entry);
+      };
+    });
+    detailBody.querySelectorAll("[data-drill-l4]").forEach(el => {
+      el.onclick = () => {
+        pushNavState();
+        state.focusNodeId = null;
+        state.l4Debate = el.dataset.drillL4;
+        setLevel(4);
+      };
+    });
+  }
+
+  function renderJumpTags(ids, emptyText = "无") {
+    if (!ids || !ids.length) return `<p class="prose" style="color:var(--text-muted)">${emptyText}</p>`;
+    return `<div class="tag-row">` + ids.map(id =>
+      `<span class="tag clickable" data-jump="${esc(id)}">${esc(getTitle(id))}</span>`
+    ).join("") + `</div>`;
+  }
+
+  function renderOverviewTab(k, d) {
+    let html = "";
+    if (k === "card") {
+      html += `<div class="sec-title">摘要</div><p class="prose">${esc(d.t1)}</p>`;
+      if (d.t21.length) {
+        html += `<div class="sec-title">演变过程</div><ul class="bullet-list">` +
+          d.t21.map(x => `<li>${esc(x)}</li>`).join("") + `</ul>`;
+      }
+      if (d.t23.length) {
+        html += `<div class="sec-title">学界观点</div><ul class="bullet-list">` +
+          d.t23.map(x => `<li>${esc(x)}</li>`).join("") + `</ul>`;
+      }
+      if (d.perspectives.length) {
+        html += `<div class="sec-title">相关理论视角</div><div class="tag-row">` +
+          d.perspectives.map(p => `<span class="tag">${esc(DATA.meta.perspective_zh[p] || p)}</span>`).join("") + `</div>`;
+      }
+      html += `<div class="sec-title">相关学术争鸣</div>` + renderJumpTags(d.debates_ref);
+      html += `<div class="sec-title">本地文件与说明</div>` + renderSourceBox("实体档案", d.path) +
+        `<p class="prose" style="color:var(--text-sub);font-size:12.5px;">此处仅显示摘要与索引；完整考证请查本地文件，也可切换上方“关联关系”或“详细资料”查看事件和论断。</p>`;
+    } else if (k === "debate") {
+      html += `<div class="sec-title">核心分歧</div><p class="prose">${esc(d.t1)}</p>`;
+      html += `<div class="sec-title">相关概念与事件（${d.core_cards.length}）</div>` + renderJumpTags(d.core_cards);
+      const clms = DEBATE_CLAIMS.get(d.id) || [];
+      html += `<div class="sec-title">相关论断</div>
+        <p class="prose">这一争鸣下收录 <strong>${clms.length}</strong> 条带原文出处的论断。</p>
+        <button class="btn" data-drill-l4="${esc(d.id)}">在“4 观点交锋”中查看全部论断 →</button>`;
+    } else if (k === "era") {
+      html += `<div class="sec-title">主要史实与变化</div><p class="prose">${esc(d.anchors)}</p>`;
+      html += `<div class="sec-title">争议焦点与证据边界</div><p class="prose">${esc(d.boundary)}</p>`;
+      const tls = DATA.timeline.filter(t => t.era === d.id);
+      const activeCards = DATA.cards.filter(c => (c.eras || []).includes(d.id)).map(c => c.id);
+      html += `<div class="sec-title">本时期包含 ${tls.length} 条事件与 ${activeCards.length} 个主要条目</div>` + renderJumpTags(activeCards);
+    } else if (k === "domain") {
+      html += `<div class="sec-title">板块说明</div><p class="prose">${esc(d.summary)}</p>`;
+      const memberIds = [];
+      if (d.types.includes("scholar")) DATA.scholars.slice(0, 20).forEach(s => memberIds.push(s.id));
+      else if (d.types.includes("genealogy")) DATA.datasets.forEach(ds => memberIds.push(ds.id));
+      else DATA.cards.filter(c => d.types.includes(c.type)).forEach(c => memberIds.push(c.id));
+      html += `<div class="sec-title">代表条目（点击跳转）</div>` + renderJumpTags(memberIds);
+    } else if (k === "timeline") {
+      const PREC_ZH = { year: "按年", month: "按月", day: "按日" };
+      html += `<div class="sec-title">时间与摘要</div>`;
+      html += `<p class="prose" style="color:var(--text-sub);font-size:12.5px;">时间：<strong>${esc(d.display_date || d.date_ns)}</strong>（记录精度：${esc(PREC_ZH[d.precision] || d.precision)}；排序基准：<code>${esc(d.date_ns)}</code>）</p>`;
+      html += `<p class="prose">${esc(d.summary)}</p>`;
+      html += `<div class="sec-title">相关人物与条目</div>` + renderJumpTags([...d.actors, ...d.cards]);
+      html += `<div class="sec-title">相关争鸣</div>` + renderJumpTags(d.debates);
+      html += `<div class="sec-title">出处与档案路径（${d.sources.length}）</div>`;
+      if (d.sources.length) {
+        d.sources.forEach(s => {
+          const jumpId = s.ref_id || (s.rn_id && BY_ID.has(s.rn_id) ? s.rn_id : "");
+          const jumpLbl = s.ref_id ? "查看论断" : (s.rn_id ? "查看札记" : "");
+          html += `<div class="source-loc">
+            <span>${esc(s.raw)}</span>
+            <span style="display:inline-flex;gap:4px;flex-shrink:0;">
+              ${jumpId ? `<button class="copy-btn" data-jump="${esc(jumpId)}">${esc(jumpLbl)}</button>` : ""}
+              <button class="copy-btn" data-copy="${esc(s.raw)}">复制出处</button>
+            </span>
+          </div>`;
+        });
+      } else {
+        html += `<p class="prose" style="color:var(--text-muted)">该事件暂未附外部出处。</p>`;
+      }
+    } else if (k === "scholar") {
+      html += `<div class="sec-title">简介</div><p class="prose">${esc(d.t1)}</p>`;
+      if (d.traditions_zh.length) {
+        html += `<div class="sec-title">研究取向</div><div class="tag-row">` +
+          d.traditions_zh.map(t => `<span class="tag">${esc(t)}</span>`).join("") + `</div>`;
+      }
+      html += `<div class="sec-title">主要研究主题</div>` + renderJumpTags(d.top_cards);
+      html += `<div class="sec-title">参与争鸣</div>` + renderJumpTags(d.debates);
+    } else if (k === "claim") {
+      html += `<div class="sec-title">主要观点</div><p class="prose">${esc(d.thesis)}</p>`;
+      if (d.quote) html += `<div class="sec-title">原文摘引</div><div class="quote-box">${esc(d.quote)}</div>`;
+      html += `<div class="sec-title">原典页码与文件路径</div>`;
+      if (d.pages) html += `<p class="prose" style="color:var(--text-sub);font-size:13px;">页码：<code>${esc(d.pages)}</code></p>`;
+      if (d.local_source_path) html += renderSourceBox("原典章节", d.local_source_path);
+      html += renderSourceBox("论断文件", d.path);
+      html += `<div class="sec-title">所属学者与争鸣</div>` + renderJumpTags([d.scholar, d.debate].filter(Boolean));
+      html += `<div class="sec-title">涉及条目</div>` + renderJumpTags(d.targets);
+    } else if (k === "genealogy") {
+      html += `<div class="sec-title">术语对照</div><p class="prose"><strong>${esc(d.zh)}</strong><br><span style="color:var(--text-sub)">${esc(d.en)}</span></p>`;
+      if (d.pitfall) html += `<div class="sec-title">常见误读与辨析</div><div class="warn-box">${esc(d.pitfall)}</div>`;
+      html += `<div class="sec-title">对应条目</div>` + renderJumpTags(d.cards);
+      html += `<div class="sec-title">相关争鸣</div>` + renderJumpTags(d.debates);
+    } else if (k === "dataset") {
+      html += `<div class="sec-title">观测范围与统计口径</div>
+        <p class="prose"><strong>观测时期：</strong>${esc(d.obs_period || "见表")}<br><strong>文献出版年：</strong>${esc(d.pub_years || "见表")}</p>
+        <p class="prose">${esc(d.note)}</p>`;
+      html += `<div class="sec-title">相关条目与争鸣</div>` + renderJumpTags([...d.cards, ...d.debates]);
+    } else if (k === "reading_note") {
+      html += `<div class="sec-title">文献信息</div>
+        <p class="prose"><strong>标题：</strong>${esc(d.title)}<br><strong>信源等级：</strong>${esc(d.tier)}级${d.year ? `<br><strong>出版年代：</strong>${esc(d.year)}` : ""}</p>`;
+      if (d.scholar) html += `<div class="sec-title">对应学者 / 档案源</div>` + renderJumpTags([d.scholar]);
+      html += `<div class="sec-title">本地路径</div>` + renderSourceBox("札记文件", d.path) +
+        `<p class="prose" style="color:var(--text-sub);font-size:12.5px;">此处仅显示目录信息；复制路径后可在本地打开完整札记。</p>`;
+    }
+    return html;
+  }
+
+  function shortEvidenceLabel(evId) {
+    const e = BY_ID.get(evId);
+    if (!e) return evId;
+    if (e.kind === "debate") {
+      return `争鸣：${e.data.title.split("：")[0]}`;
+    }
+    if (e.kind === "claim") {
+      const sch = BY_ID.get(e.data.scholar);
+      const sName = shortScholarName(sch ? sch.data : null) || e.data.scholar;
+      const st = e.data.short_title || "";
+      const trunc = st.length > 16 ? st.slice(0, 15) + "…" : st;
+      return `论断：${sName}(${e.data.year}) ${trunc}`;
+    }
+    return getTitle(evId);
+  }
+
+  function renderRelationsTab(k, d) {
+    let html = "";
+    if (k === "card") {
+      const edges = CARD_EDGES.get(d.id) || [];
+      html += `<div class="sec-title">关联关系（${edges.length} 条）</div>`;
+      if (!edges.length) return html + `<p class="prose" style="color:var(--text-muted)">暂无直接关联关系。</p>`;
+      edges.forEach(({ dir, edge, peer }) => {
+        const arrow = dir === "out" ? "→ 指向" : "← 来自";
+        const evList = edge.evidence || [];
+        const evHtml = evList.length ? `<div class="tag-row" style="margin-top:4px;">` + evList.map(evId =>
+          BY_ID.has(evId)
+            ? `<span class="tag clickable" data-evjump="${esc(evId)}" title="${esc(evId)}">${esc(shortEvidenceLabel(evId))}</span>`
+            : `<span class="tag" data-copy="${esc(evId)}">${esc(evId)}</span>`
+        ).join("") + `</div>` : "";
+        html += `<div class="rel-card" data-jump="${esc(peer)}">
+          <div class="rel-card-hd">
+            <span class="rel-type">${arrow} · ${esc(edge.relation_zh)}</span>
+            <span class="rel-period">${esc(edge.period)}</span>
+          </div>
+          <div class="rel-target">${esc(getTitle(peer))}</div>
+          <div class="rel-digest">${esc(edge.digest)}</div>
+          ${evHtml}
+        </div>`;
+      });
+    } else if (k === "claim") {
+      const inc = CLAIM_IN_ATTACKS.get(d.id) || { supports: [], rebuts: [], qualifies: [] };
+      const groups = [
+        ["本论断支持", d.supports, "#4A7856"],
+        ["本论断反驳", d.rebuts, "#A63F33"],
+        ["本论断限定", d.qualifies, "#9E7530"],
+        ["被以下论断支持", inc.supports, "#4A7856"],
+        ["被以下论断反驳", inc.rebuts, "#A63F33"],
+        ["被以下论断限定", inc.qualifies, "#9E7530"]
+      ];
+      let any = false;
+      groups.forEach(([title, ids, col]) => {
+        if (!ids.length) return;
+        any = true;
+        html += `<div class="sec-title" style="color:${col}">${title}（${ids.length}）</div>`;
+        ids.forEach(tid => {
+          const tc = BY_ID.get(tid);
+          if (!tc) return;
+          if (tc.kind === "scholar") {
+            html += `<div class="rel-card" data-jump="${esc(tid)}">
+              <div class="rel-card-hd">
+                <span class="rel-target" style="margin:0">${esc(tc.data.title)}</span>
+                <span class="detail-badge">讨论对象</span>
+              </div>
+              <div class="rel-digest">${esc(tc.data.t1)}</div>
+            </div>`;
+            return;
+          }
+          const sch = BY_ID.get(tc.data.scholar);
+          html += `<div class="rel-card" data-jump="${esc(tid)}">
+            <div class="rel-card-hd">
+              <span class="rel-target" style="margin:0">${esc(sch ? sch.data.title : "")}（${tc.data.year}）</span>
+              <span class="tier-pill tier-${tc.data.tier}">${tc.data.tier}级</span>
+            </div>
+            <div class="rel-digest">${esc(tc.data.short_title)}</div>
+          </div>`;
+        });
+      });
+      if (!any) html += `<p class="prose" style="color:var(--text-muted)">该论断暂无关联的支持、反驳或限定记录。</p>`;
+    } else {
+      const nbs = [...getUniversalNeighbors(d.id)].filter(x => x !== d.id);
+      html += `<div class="sec-title">直接关联条目（${nbs.length}）</div>` + renderJumpTags(nbs);
+    }
+    return html;
+  }
+
+  function renderDetailsTab(k, d) {
+    let html = "";
+    if (k === "card") {
+      const tls = [...(CARD_TIMELINE.get(d.id) || [])].sort((a, b) => (a.date_ns || "").localeCompare(b.date_ns || ""));
+      const gens = CARD_GENEALOGY.get(d.id) || [];
+      const dss = CARD_DATASETS.get(d.id) || [];
+      const clms = [...(CARD_CLAIMS.get(d.id) || [])].sort((a, b) => (a.year - b.year) || a.tier.localeCompare(b.tier));
+
+      if (tls.length) {
+        const tlKey = `tl:${d.id}`;
+        const showAllTl = state.expandedLists.has(tlKey);
+        const tlVis = showAllTl ? tls : tls.slice(0, 25);
+        html += `<div class="sec-title">相关历史事件（${tls.length}，按时间升序）</div>`;
+        tlVis.forEach(t => {
+          html += `<div class="rel-card" data-jump="${esc(t.id)}">
+            <div class="rel-card-hd"><span class="rel-type">${esc(t.display_date || t.date_ns)}</span><span class="rel-period">L${t.level} · ${t.era}</span></div>
+            <div class="rel-target">${esc(t.title)}</div>
+            <div class="rel-digest">${esc(t.summary)}</div>
+          </div>`;
+        });
+        if (tls.length > 25) {
+          html += `<button class="list-more-btn" data-expand-key="${esc(tlKey)}">${showAllTl ? "收起事件列表" : `展开全部事件（共 ${tls.length} 条）`}</button>`;
+        }
+      }
+      if (gens.length) {
+        html += `<div class="sec-title">相关概念谱系（${gens.length}）</div>`;
+        gens.forEach(g => {
+          html += `<div class="rel-card" data-jump="${esc(g.id)}">
+            <div class="rel-target">${esc(g.zh)}</div>
+            <div class="rel-digest">${esc(g.pitfall || g.en)}</div>
+          </div>`;
+        });
+      }
+      if (dss.length) {
+        html += `<div class="sec-title">相关定量数据表（${dss.length}）</div>` + renderJumpTags(dss.map(x => x.id));
+      }
+      if (clms.length) {
+        const clKey = `clm:${d.id}`;
+        const showAllClm = state.expandedLists.has(clKey);
+        const clmVis = showAllClm ? clms : clms.slice(0, 25);
+        html += `<div class="sec-title">相关学者论断（${clms.length}，按年代升序）</div>`;
+        clmVis.forEach(cl => {
+          const sch = BY_ID.get(cl.scholar);
+          html += `<div class="rel-card" data-jump="${esc(cl.id)}">
+            <div class="rel-card-hd"><span class="rel-type">${esc(sch ? sch.data.title : "")} (${cl.year})</span><span class="tier-pill tier-${cl.tier}">${cl.tier}级</span></div>
+            <div class="rel-digest">${esc(cl.short_title)}</div>
+          </div>`;
+        });
+        if (clms.length > 25) {
+          html += `<button class="list-more-btn" data-expand-key="${esc(clKey)}">${showAllClm ? "收起论断列表" : `展开全部论断（共 ${clms.length} 条）`}</button>`;
+        }
+      }
+    } else if (k === "debate") {
+      html += `<div class="sec-title">各学派立场对照（${d.positions.length}）</div>`;
+      d.positions.forEach(p => {
+        html += `<div class="rel-card" style="cursor:default">
+          <div class="rel-target">${esc(p.school)}</div>
+          <div class="rel-period" style="margin-bottom:4px;">代表：${esc(p.representative)}</div>
+          <div class="rel-digest" style="color:var(--text-main);margin-bottom:4px;">${esc(p.summary)}</div>
+          <div class="rel-digest">盲区：${esc(p.blindspots)}</div>
+          ${p.claims.length ? `<div class="tag-row" style="margin-top:5px;">${p.claims.map(cid => `<span class="tag clickable" data-jump="${esc(cid)}">${esc(getTitle(cid))}</span>`).join("")}</div>` : ""}
+        </div>`;
+      });
+    } else if (k === "era") {
+      const tls = [...DATA.timeline.filter(t => t.era === d.id)].sort((a, b) => (a.date_ns || "").localeCompare(b.date_ns || ""));
+      html += `<div class="sec-title">本时期事件编年（${tls.length} 条）</div>`;
+      tls.forEach(t => {
+        html += `<div class="rel-card" data-jump="${esc(t.id)}">
+          <div class="rel-card-hd"><span class="rel-type">${esc(t.display_date || t.date_ns)}</span><span class="rel-period">L${t.level}</span></div>
+          <div class="rel-target">${esc(t.title)}</div>
+          <div class="rel-digest">${esc(t.summary)}</div>
+        </div>`;
+      });
+    } else if (k === "scholar") {
+      if (d.reading_notes.length) {
+        html += `<div class="sec-title">精读札记与简报（${d.reading_notes.length} 篇）</div>`;
+        d.reading_notes.forEach(rid => {
+          const rn = RN_BY_ID.get(rid);
+          if (!rn) return;
+          html += `<div class="rel-card" data-jump="${esc(rn.id)}">
+            <div class="rel-card-hd"><span class="rel-type">${esc(rn.year || "未知年份")}</span><span class="tier-pill tier-${rn.tier}">${esc(rn.tier)}级</span></div>
+            <div class="rel-target">${esc(rn.title)}</div>
+            <div class="source-loc" style="margin:4px 0 0 0;">
+              <span>${esc(rn.path)}</span>
+              <button class="copy-btn" data-copy="${esc(rn.path)}">复制路径</button>
+            </div>
+          </div>`;
+        });
+      }
+      html += `<div class="sec-title">名下论断（${d.claims.length} 条）</div>`;
+      d.claims.forEach(cid => {
+        const cl = BY_ID.get(cid);
+        if (!cl) return;
+        html += `<div class="rel-card" data-jump="${esc(cid)}">
+          <div class="rel-card-hd"><span class="rel-type">${cl.data.year} · ${esc(cl.data.work)}</span><span class="tier-pill tier-${cl.data.tier}">${cl.data.tier}级</span></div>
+          <div class="rel-target">${esc(cl.data.short_title)}</div>
+          <div class="rel-digest">${esc(cl.data.thesis.slice(0, 140))}…</div>
+        </div>`;
+      });
+    } else if (k === "genealogy") {
+      if (d.drift_items && d.drift_items.length) {
+        html += `<div class="sec-title">不同时期 / 立场下的语义演变</div>
+          <div class="mini-table-wrap"><table class="mini-table">
+            <thead><tr><th>语境 / 立场</th><th>语义界定</th></tr></thead>
+            <tbody>` +
+              d.drift_items.map(it => `<tr><td><strong>${esc(it.label)}</strong></td><td>${esc(it.body)}</td></tr>`).join("") +
+            `</tbody>
+          </table></div>`;
+      } else {
+        html += `<p class="prose" style="color:var(--text-muted)">概览中已列出本词条的基本释义与关联条目。</p>`;
+      }
+    } else if (k === "dataset") {
+      d.subtables.forEach(st => {
+        if (st.subtitle) html += `<div class="sec-title">${esc(st.subtitle)}</div>`;
+        html += `<div class="mini-table-wrap"><table class="mini-table"><thead><tr>` +
+          st.headers.map(h => `<th>${esc(h)}</th>`).join("") + `</tr></thead><tbody>` +
+          st.rows.map(r => `<tr>` + r.map(cell => `<td>${esc(cell)}</td>`).join("") + `</tr>`).join("") +
+          `</tbody></table></div>`;
+      });
+    } else {
+      html += renderOverviewTab(k, d);
+    }
+    return html;
+  }
+
+  // -------------------------------------------------------------------------
+  // Left Directory Drawer
+  // -------------------------------------------------------------------------
+  function buildIndexDrawer() {
+    const groups = [
+      { title: "历史分期（含 1663–1750 前史）", items: DATA.eras.map(e => ({ id: e.id, name: `${e.id} · ${e.title}`, meta: e.span })), open: true },
+      { title: "五个主要学术争鸣", items: DATA.debates.map(d => ({ id: d.id, name: d.title.split("：")[0], meta: d.era })), open: true },
+      { title: "概念与理论模型", items: DATA.cards.filter(c => cardGroup(c.type) === "concept").map(c => ({ id: c.id, name: c.title, meta: c.type_zh })) },
+      { title: "历史事件与比较案例", items: DATA.cards.filter(c => cardGroup(c.type) === "eventcase").map(c => ({ id: c.id, name: c.title, meta: String(c.start_year || "") })) },
+      { title: "人物·行会·机构·地区", items: DATA.cards.filter(c => cardGroup(c.type) === "actor").map(c => ({ id: c.id, name: c.title, meta: c.type_zh })) },
+      { title: "法律与政策", items: DATA.cards.filter(c => cardGroup(c.type) === "policy").map(c => ({ id: c.id, name: c.title, meta: String(c.start_year || "") })) },
+      { title: "编年事件索引", items: DATA.timeline.map(t => ({ id: t.id, name: t.title, meta: t.display_date || t.date_ns })) },
+      { title: "学者与档案源", items: [...DATA.scholars].sort((a, b) => b.claim_count - a.claim_count).map(s => ({ id: s.id, name: s.title, meta: `${s.claim_count} 论断` })) },
+      { title: "精读札记与外网简报", items: DATA.reading_notes.map(r => ({ id: r.id, name: r.title, meta: `${r.tier}·${r.year || ""}` })) },
+      { title: "概念谱系词条", items: DATA.genealogy.map(g => ({ id: g.id, name: g.zh, meta: `#${g.num}` })) },
+      { title: "定量数据表", items: DATA.datasets.map(ds => ({ id: ds.id, name: ds.title, meta: `${ds.row_count} 行` })) },
+      { title: "学者论断索引", items: DATA.claims.map(cl => {
+        const sch = BY_ID.get(cl.scholar);
+        return { id: cl.id, name: `${sch ? sch.data.title : ""}: ${cl.short_title}`, meta: `${cl.tier}·${cl.year}` };
+      }) }
+    ];
+
+    indexBody.innerHTML = groups.map(g => `
+      <div class="cat-block ${g.open ? "open" : ""}">
+        <div class="cat-hd" tabindex="0" role="button" aria-expanded="${g.open ? "true" : "false"}"><span>${esc(g.title)}</span><span class="cat-cnt">${g.items.length}</span></div>
+        <div class="cat-list">
+          ${g.items.map(it => `<div class="cat-item" tabindex="0" role="button" data-id="${esc(it.id)}">
+            <span class="cat-item-name">${esc(it.name)}</span>
+            <span class="cat-item-meta">${esc(it.meta)}</span>
+          </div>`).join("")}
+        </div>
+      </div>`).join("");
+
+    indexBody.querySelectorAll(".cat-hd").forEach(hd => {
+      const toggle = () => {
+        const open = hd.parentElement.classList.toggle("open");
+        hd.setAttribute("aria-expanded", open ? "true" : "false");
+      };
+      hd.onclick = toggle;
+      hd.onkeydown = (ev) => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); toggle(); } };
+    });
+    indexBody.querySelectorAll(".cat-item").forEach(it => {
+      it.onclick = () => jumpToNode(it.dataset.id);
+      it.onkeydown = (ev) => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); jumpToNode(it.dataset.id); } };
+    });
+  }
+
+  // -------------------------------------------------------------------------
+  // Ranked Global Search (incl. Reading Notes)
+  // -------------------------------------------------------------------------
+  const SEARCH_CORPUS = [];
+  DATA.eras.forEach(e => SEARCH_CORPUS.push({
+    id: e.id, group: "分期", rankBias: 30, title: `${e.id} · ${e.title}`,
+    aliases: e.id, sub: e.span, hay: `${e.id} ${e.title} ${e.span} ${e.anchors}`.toLowerCase()
+  }));
+  DATA.debates.forEach(d => SEARCH_CORPUS.push({
+    id: d.id, group: "争鸣", rankBias: 30, title: d.title,
+    aliases: d.id, sub: d.era, hay: `${d.id} ${d.title} ${d.t1}`.toLowerCase()
+  }));
+  DATA.cards.forEach(c => SEARCH_CORPUS.push({
+    id: c.id, group: c.type_zh, rankBias: 25, title: c.title,
+    aliases: `${c.en || ""} ${(c.aliases || []).join(" ")}`.toLowerCase(),
+    sub: c.en || c.t1, hay: `${c.id} ${c.title} ${c.en} ${(c.aliases || []).join(" ")} ${c.t1}`.toLowerCase()
+  }));
+  DATA.scholars.forEach(s => SEARCH_CORPUS.push({
+    id: s.id, group: "学者", rankBias: 22, title: s.title,
+    aliases: `${s.en || ""} ${(s.aliases || []).join(" ")}`.toLowerCase(),
+    sub: s.en || s.t1, hay: `${s.id} ${s.title} ${s.en} ${(s.aliases || []).join(" ")} ${s.t1}`.toLowerCase()
+  }));
+  DATA.timeline.forEach(t => SEARCH_CORPUS.push({
+    id: t.id, group: `事件 L${t.level}`, rankBias: 16, title: t.title,
+    aliases: t.display_date || t.date_ns, sub: `${t.display_date || t.date_ns} · ${t.summary}`,
+    hay: `${t.display_date || ""} ${t.date_ns} ${t.title} ${t.summary}`.toLowerCase()
+  }));
+  DATA.reading_notes.forEach(rn => {
+    const sName = rn.scholar && BY_ID.has(rn.scholar) ? BY_ID.get(rn.scholar).data.title : "";
+    SEARCH_CORPUS.push({
+      id: rn.id, group: rn.kind === "web-brief" ? "简报" : "札记", rankBias: 18, title: rn.title,
+      aliases: `${rn.id} ${sName}`.toLowerCase(),
+      sub: `${sName ? sName + " · " : ""}${rn.year || ""} · ${rn.path}`,
+      hay: `${rn.id} ${rn.title} ${sName} ${rn.year || ""} ${rn.path}`.toLowerCase()
+    });
+  });
+  DATA.genealogy.forEach(g => SEARCH_CORPUS.push({
+    id: g.id, group: "概念谱系", rankBias: 20, title: g.zh,
+    aliases: (g.en || "").toLowerCase(), sub: g.en, hay: `${g.zh} ${g.en} ${g.pitfall}`.toLowerCase()
+  }));
+  DATA.datasets.forEach(ds => SEARCH_CORPUS.push({
+    id: ds.id, group: "定量数据", rankBias: 18, title: ds.title,
+    aliases: (ds.obs_period || "").toLowerCase(), sub: `观测 ${ds.obs_period || ""} · ${ds.note}`,
+    hay: `${ds.title} ${ds.obs_period || ""} ${ds.pub_years || ""} ${ds.note}`.toLowerCase()
+  }));
+  DATA.claims.forEach(cl => {
+    const sch = BY_ID.get(cl.scholar);
+    const sName = sch ? sch.data.title : "";
+    SEARCH_CORPUS.push({
+      id: cl.id, group: `${cl.tier}级论断`, rankBias: 10,
+      title: `${sName}(${cl.year})：${cl.short_title}`,
+      aliases: `${cl.short_title} ${sName}`.toLowerCase(),
+      sub: cl.work, hay: `${cl.id} ${sName} ${cl.short_title} ${cl.work} ${cl.thesis}`.toLowerCase()
+    });
+  });
+
+  function scoreSearchItem(item, q) {
+    const tokens = q.split(/\s+/).filter(Boolean);
+    if (!tokens.length || !tokens.every(t => item.hay.includes(t))) return 0;
+    const tLow = item.title.toLowerCase();
+    const idLow = item.id.toLowerCase();
+    const aLow = item.aliases || "";
+    let sc = item.rankBias || 0;
+    if (tLow === q || idLow === q) sc += 220;
+    else if (tLow.startsWith(q)) sc += 140;
+    else if (tLow.includes(q)) sc += 80;
+    else if (tokens.every(t => tLow.includes(t))) sc += 45;
+    if (aLow.includes(q)) sc += 65;
+    else if (tokens.every(t => aLow.includes(t))) sc += 20;
+    if ((item.sub || "").toLowerCase().includes(q)) sc += 25;
+    return sc + 5;
+  }
+
+  function updateSearch() {
+    const q = searchInput.value.trim().toLowerCase();
+    if (!q) { searchDropdown.classList.remove("open"); return; }
+    const scored = [];
+    for (let i = 0; i < SEARCH_CORPUS.length; i++) {
+      const s = scoreSearchItem(SEARCH_CORPUS[i], q);
+      if (s > 0) scored.push({ item: SEARCH_CORPUS[i], score: s });
+    }
+    scored.sort((a, b) => b.score - a.score);
+    const hits = scored.slice(0, 40).map(x => x.item);
+    if (!hits.length) {
+      searchDropdown.innerHTML = `<div class="search-item"><div class="search-item-sub">没有找到匹配条目</div></div>`;
+      searchDropdown.classList.add("open");
+      return;
+    }
+    searchDropdown.innerHTML = hits.map(h => `
+      <div class="search-item" data-id="${esc(h.id)}">
+        <div class="search-item-top">
+          <span class="search-item-title">${esc(h.title)}</span>
+          <span class="search-item-tag">${esc(h.group)}</span>
+        </div>
+        <div class="search-item-sub">${esc(h.sub)}</div>
+      </div>`).join("");
+    searchDropdown.classList.add("open");
+    searchDropdown.querySelectorAll(".search-item[data-id]").forEach(el => {
+      el.onclick = () => {
+        searchDropdown.classList.remove("open");
+        jumpToNode(el.dataset.id);
+      };
+    });
+  }
+
+  searchInput.addEventListener("input", updateSearch);
+  searchInput.addEventListener("focus", () => { if (searchInput.value.trim()) updateSearch(); });
+  document.addEventListener("click", (ev) => {
+    if (!ev.target.closest(".search-wrap")) searchDropdown.classList.remove("open");
+  });
+
+  // -------------------------------------------------------------------------
+  // Top Buttons, Detail Tabs & Keyboard Shortcuts
+  // -------------------------------------------------------------------------
+  document.querySelectorAll(".level-tab").forEach(btn => {
+    btn.onclick = () => {
+      state.focusNodeId = null;
+      setLevel(Number(btn.dataset.level));
+    };
+  });
+
+  detailTabs.querySelectorAll(".detail-tab").forEach(btn => {
+    btn.onclick = () => {
+      state.detailTab = btn.dataset.tab;
+      detailTabs.querySelectorAll(".detail-tab").forEach(t => t.classList.toggle("active", t === btn));
+      if (state.selectedId && BY_ID.has(state.selectedId)) renderDetailBody(BY_ID.get(state.selectedId));
+    };
+  });
+
+  document.getElementById("btnIndex").onclick = () => {
+    const willOpen = leftDrawer.classList.contains("collapsed");
+    if (willOpen && window.innerWidth <= 960) {
+      rightDrawer.classList.add("collapsed");
+      state.selectedId = null;
+    }
+    leftDrawer.classList.toggle("collapsed");
+    document.getElementById("btnIndex").classList.toggle("active", !leftDrawer.classList.contains("collapsed"));
+    setTimeout(() => { resizeCanvas(); }, 20);
+  };
+  document.getElementById("btnCloseIndex").onclick = () => {
+    leftDrawer.classList.add("collapsed");
+    document.getElementById("btnIndex").classList.remove("active");
+    setTimeout(() => { resizeCanvas(); }, 20);
+  };
+  document.getElementById("btnReset").onclick = () => {
+    state.focusNodeId = null;
+    state.eraFilter = null;
+    state.navHistory = [];
+    buildGraph();
+  };
+  document.getElementById("btnFit").onclick = fitView;
+  document.getElementById("btnZoomIn").onclick = () => {
+    const rect = canvasWrap.getBoundingClientRect();
+    const cx = rect.width / 2, cy = rect.height / 2;
+    const wx = (cx - state.cam.x) / state.cam.scale, wy = (cy - state.cam.y) / state.cam.scale;
+    state.cam.scale = Math.min(3.5, state.cam.scale * 1.25);
+    state.cam.x = cx - wx * state.cam.scale;
+    state.cam.y = cy - wy * state.cam.scale;
+    requestRender();
+  };
+  document.getElementById("btnZoomOut").onclick = () => {
+    const rect = canvasWrap.getBoundingClientRect();
+    const cx = rect.width / 2, cy = rect.height / 2;
+    const wx = (cx - state.cam.x) / state.cam.scale, wy = (cy - state.cam.y) / state.cam.scale;
+    state.cam.scale = Math.max(0.15, state.cam.scale * 0.8);
+    state.cam.x = cx - wx * state.cam.scale;
+    state.cam.y = cy - wy * state.cam.scale;
+    requestRender();
+  };
+  document.getElementById("btnExport").onclick = () => {
+    const a = document.createElement("a");
+    a.download = `luddite-knowledge-graph-L${state.level}.png`;
+    a.href = canvas.toDataURL("image/png");
+    a.click();
+  };
+
+  window.addEventListener("keydown", (ev) => {
+    if (document.activeElement === searchInput) {
+      if (ev.key === "Escape") { searchInput.blur(); searchDropdown.classList.remove("open"); }
+      return;
+    }
+    if (ev.key === "/") { ev.preventDefault(); searchInput.focus(); }
+    else if (["1", "2", "3", "4"].includes(ev.key)) { state.focusNodeId = null; setLevel(Number(ev.key)); }
+    else if (ev.key === "0") fitView();
+    else if (ev.key === "Escape") {
+      if (state.focusNodeId) { state.focusNodeId = null; buildGraph(); }
+      else { rightDrawer.classList.add("collapsed"); state.selectedId = null; requestRender(); }
+    }
+  });
+
+  window.addEventListener("resize", () => { resizeCanvas(); });
+
+  // -------------------------------------------------------------------------
+  // Init
+  // -------------------------------------------------------------------------
+  resizeCanvas();
+  buildIndexDrawer();
+  setLevel(1);
+  requestRender();
+})();
+</script>
+</body>
+</html>
+"""
+
+
+def main() -> int:
+    payload, stats = build_payload()
+    json_str = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    html_out = HTML_TEMPLATE.replace("__KB_GRAPH_DATA__", json_str)
+    OUT_HTML.write_text(html_out, encoding="utf-8")
+
+    print("=== Knowledge Graph Built ===")
+    for k, v in stats.items():
+        print(f"  {k:24s}: {v}")
+    size_kb = OUT_HTML.stat().st_size / 1024
+    print(f"  output_file             : {OUT_HTML} ({size_kb:.1f} KB)")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
