@@ -29,8 +29,8 @@
 | 19 | `ch19_13_repression.md` | 13 REPRESSION | `epub:text/part0024.html` | `206` | `28799` |
 | 20 | `ch20_14_australia.md` | 14 AUSTRALIA | `epub:text/part0025.html` | `241` | `40129` |
 | 21 | `ch21_15_aftermath.md` | 15 AFTERMATH | `epub:text/part0026.html` | `708` | `55254` |
-| 22 | `ch22_appendix_i_distribution_of_disturbances.md` | APPENDIX I DISTRIBUTION OF DISTURBANCES BY COUNTIES | `epub:text/part0027.html` | `9` | `328` |
-| 23 | `ch23_appendix_ii_summary_of_repression.md` | APPENDIX II SUMMARY OF REPRESSION | `epub:text/part0028.html` | `9` | `291` |
+| 22 | `ch22_appendix_i_distribution_of_disturbances.md` | APPENDIX I DISTRIBUTION OF DISTURBANCES BY COUNTIES (pp. 304-305) | `epub:text/part0027.html` | `49` | `4553` |
+| 23 | `ch23_appendix_ii_summary_of_repression.md` | APPENDIX II SUMMARY OF REPRESSION (pp. 308-309) | `epub:text/part0028.html` | `45` | `2752` |
 | 24 | `ch24_appendix_iii_table_of_incidents.md` | APPENDIX III TABLE OF INCIDENTS | `epub:text/part0029.html` | `27` | `864` |
 | 25 | `ch25_appendix_iv_the_problem_of_the_threshing.md` | APPENDIX IV THE PROBLEM OF THE THRESHING MACHINE | `epub:text/part0030.html` | `263` | `20921` |
 | 26 | `ch26_select_bibliography_i_manuscript_sources.md` | SELECT BIBLIOGRAPHY I. MANUSCRIPT SOURCES | `epub:text/part0031.html` | `264` | `10233` |

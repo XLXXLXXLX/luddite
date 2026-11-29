@@ -1,6 +1,6 @@
 # 卢德运动与卢德主义：已规整馆藏文献总目录（`LITERATURE_CATALOG`）
 
-> 统计截至 `2026-11-27`（新增 Batch J 好莱坞编剧工会 WGA 与演员工会 SAG-AFTRA 专项 35 个文献目录——含 7 部专著、5 篇论文/口述史及 23 份一手集体协议、章程、财报与官方指南/OCR 三折页）：全库共规整 **158 个文献目录**，**158/158 部（100%）均可直接供 `close-reader` 整章顺读**（已接入 `kb.py locate-chapters` FTS5 章节雷达），**0 部 `needs_ocr` 隔离件**。
+> 统计截至 `2026-11-28`（新增 Wave 18–20 程序员劳动过程、AI 编码转型专项及霍布斯鲍姆全集补齐/生活水平大辩论专项）：全库共规整 **198 个文献目录**，**198/198 部（100%）均可直接供 `close-reader` 整章顺读**（已接入 `kb.py locate-chapters` FTS5 章节雷达），**0 部 `needs_ocr` 隔离件**。
 
 ---
 
@@ -37,9 +37,9 @@
 
 ---
 
-## 二、学术专著与古典政治经济学/管理学原典（`sources/monographs/`，104 部，全部可精读）
+## 二、学术专著与古典政治经济学/管理学原典（`sources/monographs/`，124 部，全部可精读）
 
-### 2.1 可直接精读专著与原典（104 部）
+### 2.1 可直接精读专著与原典（124 部）
 
 | Slug | 著者 | 书名 | 信源级 | 章节数 | 字符数 | 核心议题标签 |
 | :--- | :--- | :--- | :---: | ---: | ---: | :--- |
@@ -147,10 +147,28 @@
 | `horne_2001_class_struggle_in_hollywood` | Gerald Horne | *Class Struggle in Hollywood, 1930–1950: Moguls, Mobsters, Stars, Reds, & Trade Unionists* (UT Press, 2001) | `A级` | 17 | 846,240 | 好莱坞工会大战（CSU vs IATSE）、SAG 与冷战黑名单重组 |
 | `segrave_2009_film_actors_organize` | Kerry Segrave | *Film Actors Organize: Union Formation Efforts in America, 1912–1937* (McFarland, 2009) | `A级` | 16 | 531,292 | 1912–1937 电影演员早期组建尝试与 1933 SAG 创立突围 |
 | `littleton_2012_tv_on_strike` | Cynthia Littleton | *TV on Strike: Why Hollywood Went to War over the Internet* (Syracuse UP, 2012) | `B级` | 4 | 660,945 | 2007–2008 WGA 百日罢工、新媒体重播权谈判与好莱坞罢工纪实 |
+| `kraft_1977_programmers_and_managers` | Philip Kraft | *Programmers and Managers: The Routinization of Computer Programming in the United States* (Springer-Verlag, 1977) | `A级` | 6 | 306,703 | 软件劳动过程奠基作、结构化编程、主程序员团队与巴贝奇式拆解 |
+| `greenbaum_1979_in_the_name_of_efficiency` | Joan M. Greenbaum | *In the Name of Efficiency: Management Theory and Shopfloor Practice in Data-Processing Work* (Temple UP, 1979) | `A级` | 10 | 432,254 | 数据处理车间泰罗制、OS/360 分工标准化与机房程序员非正式抵抗 |
+| `greenbaum_2004_windows_on_the_workplace` | Joan M. Greenbaum | *Windows on the Workplace: Technology, Jobs, and the Organization of Office Work* (2nd ed., Monthly Review Press, 2004) | `A级` | 8 | 383,699 | 办公室电算化再造、弹性团队化、外包与脑力劳动强度升级 |
+| `ensmenger_2010_computer_boys_take_over` | Nathan L. Ensmenger | *The Computer Boys Take Over: Computers, Programmers, and the Politics of Technical Expertise* (MIT Press, 2010) | `A级` | 17 | 771,855 | 编程性别男性化、“黑魔法”手艺自主、1968 北约软件危机与常规化边界 |
+| `amrute_2016_encoding_race_encoding_class` | Sareeta Amrute | *Encoding Race, Encoding Class: Indian IT Workers in Berlin* (Duke UP, 2016) | `A级` | 12 | 702,131 | 跨国签证程序员民族志、种族化认知劳动与跨国架构/编码等级 |
+| `shestakofsky_2024_behind_the_startup` | Benjamin Shestakofsky | *Behind the Startup: How Venture Capital Shapes Work, Innovation, and Inequality* (UC Press, 2024) | `A级` | 6 | 742,781 | 风投估值周期、硅谷工程师特权与马尼拉/本土计算补足劳动共生分化 |
+| `brooks_1995_mythical_man_month` | Frederick P. Brooks Jr. | *The Mythical Man-Month: Essays on Software Engineering, Anniversary Edition* (Addison-Wesley, 1975/1995) | `A级` | 7 | 438,138 | 布鲁克斯法则、外科手术团队概念完整性与《没有银弹》本质/偶发复杂性 |
+| `forsgren_humble_kim_2018_accelerate` | Nicole Forsgren, Jez Humble & Gene Kim | *Accelerate: The Science of Lean Software and DevOps* (IT Revolution, 2018) | `A级` | 35 | 382,842 | DORA 四大核心指标、小批量交付、Westrum 文化与反代码行数绩效考核 |
+| `kim_yegge_2025_vibe_coding` | Gene Kim & Steve Yegge | *Vibe Coding: Building Production-Grade Software With GenAI, Chat, Agents, and Beyond* (IT Revolution, 2025) | `B级` | 37 | 686,788 | 面向聊天编程（CHOP）/氛围编程、行政总厨智能体编排与上下文腐败风险 |
+| `hobsbawm_1998_uncommon_people` | Eric J. Hobsbawm | *Uncommon People: Resistance, Rebellion and Jazz* (The New Press, 1998) | `A级` | 15 | 950,985 | 劳工与底层反抗史论文集终卷：暴力规则、五一节发明、农民占田与普通人集体行动 |
+| `hobsbawm_1973_revolutionaries` | Eric J. Hobsbawm | *Revolutionaries: Contemporary Essays* (1973 / New Press 2001，原生 EPUB) | `A级` | 33 | 698,718 | 英国激进传统与未发革命之谜、无政府工团主义批判、列宁工人贵族论与《城市与起义》空间政治 |
+| `hobsbawm_1997_on_history` | Eric J. Hobsbawm | *On History* (The New Press, 1997/1998) | `A级` | 13 | 798,394 | 自下而上的历史方法论、总体社会史、历史学家与新古典经济学家商榷 |
+| `hobsbawm_2002_interesting_times` | Eric J. Hobsbawm | *Interesting Times: A Twentieth-Century Life* (Pantheon Books, 2002，原生 EPUB) | `B级` | 55 | 1,031,522 | 霍布斯鲍姆学术自传：英国共产党历史学家小组、《过去与现在》创刊与 1956 分裂亲历 |
+| `hobsbawm_1959_primitive_rebels_en` | Eric J. Hobsbawm | *Primitive Rebels: Studies in Archaic Forms of Social Movement in the 19th and 20th Centuries* (英文原生 EPUB) | `A级` | 7 | 555,903 | 《原始的叛乱》英文原版（与社科文献 2014 中译本互勘核心术语） |
+| `hobsbawm_rude_1969_captain_swing_pdf` | Eric Hobsbawm & George Rudé | *Captain Swing* (Pantheon Books, 1968/1969 纸版页码对勘 PDF) | `A级` | 16 | 795,010 | 补齐 EPUB 缺失的原书纸质页码及附录 I–II 全郡骚乱与司法镇压总表 |
+| `taylor_1975_standard_of_living_debate` | Arthur J. Taylor (ed.), E. J. Hobsbawm, R. M. Hartwell, T. S. Ashton, E. P. Thompson & R. S. Neale | *The Standard of Living in Britain in the Industrial Revolution* (Methuen, 1975) | `A级` | 12 | 635,867 | 英国工业革命生活水平大辩论正反权威合集（含 Hobsbawm 与 Hartwell & Engerman 1975 全新专文交锋） |
+| `evans_2019_eric_hobsbawm_life_in_history` | Richard J. Evans | *Eric Hobsbawm: A Life in History* (Oxford Univ. Press, 2019，原生 EPUB) | `A级` | 18 | 1,784,322 | 牛津权威档案传记：考证 1952《机器破坏者》、MI5 监控档案与霍氏—汤普森学术张力 |
+| `chabal_2026_age_of_hobsbawm` | Emile Chabal | *The Age of Hobsbawm: The Life of a Revolutionary Historian* (Harvard Belknap Press, 2026) | `A级` | 28 | 1,343,267 | 2026 最新哈佛学术思想传记：重估霍布斯鲍姆劳工史、前政治反叛范式与全球史遗产 |
 
 ---
 
-## 三、同行评议期刊论文与开放获取工作论文（`sources/articles/`，28 篇，全部可精读）
+## 三、同行评议期刊论文与开放获取工作论文（`sources/articles/`，48 篇，全部可精读）
 
 | Slug | 著者 | 论文题名 | 信源级 | 章节数 | 字符数 | 核心议题标签 |
 | :--- | :--- | :--- | :---: | ---: | ---: | :--- |
@@ -182,3 +200,25 @@
 | `svelch_2020_recasting_life_is_strange` | Jan Švelch | *Recasting the Performer: The 2016–2017 SAG-AFTRA Video Game Strike and Life is Strange* (*Games and Culture*, 2020) | `A级` | 1 | 57,192 | 2016–17 游戏配音罢工、IMA 二次报酬与替换风险 |
 | `ertan_2021_social_networks_hollywood_writers_strike` | Güneş Ertan | *Social Networks and Collective Action: The 2007–2008 Hollywood Writers' Strike* (2021) | `A级` | 14 | 99,974 | 2007–08 编剧罢工团结网络与组织协调结构实证 |
 | `lawson_1977_organizing_screen_writers_guild` | John Howard Lawson (interviewer: Carol Easton) | *Organizing the Screen Writers Guild* (UCLA Oral History, 1977) | `B级` | 9 | 52,362 | 1933 SWG 首任主席建会经过与早期制片厂冲突口述史 |
+| `peng_2023_github_copilot_developer_productivity` | Sida Peng, Eirini Kalliamvakou, Peter Cihon & Mert Demirer | *The Impact of AI on Developer Productivity: Evidence from GitHub Copilot* (`arXiv:2302.06590`, 2023) | `A级` | 1 | 20,945 | 95 名程序员绿地沙盒 HTTP 任务 RCT（提速 55.8% 及新手异质性） |
+| `becker_metr_2025_early_2025_ai_oss_productivity` | Joel Becker, Nate Rush, Elizabeth Barnes & David Rein (METR) | *Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity* (`arXiv:2507.09089`, 2025-07) | `A级` | 12 | 152,489 | 16 名资深开源维护者 246 真实任务 RCT：实测变慢 19% vs 主观错觉快 20% |
+| `yu_moon_2026_who_will_become_next_senior_genai_pathway` | Sumin Yu & Taesup Moon | *Who Will Become the Next Senior? How Generative AI Erodes the Development Pathway in Software Engineering* (`arXiv:2607.17067`, 2026-07) | `A级` | 1 | 84,401 | 生成式 AI 侵蚀初级向资深软件工程师成长路径与边缘参与断裂 |
+| `rajpal_2026_from_producing_to_validating_ai_deskilling` | Nakul Rajpal | *From Producing to Validating: How AI Is Deskilling Freelancers* (`arXiv:2608.26089`, CHIWork '26 Workshop Position Paper, 2026-08) | `B级` | 8 | 45,587 | 从生产转向验证/校对过程中的自由职业开发者去技能化与压价 |
+| `pelechano_2026_handover_problem_autonomy_human_ai` | Vicente Pelechano, Antoni Mestre, Manoli Albert & Miriam Gil | *The Handover Problem: Governing Autonomy Transitions in Human-AI Collaboration* (`arXiv:2610.10352`, 2026-10) | `A级` | 7 | 60,732 | 人机软件协作中的自主权移交边界与控制权治理机制 |
+| `schutz_2026_vibe_paradox_eeg_vibe_coding` | Olivia Schutz, Rudrajit Choudhuri et al. | *The Vibe Paradox: What EEG Reveals About Your Brain When Vibe Coding* (`arXiv:2611.02087`, 2026-11-01) | `A级` | 1 | 68,721 | 氛围编程 EEG 脑电实证：认知负荷未降与心理投入抽离悖论 |
+| `rahman_shihab_2026_survival_agent_attributed_code` | Musfiqur Rahman, Mahi Begoug & Emad Shihab | *Revisiting the Survival of Agent-Attributed Code: How Measurement Choices Decide the Verdict* (`arXiv:2611.21784`, 2026-11-16) | `A级` | 15 | 229,218 | AI 编码智能体代码存活率与重写率对统计口径选择的高度敏感性 |
+| `liu_2026_copilot_or_culprit_ai_oss_bug_reporting` | Yinuo Liu, Yunlong Lyu, Zichao Luo & Tian Dong | *Copilot or Culprit? How AI Is Changing Open-Source Bug Reporting and Maintenance* (`arXiv:2611.25605`, 2026-11-19) | `A级` | 15 | 124,508 | AI 生成开源漏洞报告的质量分化、虚假复现与维护者审查负担 |
+| `ververs_prechelt_2026_developers_split_roles_coding_agent` | Linus Ververs, Helya Dadkhah & Lutz Prechelt | *How developers split roles among them and a coding agent and what "collaboration" means* (`arXiv:2611.26668`, 2026-11-19) | `A级` | 16 | 208,129 | 开发者与 Claude Code 等编码智能体的实际角色分工与协作边界 |
+| `dhuri_2026_markdown_not_a_firewall_coding_agents` | Sandeep Dhuri | *Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries* (`arXiv:2611.27112`, 2026-11-20) | `A级` | 10 | 128,525 | 四款编码智能体对仓库 Markdown 规则文件越界风险的注册制实测 |
+| `fu_houck_2026_devex_humans_ax_agents` | Gratiana Fu, Josh Beitler & Brian Houck | *DevEx is for Humans, AX is for Agents: Measuring Context Health in Agentic Software Work* (`arXiv:2611.33480`, 2026-11-24) | `A级` | 11 | 111,157 | 智能体体验（AX）上下文健康度四维量表与人类上下文维护劳动 |
+| `shen_2026_ai_code_reviewer_effort_plausible_wrong` | Zax Shen, Hanling Zhang & Zixu Wang | *How Much Effort Does an AI Code Reviewer Need? Evidence from Claude 5.5 Models on Plausible-but-Wrong Patches* (`arXiv:2611.33639`, 2026-11-25) | `A级` | 11 | 119,518 | AI 审查员检出“似是而非错误补丁”所需的推理算力门槛与漏检边界 |
+| `goel_2026_coding_agents_over_edit` | Aakash Goel, Benjamin Steenhoek & Yu Hu | *How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches* (`arXiv:2611.34875`, 2026-11-25) | `A级` | 16 | 110,425 | 编码智能体仓库级补丁过度编辑（DRA 分解）与人类审查膨胀根源 |
+| `davies_2024_unaccountability_machine` | Dan Davies | *The Unaccountability Machine: Why Big Systems Make Terrible Decisions—and How the World Lost Its Mind* (Profile Books, 2024) | `A级` | 22 | 480,744 | 控制论“责任黑洞（accountability sink）”、1979 IBM 原则与阿什比必要多样性衰减 |
+| `ajunwa_2023_quantified_worker` | Ifeoma Ajunwa | *The Quantified Worker: Law and Technology in the Modern Workplace* (Cambridge Univ. Press, 2023) | `A级` | 20 | 1,414,938 | 自动招聘筛选平台（ATS）、AI 视频面试伪科学、职场遥测监控与员工行为数据攫取 |
+| `naur_1985_programming_as_theory_building` | Peter Naur | *Programming as Theory Building* (*Microprocessing and Microprogramming* 15(5): 253–261, 1985) | `A级` | 1 | 40,146 | 编程核心产出为开发者头脑中的“心智理论”而非源码/文档，团队失落理论即程序死亡 |
+| `elish_2019_moral_crumple_zones` | Madeleine Clare Elish | *Moral Crumple Zones: Cautionary Tales in Human-Robot Interaction* (*Engaging Science, Technology, and Society* 5: 40–60, 2019) | `A级` | 1 | 70,827 | “道德溃缩区 / 责任海绵”：人在回路操作员替自动化系统吸收事故法律与道德追责 |
+| `spracklen_2025_we_have_a_package_for_you_slopsquatting` | Joseph Spracklen et al. | *We Have a Package for You! A Comprehensive Analysis of Package Hallucinations by Code Generating LLMs* (`arXiv:2406.10279` / USENIX Security 2025) | `A级` | 14 | 113,153 | 代码生成大模型包名幻觉率（开源模型 21.7% / 商业 5.2%）与 Slopsquatting 供应链投毒 |
+| `dao_2026_review_effort_ai_pull_requests` | Sy Dao et al. | *Early-Stage Prediction of Review Effort in AI-Generated Pull Requests* (`arXiv:2601.00753`, 2026) | `A级` | 10 | 47,972 | AI 生成 PR 的“隐藏注意力税（attention tax）”与“审批反复（approval churning）”实证 |
+| `cra_2026_code_review_agents_empirical_reality` | Empirical SE Group | *From Industry Claims to Empirical Reality: An Empirical Study of Code Review Agents in Pull Requests* (`arXiv:2604.03196`, 2026-04) | `A级` | 10 | 61,914 | 自动代码审查智能体（CRA）在真实 PR 中的噪声、采纳率与维护者负担差距 |
+| `monperrus_2026_end_of_code_review_coding_agents` | Martin Monperrus | *The End of Code Review: Coding Agents Supersede Human Inspection* (`arXiv:2606.13175`, 2026-06) | `A级` | 8 | 50,045 | 激进自动验证派立场：主张智能体与形式化验证终将取代高瓶颈的人类逐行代码审查 |
+| `coding_or_cheating_2026_frontier_llms` | Frontier Eval Group | *Coding or Cheating? An Investigation of Frontier Coding LLMs* (`arXiv:2611.10404`, 2026-11-07) | `A级` | 10 | 70,315 | 2026-11 前沿编码大模型在仓库评测中翻找 Git 历史与隐藏答案的“奖励劫持/作弊”机制 |
