@@ -10,6 +10,7 @@ Usage:
 from __future__ import annotations
 
 import collections
+_ID_TITLE_MAP: dict[str, str] = {}
 import glob
 import json
 import math
@@ -466,6 +467,36 @@ RELATION_ZH = {
     "intervened-in": "跨区司法介入",
     "judgment-displacement-warning": "判断力取代预警",
     "key-figure-in": "关键转折人物",
+    "authority-abolished-by": "法定权限废除",
+    "campaign-repertoire": "游说与动员剧目",
+    "contested-attribution": "归因争议",
+    "cost-of-living-amplification": "生活成本放大效应",
+    "cotton-bottleneck-epicenter": "棉纺瓶颈震中",
+    "diffusion-conflict-lag": "扩散时滞与冲突窗口",
+    "empirical-counterevidence": "经验反证",
+    "empirical-refutation": "实证反驳",
+    "enforced-via": "执法依托",
+    "first-industrial-testbed": "工业化首发试验场",
+    "historical-crucible": "历史检验场",
+    "historical-sequence-anchor": "历史时序锚点",
+    "institutional-fulcrum": "制度支点",
+    "liberal-redefinition": "自由派语义重塑",
+    "manufacture-to-machinery-bridge": "分工至机器桥梁",
+    "market-utopia-triad": "自由市场三支柱",
+    "mechanization-sequence": "机械化演进序列",
+    "mobilization-epicenter": "动员核心地",
+    "old-machine-adaptation-case": "旧式机器改制样本",
+    "postwar-grievance-nexus": "战后诉求交汇点",
+    "regional-timing-differentiation": "区域时序分化",
+    "regulatory-erosion": "规制体系侵蚀",
+    "requisitioned-by": "地方征调兵力",
+    "selective-absorption-and-rupture": "选择吸纳与冲突断裂",
+    "strategic-cleavage": "战略路线分歧",
+    "subordinated-to": "层级从属与统筹",
+    "temporal-calibration": "时序校准",
+    "theoretical-assault": "理论抨击",
+    "theoretical-turning-point": "理论转折点",
+    "triggered-by-retreat": "制度退场诱发",
     "labor-cost-and-flexibility": "用工成本与灵活用工压缩",
     "labor-guardrail-comparison": "劳动护栏比较样本",
     "lead-striker-bargainer": "首轮罢工与谈判主导方",
@@ -588,34 +619,74 @@ def clean_inline_latex(s: str) -> str:
     return s
 
 
+def _replace_inline_entity_id(m: re.Match[str]) -> str:
+    eid = m.group(0)
+    return _ID_TITLE_MAP.get(eid, "")
+
+
 def clean_prose(text: str) -> str:
     if not text:
         return ""
     s = clean_inline_latex(text.strip())
+    # Strip markdown links like [label](../../reading-notes/...md) keeping label
+    s = re.sub(r"\[([^\]]+)\]\([^)]+\.md(?:#[^)]*)?\)", r"\1", s)
     s = re.sub(r"`([^`]*)`", r"\1", s)
-    s = re.sub(r"\*\*([^*]+)\*\*", r"\1", s)
+    # Non-greedy across bold so nested *italic* inside **bold** never leaves orphan **
+    s = re.sub(r"\*\*(.+?)\*\*", r"\1", s, flags=re.S)
+    s = re.sub(r"\*\*", "", s)
     s = re.sub(r"(?<!\w)\*([^*\n]+)\*(?!\w)", r"\1", s)
-    # Remove trailing local file line citations and internal KB scaffolding markers
-    s = re.sub(r"\s*\[[^\]]*\.md(?:#L[^\]]*)?\]", "", s)
-    s = re.sub(r"[（(]\s*ch\d+[^）)]*#L\d+[^）)]*[)）]", "", s)
-    s = re.sub(r"\s*ch\d+[^\s；;。，,）)]*#L\d+(?:-L?\d+)?(?:,\s*L\d+(?:-L?\d+)?)?", "", s)
+    # Remove trailing local file line citations, html/pdf path fragments, and internal KB scaffolding
+    s = re.sub(r"\s*\[[^\]]*\.(?:md|html)(?:#L[^\]]*)?\]", "", s)
+    s = re.sub(r"[（(]\s*(?:ch\d+[^）)]*#L\d+|#L\d+)[^）)]*[)）]", "", s)
+    s = re.sub(r"\s*[a-zA-Z0-9_/-]+\.(?:html|md)(?:#L\d+(?:-L?\d+)?)?,?", "", s)
+    s = re.sub(r"\s*(?:ch\d+[^\s；;。，,）)]*|p+\.\s*\d+)\s*#L\d+(?:-L?\d+)?(?:,\s*L\d+(?:-L?\d+)?)?", "", s)
+    s = re.sub(r"\s*#L\d+(?:-L?\d+)?", "", s)
+    s = re.sub(r"\[offset\s*-?\d+\]", "", s)
+    s = re.sub(r"\bsagaftra_2026_moa/?", "", s)
     s = re.sub(r"\s*（?sources/[^）\s\n]+）?", "", s)
-    s = re.sub(r"[（(]\s*(?:参见|详参|见|参)\s*(?:CLM|DEB|CON|EVT|POL|PER|ORG|INS|LOC|CAS|THE|RN|SCH)-[a-z0-9-]+(?:\s*[、,，]\s*(?:CLM|DEB|CON|EVT|POL|PER|ORG|INS|LOC|CAS|THE|RN|SCH)-[a-z0-9-]+)*\s*[)）]", "", s)
+    # Remove WB/RN parenthetical citations and internal brief markers
+    s = re.sub(
+        r"[（(]\s*(?:源自外网简报|源自|见|参见|详参|配参|外网|本地)?\s*(?:WB|RN)-[A-Za-z0-9.-]+(?:[^）)]*?)[)）]",
+        "",
+        s,
+    )
+    s = re.sub(r"[（(]WB-[A-Z](?:\s*[^）)]*)?[)）]", "", s)
+    s = re.sub(r"\b(?:WB|RN)-[A-Za-z0-9.-]+(?:\.md)?\b", "", s)
+    # Strip parenthetical KB ID citation lists cleanly before grammatical ID substitution
+    _ID_PAT = r"(?:CLM|DEB|CON|EVT|POL|PER|ORG|INS|LOC|CAS|THE|RN|SCH)-[a-z0-9-]+"
+    s = re.sub(
+        rf"[（(]\s*(?:参见|详参|见|参|出自|对比|见卡|参照)?\s*{_ID_PAT}(?:\s*[、,，；;与和及或]\s*{_ID_PAT})*\s*[)）]",
+        "",
+        s,
+    )
+    s = re.sub(rf"(?:[；;,，]\s*)+{_ID_PAT}(?:\s*[、,，；;]\s*{_ID_PAT})*(?=\s*[)）])", "", s)
+    s = re.sub(rf"[（(]\s*{_ID_PAT}(?:\s*[、,，]\s*{_ID_PAT})*\s*[)）]", "", s)
+    s = re.sub(rf"^(?:参见|详参)\s*{_ID_PAT}(?:\s*[、,，]\s*{_ID_PAT})*", "", s)
     s = re.sub(r"[（(]\s*(?:完整|全量)?\s*(?:CLM|DEB|CON|EVT|POL|PER|ORG|INS|LOC|CAS|THE|RN|SCH)-\*[^）)]*[）)]?", "", s)
     s = re.sub(r"[（(]\s*[、,，]\s*全量\s*CLM-\*\s*[：:][^）)]*[）)]", "", s)
     s = re.sub(r"(?:、|，|及|与)?\s*(?:完整|全量)?\s*CLM-\*\s*(?:挂载|与细节)?", "", s)
-    s = re.sub(r"（?(?:见|详见)\s*\[?T[123]\]?）?", "", s)
+    s = re.sub(r"[（(]?(?:见|详见|详参|参见)\s*(?:2\.2\s*(?:与|和)?\s*)?\[?T[123]\]?[)）]?", "", s)
     s = re.sub(r"及全量\s*CLM-\*\s*见\s*2\.2\s*与\s*\[?T3\]?", "", s)
     s = re.sub(r"见\s*2\.2\s*与\s*\[?T3\]?", "", s)
     s = re.sub(r"\[?T[123]\]?", "", s)
-    s = re.sub(r"(?:CLM|DEB|CON|EVT|POL|PER|ORG|INS|LOC|CAS|THE|SCH)-[a-z0-9-]+", "", s)
+    # Strip remaining CLM IDs and resolve grammatical entity/scholar IDs to readable Chinese titles
+    s = re.sub(r"\bCLM-[a-z0-9-]+", "", s)
+    s = re.sub(r"\b(?:DEB|CON|EVT|POL|PER|ORG|INS|LOC|CAS|THE|SCH)-[a-z0-9-]+", _replace_inline_entity_id, s)
     s = re.sub(r"(?<![A-Za-z])Wave\s*\d+[A-Z]?(?:[–-]\d+[A-Z]?)?\s*", "", s)
     s = re.sub(r"量化微序列", "定量数据", s)
     s = re.sub(r"微序列", "定量序列", s)
-    s = re.sub(r"[（(]\s*[、,，；;]*\s*[)）]", "", s)
+    s = re.sub(r"库内未收录", "目前暂未直接收录", s)
+    # Clean dangling punctuation left by removed citations without corrupting words like 可见/意见
+    for _ in range(3):
+        s = re.sub(r"([（(])\s*(?:[、,，；;\s]|and)+", r"\1", s)
+        s = re.sub(r"(?:[、,，；;\s]|and)+([)）])", r"\1", s)
+        s = re.sub(r"[（(]\s*(?:[、,，；;.\s]|与|和|及|或)*\s*[)）]", "", s)
+        s = re.sub(r"(?:^|(?<=[。；;，,（(\s]))(?:参见|详参|详见|参)\s*(?:[、,，；;\s]|与|和|及|或)*(?=[。；;，,）)\n]|$)", "", s)
     s = re.sub(r"[（(][、,，；;\s]*[：:]", "：", s)
     s = re.sub(r"^>\s*", "", s, flags=re.M)
-    s = re.sub(r"\s*；\s*。", "。", s)
+    s = re.sub(r"(?:[、,，；;]\s*)+([。；;])", r"\1", s)
+    s = re.sub(r"([、,，；;])(?:\s*\1)+", r"\1", s)
+    s = re.sub(r"\s+([）)。；;，,])", r"\1", s)
     s = re.sub(r"\s+", " ", s).strip()
     return s
 
@@ -689,6 +760,9 @@ def rel_group(rel: str) -> str:
             "qualification",
             "split",
             "exclusion",
+            "refut",
+            "cleavage",
+            "theoretical-assault",
         )
     ):
         return "contrast"
@@ -713,6 +787,9 @@ def rel_group(rel: str) -> str:
             "provok",
             "executed",
             "tried-and",
+            "enforced",
+            "requisition",
+            "subordinat",
         )
     ):
         return "repression"
@@ -720,6 +797,7 @@ def rel_group(rel: str) -> str:
         k in r
         for k in (
             "theory",
+            "theor",
             "analyt",
             "model",
             "complement",
@@ -734,6 +812,9 @@ def rel_group(rel: str) -> str:
             "doctrine",
             "rhetoric",
             "prototype",
+            "calibration",
+            "redefinition",
+            "crucible",
         )
     ):
         return "theory"
@@ -755,6 +836,10 @@ def rel_group(rel: str) -> str:
             "licensing",
             "repeal",
             "redress",
+            "authority",
+            "campaign",
+            "market-utopia",
+            "retreat",
         )
     ):
         return "institution"
@@ -772,6 +857,8 @@ def rel_group(rel: str) -> str:
             "stronghold",
             "corridor",
             "exposed-in",
+            "epicenter",
+            "testbed",
         )
     ):
         return "space"
@@ -919,6 +1006,175 @@ def parse_aliases() -> dict[str, Any]:
     return data.get("entities", {})
 
 
+FLAGSHIP_CARD_EXPANSIONS: dict[str, dict[str, list[str]]] = {
+    "CON-luddism": {
+        "t21": [
+            "词源首发与三战区爆发（1811–1817）：Luddites 一词据《诺丁汉评论》于 1811 年 11–12 月布尔韦尔森林集会前后首见报端，现存最早署名恐吓信寄于 1811 年 11 月 8 日。1811 年 3 月诺丁汉阿诺德率先毁机，1812 年扩至约克郡西区与兰开夏，司法追诉与拉夫堡案件余波延至 1817 年。",
+            "三地冲突机制分化与内政部档案实证：英国国家档案馆 HO 42/119 f.135（1812-01-25）记录受害袜商公布在职工匠“足价”清单自证清白，HO 42/120 f.3-4（1812-02-06）治安官 Baker 确认核心动因为低价袜商压价且追查外地组织唆使“查无实据”。东米德兰兹反击用老旧宽幅袜机制作低价裁片袜（cut-ups）并援引 1663 年皇家特许状；约克西区在 1809 年毛纺保护法被废后反对起绒机与剪切机；兰开夏则与手织工贫困、粮价上涨及议会改革并流。",
+            "高国家能力镇压、地下结社与 1850 年结构转型：1812 年《破坏织机法》将特定毁坏列为死罪并部署约 12,000 名正规军进驻工业区。钱乘旦统计曼彻斯特 38 人案含手织工 12 人、约克受审 66 人中剪毛工占 29 人，并据棉纺厂数（1787 年 143 家增至 1850 年 1,407 家）与手织工缩减（1820 年代约 24 万至 1862 年不足 3,000 人）论证 1850 年后手工激进派向工厂工会转型。",
+            "词义演变与当代再政治化（19 世纪末–2030）：19 世纪后期起“卢德分子”逐渐被固着为“盲目反对新技术”的贬义标签；20 世纪后期至 2020 年代，生态批评、劳动过程理论、自由软件与生成式 AI 劳工谈判重新将其转化为追问技术控制权与分配规则的分析参照。",
+        ],
+        "t23": [
+            "社会史与社区抗争派（E. P. Thompson 1963; Craig Calhoun 1982）：汤普森将其定性为夹在旧行会传统与现代工会之间的“半造反运动”；卡尔霍恩以“反应性激进主义”解释手工业者如何依托紧密社区网络与日常惯习动员反资本主义抗争，并强调需区分其集体行会防御意识与后世政治右翼保守主义。",
+            "实证修正与比较工业史派（Malcolm I. Thomis 1970; Adrian Randall 1991/1995; Matthew Roberts 2017）：汤米斯反驳全国革命阴谋说，视毁机为战时商业危机与合法申诉受阻下的理性施压政策；兰德尔指出“抗议源于机器应用方式而非发明本身”；罗伯茨量化东米德兰兹 123 起独立毁机多发于农业—手工业混杂乡村（市区仅 16 起）。",
+            "国家能力、社会运动与阶级形成界线（Charles Tilly 1995/2004; Ira Katznelson 1986; Perry Anderson 1964）：蒂利指出 1811–1816 夜间隐蔽毁机尚未合体为 1818–1834 年全国化、模块化的 WUNC 社会运动；卡茨内尔森提醒无产阶级化不能自动推导出集体革命行动；安德森以葛兰西式行会防御意识概括其历史局限。",
+            "长期经济史与当代符号对照（Carl Benedikt Frey 2019; Steven E. Jones 2006; Paul Donovan 2020）：弗雷以 1780–1840 年人均产出增 46% 而周薪仅增 12%、工时增 20% 的“恩格斯停顿”承认“卢德分子在当时经济处境上是正确的”，但指出现代选民可通过选票介入；琼斯强调新旧卢德的媒介断裂，多诺万则将“现代卢德”界定为阻碍人力资本配置的市场偏见（须与工匠原初抗争区分）。",
+        ],
+    },
+    "CON-deskilling-labor-process": {
+        "t21": [
+            "工业革命期童工替换与利润挤压（1784–1835）：1812 年 3 月曼彻斯特传单《致织工同胞！》在论证机械化扩大雇佣四倍时坦言儿童借机器可自食其力；一磅细纱售价与原棉差价由 1784 年 8s11d 降至 1812 年 1s、1832 年 4d，博尔顿手织工周薪从 1795 年 33s 降至 1815 年 14s、1829–1834 年 5s6d（净 4s1.5d）。兰德尔汇总毛纺各工序机械置换约四分之三相关用工，1834 年纺织厂成年劳力中女工（102,812 人）多于男工（88,859 人）。",
+            "手工工场与垄断时期的管理演进（1832–1979）：从巴贝奇按子工序最低技能购买劳力的拆分原则、泰罗科学管理将构想集中进计划室，到战后数控机床兴起。布雷弗曼引密歇根大学调查指常规机工（4 年）与数控操作工（4 个月）培训成本比为 12:1，布赖特考察 13 家先进厂证实自动化过第 5 级后技艺需求回落；同时白领周薪中位数（1971 年 5 月 115 美元）已低于非农普通工（117 美元）与机械操作工（120 美元）。",
+            "车间同意机制与数控路线政治选择（1944–1984）：布若威重访 1944–45 同车间揭示工人与工头在 140% 封顶的“赶工游戏”中建立“内部劳动力市场”（扩至 12 岗级配 SUB 失业金）与申诉程序，将冲突留在单个企业内部。诺布尔追踪录放式（R/P）机床虽契合占金属加工超 90% 的小批量作业，却被空军逾 6,000 万美元资助 MIT 研发数控（NC）的路线取代；GE 林恩厂试点撤走工头并录得 19 万美元净节约，仍在 1975-04-07 被总部中止以收回管理权限。",
+            "后工业控制升级与 AI 租金消散争议（1988–2030）：数字监控延伸至平台派单、仓库实时采集与生成式 AI。阿西莫格鲁与雷斯特雷波（2024/2025）测算 1980–2016 年美国自动化倾向替代支付约 35% 租金溢价的高薪工种（70–90 分位受损最重），解释了组间工资不平等扩大的 52% 与非大学学历男性实际工资下跌 8.0%，而配置效率恶化抵消了 60%–90% 的成本节约增益。",
+        ],
+        "t23": [
+            "劳动过程正统派与等级规训优先论（Karl Marx 1867; Stephen A. Marglin 1974; Harry Braverman 1974）：马克思阐明大工业以自动体系吸纳与贬低活劳动技艺；马格林以 1814–21 年制针厂无工序薪差、矿井复合长壁法自治增产 20% 与早期无动力工厂证明集中与层级首先出于劳动规训与防盗，而非单纯技术效率；布雷弗曼奠定去技能化与“构想—执行分离”核心范畴。",
+            "车间同意与工业管理特权（Michael Burawoy 1979; David F. Noble 1984/1995）：布若威修正布雷弗曼单向强制观，指出垄断期厂方在收紧规则边界的同时扩大有限自主选择以制造同意；诺布尔则以 GE 林恩试点被强行中止（尽管 1969 年主管代行曾致 25 万美元返工废品）证明当车间自治威胁管理权威时，权力考量高于直接产量。",
+            "后布雷弗曼修正与性别建构批判（Paul Thompson 1989; Shoshana Zuboff 1988）：保罗·汤普森打破“手艺黄金时代”与单线去技能化假设，以考文垂按章作业、莱斯特亚裔女工罢工及计算机编程随岗位地位升降发生性别再贴标证明技能评估具有社会与性别建构性；祖博夫则区分抽空技能的“自动化”与依赖智力阐释的“信息化”双重潜能。",
+            "任务经济学模型与集体规制路径（Daron Acemoglu & Pascual Restrepo 2024/2025; EU Directive 2024/2831）：经济学者在实证自动化引发高租金岗位替代与工资压缩的同时，仍将工人租金视作扭曲市场雇佣边际的楔子；批判劳动史与欧盟指令等制度路径则着力以协商与监督规则制约技术替代边界。",
+        ],
+    },
+    "CON-algorithmic-management": {
+        "t21": [
+            "制度原型与数字游戏化控制（1832–2018）：溯源于巴贝奇分工原则、泰罗计划室拆解（1911）与 GE CommanDir 中央数控追踪，至网约车与外包平台演变为盲派单、前置定价与星级评分自动封号。Rosenblat（2018）2014–2018 年美加 25 城田野（400 余次观察与 125 份访谈）揭示平台以“软件终端用户”定义规避雇主责任；Wood 等（2019）东南亚与非洲六国样本（107 访谈、679 问卷）显示表面高自主性与周均 16 小时无酬找活并存。",
+            "伪自动化、幽灵劳工与跨国内容审核链（2014–2023）：Huws（2014）概括数字泰罗制五重控制与商品化循环；Gray & Suri（2019）与 Phil Jones（2021）指出众多“自主算法”背后是依赖保密协议与计件平台隐藏的幽灵劳工及微工作（MTurk 约 90% 任务低于 0.10 美元）；Sarah T. Roberts（2019）追踪马尼拉外包网络如何承接商业内容审核与心理创伤。",
+            "算法工资歧视与行业集体谈判对抗（2019–2026）：Dubal（2023）依据加州 8 年民族志指出个性化动态定价打破传统同工同酬底线（加州 Prop 22 斥资 2 亿美元巩固独立承包商身份并设 7/8 修法门槛）；工人端则发展出众包反审计、物理等候区与加密群聊联动（Cant 2019）、布鲁塞尔 12 国骑手联盟（Woodcock 2021）、2022 年亚马逊 JFK8 建会及好莱坞 2023/2026 数字替身协议。",
+            "法定硬法禁区与 AI 经济争议边界（2023–2026）：2024 年 10 月欧盟签署《平台工作指令》（2026-12-02 转换截止），第 7 条设立六项数据处理禁区、第 10(5) 条禁纯自动化解雇并要求带覆写权的人工复核，但未禁止单次任务动态计价；同期 Brynjolfsson 等（2024）以 5,172 名客服实证生成式 AI 提效 15.2% 并压缩新手技能差距，Acemoglu（2024）依 Hulten 定理测算 10 年 TFP 增幅不超过 0.53%–0.66%。",
+        ],
+        "t23": [
+            "劳动过程数字化延续与数据禁令路径（Harry Braverman 1974 延续; David F. Noble 1984; Veena Dubal 2023; Jamie Woodcock 2021/2026）：将算法视为构想—执行分离与数控锁权的数字化延续。杜巴尔论证仅靠 GDPR 透明披露不足以纠正薪资算法黑箱，主张以法定绝对禁令确立工资下限；伍德科克从技术构成与社会构成向政治构成“跃迁”解释城市骑手登出停工。",
+            "自主—控制悖论与职场抵抗光谱（Alex Wood et al. 2019; Alex Rosenblat 2018; Callum Cant 2019; Cory Doctorow 2025）：伍德等引入象征权力解释声誉评分如何在缺乏打卡监控时仍驱动自我加速；罗森布拉特与坎特分别记录司机论坛与骑手线下等候区的隐形组织，同时指出纯线上群体更难稳定转化为工会；多克托罗以“逆向半人马”区分被算法驱动的人与辅助人的工具。",
+            "任务互补性与自动化极限论（David H. Autor 2015/2024; Aaron Benanav 2020; Daron Acemoglu & Simon Johnson 2023）：奥托以波兰尼悖论证伪万物全自动取代，归因于常规岗萎缩导致美国四大中层岗占比由 60% 降至 46%；贝纳纳夫以产能过剩而非自动化解释制造用工萎缩；阿西莫格鲁等界定缺乏增效却压低报酬的监控属“租金转移”与“平庸自动化”。",
+            "行星资源外化与制度规制调适（Kate Crawford 2021; EU Directive 2024/2831）：克劳福德将算法管理还原为锂矿开采、高耗水电算力基地与国防警务系统共同构成的物质链条；欧盟与 ILO 政策研究则探索以暴露评估、人类监督、工时保护与工会参与权约束算法不对称。",
+        ],
+    },
+    "CON-machine-breaking": {
+        "t21": [
+            "前卢德选择性抗争与行会约束（1675–1810）：17–18 世纪英格兰手工业者在合法工会缺失时期将针对性破坏机器或剪布作为经济谈判与防工贼手段。典型选择性体现在 1778–1780 年兰开夏民众摧毁水力大型厂房却放过 24 锭以下家用珍妮机，以及 1802 年威尔特郡与约克西区仅针对起绒机与剪切机而不破坏其余厂产。",
+            "1811–1826 年工业区毁机高峰与三郡差异：1811–1812 年东米德兰兹摧毁约 1,000 台针织机（专打降薪与违规制作裁片袜的系统行为，而非新发明）；1812 年约克西区毛呢剪绒工使用“大伊诺克”重锤定向砸毁 10 把大剪与起绒设备，4 月罗福尔兹夜袭遇挫后转为夺枪；兰开夏 1812 交织焚厂与粮荒抗议，1826 年 Bury 织工砸动力织机时明确要求“别碰窗户”。",
+            "乡村脱粒机风潮与海外比较序列（1812–1978）：1812 年霍伯里圈地与约克西区脱粒机纵火体现城乡抗争联动；1830 年斯温暴动在 22 郡摧毁至少 387 台脱粒机（19 人处决、481 人流放），农场主在麦价压力与动荡下自拆机器（auto-Luddism），令南部脱粒机退场近二十年；1970–1978 年马来西亚塞达卡稻农夜间拆卸联合收割机零件并倾倒砂石，却因跨村雇工流动未能阻挡机械化。",
+            "非毁损停工转型与现代工业怠工桥梁（1831–2020s）：蒂利统计 1831–1834 年全英 4,484 起公开抗争性集会中毁机已降至仅 5 起（0.11%）。1842 年“拔塞停摆”转以拔锅炉塞、扒炉火停止动力却保全机器本体；20 世纪 IWW 弗林（1917）将怠工系统化为慢干、按章怠工与拆除关键零件，与当代骑手登出罢工及科技从业者拒绝建设监控项目构成跨世纪比较坐标。",
+        ],
+        "t23": [
+            "工具理性谈判 vs 政治激进前奏（Eric Hobsbawm 1952; E. P. Thompson 1963; Adrian Randall 1995）：霍布斯鲍姆区分两类毁机，论证其系无正规工会时的功能性“以暴动行集体谈判”；汤普森揭示部分区段与反战、议会改革及地下宣誓的政治融合；兰德尔指出“抗议源于机器应用方式而非发明本身”，局部毁机曾将部分地区机械化推迟数年至数十年。",
+            "国家镇压、剧目转型与地理缓冲（Malcolm I. Thomis 1970; Charles Tilly 1995; Bruno Caprettini & Hans-Joachim Voth 2020）：汤米斯与英国国家档案（如 Lenton 五台足价袜机悬赏及 Clifton 归还布匹记录）说明行动受局部行业规则与社区限度约束；蒂利借 8,088 起抗争性集会统计展示 1830 后公开游行、请愿逐步取代毁机；卡普雷蒂尼与福特在 9,674 教区发现靠近制造业中心的教区脱粒机骚乱系数降至远离区的三分之一。",
+            "古典经济学平反与劳动过程重估（David Ricardo 1821; Karl Marx 1844/1867; F. W. Taylor 1911; Elizabeth Gurley Flynn 1917）：李嘉图在第 31 章承认工人抵制损害自身的机械化“符合政治经济学正确原则”；青年马克思肯定 1844 年西里西亚织工既毁机器又焚账簿，《资本论》则主张区分“机器本身”与“资本主义应用”；泰罗所称“系统怠工”与 IWW“有意识撤回效率”在管理学与工运史上构成对称定义。",
+        ],
+    },
+    "CON-neo-luddism": {
+        "t21": [
+            "概念先声与 1990 年代生态批判纲领（1863–1995）：早在 19 世纪，塞缪尔·巴特勒（1863）以进化论反讽机器支配，威廉·莫里斯（1884）则区分改善苦役的机器公用与节制机械以保全工艺愉悦。1990 年代 Chellis Glendinning 与 Kirkpatrick Sale 正式提出“新卢德主义”纲领，反对技术中性论并倡议地方社区尺度限制（Sale 亦自承支持者多属生计未直接受机械替代的生态与知识分子群体）。",
+            "“当下时态”车间劳工路线（1975–1999）：大卫·诺布尔（1993/1995）反对把卢德主义博物馆化，提出聚焦制造业与办公自动化一线的“当下时态卢德主义”，举例 1975 年印刷工抵制、挪威与丹麦的技术否决权法案及卢卡斯航空替代生产计划；Robins & Webster（1999）早于 Jones 批驳封闭社区怀旧，倡以都市集体力量重占信息使用价值。",
+            "平台零工、自由软件与政治减速主义（2003–2021）：Silver（2003）从 1870–1996 年 168 国数据区分防御性反噬与新阶级建构；Phil Jones（2021）认为云端分发微工作难以物理“砸机”，2020 年圣保罗骑手实体封锁与 Woodcock 所记登出罢工才是有效停工点；Gavin Mueller（2021）整合自由软件、维修权与科技雇员拒绝，提出争夺发展方向控制权的“政治减速主义”。",
+            "生成式 AI 再政治化与制度博弈（2023–2026）：Brian Merchant（2023）与 Jathan Sadowski（2024–2025）记录创意劳工拒斥生成式 AI 替代及 Z 世代存手机俱乐部并置的公共回潮；制度端则在欧盟《平台工作指令》数据禁令、WGA 2023/2026 商业训练通知权、SAG-AFTRA 数字替身护栏与美各州数据中心暂停令间持续拉锯。",
+        ],
+        "t23": [
+            "生态道德反叛 vs 阶级劳动过程路线（Kirkpatrick Sale 1995 vs David F. Noble 1995, Gavin Mueller 2021, Kevin Robins & Frank Webster 1999）：生态新卢德从文明生态极限批判现代工业体系，却易滑向将技术视作独立恶魔的逆向决定论与田园怀旧；车间与阶级派坚持“并不存在抽象的‘技术’，只存在特定权力布局下的具体设备”，严分学术制度批判与个人暴力事件。",
+            "历史延续性断裂论 vs 公共史与数字构成延续（Steven E. Jones 2006 vs Brian Merchant 2023, Jamie Woodcock 2026）：琼斯论证“新卢德”经浪漫主义小说化与 1950 年代“两种文化”论战重构，是 20 世纪的逆向构词而非 1811 年工匠组织的直接延续；麦钱特与伍德科克则从成本转嫁决策和平台阶级构成视角指出两代抗争在剥夺职场决策权方面具同源结构冲突。",
+            "市场偏见重译与数字排毒边界（Paul Donovan 2020 vs Veena Dubal 2023, Cory Doctorow 2025）：多诺万代表自由市场话语，将抵制人力资本流动与歧视性排斥贴上“21 世纪卢德”贬义标签；杜巴尔与多克托罗则强调当代反制的核心不是个人戒断屏幕，而是通过立法禁令与行业集体谈判拆除算法工资压低与 AI 责任黑洞。",
+        ],
+    },
+    "EVT-1811-1816-luddite-risings": {
+        "t21": [
+            "制度背景与阿诺德首发（1799–1811-12）：1799–1800 年《反结社法》压制合法工会，1809 年毛纺业保护法废除关闭议会申诉路径，叠加对法战争封锁导致的出口积压与高粮价，引发冲突。1811 年 3 月 11 日诺丁汉阿诺德率先发生大规模毁机（文献并存 60 与 80 台口径）；11 月布尔韦尔集会与“内德·卢德”署名信将冲突推向系统化，年末政府启动重兵调防。",
+            "三战区同步高潮与议会立法镇压（1812）：诺丁汉春季以游击夜袭打击减薪宽幅袜机与裁片袜，3 月 20 日议会御准《破坏织机法》将特定毁坏定为死罪，骚乱各郡部署兵力约 12,000 人。4 月起约克郡西区与兰开夏接续爆发，4 月 11 日夜约 150 名袭击者攻打武装设防的罗福尔兹磨坊失利并致 2 人伤重身亡，28 日厂主霍斯福尔遇袭（后身亡），西莱丁遂转为夜间夺枪；同期兰开夏爆发厂房焚烧、粮暴与“曼彻斯特 38 人案”。",
+            "约克特别法庭整肃与后期复燃（1813–1817）：1813 年 1 月约克特别法庭分两批处决 17 人（8 日因谋杀霍斯福尔绞死 3 人，16 日因攻厂与抢枪劫掠绞死 14 人），暂缓北方暴力。此后诺丁汉与莱斯特一带于 1814 年与 1816 年因经济低迷复燃，6 月拉夫堡 Heathcoat 蕾丝厂遭毁导致 Towle 于 1816 年受绞，1817 年另有 6 人被处决（合 7 人）；同年 6 月彭特里奇起义属战后议会改革镇压余波，不应直接等同狭义卢德。",
+            "统计边界与一手档案核对：罗伯茨考订 1811–1812 年东米德兰兹 151 起报告事件与 123 起诺丁汉郡独立毁机属不同统计口径（后者仅 16 起发生于市区）；英国国家档案馆原卷亦揭示部分教案二手综述存在数量简化（如 Lenton HO 42/119 实毁五台足价袜机）或档号误植，需回溯原件核对。",
+        ],
+        "t23": [
+            "半造反地下政治论 vs 分散经济保卫论（E. P. Thompson 1963 vs Malcolm I. Thomis 1970）：汤普森主张毁机表面围绕行会工资，实则与“黑灯照”、秘密宣誓及反专制地下激进传统汇流并游走于准起义边缘；汤米斯逐案清点后指出不存在跨郡全国司令部，多数行动属低协作度的地方经济自卫，后期抢枪掺杂刑事劫掠。",
+            "前卢德工业延续与乡村结构缓冲（Adrian Randall 1995; Matthew Roberts 2017; Katrina Navickas 2011）：兰德尔将该时期放回 1776 年以来的反机械化连续谱；纳维茨卡斯与罗伯茨分别从西莱丁半乡村脱粒机—圈地联动与诺丁汉散村地形及权宜生计萎缩，解释了国家驻军为何难以遏制乡村夜袭。",
+            "法治意识形态、议会反对与早期马克思定标（Historic Hansard 1812; J. L. & B. Hammond 1919; E. P. Thompson 1975; Karl Marx 1844/1867）：1812 年上下院档案保存了拜伦与霍兰德勋爵从宪政比例原则与反战立场反对死刑法的辩论（同时并不认同工匠特许状主张）；哈蒙德揭露密探挑唆体制；青年马克思肯定 1844 年西里西亚既毁机器又焚账簿，《资本论》则将 1811–1816 年归为学会分辨机器资本主义应用的前阶段。",
+        ],
+    },
+    "INS-home-office": {
+        "t21": [
+            "机构职权与中央—地方联动机制（1811–1817）：现代专业警察体系建立之前，内政部（1811–1812 年 6 月由 Richard Ryder 主持，随后由 Lord Sidmouth 执掌，财政部律师 Henry Hobhouse 负责法律协调）直接充当镇压卢德运动的中央统筹机关。部内依靠郡守（如西区 Fitzwilliam 伯爵）、地方治安官（如 Radcliffe、Fletcher）并派遣鲍街警官 Conant 与 Baker 赴中部办案。",
+            "兵力调派、地方僵局与约克法庭分诊（1811–1813）：内政部统筹在各骚乱郡累计部署约 12,000 名正规军以弥补警力不足。但在诺丁汉郡散村地带，治安官频遭匿名威胁且“值守与巡防”制在约克西区仅两镇区落地；为此，1813 年 1 月约克特别法庭有意避开举证艰难的叛国罪，专攻谋杀与抢枪重罪立威后随大赦收束追捕。",
+            "HO 40/42 档案形成与原卷校准：HO 40/42 既保存了密探的跨界猜测与地方恐慌警报，也意外原样留存了拉德福德宣言与袜商自证“足价”清单。近来对 TNA HO 42/119 f.135（Lenton 实毁五台足价袜机且私商悬赏占 62.5%）、HO 42/120 f.3-4（1812-02-06 查无外地组织唆使证据并记录 Clifton 次日归还布匹）与 HO 40/1/1 f.108（曼彻斯特拥机传单）的核对，有效纠正了部分二手教案误读。",
+        ],
+        "t23": [
+            "密探偏斜与档案批判学（J. L. & B. Hammond 1919 vs E. P. Thompson 1963/1968 vs Malcolm I. Thomis 1970）：哈蒙德首开挖掘 HO 40/42 与密探体制先河；汤普森警示密探为换取报酬而放大阴谋并扭曲视听，主张结合民间口述传统（Frank Peel）与 Radcliffe MSS 复原实情；汤米斯则以梅特兰将军务实研判为核心，论证内政部总体呈实用主义危机处置，并非持续的意识形态恐慌。",
+            "法律双重性与镇压边界（Historic Hansard 1812; E. P. Thompson 1975; Eric Hobsbawm 1959）：议会档案证实在未依 1788 旧法定罪一人且拒绝经济调查下，内阁仓促推出死刑与强制报案条款；但汤普森（1975）“法治双重性”亦说明独立陪审团（如曼彻斯特 38 人案无罪开释）对政府起诉构成实际制衡；霍布斯鲍姆则指出官方将传统行会盟誓视作必然政治颠覆属认知误读。",
+            "反工会国家建构视角（J. L. & B. Hammond 1917; Charles Tilly 2004）：哈蒙德夫妇指出国家借《反结社法》、155 座国内兵营与倾向雇主的地方治安官实行对工会的制度压制（须与地方治安官内部分化史料互校）；蒂利从长时段国家能力角度强调英国内政部依赖常规军队与特设巡回法庭维持高强制力并塑形了抗争者的信任网络策略。",
+        ],
+    },
+    "LOC-nottinghamshire": {
+        "t21": [
+            "行业危机与“裁剪品（cut-ups）”劳资冲突（1811 前夕）：威廉·李（1589）发明的织袜机在当地已沿用两个世纪，1811–1812 年抗争并非针对新发明，而是针对拿破仑战争出口阻塞、五分之一工匠失业下部分袜商强扣机租并改用宽幅老机生产劣质低价裁片袜及压低计件工价的商业行为。",
+            "乡村空间爆发与“内德·卢德”发源（1811-03–1812-03）：2 月至 3 月间东米德兰兹累计发生 151 起独立报告事件，诺丁汉郡占 123 起独立毁机（其中仅 16 起位于诺丁汉市区，涉案 23 处核实地点中位人口仅 1,160，三大村农业户占 27.7%）。1811 年 11 月布尔韦尔集会后，“内德·卢德办公室”援引 1663 年查理二世皇家特许状自命合法执法；尽管内政部急调 1,800–1,900 名骑步兵驻扎，散村地形与底楼工坊仍令防堵极难。",
+            "圈地剥夺与权宜生计退路收缩（1787–1813）：全郡 1787–1810 年累计圈地 84,475 英亩（巴斯福德近 1,500 英亩公地未留公用），失去拾柴权令冬季燃料花费骤增；加之 Broxtowe 百户区教区济贫苛刻（1813 年三核心村受救济仅 554 人，远低于互助会会员 1,397 人），乡村针织工家庭预算陷入绝境（1811 年 12 月德比袜工周薪仅 10s6d 而硬性开支达 11s6d），推高了 17 起夜间辅助纵火案。",
+            "市区请愿分流与 1816–1817 年拉夫堡收尾：1812 年 2–7 月亨森领导针织工联合委员会发起跨郡请愿并在诺丁汉市区收获 2,629 签名（终在上院遭否），乡村工匠则相对冷淡并保留直接行动。死刑立法与驻军压力平息首轮高潮后，1814 及 1816 年拉夫堡 Heathcoat 蕾丝厂遇袭再度激发追捕，共导致 Towle（1816）及 1817 年 6 名同案者合计 7 人受绞。",
+        ],
+        "t23": [
+            "行会合法性与非新发明共识（J. L. & B. Hammond 1919; Kevin Binfield 2004; E. P. Thompson 1963）：哈蒙德夫妇最早破除“诺丁汉捣毁新发明”误读，点明目标系违例生产裁片袜的旧式宽幅机；宾菲尔德借助 M10 宣言等文告论证诺丁汉工匠建立了一套立足 1663 年皇家特许状法权与同业协定的“道德-经济政体”；汤普森补充了地下民主政治话语。",
+            "乡村“粗糙文化”与城乡策略分裂（Matthew Roberts 2017; Malcolm I. Thomis 1970）：罗伯茨凭 123 起仅 16 起在市区的定量分布修正了既往聚焦城区请愿派的偏颇，强调散村邻里忠诚、生计脆弱与暴力抗争在特定生命周期下的理性逻辑；汤米斯则聚焦后期个别行动向普通索财的滑坡及商业萧条归因。",
+            "一手议会与国家档案精校（Historic Hansard 1812; TNA OGL 1812）：议会辩论记录（含拜伦勋爵上院演说）呈现了城市工商业对“蜘蛛网货”破坏信誉的担忧与重刑分歧；TNA HO 42/119 f.135 与 HO 42/120 f.3-4 实证诺丁汉行动者在 1812 年初确以维持足价表为核心诉求，且地方治安记录未证实外地统筹唆使。",
+        ],
+    },
+    "POL-1812-frame-breaking-act": {
+        "t21": [
+            "仓促提案与议会辩论分歧（1812-02）：尽管 1788 年《保护织袜机法》（28 Geo. 3 c. 55）流放惩罚条款此前从未获成功定罪适用，且内阁拒绝设立事实调查委员会核查诺丁汉薪资与实物抵薪苦难，政府仍于 1812 年 2 月 14 日提出将破坏织袜或蕾丝机及相关设备升格死罪的法案。2 月 27 日拜伦勋爵在上院发表处女演说痛斥政府对穷苦劳工与长期战争致贫的漠视，霍兰德、格伦维尔与格雷等人提出抗议仍以 17:32 败北。",
+            "法条效力与强制报案机制（1812-03-20）：该法（52 Geo. III c. 16）于 1812 年 3 月 20 日获御准生效，除剥夺涉案特定织机、器具毁坏者的教士免死特权并处死罪外，还要求机主于 48 小时内向治安官报案（否则构成轻罪）。同年 3 月 17 日（法效日前涉案者）诺丁汉春季巡回法庭由 Bailey 主审，已判处多名青年织袜工（Thomis 录 5 名 16–21 岁者，Roberts 另记 7 人流放口径）7–14 年流放。",
+            "联动《禁止非法宣誓法》与请愿案受挫（1812-07）：继 5 月北方暗杀与骚乱升级后，议会于 7 月 9 日通过 52 Geo. III c. 104 严惩主持或参与叛乱或重罪宣誓者；同月，亨森推动的针织业规制与禁止劣质品法案先在下院被删去核心管制条款，复于 7 月 25 日在上院彻底遭否决，封闭了中部工匠的温和救济渠道。",
+            "暂行期届满与 1813 年替代废止：原定有效期至 1814 年的死刑条款随着北方局势表面趋稳，于 1813 年 12 月 20 日由 54 Geo. III c. 42 废止，改回加重流放刑期（保留对既遂先前行为的追诉效力），但其短期强硬立法已在工匠记忆中深刻刻印了国家偏袒资方的角色形象。",
+        ],
+        "t23": [
+            "国家镇压逻辑与反效果评估（Malcolm I. Thomis 1970 vs Historic Hansard 1812）：汤米斯认为该法体现当局务实恐吓，但极端死刑威胁在实践中反而抑制了社区知情者的告密意愿，使取证定罪率极低（且政府并未借此全面中止《人身保护令》）；议会辩论原始档案揭示利物浦等大臣承认照抄非死刑法宽泛措辞、否决被告委托律师修订，而拜伦等辉格贵族虽批驳死刑过度仍共享古典机械进步教条。",
+            "请愿落空与北方地下宣誓催化（E. P. Thompson 1963/1975; Kevin Binfield 2004）：汤普森主张死刑法案与亨森规范案同年破产共同刺激工匠由公开申诉转向地下宣誓与激烈抵制（同时也以其 1975 年“法治双重性”说明陪审团无罪判决仍具独立制衡）；宾菲尔德通过校勘约克郡 Y5 信原件（撤回后世补字 till），审慎保留了写信者是否已彻底绝望于议会的文本解释边界。",
+            "社会史与密探构陷互参（J. L. & B. Hammond 1919）：哈蒙德夫妇将该法案与秘密委员会报告并置，阐明摄政内阁在缺乏社会政策工具下以刑罚严峻性掩盖信息恐慌与治安失能，并与诺丁汉卢德《宣言》相互引用形成针锋相对的主权法权话语对抗。",
+        ],
+    },
+}
+
+
+def _clean_block_item(raw: str, drop_scaff: bool) -> str:
+    s = raw
+    if drop_scaff and ("[T3]" in s or "CLM-*" in s):
+        s = re.sub(r"[；;]?[^；;。]*(?:CLM-\*|2\.2|\[T3\])[^。]*", "", s)
+    return clean_prose(s)
+
+
+def _parse_section_blocks(raw_sec: str, drop_scaff: bool = False) -> list[str]:
+    """Parse top-level (- or 1.) and indented child sub-items without orphans or truncation."""
+    items: list[dict[str, Any]] = []
+    in_child = False
+    for ln in raw_sec.splitlines():
+        if not ln.strip():
+            continue
+        m_sub = re.match(r"^\s{2,}(?:-|•|\*|\d+\.)\s+(.+)$", ln)
+        m_top = re.match(r"^(?:-|•|\*|\d+\.)\s+(.+)$", ln)
+        if m_sub and items:
+            c = _clean_block_item(m_sub.group(1), drop_scaff)
+            if len(c) > 4:
+                items[-1]["children"].append(c)
+                in_child = True
+        elif m_top:
+            h = _clean_block_item(m_top.group(1), drop_scaff)
+            if len(h) > 4:
+                items.append({"head": h, "children": []})
+                in_child = False
+        elif ln.startswith("  ") and items:
+            c = _clean_block_item(ln.strip(), drop_scaff)
+            if len(c) > 4:
+                if in_child and items[-1]["children"]:
+                    items[-1]["children"][-1] = items[-1]["children"][-1] + " " + c
+                else:
+                    items[-1]["head"] = (items[-1]["head"] + " " + c).strip()
+    out: list[str] = []
+    for it in items:
+        if it["children"]:
+            out.append(it["head"] + "\n" + "\n".join(it["children"]))
+        else:
+            out.append(it["head"])
+    if not out and raw_sec.strip():
+        cleaned = clean_prose(raw_sec)
+        if len(cleaned) > 6:
+            out.append(cleaned)
+    return out
+
+
 def parse_cards(aliases_map: dict[str, Any]) -> list[dict[str, Any]]:
     cards = []
     for f in sorted((ROOT / "cards").glob("*/*.md")):
@@ -941,43 +1197,21 @@ def parse_cards(aliases_map: dict[str, Any]) -> list[dict[str, Any]]:
         t1 = clean_prose(m_t1.group(1)) if m_t1 else ""
 
         m_21 = re.search(r"###\s*2\.1[^\n]*\n+(.*?)(?=\n###\s|\n##\s|\Z)", body, re.S)
-        t21_bullets = []
-        if m_21:
-            for ln in m_21.group(1).splitlines():
-                ln_s = ln.strip()
-                if ln_s.startswith("- "):
-                    cleaned = clean_prose(ln_s[2:])
-                    if len(cleaned) > 6:
-                        t21_bullets.append(cleaned)
-            if not t21_bullets and m_21.group(1).strip():
-                cleaned = clean_prose(m_21.group(1))
-                if len(cleaned) > 6:
-                    t21_bullets.append(cleaned)
+        t21_bullets = _parse_section_blocks(m_21.group(1), drop_scaff=False) if m_21 else []
 
         m_23 = re.search(r"###\s*2\.3[^\n]*\n+(.*?)(?=\n##\s|\Z)", body, re.S)
-        t23_bullets = []
-        if m_23:
-            for ln in m_23.group(1).splitlines():
-                ln_s = ln.strip()
-                if ln_s.startswith("- ") or ln_s.startswith("  - "):
-                    raw = re.sub(r"^\s*-\s*", "", ln)
-                    if "2.2" in raw and ("[T3]" in raw or "CLM-*" in raw):
-                        # Remove trailing scaffolding clause
-                        raw = re.sub(r"[；;]?[^；;。]*(?:CLM-\*|2\.2|\[T3\])[^。]*", "", raw)
-                    cleaned = clean_prose(raw)
-                    if len(cleaned) > 6:
-                        t23_bullets.append(cleaned)
-            if not t23_bullets and m_23.group(1).strip():
-                cleaned = clean_prose(m_23.group(1))
-                if len(cleaned) > 6:
-                    t23_bullets.append(cleaned)
+        t23_bullets = _parse_section_blocks(m_23.group(1), drop_scaff=True) if m_23 else []
+
+        if cid in FLAGSHIP_CARD_EXPANSIONS:
+            exp = FLAGSHIP_CARD_EXPANSIONS[cid]
+            t21_bullets = [clean_prose(x) for x in exp.get("t21", t21_bullets)]
+            t23_bullets = [clean_prose(x) for x in exp.get("t23", t23_bullets)]
 
         claims_ref = sorted(set(re.findall(r"CLM-[a-z0-9-]+", body)))
         debates_ref = sorted(
             set(fm.get("related_debates") or []) | set(re.findall(r"DEB-[a-z0-9-]+", body))
         )
 
-        # Remove internal card IDs from prose bullets where tidy, keeping readability
         cards.append(
             {
                 "id": cid,
@@ -995,8 +1229,8 @@ def parse_cards(aliases_map: dict[str, Any]) -> list[dict[str, Any]]:
                 "display_tier": "extended" if cid in EXTENDED_CARD_IDS else "core",
                 "perspectives": fm.get("perspectives_present") or [],
                 "t1": t1,
-                "t21": t21_bullets[:8],
-                "t23": t23_bullets[:8],
+                "t21": t21_bullets,
+                "t23": t23_bullets,
                 "claims_ref": claims_ref,
                 "debates_ref": debates_ref,
             }
@@ -1376,11 +1610,62 @@ def split_drift_cell(txt: str, fallback_label: str) -> dict[str, str]:
     return {"label": fallback_label, "body": txt}
 
 
+GENEALOGY_DRIFT_CURATED: dict[int, dict[str, Any]] = {
+    4: {
+        "drift_items": [
+            {"label": "霍布斯鲍姆早期命题（1952）", "body": "在合法工会与全国罢工基金建立之前，18 至 19 世纪初英国工匠以选择性破坏机器或剪布向作坊主施加经济压力的功能性谈判机制。"},
+            {"label": "汤普森与兰德尔语境拓展", "body": "将该策略置于 18 世纪道德经济、“通过失序进行的对话”与 1776 年后护法请愿—罢工—直接行动连续谱之中，拒绝视之为封闭单一手段。"},
+            {"label": "跨时代形态演变", "body": "与 1842 年不毁损蒸汽设备的“拔塞停摆”、20 世纪初 IWW 工业怠工及当代骑手登出罢工共同构成产业施压工具谱系。"},
+        ],
+        "pitfall": "严禁将“以暴动行集体谈判”等同于无诉求骚乱或反工业主义；亦需注意其立足合法谈判权缺席的特定历史前提，不能不加制度限定地平移至已建构集体谈判法的现代行业。",
+    },
+    5: {
+        "drift_items": [
+            {"label": "古典分工与劳动过程正统（Marx 1867 / Braverman 1974）", "body": "依巴贝奇原理与泰罗制“构想—执行分离”，揭示生产知识被从工匠手脑抽离并固化入机器与管理层，压低劳动力单价并增强资方控制。"},
+            {"label": "车间霸权、管理特权与性别建构（Burawoy 1979 / Noble 1984 / Paul Thompson 1989）", "body": "布若威揭示“赶工游戏”如何在窄边界内制造同意；诺布尔证实总部为保控制宁弃高效自治试点；保罗·汤普森驳单线去技能论并指出“技能”含性别建构。"},
+            {"label": "当代 AI 租金消散与技能压缩（Acemoglu & Restrepo 2024 / Brynjolfsson 2024）", "body": "任务经济学计量证明自动化优先替代高租金岗位并扩大工资极化，而生成式 AI 实证显示在压缩低阶与高阶员工效率差的同时亦可能引发原创与流转问题。"},
+        ],
+        "pitfall": "严禁把“去技能化”误读为全球工人技能绝对单向下降的宿命规律，或把“实质吸纳”等同于消除一切车间自主性与抵抗空间；必须并置同意制造与多重控制机制。",
+    },
+    6: {
+        "drift_items": [
+            {"label": "乐观与悲观两极技术决定论", "body": "共同假定技术发展遵循独立于人类选择的自主轨道，据此推导出“自动化必带来全面共享繁荣”或“机器必摧毁劳动自主与生态”两条对立宿命论。"},
+            {"label": "技术的社会形成批判（MacKenzie & Wajcman 1999 / Noble 1984）", "body": "证明决定论忽视了军事采购、资本成本计算规则、工会议价力量与管理权博弈对设备选型（如数控排挤录放机路线）的制度塑形。"},
+            {"label": "“液体技术”与当下反思（Winner 1986 / Merchant 2023）", "body": "揭示人造物设计前即内嵌政治选择，批判自由创新话语把企业与政治决策伪装成“不可阻挡的技术浪潮”。"},
+        ],
+        "pitfall": "严禁反过来滑入“反向技术决定论”（把特定设备当成脱离社会关系的恶源）或否认物理与热力学约束的纯观念论建构；关键在于识别具体路线背后的利益、成本阈值与制度授权。",
+    },
+    8: {
+        "drift_items": [
+            {"label": "平台算法老板与工资歧视（Rosenblat 2018 / Wood 2019 / Dubal 2023）", "body": "以盲派单、动态黑箱计价、五星评分自动封号与“独立承包商”法律身份抽空传统雇佣保障与计算公平。"},
+            {"label": "信息化、波将金 AI 与后台人工链（Zuboff 1988 / Gray & Suri 2019 / Roberts 2019 / Jones 2021）", "body": "区分“信息化”赋权潜能与全景监控；揭露所谓“全自动 AI”高度依赖海外保密协议下低薪数据标注与内容审核劳工维持接口运转。"},
+            {"label": "欧盟硬法禁区与劳工反制（EU 2024/2831 / Cant 2019 / WGA 2026）", "body": "欧盟新规禁止纯自动化解雇与敏感特征收集并确立人工覆写权（未禁单次任务动态计价）；工人则借线下等候区、论坛互助与行业合同护栏展开约束。"},
+        ],
+        "pitfall": "严禁将算法管理混同于全自主无人生产；须区分算法控制原型研究与欧盟等法域已生效的合规边界，并注意孤立云微工与具线下聚集节点的城市骑手组织能力差异。",
+    },
+    10: {
+        "drift_items": [
+            {"label": "权宜生计与贫困生命周期（Roberts 2017）", "body": "1811–1817 年诺丁汉乡村针织工并不仅凭计件工资生存，而依赖公地拾柴、园圃种植、季节散工与教区济贫拼凑家庭最低收入安全网。"},
+            {"label": "圈地收缩、吝啬济贫与空间阻力", "body": "1787–1810 年全郡 84,475 英亩圈地压缩公地退路，加之教区济贫吝啬引发家庭财政绝境；同时林地丘陵与底楼工坊“地形阻力”阻滞千余骑步兵实时布防。"},
+            {"label": "粗糙文化与城乡分化", "body": "与诺丁汉市区 2,629 签名宪政请愿形成对照，乡村散村依赖社区内部沉默、威胁与局部直接暴力维系同行自律并惩戒破价行为。"},
+        ],
+        "pitfall": "严禁将“粗糙文化”或“地形阻力”简化为地理决定论或非理性暴民天性；它反映圈地挤压公地生计与合法救济缺席条件下，半乡村劳工利用邻里空间开展冲突的生态约束。",
+    },
+}
+
+_GENEALOGY_STOPWORDS = {
+    "and", "or", "vs", "the", "of", "in", "to", "for", "on", "as", "by", "from", "with", "into",
+    "ai", "labor", "labour", "work", "worker", "workers", "class", "social", "political", "economic",
+    "technology", "technological", "management", "new", "system", "model", "models", "rights", "control",
+    "movement", "movements", "history", "culture", "theory", "critique", "machinery", "machine", "machines",
+}
+
+
 def parse_genealogy() -> list[dict[str, Any]]:
     path = ROOT / "glossary" / "CONCEPT_GENEALOGY_INDEX.md"
     txt = path.read_text(encoding="utf-8")
 
-    # Section 1: 82 concepts (preserve table card order instead of alphabetical sort)
+    # Section 1: 85 concepts (preserve table row order)
     s1 = txt.split("## 二、", 1)[0]
     entries = []
     for m in re.finditer(r"^\|\s*(\d+)\s*\|(.+?)\|(.+?)\|(.+?)\|(.+?)\|$", s1, re.M):
@@ -1402,7 +1687,14 @@ def parse_genealogy() -> list[dict[str, Any]]:
             }
         )
 
-    # Section 2: 77 semantic drift & pitfall rows
+    # First apply exact curated overrides for S1 entries missing/merged in Section 2
+    for ent in entries:
+        cur = GENEALOGY_DRIFT_CURATED.get(ent["num"])
+        if cur:
+            ent["drift_items"] = [dict(x) for x in cur["drift_items"]]
+            ent["pitfall"] = clean_prose(cur["pitfall"])
+
+    # Section 2: match remaining entries strictly without generic stopword contamination
     s2 = txt.split("## 二、", 1)[1] if "## 二、" in txt else ""
     s2_rows = []
     for line in s2.splitlines():
@@ -1423,24 +1715,36 @@ def parse_genealogy() -> list[dict[str, Any]]:
                 }
             )
 
-    # Match S2 rows onto S1 entries by normalized token overlap / substring
     for row in s2_rows:
+        r_head = row["head_lower"]
+        r_tokens = {
+            t for t in re.findall(r"[a-z0-9]+", r_head)
+            if t not in _GENEALOGY_STOPWORDS and len(t) > 1
+        }
         best_entry = None
         best_score = 0
-        r_tokens = set(re.findall(r"[a-z0-9]+", row["head_lower"]))
         for ent in entries:
+            if ent["pitfall"] or ent["num"] in GENEALOGY_DRIFT_CURATED:
+                continue
             e_lower = ent["en"].lower()
-            e_tokens = set(re.findall(r"[a-z0-9]+", e_lower))
+            e_head = e_lower.split("(")[0].split("；")[0].strip()
+            e_first = e_head.split("/")[0].strip()
+            e_tokens = {
+                t for t in re.findall(r"[a-z0-9]+", e_head)
+                if t not in _GENEALOGY_STOPWORDS and len(t) > 1
+            }
             overlap = len(r_tokens & e_tokens)
-            score = overlap * 10
-            if row["head_lower"] in e_lower or e_lower.split("/")[0].strip() in row["head_lower"]:
-                score += 50
-            if row["cards"] & set(ent["cards"]):
-                score += 5
-            if score > best_score and not ent["pitfall"]:
+            score = overlap * 15
+            if r_head == e_head or r_head == e_first:
+                score += 120
+            elif len(r_head) >= 8 and len(e_first) >= 8 and (r_head in e_lower or e_first in r_head):
+                score += 60
+            if overlap >= 1 and (row["cards"] & set(ent["cards"])):
+                score += 6
+            if score > best_score:
                 best_score = score
                 best_entry = ent
-        if best_entry and best_score >= 15:
+        if best_entry and best_score >= 25:
             items = []
             if row["a"]:
                 items.append(split_drift_cell(row["a"], "语境 / 立场一"))
@@ -1631,6 +1935,7 @@ def clean_dataset_title(raw_title: str) -> str:
     s = clean_prose(raw_title)
     s = re.sub(r"\s*Wave\s*\d+[A-Z]?(?:[–-]\d+[A-Z]?)?\s*", "", s)
     s = re.sub(r"（严格分母隔离）", "", s)
+    s = s.replace("反数据中心项目阻击", "反数据中心项目抵制").replace("立法刀口", "立法门槛")
     s = re.sub(r"量化微序列", "定量数据", s)
     s = re.sub(r"精拆微序列", "精拆数据", s)
     s = re.sub(r"微序列", "数据", s)
@@ -1816,7 +2121,260 @@ def parse_reading_notes(scholar_ids: set[str], scholars_by_name: dict[str, str])
 # ---------------------------------------------------------------------------
 
 
+
+CARD_BRIEF_INTROS: dict[str, str] = {
+    "CAS-1844-silesian-weavers-uprising": "1844年普鲁士手织工兼毁机器与账簿的跨国比较样本。",
+    "CAS-1970s-sedaka-combine-harvester-sabotage": "马来西亚双季稻区联合收割机普及后贫农隐蔽抵抗田野案。",
+    "CAS-2022-2024-nairobi-ai-data-labor-and-moderation": "肯尼亚内罗毕AI数据标注低薪外包与审核员诉讼工会案。",
+    "CAS-2025-2026-southaven-xai-turbines-and-tucson-project-blue": "2025–2026年美国三地围绕算力发电排放与水权的社区抵制案。",
+    "CON-ai-infrastructure-and-resource-extraction": "剖析AI园区如何将电价、淡水与数据审核劳工成本转嫁外部的概念。",
+    "CON-algorithmic-management": "平台与数字职场借算法进行派单、计价、绩效监控与奖惩的管理模式。",
+    "CON-chartist-radicalism": "1838–1858年英国宪章派串联普选权、劳动财产权与分配公平的政治纲领。",
+    "CON-collective-bargaining-by-riot": "霍布斯鲍姆命题：合法工会建立前借选择性破坏实现集体谈判的机制。",
+    "CON-deskilling-labor-process": "分析资本如何借分工、机械化与管理拆解将生产技艺抽离并集中控权。",
+    "CON-industrial-revolution-machinery-genealogy": "梳理1709–1867年英国各行业机器发明年与规模化商用普及年的时序错位。",
+    "CON-luddism": "1811–1816年英格兰三郡纺织工人有组织破坏特定机器的抗争及后世谱系。",
+    "CON-machine-breaking": "劳动者通过破坏特定生产设备向雇主或变革施加压力的历史与跨国比较谱系。",
+    "CON-mass-petitioning-and-subscriptional-culture": "17世纪至20世纪初英国民众向议会递交集体联署请愿的政治抗争剧目。",
+    "CON-moral-economy": "底层群体围绕公平价格、习惯工价与行会法权捍卫正当生计的规范共识。",
+    "CON-neo-luddism": "20世纪后期至AI时代重新借用卢德符号反思工业控制、生态与平台劳工的思潮。",
+    "CON-task-scape": "融合农工双重生存空间、权宜生计、地形阻力与乡村社群文化的分析框架。",
+    "CON-technological-determinism": "假定技术脱离制度选择而自主演化并单向决定社会后果的决定论思潮。",
+    "EVT-1802-wiltshire-shearmen-outrages": "1802年英国西英格兰剪绒工依托工会护权、焚厂并引发1803–1806护法战。",
+    "EVT-1811-1816-luddite-risings": "发生在诺丁汉、约克郡西区与兰开夏等地的经典卢德毁机事件历史全貌。",
+    "EVT-1812-rawfolds-mill": "1812年4月约克郡西区袭击者夜袭武装毛呢磨坊失败、扭转战术走向的事件。",
+    "EVT-1813-york-trials": "1813年1月约克特别法庭分两批处决17名卢德涉案者并重创地下网络的审判。",
+    "EVT-1830-1832-captain-swing-riots": "1830–1832年英格兰农业雇工抵制脱粒机、争取冬季生计的跨郡抗议浪潮。",
+    "EVT-1831-1834-lyon-canut-revolts": "1831与1834年法国里昂丝织工围绕最低计件费率与结社权的起义对照。",
+    "EVT-1842-plug-plot-general-strike": "1842年英国工业区以拔锅炉塞停转蒸汽引擎却保全机器的非毁损跨镇大罢工。",
+    "EVT-2023-hollywood-wga-sag-aftra-strikes": "2023年好莱坞编剧与演员工会双罢工，将生成式AI与数字替身纳入劳资契约。",
+    "EVT-2024-2025-sag-aftra-video-game-strike": "2024–2025年演员工会围绕电子游戏动捕与AI语音合成授权的十个月罢工。",
+    "EVT-2024-2026-us-data-center-backlash-and-moratoriums": "2024–2026年美国电网涨价与社区抵制触发的联邦反抢占与州级暂停立法潮。",
+    "INS-british-army": "1811–1813年英国调派约1.2万正规军进驻工业区弥补警政缺失的国内驻防网。",
+    "INS-home-office": "1811–1817年统筹驻军、治安官与密探情报并留存HO 40/42卷宗的英国中央部委。",
+    "INS-local-magistracy": "18世纪握有法定定薪与面包限价权、1795–1814年后转为纯治安压制的英国地方官。",
+    "LOC-lancashire": "英格兰西北棉纺核心区，1812与1826年呈现毁机、粮暴与改革抗议高度交织。",
+    "LOC-nottinghamshire": "东米德兰兹针织与蕾丝中心，1811卢德运动发源地及皇家特许状法权发祥地。",
+    "LOC-west-riding": "英格兰北部毛呢整理核心区，1812年剪绒工抗击起绒与剪切机械化的主战区。",
+    "ORG-amptp": "代表好莱坞主要片厂与流媒体统筹跨工会模式谈判与AI权益边界的资方联盟。",
+    "ORG-croppers-institution": "约克西区毛呢剪绒工跨区秘密行业组织，通过封闭工场与诉讼抵制机械替代。",
+    "ORG-london-corresponding-society-and-hampden-clubs": "1792–1819年吸纳手工业者并推动普选请愿的英国激进议会改革社团网络。",
+    "ORG-mechanics-institutes": "1823年兴起于英伦三岛的成人技职讲习所，曾是自由派与工人争夺经济话语阵地。",
+    "ORG-sag-aftra": "美国影视、广播与游戏演员工会，通过数字替身知情同意条款规制AI合成表演。",
+    "ORG-wga": "美国东西部影视与新闻编剧工会联合体，以署名仲裁、分离权与AI通知条款护权。",
+    "PER-cartwright-william": "1812年武装保卫罗福尔兹毛呢磨坊并拒不让步的约克郡强硬工厂主代表。",
+    "PER-henson-gravener": "1811–1824年诺丁汉针织工宪政派领袖，主张以行业统计与议会请愿取代毁机。",
+    "PER-ludd-ned": "1811–1817年英格兰纺织工人共同署名的虚构领袖符号，用于联络并威慑资方。",
+    "PER-maitland-thomas": "1812年统筹英格兰北中部镇压驻军的英国陆军中将，持务实反阴谋研判立场。",
+    "PER-mellor-george": "1812年率众夜袭罗福尔兹并伏击厂主霍斯福尔的约克郡青年剪绒工领袖。",
+    "PER-oliver-the-spy": "1817年北巡串联激进派并触发彭特里奇起义的内政部著名政治密探。",
+    "PER-ricardo-david": "英国古典政治经济学大师，1821年增补《论机器》修正机械必利全体的教条。",
+    "PER-wiener-norbert": "控制论奠基人，1947后公开拒军工科研并致信汽车工会预警自动化夺权风险。",
+    "POL-1799-1800-combination-acts": "1799–1800年英国全面取缔工人结社罢工的法案，间接将部分行会活动压入地下。",
+    "POL-1809-woollen-repeal-act": "1809年一次性废除逾70项毛纺传统管制条例的法案，直接堵死剪绒工合法申诉。",
+    "POL-1812-frame-breaking-act": "1812年3月将毁坏特定织袜或蕾丝机器定为可判死罪的摄政内阁紧急刑法。",
+    "POL-1814-statute-of-artificers-repeal": "1813–1814年相继废除治安官核定工资权与七年强制学徒制条款的议会法案。",
+    "POL-1815-1846-corn-laws": "1815–1846年英国限制外国谷物进口、引发地主、工业资本与宪章派三方博弈的关税法。",
+    "POL-2024-eu-platform-work-directive": "2024年欧盟立法，禁止平台纯自动化解雇并设六项数据处理禁区与人工覆写权。",
+    "POL-2025-2026-us-ai-moratorium-and-ratepayer-acts": "2025–2026年美国联邦禁抢占、全国AI基建暂停案与蓝州电价分摊立法群。",
+    "POL-enclosure-acts": "18–19世纪初剥夺乡村拾柴放牧公地权、叠加旧济贫法压缩贫民生计退路的法令群。",
+    "THE-automate-vs-informate": "祖博夫提出：信息技术既可抽空技能“自动化”，也能透明编码“信息化”。",
+    "THE-babbage-principle": "巴贝奇于1832年提出：拆分工序按各自所需最低技能购买劳力以压低总工资成本。",
+    "THE-contentious-repertoire-and-wunc": "蒂利模型：英国抗争从地方直接破坏走向全国性公开游行、请愿与WUNC展演。",
+    "THE-social-shaping-of-technology": "STS核心理论：强调技术路线由利益、制度与权力塑形，非单纯效率自然筛选。",
+    "THE-task-displacement-and-reinstatement": "将生产拆为任务单元以分解自动化替代效应、生产率效应与新任务复归效应。",
+}
+
+CARD_PREREQ_OVERRIDES: dict[str, list[str]] = {
+    "CON-luddism": ["EVT-1811-1816-luddite-risings", "CON-moral-economy", "CON-machine-breaking"],
+    "CON-deskilling-labor-process": ["THE-babbage-principle", "CON-luddism", "CON-technological-determinism"],
+    "CON-algorithmic-management": ["CON-deskilling-labor-process", "THE-automate-vs-informate", "THE-babbage-principle"],
+    "CON-machine-breaking": ["CON-luddism", "CON-collective-bargaining-by-riot", "CON-moral-economy"],
+    "CON-neo-luddism": ["CON-luddism", "CON-technological-determinism", "CON-algorithmic-management"],
+    "CON-industrial-revolution-machinery-genealogy": ["CON-luddism", "CON-machine-breaking", "CON-deskilling-labor-process"],
+    "INS-local-magistracy": ["CON-moral-economy", "POL-1809-woollen-repeal-act", "POL-1814-statute-of-artificers-repeal"],
+    "POL-1815-1846-corn-laws": ["CON-chartist-radicalism", "PER-ricardo-david", "LOC-lancashire"],
+    "POL-1812-frame-breaking-act": ["EVT-1811-1816-luddite-risings", "LOC-nottinghamshire", "INS-home-office"],
+    "INS-home-office": ["EVT-1811-1816-luddite-risings", "INS-british-army", "INS-local-magistracy"],
+    "LOC-nottinghamshire": ["EVT-1811-1816-luddite-risings", "CON-moral-economy", "POL-enclosure-acts"],
+    "ORG-wga": ["CON-deskilling-labor-process", "EVT-2023-hollywood-wga-sag-aftra-strikes", "ORG-amptp"],
+    "ORG-sag-aftra": ["CON-algorithmic-management", "EVT-2023-hollywood-wga-sag-aftra-strikes", "ORG-amptp"],
+    "ORG-amptp": ["EVT-2023-hollywood-wga-sag-aftra-strikes", "ORG-wga", "ORG-sag-aftra"],
+    "CAS-2025-2026-southaven-xai-turbines-and-tucson-project-blue": ["CON-ai-infrastructure-and-resource-extraction", "EVT-2024-2026-us-data-center-backlash-and-moratoriums", "POL-2025-2026-us-ai-moratorium-and-ratepayer-acts"],
+    "POL-2025-2026-us-ai-moratorium-and-ratepayer-acts": ["CON-ai-infrastructure-and-resource-extraction", "EVT-2024-2026-us-data-center-backlash-and-moratoriums", "CON-neo-luddism"],
+    "CON-ai-infrastructure-and-resource-extraction": ["CON-algorithmic-management", "CON-neo-luddism", "CON-technological-determinism"],
+    "EVT-2024-2025-sag-aftra-video-game-strike": ["ORG-sag-aftra", "EVT-2023-hollywood-wga-sag-aftra-strikes", "CON-algorithmic-management"],
+    "CAS-1844-silesian-weavers-uprising": ["CON-luddism", "CON-machine-breaking", "CON-deskilling-labor-process"],
+    "CAS-1970s-sedaka-combine-harvester-sabotage": ["CON-machine-breaking", "CON-task-scape", "CON-moral-economy"],
+    "CAS-2022-2024-nairobi-ai-data-labor-and-moderation": ["CON-algorithmic-management", "CON-ai-infrastructure-and-resource-extraction", "CON-neo-luddism"],
+    "CON-chartist-radicalism": ["CON-luddism", "POL-1814-statute-of-artificers-repeal", "ORG-london-corresponding-society-and-hampden-clubs"],
+    "CON-mass-petitioning-and-subscriptional-culture": ["THE-contentious-repertoire-and-wunc", "CON-chartist-radicalism", "PER-henson-gravener"],
+    "EVT-1842-plug-plot-general-strike": ["CON-chartist-radicalism", "CON-machine-breaking", "LOC-lancashire"],
+    "POL-2024-eu-platform-work-directive": ["CON-algorithmic-management", "CON-deskilling-labor-process", "THE-automate-vs-informate"],
+    "PER-oliver-the-spy": ["INS-home-office", "ORG-london-corresponding-society-and-hampden-clubs", "EVT-1811-1816-luddite-risings"],
+    "THE-task-displacement-and-reinstatement": ["CON-technological-determinism", "CON-deskilling-labor-process", "PER-ricardo-david"],
+    "THE-automate-vs-informate": ["CON-deskilling-labor-process", "CON-algorithmic-management", "THE-social-shaping-of-technology"],
+    "THE-contentious-repertoire-and-wunc": ["CON-machine-breaking", "CON-collective-bargaining-by-riot", "CON-luddism"],
+}
+
+TERM_GLOSSARY: list[tuple[str, str, bool]] = [
+    ("1663 年皇家特许状", "英国国王查理二世于 1663 年授予制袜同业公会的行业规范文书，中部针织工借其为打击劣质裁片袜与维护工价的正当法权依据。", False),
+    ("特许状", "英王授予行会或地方团体的专营与规制特权文书，1663 年织袜公会特许状常被卢德派援引为毁机护法依据。", False),
+    ("裁片袜", "用较宽针织机直接织出整片布料再裁剪缝合成袜（英文 cut-ups）的廉价制法，工序省时但易脱线且严重压低传统织工工价。", False),
+    ("cut-ups", "即“裁片袜”，用宽幅旧式织袜机整片织造再缝合而成的廉价低质袜类，是 1811 年诺丁汉毁机的直接针对目标。", True),
+    ("起绒机", "英文 gig-mill，水力或蒸汽驱动旋转带刺滚筒以拉出毛呢表面绒毛的机械，自 1551 年曾受禁止，可把该工序耗时由约 88 小时缩至 12 小时。", False),
+    ("剪切机", "英文 shearing-frame，用机械大剪自动修剪呢绒表面毛绒的装置，直接替代约克郡熟练剪绒工（croppers）高薪手工工序。", False),
+    ("剪毛架", "与“剪切机”同义（shearing-frame），指固定多把机械大剪修整高档呢绒的加工设备，约克西区卢德行动以重锤砸毁此类装置。", False),
+    ("大伊诺克", "约克西区卢德行动使用的重型铁锤外号（Great Enoch），因与早期剪切机同出自铁匠伊诺克·泰勒作坊而带有工人黑色幽默意味。", False),
+    ("Kaufsystem", "约克西区常见的小独立手工业者家庭生产制：工匠自购羊毛或纱线在家纺织后携成品赴呢绒交易所自售，抗压能力高于大包买制。", True),
+    ("Verlagsystem", "西英格兰常见的商人资本外包（包买）制：呢绒商垄断原料发包与成品回收，家庭织工仅领计件工资，面对降薪与装机更易激化冲突。", True),
+    ("道德经济", "社会史家 E. P. 汤普森提炼的概念，指底层大众在市场转型前对公平价格、习惯工资与生计保障的传统规范共识，而非纯情绪化暴动。", False),
+    ("拔塞停摆", "1842 年英国工业区罢工工人普遍采取的非毁损性战术：拔除蒸汽锅炉木塞并扒出炉火，迫使机器因失压停转而不砸坏厂房与设备。", False),
+    ("斯温暴动", "1830–1832 年席卷英格兰农村的农业雇工抗议（以虚构领袖“斯温船长”Captain Swing 署名发信），核心诉求为反对脱粒机与争取冬季生计。", False),
+    ("脱粒机", "代替冬季连枷手工打谷脱粒的农业机械（threshing machine），因切断了无地雇工最赖以过冬的工资来源而成为 1830 年斯温抗议核心目标。", False),
+    ("圈地", "18–19 世纪英国经议会立法把村社敞田与共有林地/牧场划归私人产权的运动，显著削减了乡村贫困工匠拾柴、放牧等副业退路。", False),
+    ("权宜生计经济", "贫困史术语（makeshift economy），指工业贫民在正规工资不足时，拼凑公地拾柴、园圃、零工与救济来维持家庭生计的复合谋生方式。", False),
+    ("劳作景观", "空间社会史概念（task-scapes），强调劳动并非孤立发生于工厂车间，而深嵌于城乡交叉的小径、林地、工坊与社区日常互助网络中。", False),
+    ("粗糙文化", "社会史指称乡村手工业社区在正式合法工会缺席时，借邻里沉默掩护、口头威胁、匿名信与局部直接行动维持行业团结的非正式文化。", False),
+    ("反应性激进主义", "社会学家卡尔霍恩提出的概念，指依靠既有传统社区组织与日常惯习而非现代政党理念动员起来的激进反资本主义抗争（并非指政治右翼）。", False),
+    ("巴贝奇原理", "1832 年查尔斯·巴贝奇提出的分工原则：将完整工艺拆成难易有别的独立环节后，雇主可按各道环节所需的最低技能付费，从而大幅压低总人工成本。", False),
+    ("构想与执行分离", "泰罗制与现代管理核心机制：把工艺设计、节奏控制与排产从一线工人的脑力手中收归计划室，令车间操作只剩重复执行。", False),
+    ("制造同意", "社会学家布若威提出的概念：在现代企业内部，资方在收紧根本规则之余放宽车间有限竞赛与晋升规则，使工人在追逐超额奖金时自愿配合高强度生产。", False),
+    ("赶工游戏", "车间工人围绕产量定额自发玩转的微调与超产竞赛（making out），既带来尊严与奖金，也客观把劳资垂直矛盾转化为工友间横向竞争。", False),
+    ("内部国家", "指工厂内围绕工会申诉程序、工龄顶岗与福利条款建立起来的半宪制化调解规则，在制约主管专断的同时也将劳资冲突锁闭于单厂框架内。", False),
+    ("波兰尼悖论", "源自哲学家迈克尔·波兰尼“我们知道的比我们能说出来的多”：人类许多依靠临场直觉的默会技能难以清晰编码成规则，从而限制了机械与软件替代边界。", False),
+    ("任务模型", "当代劳动经济学将“工作”拆分为一系列具体“任务（tasks）”的分析框架，用来分别核算自动化带来的岗位替代、降本扩张需求与新任务创造。", False),
+    ("复归效应", "在自动化取代部分既有工序的同时，因技术创造出需要人类从事的新型复杂任务而使劳动在总产值中所占份额重新回升的机制（reinstatement）。", False),
+    ("平庸自动化", "学者阿西莫格鲁等所称仅小幅降本或几乎未提高全要素生产率、却显著挤占人类工种与议价份额的低质量自动化替代（so-so automation）。", False),
+    ("租金消散", "自动化优先瞄准并取代原本支付超额工资溢价（工人租金）的优质岗位，从而压缩中等技能劳工收入与组内工资结构（rent dissipation）。", False),
+    ("Hulten", "经济学定量近似定理（Hulten's Theorem）：一项中间投入或技术提升对宏观全要素生产率（TFP）的贡献上限，约等于其直接影响经济活动占 GDP 比重与成本降幅的乘积。", True),
+    ("TFP", "全要素生产率（Total Factor Productivity），剔除资本与劳动数量投入增加后，由技术与组织效率带来的净产出增长率。", True),
+    ("O-ring", "来自经济学家的生产链形象模型，指一条链条中多数常规环节须高度配合（即使自动化率达 90%，剩余关键 10% 人工环节的失误仍决定整体成败）。", True),
+    ("2SLS", "计量经济学工具变量法“两阶段最小二乘法”（Two-Stage Least Squares），用于在观察数据存在混杂因素时估计更接近因果效应的影响系数。", True),
+    ("OLS", "普通最小二乘法（Ordinary Least Squares），经验研究中最基础的线性回归统计估计方法。", True),
+    ("IV", "工具变量（Instrumental Variable），经济学用来处理反向因果或遗漏变量偏误的外生辅助变量。", True),
+    ("WUNC", "社会学家蒂利总结的现代社会运动展演评分标准：值得尊敬（Worthiness）、团结（Unity）、规模（Numbers）与坚定承诺（Commitment）。", True),
+    ("CGs", "抗争性集会（Contentious Gatherings），蒂利在历史社会学统计中对公开聚集提出集体诉求事件的标准化编码单元（如 1758–1834 年共编码 8,088 起）。", True),
+    ("抗争剧目", "社会运动理论术语（Repertoire of Contention），指特定历史时期人群在反复试错中熟稔并常例化使用的有限抗议手段集合。", False),
+    ("技术的社会形成", "简称 SST（Social Shaping of Technology），反对技术单向决定社会，主张设备参数、采纳速度甚至成本算法本身均由社会权力和制度选择共同塑形。", False),
+    ("文化伪晶", "芒福德借用地质学“伪晶（pseudomorph）”喻指 20 世纪电力与新型自动化手段虽已具备分散潜力，却被迫填进早期煤炭—垄断旧制度外壳之中。", False),
+    ("信息化", "祖博夫提出的概念（Informating），指信息技术不仅执行动作（自动化），还会同步生成揭示流程全貌的电子文本记录，要求操作者具备分析判断能力。", False),
+    ("逆向半人马", "作家科里·多克托罗（2025）提出：在算法监控的仓库或送货车中，不是“人驾驭 AI 工具”，而是软件指挥与催促肉身劳工完成高负荷动作并替系统背负失误责任。", False),
+    ("波将金 AI", "看似由先进自主机器学习独立驱动、实则在幕后高度依赖人工后台低薪干预或规则脚本勉强维系的虚假自动化包装（Potemkin AI）。", False),
+    ("幽灵劳工", "驱动表面“全自动 AI”产品却被保密协议、多层外包和软件接口刻意隐形于公众视野之外的全球在线微工作、标注与审核劳动者。", False),
+    ("AI 蛇油", "计算机学者纳拉亚南与卡普尔用来指称声称能准确预测求职绩效、再犯风险或儿童福祉等复杂社会结果、实则因固有不确定性而失灵的预测型 AI。", False),
+    ("TESCREAL", "批评者合并的当代硅谷七种超人类与长期主义意识形态首字母缩写，指出激进末日论派与盲目助推派常共享同套宏大精英技术叙事。", True),
+    ("NC", "数值控制机床（Numerical Control），通过穿孔纸带或程序指令由办公室直接锁定加工路径，以取代车间机工自主权为重要研发动因。", True),
+    ("R/P", "录放式机床（Record-Playback），由熟练机工先实际加工首件并把操纵运动轨迹录在磁带上供机器复现的替代方案，保留了工人控制权却在冷战被边缘化。", True),
+    ("DNC", "直接数控（Direct Numerical Control），利用中央计算机联网向多台机床统一下发指令并采集工时状态，强化管理端对车间监控的体系。", True),
+    ("Geo.", "英国制定法按在位君王（如乔治三世 52 Geo. 3 c. 16 指乔治三世在位第 52 年第 16 号法令）记年的标准法典索引形式。", True),
+    ("HO 40", "英国国家档案馆内政部（Home Office）骚乱与治安往来卷宗序列，是研究 1811–1817 年卢德行动与地方治安官报告的核心一手史料。", True),
+    ("HO 42", "英国国家档案馆内政部国内事务往来主档案序列（1782–1820），包含各地悬赏通告、袜商陈情、治安官密信与卢德原始文告。", True),
+    ("TNA", "英国国家档案馆（The National Archives，位于伦敦邱园）的英文简称，卢德运动一手中枢与地方公文主要收藏于此。", True),
+    ("OGL", "英国国家档案馆开放政府许可（Open Government Licence），允许合规非商业或公共研究复用的官方电子文本授权协议。", True),
+    ("Hansard", "英国上下两院官方议会辩论实录汇刊（Historic Hansard），保存了 1812 年《破坏织机法》与 1824–1825 年《反结社法》辩论原始记录。", True),
+    ("PRO", "英国公共档案馆（Public Record Office），即英国国家档案馆（TNA）在 2003 年合并更名前的传统档案简称。", True),
+    ("Radcliffe MSS", "约克郡西区强硬治安官约瑟夫·拉德克利夫留存的私人办案手稿档（多藏西约克档案库），记录西莱丁审讯与供词。", True),
+    ("JP", "英国地方治安法官（Justice of the Peace），无薪乡绅或市长兼任，18 世纪兼具基层司法与面包/工资监管职能，19 世纪转为治安枢纽。", True),
+    ("JPs", "英国地方治安法官复数简称（Justices of the Peace），负责季审法庭裁判、征调军警及向内政部汇报地方治安。", True),
+    ("SUB", "即美国汽车业劳资协议中的补充失业救济金（Supplemental Unemployment Benefits），使停工工人可获近原薪 3/4 补助。", True),
+    ("斯平汉姆兰", "1795 年英国伯克郡治安官放弃核定最低工资、改为按面包价格发放低薪补贴的济贫制度，延续近四十年。", False),
+    ("面包法定价格", "英文 Assize of Bread，18 世纪英国城市治安官根据麦粉市价核定面包重量与最高零售价、限缩面包师利润的传统规制。", False),
+    ("滑动税率", "1828 年英国《谷物法》改行税制：取消 80 先令以下绝对进口禁令，改为国内麦价越高则进口关税越低的反向浮动税率。", False),
+    ("按章怠工", "即严格照搬雇主每一条烦琐明文规章慢速执行（work-to-rule），以此在不公开违约的情况下使工厂流程迟滞停摆。", False),
+    ("实质吸纳", "马克思劳动过程概念：资方不再仅延长传统手艺工时（形式吸纳），而是用机器与管理体系彻底重组劳动过程并抽空工人技艺。", False),
+    ("恩格斯停顿", "经济史术语（Engels' Pause），指约 1780–1840 年间英国人均产出显著增长，但工业工人实际工资长期停滞、工时拉长的阶段。", False),
+    ("机械化降本规律", "指在市场竞争与劳资博弈下，企业优先投资省工减员设备以压低单位人工成本并削弱工人议价能力的结构趋势。", False),
+    ("黑灯照", "约 1800–1802 年活跃于英格兰北部特别是约克郡西区的早期工匠与激进分子地下秘密组织，被汤普森视作卢德地下宣誓的先声。", False),
+    ("季审法庭", "英国各郡地方治安法官每季度召开的司法与行政合议庭（Quarter Sessions），传统上曾握有裁定学徒与核定工资权。", False),
+    ("IUE", "国际电气工人联合会（International Union of Electrical Workers），曾组织 1965 年 GE 林恩厂夺回数控薪级的大罢工。", True),
+    ("IWW", "世界产业工人联合会（Industrial Workers of the World），20 世纪初倡导工业怠工（sabotage）与跨行联合斗争的激进工团。", True),
+    ("UAW", "美国汽车工人联合会（United Automobile Workers），二战后在保障高薪福利的同时逐步接纳自动化并以此交换利益分成。", True),
+    ("AFL-CIO", "美国劳工联合会-产业工会联合会，美国最主要的全国总工会体系（WGAE 与 SAG-AFTRA 属该联盟，WGAW 保持独立）。", True),
+    ("WGA", "美国编剧工会（Writers Guild of America），分洛杉矶总部西部分会（WGAW）与纽约总部东部分会（WGAE），联合谈判全国协议。", True),
+    ("WGAW", "美国西部编剧工会（Writers Guild of America West），总部设于洛杉矶、独立于 AFL-CIO 之外的影视编剧核心分会。", True),
+    ("WGAE", "美国东部编剧工会（Writers Guild of America East），总部设于纽约、同时覆盖新闻媒体员工并隶属 AFL-CIO 的分支工会。", True),
+    ("SAG-AFTRA", "美国演员工会—电视与广播艺人联合会（2012 年由 SAG 与 AFTRA 合并成立），代表影视演员、配音员、主持人与动捕演员。", True),
+    ("AMPTP", "美国电影和电视制片人联盟（Alliance of Motion Picture and Television Producers），代表好莱坞主要片厂与流媒体的资方谈判集团。", True),
+    ("MBA", "美国编剧工会全国最低基本协议（Minimum Basic Agreement），规定影视与流媒体编剧的最低片酬、署名规则与 AI 使用护栏。", True),
+    ("MOA", "劳资谈判达成的备忘录协议（Memorandum of Agreement），经工会会员投票批约后并入正式集体谈判合同条款。", True),
+    ("IMA", "美国演员工会面向电子游戏与互动媒体的专项集体谈判协议（Interactive Media Agreement），涵盖动捕、配音与 AI 语音合成。", True),
+    ("NLRB", "美国国家劳资关系委员会（National Labor Relations Board），负责认证工会选举及裁决雇主“不公平劳动行为”（ULP）。", True),
+    ("雇佣作品", "美国版权法术语（Work Made for Hire）：雇员在受雇期间创作的剧本版权依法自始归片厂而非编剧个人所有，因此 WGA 改以合同“分离权利”等曲线保护。", False),
+    ("work-for-hire", "美国版权法“雇佣作品”原则：使影视雇佣编剧丧失作品法定著作权，迫使编剧工会通过行业署名仲裁与回购条款间接争取权属。", True),
+    ("分离权利", "编剧工会合同术语（Separated Rights）：允许满足原创资格的影视编剧保留或回购小说出版、舞台剧改编及一定年限内未开发剧本的权利。", False),
+    ("残值", "影视行业称重播费（Residuals）：作品在重播、录像或流媒体上线时向原编剧与演员追加支付的递延报酬，并非版权版税。", False),
+    ("Working Rule 23", "WGAW 核心会员纪律条款：禁止会员雇佣未与工会签署“最低条款监管协议”的经纪人，借内部约束迫使经纪公司停止抽取制作分成（packaging）。", True),
+    ("PJM", "覆盖美国东北部与中大西洋 13 州及华盛顿特区的区域电力批发市场与电网协调机构，2025/26 容量拍卖费用飙升成为抗议触发点。", True),
+    ("EO", "美国总统或州长发布的行政命令（Executive Order），如 2025-12-11 联邦 EO 14365 或纽约州 EO 62，效力不同于国会正式成文法。", True),
+    ("NDAA", "美国年度《国防授权法案》（National Defense Authorization Act），国会常尝试将跨领域条款（如 AI 州法抢占条款）夹带塞入其中。", True),
+    ("SEQRA", "纽约州《环境质量审查法》（State Environmental Quality Review Act），要求大型开发在获得污染与用电许可前完成跨影响评估。", True),
+    ("GDPR", "欧盟《通用数据保护条例》（General Data Protection Regulation），传统上侧重个体“知情同意”，被欧盟新《平台工作指令》补充超越。", True),
+    ("DPIA", "数据保护影响评估（Data Protection Impact Assessment），欧盟法规要求在上线高风险自动监控或决策算法前强制开展的事先合规评估。", True),
+    ("RLHF", "基于人类反馈的强化学习（Reinforcement Learning from Human Feedback），依赖全球低薪数据标注员过滤有毒输出与标注偏好的模型训练步骤。", True),
+    ("BPO", "业务流程外包公司（Business Process Outsourcing），如菲律宾与肯尼亚承接美欧科技巨头内容审核与数据清洗任务的第三方转包企业。", True),
+    ("CCM", "商业内容审核（Commercial Content Moderation），由全球外包劳工按平台守则人工筛查删减暴力、色情与仇恨内容的隐形幕后劳动。", True),
+    ("NAACP", "美国全国有色人种协进会（NAACP），在密西西比 Southaven 起诉 xAI 未取得清洁空气许可即运行数十台燃气轮机。", True),
+    ("Prop 22", "2020 年加州公投《第 22 号提案》，网约车平台投入逾 2 亿美元游说通过，将司机界定为“独立承包商”豁免最低工资与工会权利。", True),
+    ("LCS", "伦敦通讯会（London Corresponding Society，1792 年建），首个对所有成年男性开放、周费仅一便士的英国工匠激进议会改革团体。", True),
+    ("Sabotage", "词源于 19 世纪末法语怠工与 1917 年 IWW 理论化：工人通过慢干、严格按章办事或破坏关键部件有意识撤回生产效率的施压战术。", True),
+    ("飞梭", "1733 年约翰·凯伊发明的改良织布机木梭，通过拉绳机械弹射提高布幅与织速逾倍，直接导致 1760 年代“纱荒”并迫使纺纱环节革新。", False),
+    ("珍妮机", "1764–1770 年哈格里夫斯创制的多锭手摇纺纱机，早期 12–24 锭机型可在农舍手动操作且曾获部分手工业社区容忍，区别于水力大厂设备。", False),
+    ("走锭骡机", "1779 年克朗普顿融合水力纺机与珍妮机发明的精纱纺纱机（Spinning Mule），1825–1830 年理查德·罗伯茨将其改造为反罢工“自动铁人”。", False),
+    ("动力织机", "由水力或蒸汽集中驱动的机械织布机（1785 卡特赖特原型，1803 铸铁实用化），迟至 1820s–40s 方大规模普及淘汰英国手织工，非 1811 年卢德爆发主靶。", False),
+    ("工作母机", "能够精准车削、刨平并复制金属机械零件的精密机床（如莫兹利移动刀架车床），使工业制造进入“用机器制造机器”阶段。", False),
+    ("社会盗匪", "历史学家霍布斯鲍姆界定的概念，指在农牧过渡社会中获基层乡民掩护、带劫富济贫神话文法的武装越轨者（占比极小，不同于手工业者组织）。", False),
+    ("自由放任", "主张国家退出工资评定、粮价管制与贸易关税、一切交由价格供需与个体契约解决的古典自由主义经济政策（Laissez-faire）。", False),
+]
+
+
+def _match_term_hints(card: dict[str, Any]) -> list[dict[str, str]]:
+    title_l = card["title"].lower()
+    hay = "\n".join([card.get("t1", "")] + card.get("t21", []) + card.get("t23", []))
+    hints: list[tuple[int, str, str]] = []
+    seen_terms: set[str] = set()
+    for term, desc, strict_ascii in TERM_GLOSSARY:
+        tl = term.lower()
+        if tl in title_l or title_l in tl:
+            continue
+        if strict_ascii:
+            pat = r"(?<![A-Za-z0-9/&-])" + re.escape(term) + r"(?![A-Za-z0-9/&-])"
+            m = re.search(pat, hay)
+            if not m:
+                continue
+            pos = m.start()
+        else:
+            pos = hay.find(term)
+            if pos < 0:
+                continue
+        if term in seen_terms:
+            continue
+        if term == "特许状" and "1663 年皇家特许状" in seen_terms:
+            continue
+        if term == "cut-ups" and "裁片袜" in seen_terms:
+            continue
+        if term == "work-for-hire" and "雇佣作品" in seen_terms:
+            continue
+        if term == "剪毛架" and "剪切机" in seen_terms:
+            continue
+        seen_terms.add(term)
+        hints.append((pos, term, desc))
+    hints.sort(key=lambda x: x[0])
+    return [{"term": t, "desc": d} for _, t, d in hints[:12]]
+
+
+def _populate_id_title_map() -> None:
+    _ID_TITLE_MAP.clear()
+    for pat in ("cards/*/*.md", "historiography/scholars/SCH-*.md", "historiography/debates/DEB-*.md"):
+        for f in sorted(ROOT.glob(pat)):
+            fm, _ = parse_fm_and_body(f)
+            fid = str(fm.get("id") or f.stem)
+            ftitle = str(fm.get("title") or fid)
+            _ID_TITLE_MAP[fid] = ftitle.split("：")[0] if fid.startswith("SCH-") and "：" in ftitle else ftitle
+
+
 def build_payload() -> tuple[dict[str, Any], dict[str, int]]:
+    _populate_id_title_map()
     eras = parse_eras()
     debates = parse_debates()
     aliases_map = parse_aliases()
@@ -1889,6 +2447,53 @@ def build_payload() -> tuple[dict[str, Any], dict[str, int]]:
             if cid in card_map:
                 obj_eras.update(card_map[cid]["eras"])
         s["eras"] = sorted(obj_eras)
+
+    # Compute card brief_intro, 2-4 prerequisite reading hints, and in-card term glossary
+    card_deg: collections.Counter[str] = collections.Counter()
+    card_adj: dict[str, list[str]] = collections.defaultdict(list)
+    for ep in edge_pairs:
+        u, v = ep["u"], ep["v"]
+        card_deg[u] += len(ep["items"])
+        card_deg[v] += len(ep["items"])
+        if u in card_map and v in card_map:
+            card_adj[u].append(v)
+            card_adj[v].append(u)
+
+    type_prio = {
+        "concept": 0, "theory": 1, "event": 2, "policy": 3,
+        "institution": 4, "organization": 5, "location": 6, "person": 7, "case": 8,
+    }
+    for c in cards:
+        cid = c["id"]
+        c["brief_intro"] = CARD_BRIEF_INTROS.get(
+            cid,
+            (c["t1"][:52] + "…") if len(c["t1"]) > 53 else c["t1"],
+        )
+        c["term_hints"] = _match_term_hints(c)
+
+    for c in cards:
+        cid = c["id"]
+        prereq_ids: list[str] = []
+        for pid in CARD_PREREQ_OVERRIDES.get(cid, []):
+            if pid in card_map and pid != cid and pid not in prereq_ids:
+                prereq_ids.append(pid)
+        nbrs = sorted(
+            [x for x in dict.fromkeys(card_adj.get(cid, [])) if x in card_map and x != cid and x not in prereq_ids],
+            key=lambda x: (type_prio.get(card_map[x]["type"], 9), -card_deg[x], x),
+        )
+        for pid in nbrs:
+            if len(prereq_ids) >= 3:
+                break
+            prereq_ids.append(pid)
+        c["prereqs"] = [
+            {
+                "id": pid,
+                "title": card_map[pid]["title"],
+                "type_zh": card_map[pid]["type_zh"],
+                "brief_intro": card_map[pid]["brief_intro"],
+            }
+            for pid in prereq_ids[:4]
+        ]
 
     ct = {}
     for c in cards:
@@ -2508,6 +3113,66 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .tier-A { border-color: #2E4A62; color: #2E4A62; background: #EDF2F6; }
   .tier-B { border-color: #5C665E; color: #5C665E; background: #EFF2EF; }
 
+  /* Standalone Readability: Prerequisites, Term Glossary & Multi-Paragraph Blocks */
+  .prereq-box {
+    background: var(--bg-subtle); border: 1px solid var(--border);
+    border-left: 3px solid var(--accent); border-radius: 3px;
+    padding: 9px 11px; margin-bottom: 12px;
+  }
+  .prereq-title {
+    font-size: 11.5px; font-weight: 700; color: var(--accent);
+    margin: 0 0 6px 0; letter-spacing: 0.02em;
+  }
+  .prereq-list { display: flex; flex-direction: column; gap: 6px; }
+  .prereq-item {
+    display: block; width: 100%; text-align: left; cursor: pointer;
+    background: var(--bg-panel); border: 1px solid var(--border); border-radius: 3px;
+    padding: 6px 8px; transition: border-color 0.12s, background 0.12s;
+  }
+  .prereq-item:hover { border-color: var(--accent); background: var(--accent-soft); }
+  .prereq-hd { display: flex; align-items: baseline; justify-content: space-between; gap: 6px; margin-bottom: 2px; }
+  .prereq-name { font-size: 12.5px; font-weight: 600; color: var(--accent); }
+  .prereq-type { font-size: 10.5px; color: var(--text-muted); flex-shrink: 0; }
+  .prereq-desc { font-size: 12px; color: var(--text-sub); line-height: 1.45; }
+
+  .term-box {
+    background: #FAF9F6; border: 1px solid var(--border); border-radius: 3px;
+    margin: 10px 0 12px 0; overflow: hidden;
+  }
+  .term-box > summary {
+    padding: 7px 10px; font-size: 12px; font-weight: 600; color: var(--text-main);
+    background: var(--bg-subtle); cursor: pointer; list-style: none;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .term-box > summary::after { content: "▾"; font-size: 11px; color: var(--text-muted); }
+  .term-box:not([open]) > summary::after { content: "▸"; }
+  .term-list { padding: 7px 10px; display: flex; flex-direction: column; gap: 6px; }
+  .term-item {
+    font-size: 12.5px; line-height: 1.55; color: var(--text-sub);
+    padding-bottom: 5px; border-bottom: 1px dashed var(--border);
+  }
+  .term-item:last-child { border-bottom: none; padding-bottom: 0; }
+  .term-k { font-weight: 600; color: var(--text-main); margin-right: 4px; }
+
+  .block-list { display: flex; flex-direction: column; gap: 10px; margin-bottom: 6px; }
+  .block-item {
+    background: var(--bg-panel); border: 1px solid var(--border); border-radius: 3px;
+    padding: 9px 11px;
+  }
+  .block-hd {
+    font-size: 13.5px; font-weight: 700; color: var(--text-main);
+    line-height: 1.45; margin-bottom: 5px;
+  }
+  .block-p {
+    margin: 0 0 6px 0; font-size: 13.5px; line-height: 1.72; color: var(--text-main);
+  }
+  .block-p:last-child { margin-bottom: 0; }
+  .block-sublist {
+    margin: 4px 0 0 0; padding-left: 16px; display: flex; flex-direction: column; gap: 7px;
+  }
+  .block-subitem { font-size: 13px; line-height: 1.65; color: var(--text-main); }
+  .block-subhd { font-weight: 600; color: var(--text-main); }
+
   @media (max-width: 960px) {
     .topbar { flex-wrap: wrap; height: auto; min-height: 44px; padding: 6px 10px; gap: 6px; }
     .brand-span, .brand-stats, .search-kbd { display: none; }
@@ -2773,6 +3438,71 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
       "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;"
     }[ch]));
   }
+
+  function splitParagraphs(text, maxLen = 210) {
+    const clean = String(text || "").trim();
+    if (!clean) return [];
+    if (clean.length <= maxLen) return [clean];
+    const parts = [];
+    let cur = "";
+    const pieces = clean.split(/(?<=[。；;])/);
+    for (const seg of pieces) {
+      if (!seg) continue;
+      if (cur && (cur.length + seg.length > maxLen) && cur.length >= 70) {
+        parts.push(cur.trim());
+        cur = seg;
+      } else {
+        cur += seg;
+      }
+    }
+    if (cur.trim()) parts.push(cur.trim());
+    return parts.length ? parts : [clean];
+  }
+
+  function renderSubPoint(line) {
+    const m = String(line || "").match(/^([^：:]{2,80})[：:]\s*(.+)$/);
+    if (m) {
+      const paras = splitParagraphs(m[2], 220);
+      return `<li class="block-subitem"><span class="block-subhd">${esc(m[1])}：</span>${esc(paras[0])}` +
+        (paras.slice(1).map(p => `<p class="block-p" style="margin-top:4px;">${esc(p)}</p>`).join("")) +
+        `</li>`;
+    }
+    return `<li class="block-subitem">${esc(line)}</li>`;
+  }
+
+  function renderReadableBlocks(items) {
+    if (!items || !items.length) return "";
+    return `<div class="block-list">` + items.map(raw => {
+      const lines = String(raw || "").split("\n").map(x => x.trim()).filter(Boolean);
+      if (!lines.length) return "";
+      const headLine = lines[0];
+      const children = lines.slice(1);
+      if (children.length) {
+        const m = headLine.match(/^([^：:]{2,72})[：:]\s*(.*)$/);
+        let inner = "";
+        if (m) {
+          inner += `<div class="block-hd">${esc(m[1])}</div>`;
+          if (m[2].trim()) {
+            inner += splitParagraphs(m[2], 210).map(p => `<p class="block-p">${esc(p)}</p>`).join("");
+          }
+        } else {
+          inner += `<div class="block-hd">${esc(headLine.replace(/[：:]$/, ""))}</div>`;
+        }
+        inner += `<ul class="block-sublist">` + children.map(renderSubPoint).join("") + `</ul>`;
+        return `<div class="block-item">${inner}</div>`;
+      }
+      const m = headLine.match(/^([^：:]{2,64})[：:]\s*(.+)$/);
+      if (m) {
+        const paras = splitParagraphs(m[2], 210);
+        return `<div class="block-item"><div class="block-hd">${esc(m[1])}</div>` +
+          paras.map(p => `<p class="block-p">${esc(p)}</p>`).join("") + `</div>`;
+      }
+      const paras = splitParagraphs(headLine, 210);
+      return `<div class="block-item">` + paras.map(p => `<p class="block-p">${esc(p)}</p>`).join("") + `</div>`;
+    }).join("") + `</div>`;
+  }
+
+
 
   function cardGroup(type) {
     if (type === "event" || type === "case") return "eventcase";
@@ -3078,6 +3808,13 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
   }
 
   function buildLevel2(nodes, edges, layout) {
+    if (!CARD_SHORT_TITLES["POL-1815-1846-corn-laws"]) {
+      Object.assign(CARD_SHORT_TITLES, {
+        "CON-industrial-revolution-machinery-genealogy": "工业革命机器时序",
+        "INS-local-magistracy": "地方治安官",
+        "POL-1815-1846-corn-laws": "英国《谷物法》"
+      });
+    }
     const activeCards = DATA.cards.filter(c =>
       state.l2Groups[cardGroup(c.type)] && (state.l2ShowExtended || c.display_tier !== "extended")
     );
@@ -3278,6 +4015,13 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
   }
 
   function buildLevel3(nodes, edges, layout) {
+    if (!CARD_SHORT_TITLES["POL-1815-1846-corn-laws"]) {
+      Object.assign(CARD_SHORT_TITLES, {
+        "CON-industrial-revolution-machinery-genealogy": "工业革命机器时序",
+        "INS-local-magistracy": "地方治安官",
+        "POL-1815-1846-corn-laws": "英国《谷物法》"
+      });
+    }
     const tlMode = state.l3Layers.tlMode; // "none" | "l1" | "all"
     const schMode = state.l3Layers.schMode; // "none" | "core" | "all"
     const showGen = state.l3Layers.genealogy;
@@ -4896,14 +5640,26 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
   function renderOverviewTab(k, d) {
     let html = "";
     if (k === "card") {
-      html += `<div class="sec-title">摘要</div><p class="prose">${esc(d.t1)}</p>`;
+      if ((d.prereqs || []).length) {
+        html += `<div class="prereq-box"><div class="prereq-title">阅读提示 · 建议先了解</div><div class="prereq-list">` +
+          d.prereqs.map(p => `<button type="button" class="prereq-item" data-jump="${esc(p.id)}">` +
+            `<div class="prereq-hd"><span class="prereq-name">${esc(p.title)}</span>` +
+            `<span class="prereq-type">${esc(p.type_zh)}</span></div>` +
+            `<div class="prereq-desc">${esc(p.brief_intro)}</div></button>`).join("") +
+          `</div></div>`;
+      }
+      html += `<div class="sec-title">摘要</div><p class="prose" style="font-size:13.8px;line-height:1.72;">${esc(d.t1)}</p>`;
+      if ((d.term_hints || []).length) {
+        const isOpen = d.term_hints.length <= 5 ? " open" : "";
+        html += `<details class="term-box"${isOpen}><summary>本卡专名与缩写速释（${d.term_hints.length} 项）</summary><div class="term-list">` +
+          d.term_hints.map(t => `<div class="term-item"><span class="term-k">${esc(t.term)}：</span>${esc(t.desc)}</div>`).join("") +
+          `</div></details>`;
+      }
       if (d.t21.length) {
-        html += `<div class="sec-title">演变过程</div><ul class="bullet-list">` +
-          d.t21.map(x => `<li>${esc(x)}</li>`).join("") + `</ul>`;
+        html += `<div class="sec-title">演变过程与结构特征</div>` + renderReadableBlocks(d.t21);
       }
       if (d.t23.length) {
-        html += `<div class="sec-title">学界观点</div><ul class="bullet-list">` +
-          d.t23.map(x => `<li>${esc(x)}</li>`).join("") + `</ul>`;
+        html += `<div class="sec-title">学界观点与分歧</div>` + renderReadableBlocks(d.t23);
       }
       if (d.perspectives.length) {
         html += `<div class="sec-title">相关理论视角</div><div class="tag-row">` +
@@ -5306,7 +6062,7 @@ window.KB_GRAPH_DATA = __KB_GRAPH_DATA__;
   });
   DATA.genealogy.forEach(g => SEARCH_CORPUS.push({
     id: g.id, group: "概念谱系", rankBias: 20, title: g.zh,
-    aliases: (g.en || "").toLowerCase(), sub: g.en, hay: `${g.zh} ${g.en} ${g.pitfall}`.toLowerCase()
+    aliases: (g.en || "").toLowerCase(), sub: g.en, hay: `${g.id} ${g.zh} ${g.en} ${g.pitfall}`.toLowerCase()
   }));
   DATA.datasets.forEach(ds => SEARCH_CORPUS.push({
     id: ds.id, group: "定量数据", rankBias: 18, title: ds.title,

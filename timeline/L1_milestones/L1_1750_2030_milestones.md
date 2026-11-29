@@ -113,6 +113,12 @@
 
 2024–2026年，[美国反数据中心扩张、公用事业费率抗争与AI遏制议程](../../cards/events/EVT-2024-2026-us-data-center-backlash-and-moratoriums.md)将技术政治从算法职场延展至能源、淡水与地方许可战场。2024年7月开标的 PJM 2025/26 容量拍卖中，对负荷总费用由 22 亿美元升至 147 亿美元（6.68 倍 / 约 +568%），RTO 单价由 28.92 升至 269.92 美元/MW-日（9.33 倍 / 约 +833%，2026/27 升至 329.17）；Monitoring Analytics 分别将数据中心归因于 2025/26 价格涨幅的 63%（93 亿美元）及 2026/27 容量市场收入增幅的 82.1%（72.71 亿美元，三场合计 231 亿美元）。联邦层面存在方向相反的两类“暂停令”：2025-07-01 参议院以 99:1（仅 Thom Tillis 反对）剔除预算和解法案中**十年禁止各州规制 AI** 的抢占条款，2025-12-11 特朗普签署 EO 14365（`90 FR 58499`）设司法部诉讼工作组但不自动废止州法且拟议立法保留数据中心基建不抢占；而 Sanders 于 2026-03-25 提交参院 S.4214、AOC 于 2026-06-24 提交众院 H.R.9442，要求在联邦安全审查、工人收益、不涨公用事业账单、社区否决权与禁补贴等法律生效前暂停新建或升级 AI 数据中心（其前导 2025-10-06 HELP 少数党报告的 9,700 万岗位数字系 ChatGPT 任务推演而非 BLS 普查）。州级与地方层面呈现多轨分化：2025-11-04 弗吉尼亚、新泽西（2026-01-20 EO 1/EO 2 属电价应急而非暂停令）及佐治亚 PSC（两民主党人各近 63% 翻转两席）围绕电价展开选举角力；加州在 2024-09 否决 SB 1047 后，于 2025-09-29 签署前沿模型透明度法 SB 53、2025-10-11 签署成本转移研究法 SB 57，直至 2026-09-21 签署 SB 886/SB 887 方令数据中心承担输发电成本；纽约州在未通过的三年案 S.9144 与 2026-06 两院通过但未签署的 20 MW+ 一年案 S.10642/A.11560（参院票比二手存 44:16 与 43:17 冲突）之外，由州长 Hochul 于 2026-07-14 签署针对 50 MW+ 的 EO 62（搁置未完整 DEC 许可至完成 SEQRA GEIS，引 NYISO 队列近 12 GW 申请）；草根与司法战线则见 2025-08-06 图森市议会 7:0 终止 36 亿美元经济开发口径 Project Blue 城市并入与供水谈判、2026-08-13 路易维尔 24:1 通过 180 日暂停，以及 2026-04-14 NAACP 诉 xAI 密西西比 Southaven 27 台无证甲烷燃气轮机案（2026-10-30 Brown 法官驳回“移动源”撤诉动议，进入实体审理，尚非终局违法判决）。同期 Data Center Watch 录得 2025 全年约 1,560 亿美元、2026 Q1 单季至少 75 项目约 1,300 亿美元受阻或延期（含延期不可跨期相加，地方反对组织扩至 49 州 833 个）；政治与劳工阵营同步分化为进步派暂停派、DSA 生态社会主义公有电力派、蓝州务实隔离派、Klein & Thompson《Abundance》（2025）供给侧丰裕派，以及与科技巨头签项目劳工协议的建筑工会 NABTU 与背书暂停的 NNU/AAUP 对照。[反数据中心与AI遏制编年](../L2_chronicles/L2_2024_2026_us_data_center_and_ai_restraint.md) · [反数据中心精读札记](../../reading-notes/RN-us-2024-2026-data-center-moratorium-and-ai-restraint.md)（S/B级）
 
+### 软件工程劳动过程与编码智能体（1945–2026）
+
+二战结束前后的 ENIAC 编程与调试依赖女性程序员的系统知识。1950 年代 SAGE/SDC 大规模培训把系统分析与编码分开，1968 年北约加米施会议将软件工程推为规模化议程，随后围绕理论标准与实际项目分工的争议公开化。Kraft（1977）与 Greenbaum（1979、2004）追踪结构化编程、车间控制和办公室再造，Brooks（1975、1995）揭示设计与协调的制约。Ensmenger（2010）考察职业男性化和常规化受阻，Amrute（2016）、Shestakofsky（2024）进一步显示签证、外包与风投如何组织跨境维护和补足劳动。2018 年《Accelerate》把度量转向团队交付速度和稳定性。
+
+2023 年 Copilot 受控实验以各组 35 名完赛者计算，单一 HTTP 服务器任务耗时缩短 55.8%。2025 年 METR 实验在 14 个成熟开源仓库对 16 名维护者的 246 项任务随机分配 AI 使用权限，估计耗时增加 19%。同年，公开讨论由一次性 vibe coding 逐渐扩展至需要编排、监督和交付责任的工作。2026 年 6–11 月，DORA 专栏记录 Token 排行榜的激励问题，curl 暂停并恢复安全报告受理，韩国 14 人访谈追踪初级练习任务被吸收，美国 ADP 工作论文修订版则记录高 AI 暴露职业的年轻雇员相对就业缺口。11 月 Raymond 与 Dillon 的工作论文以采购周期识别企业采纳效应，估计招聘收缩集中于编码占比高的初级岗位。同月关于企业交付的工作论文发现发起 PR 增加的同时合入耗时延长，仓库与审查研究则把观察延伸到合并后维护、补丁冗余和核验负担。开源规则由 2024 年 Gentoo 决议起呈现不同治理路径，包括拒收、人工签署、披露及要求贡献者说明改动。 [2025–2026 年事件卡](../../cards/events/EVT-2025-2026-agentic-coding-transition-and-junior-squeeze.md) · [1945–2026 年软件劳动过程专题卷](../L2_chronicles/L2_1945_2026_software_labor_process_and_ai_coding.md)
+
 ## 来源索引
 
 缩写指九份连续顺读札记，札记附原典章节、页码与行号。转述一手事实保留转引层次；思想出版节点只证明主张的出现。
@@ -204,3 +210,21 @@ Wave 17 增补另据下列好莱坞编剧与演员工会百年演进、2007–20
 - [SAG-AFTRA 起源、内部民主、冷战清洗、群演零工与 2012 合并史，1912–2021](../../reading-notes/RN-sag-aftra-foundations-segrave-prindle-horne-fortmueller.md)，`S/A级`（Segrave 2009、Prindle 1988、Horne 2001、Fortmueller 2016/2021、2012 合并协议及 2021-10-16 章程）。
 - [SAG-AFTRA 2016–2026 电子游戏罢工（IMA）与 2023/2026 一手 MOA 全文对勘](../../reading-notes/RN-sagaftra-2016-2026-video-games-and-primary-moas.md)，`S/A/B级`（Švelch & Švelch 2020、2025 IMA 停工协议 `S级` 与摘要 `B级`、2023/2026 TV-Theatrical MOA `S级` 及摘要/三折页 `B级` 6 项偏差对勘）。
 - [好莱坞工会侦察简报，2026-11-27](../../reading-notes/web-briefs/WB-hollywood-unions-wga-sagaftra.md)，`S/B级`（DOL OLMS LM-2 FY2026 财务会员、`sagaftra.org` `REPO-97` 游戏罢工日历锚点与 AMPTP `REPO-98`）。
+
+### Wave 18｜软件工程劳动过程与编码智能体
+
+- [Kraft，1977](../../reading-notes/RN-kraft-1977-programmers-and-managers.md)
+- [Greenbaum，1979／2004](../../reading-notes/RN-greenbaum-1979-2004-data-processing-and-office-work.md)
+- [Ensmenger，2010](../../reading-notes/RN-ensmenger-2010-computer-boys-take-over.md)
+- [Amrute 与 Shestakofsky，2016／2024](../../reading-notes/RN-amrute-2016-shestakofsky-2024-global-it-and-vc-startup-labor.md)
+- [Brooks、Forsgren 等、Kim 与 Yegge，1975–2025](../../reading-notes/RN-brooks-1995-forsgren-2018-kim-yegge-2025-engineering-management.md)
+- [Peng 与 Becker 等，2023／2025](../../reading-notes/RN-peng-2023-becker-metr-2025-developer-ai-rcts.md)
+- [初级培养、零工、脑电与角色切分研究，2026](../../reading-notes/RN-2026-july-nov-deskilling-seniority-and-role-split-studies.md)
+- [代码存活、过度编辑与审查研究，2026](../../reading-notes/RN-2026-oct-nov-agent-code-survival-over-editing-and-review-tax.md)
+- [开源缺陷报告与智能体治理研究，2026](../../reading-notes/RN-2026-oct-nov-oss-bug-slop-ax-and-governance-boundaries.md)
+- [程序员博客、社媒与开源政策简报，2026](../../reading-notes/web-briefs/WB-programmer-blogs-twitter-hn-2026.md)
+- [工程管理与研发效能遥测简报，2026](../../reading-notes/web-briefs/WB-engineering-management-ai-2026.md)
+- [科技劳工、就业与集体行动简报，2026](../../reading-notes/web-briefs/WB-labor-sociology-tech-workers-2026.md)
+- [DORA Token 消耗度量专题归档](../../sources/web-archive/engineering-management-ai-2026/2026-06-dora-conaway-tokenmaxxing-and-vanity-metrics.md)
+- [企业采购周期与技术招聘工作论文归档](../../sources/web-archive/labor-sociology-tech-workers-2026/harvard_mit_2025_2026_seniority_biased_tech_change.md)
+- [ADP 青年就业工作论文版本与抽样对勘](../../sources/web-archive/labor-sociology-tech-workers-2026/stanford_del_2025_2026_canaries_in_the_coal_mine.md)

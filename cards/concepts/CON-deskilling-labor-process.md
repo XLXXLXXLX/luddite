@@ -20,7 +20,7 @@ perspectives_present:
 perspectives_missing:
   - structural-functionalist
   - bourdieusian-field
-updated_at: "2026-11-27"
+updated_at: "2026-11-28"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -29,7 +29,7 @@ updated_at: "2026-11-27"
 ## [T2] 核心脉络、时效关系边表与学术争鸣光谱
 
 ### 2.1 核心演化脉络 / 结构特征
-- 1812–2030：1812 传单以儿童借机器谋生辩护，1814/1825 立法、马恩/莫里斯/拉法格至欧盟 2024/2831 与 AI 护栏（见 [T3]）。
+- 1812–2030：1812 传单以儿童借机器谋生辩护，1814/1825 立法、马恩/莫里斯/拉法格至软件常规化、欧盟 2024/2831 与 2026 AI 编码验证税（见 [T3]）。
 
 ### 2.2 时效关系摘要边表（Typed & Temporalized Edges）
 | 关联节点 ID | 关系类型 | 有效时段 / 情境 | 一句话关系实质摘要（防 N+1 盲跳） | 核心依据/争鸣 |
@@ -40,8 +40,10 @@ updated_at: "2026-11-27"
 | `CON-algorithmic-management` | `digital-extension` | 1979–2030 数字职场 | 抽空布若威“内部国家”保护而保留“赶工游戏”激励，合流诺布尔 DNC 锁权，将多维控制数字化为平台监控 | `DEB-automation-productivity-bandwagon`, `CLM-burawoy-1979-making-out-game-obscuring-and-securing-surplus`, `CLM-burawoy-1979-internal-labor-market-and-internal-state`, `CLM-noble-1984-shopfloor-struggle-and-ge-lynn-pilot`, `CLM-thompson-paul-1989-control-dimensions-and-consent`, `CLM-mueller-2021-actually-existing-automation-and-control` |
 | `PER-ricardo-david` | `economic-complement` | 1821–2025 理论综合 | 李嘉图 1821 揭示机器损害劳动需求，阿西莫格鲁等补入去技能化与高租金“好工作”靶向替代，诺布尔指跨国资本瓦解竞争力承诺 | `DEB-automation-productivity-bandwagon`, `CLM-acemoglu-johnson-2024-ricardo-thompson-synthesis`, `CLM-acemoglu-restrepo-rent-dissipation-good-jobs`, `CLM-noble-1995-postwar-labor-subordination-and-union-paralysis` |
 | `LOC-lancashire` | `empirical-crucible` | 1788–1835 棉纺转型 | 1812《致织工同胞！》传单以儿童可借机器谋生为机械化辩护、1815 后利润挤压压垮博尔顿手织工周薪，成早期去技能化典型场域 | `DEB-automation-productivity-bandwagon`, `CLM-tna-ho40-1812-old-weaver-machinery-apologetics`, `CLM-hobsbawm-1962-cotton-takeoff-and-early-industrial-crisis`, `CLM-thompson-1963-handloom-weavers-crisis-not-mere-powerloom` |
-| `LOC-west-riding` | `comparative-case` | 1796–1817 剪绒工序 | 尽管约克郡家庭作坊制在纺织环节缓和了冲突，但在剪绒整理环节的直接去技能化引发了剧烈卢德抗争 | `DEB-luddism-economic-vs-political`, `CLM-randall-1995-work-structure-and-community-tradition` |
+| `LOC-west-riding` | `comparative-case` | 1796–1817 剪绒工序 | 尽管约克郡家庭作坊制在纺织环节缓和了冲突，但在剪绒工序整理环节的直接去技能化引发了剧烈卢德抗争 | `DEB-luddism-economic-vs-political`, `CLM-randall-1995-work-structure-and-community-tradition` |
 | `CON-industrial-revolution-machinery-genealogy` | `historical-sequence-anchor` | 1735–1867 工作机至自动体系 | 从夺取人手工具的工作机、莫兹利刀架到 1830 后反罢工“铁人”与自动工具机，揭示去技能化落地的跨部门时滞与低工资逆向阻机边界 | `DEB-automation-productivity-bandwagon`, `CLM-marx-1867-machinery-as-weapon-against-strikes-and-ure`, `CLM-ure-1835-iron-man-self-acting-mule-against-unions`, `CLM-hammond-1919-skilled-artisans-machinery-and-wage-collapse` |
+| `CON-software-routinization-and-structured-programming` | `white-collar-crucible` | 1945–2024 软件车间 | 从 SAGE/S/360 结构化编程与主程序员等级切分，到遗留维护冰山抗去技能化及签证/风投外包分层 | `DEB-software-engineering-labor-process-and-ai-coding`, `CLM-kraft-1977-structured-programming-and-chief-programmer-deskilling`, `CLM-greenbaum-1979-data-processing-taylorism-and-shopfloor-resistance`, `CLM-ensmenger-2010-nato-1968-software-crisis-and-routinization-limits`, `CLM-amrute-2016-racialized-cognitive-labor-and-visa-precarity` |
+| `CON-vibe-coding-and-agentic-verification-tax` | `ai-era-mutation` | 2023–2026 智能体编程 | 编码智能体将程序员从“生产代码”推向高负荷“审查验证兜底”，并借吸收练手任务锯断初级向资深晋升阶梯 | `DEB-software-engineering-labor-process-and-ai-coding`, `CLM-rajpal-2026-producing-to-validating-freelancer-deskilling`, `CLM-yu-moon-2026-junior-to-senior-pathway-erosion-in-se`, `CLM-brynjolfsson-raymond-2026-canaries-and-copilot-iv-junior-hiring-drop`, `CLM-schutz-2026-vibe-paradox-eeg-cognitive-load-and-disengagement` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - 核心分歧围绕单线去技能化、车间同意与控制、性别化技能建构及 AI 租金消散展开，全量 `CLM-*` 见 2.2 与 [T3]。

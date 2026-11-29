@@ -1,0 +1,56 @@
+---
+id: CON-tramping-artisan-and-labour-aristocracy
+type: concept
+title: 流浪工匠与工人贵族
+names:
+  en: Tramping Artisans and the Aristocracy of Labour
+  aliases: ["行脚工匠", "跑码头工匠", "劳工贵族", "Tramping System", "Labour Aristocracy"]
+dates:
+  start_ns: "1700-01-01"
+  end_ns: "1914-08-04"
+coverage_status: multi-perspective
+perspectives_present:
+  - moral-economy-labor-history
+  - marxist-labor-process
+  - historical-comparative
+  - weberian-institutional
+  - contentious-politics
+perspectives_missing:
+  - structural-functionalist
+  - quantitative-cliometric
+updated_at: "2026-11-28"
+---
+
+## [T1] 60秒定性微摘要
+18至20世纪初英国熟练手工业帮工与高薪技工的双重阶层机制：早期借联络酒馆“行脚制度”调节地方劳动力供给，1840年代周期危机后转向定居失业津贴并分化出约占工人阶级10%–15%的“工人贵族”，围绕其阶级改良或激进先锋角色引发持续史学论战。
+
+## [T2] 核心脉络、时效关系边表与学术争鸣光谱
+
+### 2.1 核心演化脉络 / 结构特征
+- **联络酒馆“行脚制度（tramping system）”与 1840s 全国周期危机转型（Hobsbawm 1951/1964 Ch. 4）**：18 至 19 世纪上半叶，英国制刷、石匠、排字、铸铁、制帽等熟练帮工依托遍布全国的联络酒馆（*houses of call*，1820s 制刷工环线逾 1,200 英里、1850s 排字工约 2,800 英里）发放里程津贴，将地方过剩人手与罢工受迫害骨干（石匠“绿卡”）跨镇疏导以维护闭门标准工价（核查纽瓦克 1697–1822 年约 900 份《居留法》证书，石匠、印刷工、制刷工为 0 人）。1840–1842 年全国同步工业大萧条压垮行脚财政（铸铁工行脚费由 1833 年 `£800` 飙至 1840 年近 `£11,500`，蒸汽机工救济由 `44` 飙至 `2,226` 人次），迫使工会在 1848–1872 年改行“定居失业津贴（static out-of-work pay）”，机械工失业行脚比由 1860s 的 `35%` 降至 1910–14 年的 `1%`（`CLM-hobsbawm-1964-tramping-artisan-network-and-crisis-collapse`）。
+- **“政治鞋匠”草根知识分子生态与 1850s–1874 机械化决裂（Hobsbawm & Scott 1980/1984）**：半独立静坐劳动、作坊“朗读者”惯例、体弱男童脑力补偿、轻便工具行脚携书以及修鞋直接服务贫民而免受乡绅挟制的经济独立性，使鞋匠成为 1789–1850 年雅各宾派、1830 斯温暴动（暴动教区鞋匠密度为平静教区 2–4 倍）与宪章运动（占已知职业骨干 `>10%`）的头号平民知识分子；1850s 中叶起缝纫机与制鞋工厂化瓦解作坊自治，1874 年英国制鞋操作工脱离皮鞋匠老协会另建全国铆钉工与整饰工工会（`CLM-hobsbawm-scott-1984-political-shoemakers-and-mechanization`）。
+- **1840–1914“工人贵族”分层、列宁命题拆解与 1890s 左转（Hobsbawm 1954/1964, 1973, 1984）**：1954 年初版据收入水平与规律性等六标准及 1867 Baxter（周薪 `≥28s.` 男工 83 万，占 780 万工人阶级约 `11%`、扣农工女佣 `<15%`，对应底层 `>40%`）与 1906 工资普查（印刷 `31.6%`、钢铁 `26.8%`、造船 `22.0%`、机械 `21.2%` 男工周薪 `≥40s.` vs 黄麻 `2.2%`）界定维多利亚工人贵族（`CLM-hobsbawm-1964-labour-aristocracy-1954-strata-and-wage-differentials`）。1973 与 1984 年霍氏系统拆解列宁两套论述（承自恩格斯与亲译韦布《工业民主》的“行会工联分裂论” vs 1914–16 存三重矛盾的“帝国超额利润收买极少数论”），撤回单因改良论，承认作坊自尊与个人工具垄断兼具防御资本侵蚀的激进潜能，1890s 半自动机床去技能化与白领阶层楔入终迫使旧工匠工会左转加盟工党代表委员会（`CLM-hobsbawm-1973-british-radicalism-marx-and-lenin-labour-aristocracy`, `CLM-hobsbawm-1984-artisan-labour-aristocracy-and-class-making`）。
+
+### 2.2 时效关系摘要边表（Typed & Temporalized Edges）
+| 关联节点 ID | 关系类型 | 有效时段 / 情境 | 一句话关系实质摘要（防 N+1 盲跳） | 核心依据/争鸣 |
+| :--- | :--- | :--- | :--- | :--- |
+| `CON-deskilling-labor-process` | `structural-tension` | 1850–1914 制鞋与金属机械化 | 作坊工具垄断与学徒门槛构筑工匠贵族护城河，1850s 制鞋缝纫机与 1890s 美式半自动机床去技能化则倒逼其重新激进化 | `DEB-automation-productivity-bandwagon`, `CLM-hobsbawm-scott-1984-political-shoemakers-and-mechanization`, `CLM-hobsbawm-1964-labour-aristocracy-1954-strata-and-wage-differentials` |
+| `CON-moral-economy` | `customary-continuity` | 1700–1890 习惯工价与体面自尊 | 从行脚酒馆闭门标准工价到维多利亚工匠反计件抢速（拒当“牛仔”）的“公道一日工作量”，延续技艺财产权伦理 | `DEB-luddism-economic-vs-political`, `CLM-hobsbawm-1952-custom-wages-and-workload`, `CLM-rule-1986-property-of-skill-and-craft-custom` |
+| `EVT-1830-1832-captain-swing-riots` | `vanguard-mobilization` | 1830–1832 英格兰南部乡村 | 独立于地主生计的识字乡村鞋匠、铁匠与车匠（占受审者 142/1,000，暴动教区鞋匠密度高 2–4 倍）充当雇农抗争组织先锋 | `DEB-rural-vs-industrial-luddism`, `CLM-hobsbawm-rude-1969-speenhamland-and-village-artisan-vanguard`, `CLM-hobsbawm-scott-1984-political-shoemakers-and-mechanization` |
+| `CON-chartist-radicalism` | `social-backbone` | 1838–1850 激进工匠断层 | 濒危手工工匠与外作工构成伦敦通讯会至全国宪章派协会（85.2% 地方代表）骨干，1850 年后随工厂化转由新型厂工/合并工会接棒 | `DEB-luddism-economic-vs-political`, `CLM-qian-1988-four-strata-working-class-and-artisan-leadership`, `CLM-hobsbawm-1964-tramping-artisan-network-and-crisis-collapse` |
+| `ORG-mechanics-institutes` | `ideological-battleground` | 1824–1850 技工教育争夺 | 中产赞助人企图借讲习所培育温顺“工人贵族”，却与工匠自立求知传统及反政治经济学激烈碰撞 | `DEB-luddite-ideology-and-rhetoric`, `CLM-berg-1980-mechanics-institutes-hodgskin-vs-brougham`, `CLM-hobsbawm-1964-fabian-technocracy-sdf-and-british-labour-traditions` |
+
+### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
+- **经验共识**：19 世纪中后期英国体力工人内部在工资水平（熟练与非熟练差距约 2:1）、就业稳定性、互助福利与居住体面度上存在显著结构分层；同时 1850 年前卢德、斯温与宪章运动的组织骨干高度集中于鞋匠、排字工、剪绒工、手织工等手工业工匠而非现代大工厂流水线工人。
+- **主要解释分歧**（详参 `DEB-luddism-economic-vs-political`、`DEB-automation-productivity-bandwagon`）：
+  - **[马克思主义社会史：从 1954 收入分层论到 1973/1984 工艺自主双面修正派 / Eric J. Hobsbawm & Joan W. Scott]**：确立行脚网络崩溃（1840s）→ 中维多利亚工人贵族整合（1850–1880s）→ 去技能化触发左转（1890s）三阶段脉络，并在后期剥离列宁战时超额利润收买论，强调工匠工艺自尊既是排他壁垒又是反资本车间控制的武器（`CLM-hobsbawm-1964-labour-aristocracy-1954-strata-and-wage-differentials`, `CLM-hobsbawm-1973-british-radicalism-marx-and-lenin-labour-aristocracy`, `CLM-hobsbawm-1984-artisan-labour-aristocracy-and-class-making`）。
+  - **[工厂新家长制、语言学转向与反“特设托辞”派 / Patrick Joyce, Gareth Stedman Jones, Craig Calhoun, Ira Katznelson]**：Joyce（1980）证兰开夏棉纺改良化源于大厂全域新家长制而非少数贵族收编；Stedman Jones（1983）与 Katznelson（1986）批评用“工人贵族”充当解释未发生预期革命的事后托辞；Calhoun（1982）与钱乘旦（1988）则认为大厂正式工会的渐进改良本属现代产业结构常态，1850 年前后实系手工工匠与工厂工人的主体交替（`CLM-joyce-1980-lancashire-factory-paternalism-and-deference`, `CLM-stedman-jones-1983-critique-of-social-determinism-and-class-experience`, `CLM-calhoun-1982-populism-vs-class-politics-and-reformism`, `CLM-qian-1988-dual-stream-radicalism-vs-factory-unionism`）。
+  - **[晚发工业化跨国逆证派 / Victoria E. Bonnell (1983)]**：在 1900–1914 沙俄专制政体下，高识字熟练印工与金属技工（`masterovye`，“俄国工人贵族”）恰恰成为最持久的工会与革命先锋，证明高薪熟练层的政治取向取决于国家政体与结社空间而非工资收入单变量决定（`CLM-bonnell-1983-roots-artisan-factory-union-pioneers`）。
+
+## [T3] 深度考证、田野/档案细节与原文引证库
+1. **行脚制度硬核档案指标（Hobsbawm 1964 Ch. 4, pp. 34–63）**：纽瓦克 1697–1822 年约 900 份《居留法》证书零石匠/印刷工/制刷工，证伪古典经济学“居留法锁死工匠流动”教条；1841–42 年四大印刷工会（3,400 会员）救济行脚达 7,200 人次；迟至 1891 年伯明翰排字工 6 英里半径统一工价仍遭否决，证明行脚网旨在抽走过剩劳力护持地方习惯工价而非市场均等化。
+2. **1867 与 1906 工人贵族工资分母（Hobsbawm 1964 Ch. 15, pp. 272–315）**：1867 年 Dudley Baxter 核算周薪 `≥28s.` 男工 83 万人（占 780 万工人阶级约 11%，扣农工与女佣后 `<15%`），而 `<20s.` 底层（扣农工等）逾 330 万（`>40%`）；1906 年工资普查成年男工周薪 `≥40s.` 占比：印刷 `31.6%`、钢铁 `26.8%`、造船 `22.0%`（铁板工 `81.7%`）、机械锅炉 `21.2%`、棉纺 `18.6%`（立于 `40.6%` `≤25s.` 男工之上）vs 黄麻仅 `2.2%`；1886–1913 年 Rowe 五行业非熟手/熟手工资率由 `60.2%` 微降至 `58.6%`，证伪马歇尔自动收窄论。
+3. **关键原典直引**：
+   - Hobsbawm (1964 Ch. 4): `"The Ironfounders in 1840 paid out the best part of £11,500 on tramping—for a total membership, in and out of jobs, of under 3,500. Seven years earlier they had only spent £800."` `[ch06_4_the_tramping_artisan.md#L412-L415]`（并论证行脚网旨在抽走地方过剩劳力以护持闭门标准工价而非古典经济学式的市场工资均等化）
+   - Hobsbawm & Scott (1984 Ch. 7): `"Perhaps no trade in the nineteenth century had a more persistent reputation for radicalism than shoemaking... The shoemaker's workshop was proverbially a centre of popular intellectual life."` `[ch10_co-written_with_joan_w_scott.md#L12-L45]`
+   - Hobsbawm (1973 Ch. 14): 明确区分列宁承自恩格斯与韦布《工业民主》的“狭隘行业工联主义保护伞”机制同 1914–16 年存致命量化矛盾的“十亿超额利润拿出一亿收买极少数”战时论断（`CLM-hobsbawm-1973-british-radicalism-marx-and-lenin-labour-aristocracy`）。

@@ -301,3 +301,58 @@ entities:
     canonical_zh: "第一次工业革命机器演进与扩散时序"
     en: "Machinery Genealogy and Diffusion Sequence of the First Industrial Revolution"
     aliases: ["工业革命机器时间线", "第一次工业革命技术演进", "瓶颈传导链", "发明与扩散时滞", "工作机—原动机—工作母机", "Industrial Revolution Machinery Sequence", "Invention-to-Diffusion Lag"]
+
+  CAS-2024-2026-open-source-ai-slop-revolt-and-policies:
+    canonical_zh: "2024–2026年开源软件公地反“AI垃圾”制度防线与维护负担危机"
+    en: "Open-Source AI Slop Revolt, Provenance Governance, and Bug Triage Crisis (2024–2026)"
+    aliases: ["开源反AI Slop政策", "Gentoo与Zig AI禁令", "Linux内核DCO编码助手规则", "curl漏洞赏金关停与停收事件", "Open-Source AI Contribution Policies"]
+
+  CAS-2025-2026-enterprise-ai-mandates-and-tokenmaxxing:
+    canonical_zh: "2025–2026 企业 AI 强制令、Tokenmaxxing 刷榜异化与代码审查瓶颈"
+    en: "2025–2026 Enterprise AI Mandates, Tokenmaxxing, and Code Review Bottlenecks"
+    aliases: ["Tokenmaxxing", "Claudeonomics", "KiroRank", "企业AI强制令", "文艺复兴开发者备忘录"]
+
+  CON-software-routinization-and-structured-programming:
+    canonical_zh: "软件常规化、结构化编程与计算劳动过程长波"
+    en: "Software Routinization, Structured Programming, and the Software Labor Process"
+    aliases: ["软件常规化", "结构化编程", "主程序员团队", "软件危机", "可见技师", "Software Routinization", "Structured Programming", "Chief Programmer Team", "Software Crisis", "Visible Technicians"]
+
+  CON-vibe-coding-and-agentic-verification-tax:
+    canonical_zh: "氛围编程、智能体工程与代码验证税"
+    en: "Vibe Coding, Agentic Engineering, and the Verification Tax"
+    aliases: ["氛围编程", "智能体编程", "智能体工程", "代码验证税", "Vibe Coding", "CHOP", "Agentic Coding", "Agentic Engineering", "Verification Tax", "Vibe Paradox"]
+
+  EVT-2025-2026-agentic-coding-transition-and-junior-squeeze:
+    canonical_zh: "2025–2026年编码智能体转型与初级工程师培养通道收窄"
+    en: "Agentic coding transition and the junior software engineering squeeze, 2025–2026"
+    aliases: ["智能体编程转型", "初级工程师培养断层"]
+
+  ORG-tech-worker-coalition-and-unions:
+    canonical_zh: "科技工人联盟与当代软件/游戏业工会网络（TWC / AWU / NYT Tech Guild / CWA）"
+    en: "Tech Workers Coalition and Software/Game Unions (TWC, AWU-CWA, NYT Tech Guild, Blizzard/ZeniMax-CWA)"
+    aliases: ["Tech Workers Coalition", "TWC", "AWU-CWA", "NYT Tech Guild", "CODE-CWA", "WashTech", "科技工人联盟"]
+
+  CAS-2024-2026-ai-hr-hiring-arms-race-and-perf-surveillance:
+    canonical_zh: "2024–2026 科技业 AI 人事筛选军备竞赛、面试分化与绩效遥测争议"
+    en: "2024–2026 Tech AI HR Screening Arms Race, Interview Bifurcation, and Performance Surveillance"
+    aliases: ["Mobley v. Workday", "Interview Coder与重返白板面试", "Ghost Engineers争议", "Perf Review Slop", "欧盟AI法案高风险雇佣AI延期"]
+
+  CON-accountability-sink-and-moral-crumple-zone:
+    canonical_zh: "责任黑洞与道德溃缩区（Accountability Sink & Moral Crumple Zone）"
+    en: "Accountability Sink and Moral Crumple Zone"
+    aliases: ["责任黑洞", "道德溃缩区", "道德缓冲区", "Accountability Sink", "Moral Crumple Zone", "Liability Sponge", "IBM 1979 问责原则"]
+
+  CON-ai-sop-and-prompt-taylorism:
+    canonical_zh: "AI 标准作业程序化、提示词指令卡与行为轨迹采集"
+    en: "AI Standard Operating Procedures (AI SOPs), Prompt Taylorism, and Behavioral Trajectory Capture"
+    aliases: ["AI SOP", "CLAUDE.md与AGENTS.md", "提示词泰罗主义", "行为轨迹采集训练", "Training Your Own Replacement", "Programming as Theory Building"]
+
+  CON-standard-of-living-debate:
+    canonical_zh: "英国工业革命生活水平大辩论"
+    en: "The British Standard of Living Debate"
+    aliases: ["生活水平大辩论", "乐观派与悲观派之争", "Optimists vs. Pessimists Debate", "Meliorists vs. Deteriorationists"]
+
+  CON-tramping-artisan-and-labour-aristocracy:
+    canonical_zh: "流浪工匠与工人贵族"
+    en: "Tramping Artisans and the Aristocracy of Labour"
+    aliases: ["行脚工匠", "跑码头工匠", "劳工贵族", "Tramping System", "Labour Aristocracy"]

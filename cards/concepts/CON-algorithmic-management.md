@@ -19,7 +19,7 @@ perspectives_present:
 perspectives_missing:
   - bourdieusian-field
   - structural-functionalist
-updated_at: "2026-11-24"
+updated_at: "2026-11-28"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -28,7 +28,7 @@ updated_at: "2026-11-24"
 ## [T2] 核心脉络、时效关系边表与学术争鸣光谱
 
 ### 2.1 核心演化脉络 / 结构特征
-- 1832–2030：巴贝奇至 Dubal/Doctorow 逆向半人马析算法支配，欧盟 2024/2831 与 WGA/SAG-AFTRA 立硬法与合同护栏（见 [T3]）。
+- 1832–2030：巴贝奇至 Dubal/Doctorow 逆向半人马析算法支配，欧盟 2024/2831、好莱坞/CWA 合同护栏与 2026 大厂 Tokenmaxxing 遥测考核（见 [T3]）。
 
 ### 2.2 时效关系摘要边表（Typed & Temporalized Edges）
 | 关联节点 ID | 关系类型 | 有效时段 / 情境 | 一句话关系实质摘要（防 N+1 盲跳） | 核心依据/争鸣 |
@@ -38,6 +38,8 @@ updated_at: "2026-11-24"
 | `CON-technological-determinism` | `ideological-mask` | 2010s–2030 权力中性化伪装 | 借“AI 幻觉”与“自动化失业神话”掩盖控制意图与产能停滞，DNC 锁权、波兰尼悖论与去工业化分析共同证伪宿命论 | `DEB-automation-productivity-bandwagon`, `CLM-noble-1984-anti-determinism-and-social-choice-of-technology`, `CLM-acemoglu-johnson-2023-ai-illusion-and-machine-usefulness`, `CLM-autor-2015-polanyi-paradox-and-complementarity`, `CLM-benanav-2020-automation-discourse-vs-deindustrialization` |
 | `CON-luddism` | `historical-analogy` | 1811 vs 2020s 跨世纪对照 | 平台租车双向收费、Prop 22 禁工会与剥夺职场发声权在公共史与制度分析中同 1811 工厂/租机体制形成结构呼应 | `DEB-automation-productivity-bandwagon`, `CLM-acemoglu-johnson-2024-ricardo-thompson-synthesis`, `CLM-merchant-2023-platform-algorithmic-control-analogy` |
 | `CON-machine-breaking` | `tactical-counterpart` | 2010s–2030 数字怠工 | 引发一线员工算法规避、微破坏、草根建会（ALU）与科技从业者拒绝构建监控/军用 AI 等新型抗争 | `DEB-luddism-to-neo-luddism-continuity`, `CLM-mueller-2021-high-tech-luddism-and-decelerationist-politics`, `CLM-merchant-2023-platform-algorithmic-control-analogy` |
+| `CAS-2025-2026-enterprise-ai-mandates-and-tokenmaxxing` | `white-collar-telemetry` | 2025–2026 研发效能监控 | 算法管理反噬程序员自身：大厂强捆 AI 采用率与 Token 排行榜触发刷榜宕机与古德哈特异化，倒逼熔断纠偏 | `DEB-software-engineering-labor-process-and-ai-coding`, `CLM-forsgren-2018-dora-four-keys-batch-size-and-generative-culture`, `CLM-cwa-challenger-wilmers-2026-tech-union-ai-bargaining-and-ai-washing` |
+| `ORG-tech-worker-coalition-and-unions` | `institutional-pushback` | 2024–2026 白领集体谈判 | NYT Tech Guild 起诉管理层秘密 AI 绩效监控、暴雪 CWA 首约锁定强制 AI 事前谈判权，将反算法监控推入科技核心岗 | `DEB-software-engineering-labor-process-and-ai-coding`, `CLM-cwa-challenger-wilmers-2026-tech-union-ai-bargaining-and-ai-washing` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - 算法监控后果受制度中介；任务置换、数据禁令与 AI 护栏分歧及全量 `CLM-*` 见 2.2 与 [T3]。
