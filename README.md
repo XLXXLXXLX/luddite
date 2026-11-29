@@ -36,6 +36,12 @@
 └── framework/            # Scholar KB Framework Git Submodule
 ```
 
+## 原始文献下载（Google Drive 镜像）
+
+出于版权与仓库体积考虑，`inbox/` 下的原始 PDF / EPUB 二进制文献以及 `sources/` 下拆解出的分章正文均被 `.gitignore` 屏蔽，未推送至 Git 远端。Clone 本仓库后，如需本地查阅原书或重新拆解，可前往以下 Google Drive 目录下载全部原始文件并放入 `inbox/`：
+
+- **原始二进制文献归档**：<https://drive.google.com/drive/folders/1LKRAun4Lteza-7pyK4aaa2IDAWniWbFN?usp=sharing>
+
 ## 常用命令
 
 推荐使用项目虚拟环境 `.venv\Scripts\python` 执行全部工具命令：
