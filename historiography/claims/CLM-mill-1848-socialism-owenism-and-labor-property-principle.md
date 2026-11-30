@@ -5,7 +5,7 @@ scholar: SCH-mill-john-stuart
 work_title: "Principles of Political Economy with some of their Applications to Social Philosophy"
 publication_year: 1848
 source_tier: S
-local_source_path: "sources/monographs/mill_1848_principles_political_economy/ch07_book2_ch01_03_property_and_classes.md#L47-L315"
+local_source_path: "sources/monographs/mill_1848_principles_political_economy/ch02_introduction.md#L47-L315"
 original_pages: "Book II, Ch. I §§2–4 & Ch. II §§5–6 (Ashley/OLL pp. 203–217, 230–235)"
 targets_cards:
   - CON-chartist-radicalism

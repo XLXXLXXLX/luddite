@@ -5,7 +5,7 @@ scholar: SCH-willison-simon
 work_title: "Open-Source AI Contribution Policies (Gentoo, Zig, NetBSD, QEMU, Linux Kernel, Ghostty) & Daniel Stenberg curl Vulnerability Triage Logs (2024–2026)"
 publication_year: 2026
 source_tier: S
-local_source_path: "sources/web-archive/programmer-blogs-twitter-hn-2026/oss-ai-policies-gentoo-zig-netbsd-qemu-kernel-ghostty.md#L1-L120"
+local_source_path: "sources/web-archive/programmer-blogs-twitter-hn-2026/oss-ai-policies-gentoo-zig-netbsd-qemu-kernel-ghostty.md#L1-L103"
 original_pages: "Official Repository Governance Policies (Gentoo 2024-04-14; Zig CoC; NetBSD; QEMU; Linux Kernel coding-assistants; Ghostty AI_POLICY.md) & Stenberg Blog Logs (2026-06-15, 2026-10-22, 2026-11-18)"
 targets_cards:
   - CAS-2024-2026-open-source-ai-slop-revolt-and-policies

@@ -5,7 +5,7 @@ scholar: SCH-tilly-charles
 work_title: "Popular Contention in Great Britain, 1758–1834"
 publication_year: 1995
 source_tier: A
-local_source_path: "sources/monographs/tilly_1995_popular_contention_great_britain/ch09_popular_contention_in_great_britain_1758.md#L334-L354"
+local_source_path: "sources/monographs/tilly_1995_popular_contention_great_britain/ch10_popular_contention_in_great_britain_1758.md#L334-L354"
 original_pages: "Ch. 1, 'Repertoires of Contention' (EPUB: 12_Chapter01.xhtml)"
 targets_cards:
   - CON-collective-bargaining-by-riot

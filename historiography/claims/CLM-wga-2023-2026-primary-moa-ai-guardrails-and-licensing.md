@@ -4,6 +4,7 @@ type: "claim"
 title: "WGA 2023–2026 一手 MOA 与法律主张中的生成式 AI 劳动边界、编剧室底线与训练许可谈判机制"
 scholar: "SCH-wga-sagaftra-unions"
 source_work: "WGA/AMPTP 2023 & 2026 MBA MOAs, WGA USCO Comment (2023) & Joint OpenAI Amicus Brief (2026)"
+local_source_path: "sources/primary/wga_2023_mba_moa/ch00_frontmatter.md#L152-L163; ch04_sideletter_on_literary_material_written.md#L1286-L1307; ch05_sideletter_on_literary_material_written.md#L1-L110; sources/primary/wga_2026_mba_moa/ch00_frontmatter.md#L195-L223; ch01_2_comedy-variety_programs.md#L101-L645; ch02_4_terms_and_conditions_for_high_budget_d.md#L1-L531; ch03_article_48_-_professional_status_of_writ.md#L1-L57; ch04_section.md#L105-L912; sources/primary/wga_2023_usco_ai_comment/ch00_pages_1-6.md#L1-L269; sources/primary/wga_sagaftra_2026_nyt_openai_amicus/ch04_argument.md#L1-L648; sources/primary/wgae_financial_statement_2024/ch00_pages_1-19.md#L115-L1433; sources/web-archive/hollywood-unions-wga-sagaftra/wga-foundations-governance-finances-and-2023-2026.md#L1-L53"
 reading_note: "reading-notes/RN-wga-strikes-2007-2026-and-primary-moas.md"
 perspectives: ["weberian-institutional", "sts-technopolitics", "marxist-labor-process"]
 targets_cards: ["ORG-wga", "ORG-amptp", "EVT-2023-hollywood-wga-sag-aftra-strikes", "CON-neo-luddism", "CON-algorithmic-management"]

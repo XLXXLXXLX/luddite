@@ -4,6 +4,7 @@ type: "claim"
 title: "SAG-AFTRA 2016–2025 电子游戏两轮罢工：从“声优可替代性”抗争到“7.5x 实时生成 AI”契约折中"
 scholar: "SCH-svelch-jan"
 source_work: "Jan Svelch (2020) & SAG-AFTRA 2025 IMA Summary / Strike Suspension Agreement"
+local_source_path: "sources/articles/svelch_2020_recasting_life_is_strange/ch00_pages_1-17.md#L1-L835; sources/primary/sagaftra_2025_ima_strike_suspension/ch00_pages_1-2.md#L1-L62; sources/primary/sagaftra_2025_ima_summary/ch00_pages_1-11.md#L1-L474"
 reading_note: "reading-notes/RN-sagaftra-2016-2026-video-games-and-primary-moas.md"
 perspectives: ["contentious-politics", "sts-technopolitics", "marxist-labor-process"]
 targets_cards: ["ORG-sag-aftra", "EVT-2024-2025-sag-aftra-video-game-strike", "CON-deskilling-labor-process"]

@@ -5,7 +5,7 @@ scholar: SCH-thompson-ep
 work_title: 英国工人阶级的形成（The Making of the English Working Class）
 publication_year: 1963
 source_tier: A
-local_source_path: sources/monographs/thompson_ep_1963_making_english_working_class_zh/ch21_04_第十五章_蛊惑家和殉难者_4_布兰德雷思和奥利弗.md#L15-L162
+local_source_path: "sources/monographs/thompson_ep_1963_making_english_working_class_zh/ch21_第十五章_蛊惑家和殉难者.md#L15-L162"
 original_pages: 第十五章《蛊惑家和殉难者》第4节及注释（ch21_04 & ch21_07）
 targets_cards:
 - PER-oliver-the-spy

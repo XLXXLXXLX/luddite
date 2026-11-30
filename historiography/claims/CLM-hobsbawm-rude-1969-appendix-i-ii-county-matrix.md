@@ -8,7 +8,7 @@ source_tier: A
 perspectives:
   - moral-economy-labor-history
   - historical-comparative
-local_source_path: "sources/monographs/hobsbawm_rude_1969_captain_swing/ch22_appendix_i_distribution_of_disturbances.md#L1-L56; ch23_appendix_ii_summary_of_repression.md#L1-L52"
+local_source_path: "sources/monographs/hobsbawm_rude_1969_captain_swing/ch22_appendix_i_distribution_of_disturbances.md#L1-L9; ch23_appendix_ii_summary_of_repression.md#L1-L9; sources/monographs/hobsbawm_rude_1969_captain_swing_pdf/ch13_pages_326-350.md#L1-L900"
 original_pages: "Appendix I (pp. 304–305) & Appendix II (pp. 308–309), verified against Pantheon 1968/1969 print edition & EPUB facsimile plates"
 targets_cards:
   - EVT-1830-1832-captain-swing-riots

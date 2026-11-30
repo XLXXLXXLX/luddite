@@ -5,7 +5,7 @@ scholar: SCH-thompson-ep
 work_title: 英国工人阶级的形成（The Making of the English Working Class）
 publication_year: 1963
 source_tier: A
-local_source_path: sources/monographs/thompson_ep_1963_making_english_working_class_zh/ch20_05_第十四章_替天行道_5_绿林好汉.md#L64-L80
+local_source_path: "sources/monographs/thompson_ep_1963_making_english_working_class_zh/ch20_第十四章_替天行道.md#L64-L80"
 original_pages: 第十四章《替天行道》第5–6节（ch20_05 & ch20_06）
 targets_cards:
 - PER-mellor-george

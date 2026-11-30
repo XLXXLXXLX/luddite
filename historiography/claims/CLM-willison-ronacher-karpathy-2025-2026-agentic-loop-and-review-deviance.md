@@ -5,7 +5,7 @@ scholar: SCH-willison-simon
 work_title: "2025–2026 Practitioner Discourse on Vibe Coding, Agentic Engineering, Context/TDD Loops, and Review Deviance (Willison, Karpathy, Ronacher, antirez, Beck, Böckeler & k10s)"
 publication_year: 2026
 source_tier: B
-local_source_path: "sources/web-archive/programmer-blogs-twitter-hn-2026/willison-2026-agentic-engineering-cheap-code-and-slop-prs.md#L1-L95"
+local_source_path: "sources/web-archive/programmer-blogs-twitter-hn-2026/willison-2026-agentic-engineering-cheap-code-and-slop-prs.md#L1-L59"
 original_pages: "Willison (2026-05-06, 11-09, 11-24); Karpathy (2025-02-02 to 2026-04-30); Ronacher (2026-06-23); Beck (2025-06-25); Böckeler/Fowler (2026-08-11); k10s (2026-05-09)"
 targets_cards:
   - CON-vibe-coding-and-agentic-verification-tax

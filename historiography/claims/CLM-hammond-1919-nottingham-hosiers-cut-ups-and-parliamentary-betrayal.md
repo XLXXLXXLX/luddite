@@ -5,7 +5,7 @@ scholar: SCH-hammond-jl
 work_title: The Skilled Labourer, 1760–1832
 publication_year: 1919
 source_tier: A
-local_source_path: sources/monographs/hammond_1919_skilled_labourer/ch09_ch09_the_nottingham_luddites.md#L29
+local_source_path: "sources/monographs/hammond_1919_skilled_labourer/ch09_pages_226_250.md#L29"
 original_pages: Ch. VIII (pp. 221–256) & Ch. IX (pp. 257–270)
 targets_cards:
 - CON-luddism

@@ -4,6 +4,7 @@ type: "claim"
 title: "WGA 2007–2008 新媒体重播权罢工的制度诱因、线上数字动员与动态纠察团结网络"
 scholar: "SCH-littleton-cynthia"
 source_work: "Cynthia Littleton (2012), Miranda J. Banks (2010) & Gunes Ertan (2021)"
+local_source_path: "sources/monographs/littleton_2012_tv_on_strike/ch00_section.md#L688-L2663; ch01_section.md#L6-L1717; ch02_section.md#L6-L1181; ch03_section.md#L71-L729; sources/articles/banks_2010_picket_line_online/ch00_pages_1-15.md#L1-L673; sources/articles/ertan_2021_social_networks_hollywood_writers_strike/ch08_7_discussion_and_conclusion.md#L1-L154; ch09_orcid.md#L1-L54"
 reading_note: "reading-notes/RN-wga-strikes-2007-2026-and-primary-moas.md"
 perspectives: ["contentious-politics", "weberian-institutional"]
 targets_cards: ["ORG-wga", "ORG-amptp", "CON-collective-bargaining-by-riot"]

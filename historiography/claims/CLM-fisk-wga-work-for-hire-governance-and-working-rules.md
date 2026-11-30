@@ -4,6 +4,7 @@ type: "claim"
 title: "雇佣创作法理反转与WGAW/WGAE二元联会治理、表决防火墙及工作规则约束"
 scholar: "SCH-fisk-catherine"
 source_work: "Catherine L. Fisk, Writing for Hire (2016) & WGAW/WGAE Constitutions & Working Rules"
+local_source_path: "sources/monographs/fisk_2016_writing_for_hire/ch05_1_the_cloak_of_anonymity_and_the_literar.md#L1-L796; ch13_7_pencils_for_hire_and_mad_men_in_gray_f.md#L72-L1348; ch14_conclusion.md#L1-L573; sources/primary/wgaw_constitution_2016/ch00_pages_1-25.md#L397-L1416; ch01_pages_26-50.md#L19-L1071; ch02_pages_51-55.md#L33-L209; sources/primary/wgae_constitution_2022/ch00_pages_1-25.md#L600-L614; ch01_pages_26-50.md#L170-L876; ch02_pages_51-55.md#L18-L192; sources/primary/wgaw_working_rules/ch00_pages_1-4.md#L20-L136"
 reading_note: "reading-notes/RN-wga-foundations-banks-fisk-and-governance.md"
 perspectives: ["weberian-institutional", "historical-comparative"]
 targets_cards: ["ORG-wga", "CON-deskilling-labor-process"]

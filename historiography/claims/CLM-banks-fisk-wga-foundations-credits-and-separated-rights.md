@@ -4,6 +4,7 @@ type: "claim"
 title: "SWG-WGA创立建制、银幕署名私人产权与分离权利重购制度的历史形成"
 scholar: "SCH-banks-miranda"
 source_work: "Miranda J. Banks (2015) & Catherine L. Fisk (2016) & WGA Credits Manual (2021)"
+local_source_path: "sources/monographs/banks_2015_the_writers/ch06_the_writers_a_history_of_american_screen.md#L32-L622; ch08_the_writers_a_history_of_american_screen.md#L295-L563; sources/monographs/fisk_2016_writing_for_hire/ch03_introduction.md#L101-L215; ch06_2_the_new_story_system.md#L22-L71; ch10_5_the_writer_s_share.md#L233-L1286; sources/primary/wga_screen_credits_manual_2021/ch00_pages_1-22.md#L1-L235; sources/primary/wga_separated_rights_guide/ch00_pages_1-25.md#L154-L225; ch01_pages_26-43.md#L104-L600"
 reading_note: "reading-notes/RN-wga-foundations-banks-fisk-and-governance.md"
 perspectives: ["weberian-institutional", "historical-comparative", "moral-economy-labor-history"]
 targets_cards: ["ORG-wga", "ORG-amptp", "CON-moral-economy", "CON-deskilling-labor-process"]

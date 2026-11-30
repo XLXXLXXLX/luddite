@@ -6,7 +6,7 @@ work_title: "Canaries in the Coal Mine? (Brynjolfsson, Chandar & Chen, Aug 2026 
 publication_year: 2026
 source_tier: A
 perspectives: ["quantitative-cliometric", "weberian-institutional", "marxist-labor-process"]
-local_source_path: "sources/web-archive/labor-sociology-tech-workers-2026/stanford_del_2025_2026_canaries_in_the_coal_mine.md#L1-L115"
+local_source_path: "sources/web-archive/labor-sociology-tech-workers-2026/stanford_del_2025_2026_canaries_in_the_coal_mine.md#L1-L71"
 original_pages: "Stanford DEL Aug 2026 rev. pp. 1–24, Table 3; MIT WP Nov 6, 2026 pp. 1–72; NY Fed 2026 ACS/CPS"
 targets_cards: ["EVT-2025-2026-agentic-coding-transition-and-junior-squeeze", "CON-vibe-coding-and-agentic-verification-tax", "CON-deskilling-labor-process"]
 debate: DEB-software-engineering-labor-process-and-ai-coding

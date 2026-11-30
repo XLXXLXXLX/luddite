@@ -6,7 +6,7 @@ work_title: "Working with AI (Wilmers et al., Nov 23, 2026), Contesting the Code
 publication_year: 2026
 source_tier: B
 perspectives: ["weberian-institutional", "marxist-labor-process", "contentious-politics", "ethnographic-micro"]
-local_source_path: "sources/web-archive/labor-sociology-tech-workers-2026/cwa_nyt_tech_guild_microsoft_game_unions_2024_2026.md#L1-L120"
+local_source_path: "sources/web-archive/labor-sociology-tech-workers-2026/cwa_nyt_tech_guild_microsoft_game_unions_2024_2026.md#L1-L70"
 original_pages: "CWA Bulletins 2026-05-27 / 2026-09-10 / 2026-09-11; Challenger 2026-11-05; Wilmers et al. 2026-11-23; SER Oct 2026"
 targets_cards: ["ORG-tech-worker-coalition-and-unions", "CAS-2025-2026-enterprise-ai-mandates-and-tokenmaxxing", "EVT-2025-2026-agentic-coding-transition-and-junior-squeeze"]
 debate: DEB-software-engineering-labor-process-and-ai-coding

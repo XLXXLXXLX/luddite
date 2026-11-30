@@ -5,7 +5,7 @@ scholar: SCH-hammond-jl
 work_title: The Skilled Labourer, 1760–1832
 publication_year: 1919
 source_tier: A
-local_source_path: sources/monographs/hammond_1919_skilled_labourer/ch10_ch10_the_lancashire_luddites.md#L17
+local_source_path: "sources/monographs/hammond_1919_skilled_labourer/ch10_pages_251_275.md#L17"
 original_pages: Ch. X (pp. 271–300), Ch. XI (pp. 301–340), Ch. XII (pp. 341–376)
 targets_cards:
 - PER-oliver-the-spy

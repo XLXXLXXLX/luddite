@@ -5,7 +5,7 @@ scholar: SCH-hammond-jl
 work_title: "The Skilled Labourer, 1760–1832"
 publication_year: 1919
 source_tier: A
-local_source_path: "sources/monographs/hammond_1919_skilled_labourer/ch01_ch01_introduction.md#L20"
+local_source_path: "sources/monographs/hammond_1919_skilled_labourer/ch00_pages_1_25.md#L20"
 original_pages: "pp. 1–7, 68–92, 168–190, 225–267"
 targets_cards: ["CON-luddism", "CON-deskilling-labor-process", "POL-1799-1800-combination-acts", "POL-1809-woollen-repeal-act", "LOC-nottinghamshire", "ORG-croppers-institution"]
 debate: DEB-luddism-economic-vs-political

@@ -4,6 +4,7 @@ type: "claim"
 title: "演员工会起源、明星—职业演员分层下的内部民主与冷战政治转向（1912–1987）"
 scholar: "SCH-prindle-david"
 source_work: "David F. Prindle (1988), Kerry Segrave (2009) & Gerald Horne (2001)"
+local_source_path: "sources/monographs/prindle_1988_politics_of_glamour/ch00_pages_1-25.md#L1-L562; ch01_pages_26-50.md#L1-L1170; sources/monographs/segrave_2009_film_actors_organize/ch00_frontmatter.md#L1-L50; sources/monographs/horne_2001_class_struggle_in_hollywood/ch04_class_struggle_in_hollywood_1930-1950_mo.md#L1-L111; sources/web-archive/hollywood-unions-wga-sagaftra/sag-aftra-and-amptp-foundations-merger-finances-and-2023-2026.md#L1-L55"
 reading_note: "reading-notes/RN-sag-aftra-foundations-segrave-prindle-horne-fortmueller.md"
 perspectives: ["weberian-institutional", "contentious-politics", "historical-comparative"]
 targets_cards: ["ORG-sag-aftra", "ORG-amptp"]

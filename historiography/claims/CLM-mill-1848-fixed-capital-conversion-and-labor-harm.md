@@ -9,7 +9,7 @@ perspectives:
   - weberian-institutional
   - historical-comparative
   - marxist-labor-process
-local_source_path: "sources/monographs/mill_1848_principles_political_economy/ch04_book1_ch06_circulating_and_fixed_capital.md#L24"
+local_source_path: "sources/monographs/mill_1848_principles_political_economy/ch02_introduction.md#L24"
 original_pages: "Book I, Ch. V §9 & Ch. VI §§1–3, pp. 79–88, 91–100; Book IV, Ch. V §2, pp. 742–745 [Ashley 1909 7th ed.]"
 targets_cards:
   - PER-ricardo-david

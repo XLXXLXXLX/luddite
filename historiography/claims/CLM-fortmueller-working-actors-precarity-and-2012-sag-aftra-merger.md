@@ -4,6 +4,7 @@ type: "claim"
 title: "“明星之下”的长期零工不稳定劳动过程、数字去专业化与 2012 年 SAG-AFTRA 合并治理"
 scholar: "SCH-fortmueller-kate"
 source_work: "Kate Fortmueller, Below the Stars (2021) & 2016 Merger Article & SAG-AFTRA 2012 Merger / 2026 Constitution"
+local_source_path: "sources/monographs/fortmueller_2021_below_the_stars/ch00_pages_1-25.md#L1-L686; ch01_pages_26-50.md#L1-L1065; sources/articles/fortmueller_2016_sag_aftra_merger/ch00_pages_1-16.md#L1-L750; sources/primary/sagaftra_merger_agreement_2012/ch00_pages_1-25.md#L1-L1159; ch01_pages_26-31.md#L1-L296; sources/primary/sagaftra_constitution_2026/ch00_frontmatter.md#L1-L104; ch03_article_iii_membership.md#L1-L146; sources/web-archive/hollywood-unions-wga-sagaftra/sag-aftra-and-amptp-foundations-merger-finances-and-2023-2026.md#L1-L55"
 reading_note: "reading-notes/RN-sag-aftra-foundations-segrave-prindle-horne-fortmueller.md"
 perspectives: ["marxist-labor-process", "weberian-institutional", "historical-comparative"]
 targets_cards: ["ORG-sag-aftra", "CON-deskilling-labor-process"]

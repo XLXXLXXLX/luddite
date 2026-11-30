@@ -5,7 +5,7 @@ scholar: SCH-hammond-jl
 work_title: "The Skilled Labourer, 1760–1832"
 publication_year: 1919
 source_tier: A
-local_source_path: "sources/monographs/hammond_1919_skilled_labourer/ch11_ch11_the_yorkshire_luddites.md#L224"
+local_source_path: "sources/monographs/hammond_1919_skilled_labourer/ch11_pages_276_300.md#L1"
 original_pages: "pp. 273–300, 337–340, 341–378"
 targets_cards: ["CON-luddism", "POL-1812-frame-breaking-act", "INS-home-office", "EVT-1811-1816-luddite-risings", "LOC-lancashire", "LOC-west-riding"]
 debate: DEB-luddism-economic-vs-political

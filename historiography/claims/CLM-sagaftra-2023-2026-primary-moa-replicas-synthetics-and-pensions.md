@@ -4,6 +4,7 @@ type: "claim"
 title: "SAG-AFTRA 2023→2026 TV/Theatrical 一手 MOA 制度演进：数字替身补洞、Synthetic 谈判边界、流媒体分配重构与 2028 养老金合并路径"
 scholar: "SCH-wga-sagaftra-unions"
 source_work: "SAG-AFTRA/AMPTP 2023 & 2026 TV/Theatrical MOAs (S-tier) & 2026 Summary/Explainers (B-tier)"
+local_source_path: "sources/primary/sagaftra_2023_moa/ch00_pages_1-25.md#L206-L1480; ch01_pages_26-50.md#L32-L535; ch02_pages_51-75.md#L667-L672; sources/primary/sagaftra_2026_moa/ch00_frontmatter.md#L151-L5656; ch01_a_digital_replicas.md#L1-L54; ch02_a_an_employment-based_digital_replica_is.md#L189-L657; ch03_a_creation_of_background_actor_digital_r.md#L1-L48; sources/primary/sagaftra_2026_summary/ch00_pages_1-18.md#L1-L944"
 reading_note: "reading-notes/RN-sagaftra-2016-2026-video-games-and-primary-moas.md"
 perspectives: ["weberian-institutional", "sts-technopolitics", "marxist-labor-process"]
 targets_cards: ["ORG-sag-aftra", "ORG-amptp", "EVT-2023-hollywood-wga-sag-aftra-strikes", "CON-neo-luddism", "CON-algorithmic-management"]
