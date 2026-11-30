@@ -1,3 +1,10 @@
+---
+id: RN-wave25-hollywood-lawson-banks-ertan-and-sagaftra-2026-explainers
+type: reading_note
+title: "RN-wave25-hollywood-lawson-banks-ertan-and-sagaftra-2026-explainers · 好莱坞编剧工会创立口述史、2007–2008 线上/线下纠察网络与 2026 SAG-AFTRA AI 三大官方解释令深度精读"
+updated_at: "2026-12-01"
+---
+
 # RN-wave25-hollywood-lawson-banks-ertan-and-sagaftra-2026-explainers · 好莱坞编剧工会创立口述史、2007–2008 线上/线下纠察网络与 2026 SAG-AFTRA AI 三大官方解释令深度精读
 
 - **文献标识**：

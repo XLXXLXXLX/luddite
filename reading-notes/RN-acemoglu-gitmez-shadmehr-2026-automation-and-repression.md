@@ -1,3 +1,10 @@
+---
+id: RN-acemoglu-gitmez-shadmehr-2026-automation-and-repression
+type: reading_note
+title: "精读札记：Daron Acemoglu, A. Arda Gitmez & Mehdi Shadmehr, *Automation and Repression* (NBER Working Paper No. 35336, June 2026)"
+updated_at: "2026-12-01"
+---
+
 # 精读札记：Daron Acemoglu, A. Arda Gitmez & Mehdi Shadmehr, *Automation and Repression* (NBER Working Paper No. 35336, June 2026)
 
 - **文献编号 / 书目信息**：Daron Acemoglu (MIT & NBER), A. Arda Gitmez (Bilkent University), and Mehdi Shadmehr (UNC Chapel Hill), *Automation and Repression*, NBER Working Paper No. 35336, June 2026, JEL: J23, O33, P10, P16（`http://www.nber.org/papers/w35336`）

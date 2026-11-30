@@ -1,3 +1,10 @@
+---
+id: RN-delfanti-2021-the-warehouse
+type: reading_note
+title: "精读札记：Alessandro Delfanti, *The Warehouse: Workers and Robots at Amazon* (2021)"
+updated_at: "2026-12-01"
+---
+
 # 精读札记：Alessandro Delfanti, *The Warehouse: Workers and Robots at Amazon* (2021)
 
 - **文献编号 / 书目信息**：Alessandro Delfanti, *The Warehouse: Workers and Robots at Amazon* (London: Pluto Press, 2021)

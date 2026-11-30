@@ -1,3 +1,10 @@
+---
+id: RN-jarrige-2016-technocritiques
+type: reading_note
+title: "精读札记：François Jarrige, *Technocritiques: Du refus des machines à la contestation des technosciences* (2014 / 2016 2e éd.)"
+updated_at: "2026-12-01"
+---
+
 # 精读札记：François Jarrige, *Technocritiques: Du refus des machines à la contestation des technosciences* (2014 / 2016 2e éd.)
 
 - **文献编号 / 书目信息**：François Jarrige, *Technocritiques: Du refus des machines à la contestation des technosciences* (Paris: La Découverte, 2014; 2e éd. poche avec postface inédite, 2016)

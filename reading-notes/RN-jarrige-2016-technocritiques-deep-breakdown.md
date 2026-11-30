@@ -1,3 +1,10 @@
+---
+id: RN-jarrige-2016-technocritiques-deep-breakdown
+type: reading_note
+title: "深度精读札记：François Jarrige (2016) *Technocritiques*（跨区域、殖民地、性别与二十至二十一世纪技术批判精拆）"
+updated_at: "2026-12-01"
+---
+
 # 深度精读札记：François Jarrige (2016) *Technocritiques*（跨区域、殖民地、性别与二十至二十一世纪技术批判精拆）
 
 > **来源路径**：`sources/monographs/jarrige_2016_technocritiques_fr/`（`toc.md`、`ch05_table.md`、`ch13_chapitre_2.md`、`ch18_chapitre_7.md`、`ch19_chapitre_8.md`、`ch23_chapitre_11.md`、`ch24_chapitre_12.md`）

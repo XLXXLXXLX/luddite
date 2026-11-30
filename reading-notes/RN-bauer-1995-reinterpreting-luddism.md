@@ -1,3 +1,10 @@
+---
+id: RN-bauer-1995-reinterpreting-luddism
+type: reading_note
+title: "精读札记：Adrian Randall (in Martin Bauer, ed., 1995), *Reinterpreting 'Luddism': Resistance to New Technology in the British Industrial Revolution*"
+updated_at: "2026-12-01"
+---
+
 # 精读札记：Adrian Randall (in Martin Bauer, ed., 1995), *Reinterpreting 'Luddism': Resistance to New Technology in the British Industrial Revolution*
 
 > [!WARNING]

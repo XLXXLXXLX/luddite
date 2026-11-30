@@ -1,3 +1,10 @@
+---
+id: RN-williams-mackenzie-shen-rip-2004-social-shaping-of-technology-zh
+type: reading_note
+title: "RN-williams-mackenzie-shen-rip-2004-social-shaping-of-technology-zh · 《技术的社会形成》（殷登祥、威廉姆斯、沈小白主编 2004）爱丁堡学派与中欧 STS 对话深度精读札记"
+updated_at: "2026-12-01"
+---
+
 # RN-williams-mackenzie-shen-rip-2004-social-shaping-of-technology-zh · 《技术的社会形成》（殷登祥、威廉姆斯、沈小白主编 2004）爱丁堡学派与中欧 STS 对话深度精读札记
 
 - **文献标识**：`sources/monographs/williams_mackenzie_social_shaping_technology_zh`（首都师范大学出版社，2004，ISBN `7-81064-719-9`，全书 22 个分卷 / `16,407` 行，`A级`）

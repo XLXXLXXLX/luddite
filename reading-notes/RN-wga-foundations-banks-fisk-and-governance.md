@@ -1,3 +1,10 @@
+---
+id: RN-wga-foundations-banks-fisk-and-governance
+type: reading_note
+title: "精读札记：WGA 编剧工会基础史、版权法替代建制、口述史校勘与内部治理原典"
+updated_at: "2026-12-01"
+---
+
 # 精读札记：WGA 编剧工会基础史、版权法替代建制、口述史校勘与内部治理原典
 
 > **关联文献目录**：`sources/monographs/banks_2015_the_writers/`、`sources/monographs/fisk_2016_writing_for_hire/`、`sources/articles/lawson_1977_organizing_screen_writers_guild/`、`sources/primary/wga_screen_credits_manual_2021/`、`sources/primary/wga_separated_rights_guide/`、`sources/primary/wgaw_constitution_2016/`、`sources/primary/wgae_constitution_2022/`、`sources/primary/wgaw_working_rules/`  

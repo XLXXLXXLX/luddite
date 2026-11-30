@@ -1,3 +1,10 @@
+---
+id: RN-wave26-neo-luddism-sts-ca-ab701-cait-and-global-south-archives
+type: reading_note
+title: "RN-wave26-neo-luddism-sts-ca-ab701-cait-and-global-south-archives · 新卢德与 STS 经典谱系（Mumford/Illich/Pynchon/Berry/Joerges/Joy）、加州 AB 701 仓库定额法、CAIT 506 起科技工运与全球南方算法劳工档案深度精读"
+updated_at: "2026-12-01"
+---
+
 # RN-wave26-neo-luddism-sts-ca-ab701-cait-and-global-south-archives · 新卢德与 STS 经典谱系（Mumford/Illich/Pynchon/Berry/Joerges/Joy）、加州 AB 701 仓库定额法、CAIT 506 起科技工运与全球南方算法劳工档案深度精读
 
 - **文献标识**：`sources/web-archive/neo-luddism-and-sts-archives/` 全卷 12 份结构化研究档案（合计 `694` 行）：

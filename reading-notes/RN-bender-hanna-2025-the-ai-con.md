@@ -1,3 +1,10 @@
+---
+id: RN-bender-hanna-2025-the-ai-con
+type: reading_note
+title: "精读札记：Emily M. Bender & Alex Hanna (2025), *The AI Con: How to Fight Big Tech's Hype and Create the Future We Want*"
+updated_at: "2026-12-01"
+---
+
 # 精读札记：Emily M. Bender & Alex Hanna (2025), *The AI Con: How to Fight Big Tech's Hype and Create the Future We Want*
 
 - **书目信息**：Emily M. Bender and Alex Hanna, *The AI Con: How to Fight Big Tech's Hype and Create the Future We Want* (New York: Harper, 2025).

@@ -1,3 +1,10 @@
+---
+id: RN-klein-thompson-2025-abundance
+type: reading_note
+title: "精读札记：Ezra Klein & Derek Thompson, *Abundance* (2025)"
+updated_at: "2026-12-01"
+---
+
 # 精读札记：Ezra Klein & Derek Thompson, *Abundance* (2025)
 
 - **文献编号 / 书目信息**：Ezra Klein & Derek Thompson, *Abundance* (New York: Avid Reader Press / Simon & Schuster, 2025)

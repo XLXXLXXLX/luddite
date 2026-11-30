@@ -1,3 +1,10 @@
+---
+id: RN-sag-aftra-foundations-segrave-prindle-horne-fortmueller
+type: reading_note
+title: "精读札记：SAG-AFTRA 演员工会起源、内部民主分层、冷战清洗、群演零工劳动与 2012 合并史（1912–2021）"
+updated_at: "2026-12-01"
+---
+
 # 精读札记：SAG-AFTRA 演员工会起源、内部民主分层、冷战清洗、群演零工劳动与 2012 合并史（1912–2021）
 
 - **札记编号**: `RN-sag-aftra-foundations-segrave-prindle-horne-fortmueller`

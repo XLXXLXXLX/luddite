@@ -1,3 +1,10 @@
+---
+id: RN-pasquinelli-2023-eye-of-the-master
+type: reading_note
+title: "精读札记：Matteo Pasquinelli, *The Eye of the Master: A Social History of Artificial Intelligence* (2023)"
+updated_at: "2026-12-01"
+---
+
 # 精读札记：Matteo Pasquinelli, *The Eye of the Master: A Social History of Artificial Intelligence* (2023)
 
 - **文献编号 / 书目信息**：Matteo Pasquinelli, *The Eye of the Master: A Social History of Artificial Intelligence* (London & New York: Verso, 2023)

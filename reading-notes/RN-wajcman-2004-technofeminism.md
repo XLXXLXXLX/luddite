@@ -1,3 +1,10 @@
+---
+id: RN-wajcman-2004-technofeminism
+type: reading_note
+title: "精读札记：Judy Wajcman, *TechnoFeminism* (2004)"
+updated_at: "2026-12-01"
+---
+
 # 精读札记：Judy Wajcman, *TechnoFeminism* (2004)
 
 - **文献编号 / 书目信息**：Judy Wajcman, *TechnoFeminism* (2004)；本地 EPUB 为 *Techno Feminism (Judy Wajcman).epub*（版权页与 Preface 不在本次精读范围，书目细节以 `ch01_copyright_page.md` 为准）

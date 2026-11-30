@@ -1,3 +1,10 @@
+---
+id: RN-horn-2006-path-not-taken
+type: reading_note
+title: "精读札记：Jeff Horn, *The Path Not Taken: French Industrialization in the Age of Revolution, 1750–1830* (2006)"
+updated_at: "2026-12-01"
+---
+
 # 精读札记：Jeff Horn, *The Path Not Taken: French Industrialization in the Age of Revolution, 1750–1830* (2006)
 
 - **文献编号 / 书目信息**：Jeff Horn, *The Path Not Taken: French Industrialization in the Age of Revolution, 1750–1830* (Cambridge, MA: The MIT Press, 2006)

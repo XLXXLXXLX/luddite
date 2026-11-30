@@ -1,3 +1,10 @@
+---
+id: RN-wave26-critical-journals-endnotes-workerism-and-ai-macro
+type: reading_note
+title: "RN-wave26-critical-journals-endnotes-workerism-and-ai-macro · 《Endnotes》剩余人口与去工业化、意大利工人主义（Panzieri/Alquati/Bologna）、照护经济与 AI 宏观资本开支深度精读"
+updated_at: "2026-12-01"
+---
+
 # RN-wave26-critical-journals-endnotes-workerism-and-ai-macro · 《Endnotes》剩余人口与去工业化、意大利工人主义（Panzieri/Alquati/Bologna）、照护经济与 AI 宏观资本开支深度精读
 
 - **文献标识**：`sources/web-archive/critical-journals-and-economics/` 全卷 12 份结构化研究档案（合计 `703` 行）：

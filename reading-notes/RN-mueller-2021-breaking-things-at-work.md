@@ -1,3 +1,10 @@
+---
+id: RN-mueller-2021-breaking-things-at-work
+type: reading_note
+title: "精读札记：Gavin Mueller, *Breaking Things at Work: The Luddites Are Right About Why You Hate Your Job* (2021)"
+updated_at: "2026-12-01"
+---
+
 # 精读札记：Gavin Mueller, *Breaking Things at Work: The Luddites Are Right About Why You Hate Your Job* (2021)
 
 - **文献编号 / 书目信息**：Gavin Mueller, *Breaking Things at Work: The Luddites Are Right About Why You Hate Your Job* (London & New York: Verso, 2021)

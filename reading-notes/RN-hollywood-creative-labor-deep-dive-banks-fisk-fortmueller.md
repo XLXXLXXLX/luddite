@@ -1,3 +1,10 @@
+---
+id: RN-hollywood-creative-labor-deep-dive-banks-fisk-fortmueller
+type: reading_note
+title: "深度精读札记：好莱坞创意劳动、雇佣法反转与“明星之下”的零工不稳定性（Banks 2015 / Fisk 2016 / Fortmueller 2021）"
+updated_at: "2026-12-01"
+---
+
 # 深度精读札记：好莱坞创意劳动、雇佣法反转与“明星之下”的零工不稳定性（Banks 2015 / Fisk 2016 / Fortmueller 2021）
 
 > **关联文献目录**：

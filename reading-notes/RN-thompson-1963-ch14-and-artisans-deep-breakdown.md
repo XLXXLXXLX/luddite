@@ -1,3 +1,10 @@
+---
+id: RN-thompson-1963-ch14-and-artisans-deep-breakdown
+type: reading_note
+title: "精读札记：E. P. Thompson (1963)《英国工人阶级的形成》工匠、卢德运动与 1817 彭特里奇起义深度拆解"
+updated_at: "2026-12-01"
+---
+
 # 精读札记：E. P. Thompson (1963)《英国工人阶级的形成》工匠、卢德运动与 1817 彭特里奇起义深度拆解
 
 - **原著信息**：E. P. Thompson, *The Making of the English Working Class* (1963)，中译本《英国工人阶级的形成》（钱乘旦等译）

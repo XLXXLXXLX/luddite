@@ -1,3 +1,10 @@
+---
+id: RN-wave26-1812-statutes-and-chinese-marxist-labor-archives
+type: reading_note
+title: "RN-wave26-1812-statutes-and-chinese-marxist-labor-archives · 1812 年英国三项高压治安制定法原件与中文马克思主义/当代中国算法与机器霸权档案深度精读"
+updated_at: "2026-12-01"
+---
+
 # RN-wave26-1812-statutes-and-chinese-marxist-labor-archives · 1812 年英国三项高压治安制定法原件与中文马克思主义/当代中国算法与机器霸权档案深度精读
 
 - **文献标识**：

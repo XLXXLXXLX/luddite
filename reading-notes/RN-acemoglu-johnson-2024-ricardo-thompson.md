@@ -1,3 +1,10 @@
+---
+id: RN-acemoglu-johnson-2024-ricardo-thompson
+type: reading_note
+title: "精读札记：Daron Acemoglu & Simon Johnson, 《向李嘉图和汤普森学习：早期工业革命与人工智能时代的机器与劳动力》（2024）"
+updated_at: "2026-12-01"
+---
+
 # 精读札记：Daron Acemoglu & Simon Johnson, 《向李嘉图和汤普森学习：早期工业革命与人工智能时代的机器与劳动力》（2024）
 
 - **文献编号 / 书目信息**：Daron Acemoglu & Simon Johnson, *Learning from Ricardo and Thompson: Machinery and Labor in the Early Industrial Revolution—and in the Age of AI*（日期：2024 年 3 月 29 日，MIT Shaping the Future of Work Initiative；本地为中文机翻校订版《向李嘉图和汤普森学习：早期工业革命与人工智能时代的机器与劳动力》）

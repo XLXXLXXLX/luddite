@@ -1,3 +1,10 @@
+---
+id: RN-hammond-1919-luddite-chapters-deep-breakdown
+type: reading_note
+title: "精读札记：J. L. & Barbara Hammond (1919) *The Skilled Labourer, 1760–1832* 卢德五章（Chs. VIII–XII）深度拆解"
+updated_at: "2026-12-01"
+---
+
 # 精读札记：J. L. & Barbara Hammond (1919) *The Skilled Labourer, 1760–1832* 卢德五章（Chs. VIII–XII）深度拆解
 
 - **原著信息**：J. L. Hammond & Barbara Hammond, *The Skilled Labourer, 1760–1832* (London: Longmans, Green, and Co., 1919)

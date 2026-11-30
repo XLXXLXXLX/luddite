@@ -1,3 +1,10 @@
+---
+id: RN-hao-2025-empire-of-ai
+type: reading_note
+title: "精读札记：Karen Hao (2025), *Empire of AI: Dreams and Nightmares in Sam Altman's OpenAI*"
+updated_at: "2026-12-01"
+---
+
 # 精读札记：Karen Hao (2025), *Empire of AI: Dreams and Nightmares in Sam Altman's OpenAI*
 
 - **书目信息**：Karen Hao, *Empire of AI: Dreams and Nightmares in Sam Altman's OpenAI* (New York: Penguin Press, 2025).

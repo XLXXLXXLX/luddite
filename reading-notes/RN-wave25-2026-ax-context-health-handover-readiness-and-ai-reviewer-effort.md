@@ -1,3 +1,10 @@
+---
+id: RN-wave25-2026-ax-context-health-handover-readiness-and-ai-reviewer-effort
+type: reading_note
+title: "RN-wave25-2026-ax-context-health-handover-readiness-and-ai-reviewer-effort · 2026 软件工程 AI 智能体上下文健康（AX）、自主权交接（HRS）与 AI 代码审查努力度实验深度精读"
+updated_at: "2026-12-01"
+---
+
 # RN-wave25-2026-ax-context-health-handover-readiness-and-ai-reviewer-effort · 2026 软件工程 AI 智能体上下文健康（AX）、自主权交接（HRS）与 AI 代码审查努力度实验深度精读
 
 - **文献标识**：

@@ -1,3 +1,10 @@
+---
+id: RN-us-2024-2026-data-center-moratorium-and-ai-restraint
+type: reading_note
+title: "精读札记：美国反数据中心扩张、公用事业费率抗争与 AI 遏制议程一手卷宗群（2024–2026）"
+updated_at: "2026-12-01"
+---
+
 # 精读札记：美国反数据中心扩张、公用事业费率抗争与 AI 遏制议程一手卷宗群（2024–2026）
 
 - **文献编号 / 档案信息**：美国国会法案概述与参议员办公室公报（S.4214 / H.R.9442、参议院 99:1 修正案、Senate HELP 少数党报告、Markey 讨论稿）、联邦公报（EO 14365, `90 FR 58499`）、纽约州与加州/新泽西州行政令及成文法公报（NY EO 62、CA SB 53/SB 57/SB 886、NJ EO 1/EO 2）、PJM 容量拍卖报告与 IEEFA / Monitoring Analytics 转述、图森市政项目页、Earthjustice 诉讼档案、Food & Water Watch 及劳工组织公开声明（2024–2026）

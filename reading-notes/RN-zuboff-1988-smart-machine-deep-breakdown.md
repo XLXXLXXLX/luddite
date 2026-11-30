@@ -1,3 +1,10 @@
+---
+id: RN-zuboff-1988-smart-machine-deep-breakdown
+type: reading_note
+title: "深度精读札记：Shoshana Zuboff (1988) *In the Age of the Smart Machine*（田野民族志、白领抽象流放与科层权威防卫精拆）"
+updated_at: "2026-12-01"
+---
+
 # 深度精读札记：Shoshana Zuboff (1988) *In the Age of the Smart Machine*（田野民族志、白领抽象流放与科层权威防卫精拆）
 
 > **来源路径**：`sources/monographs/zuboff_1988_age_of_smart_machine/`（`ch01_introduction_dilemmas_of_transformation.md`、`ch02_ch01_the_laboring_body_suffering_and_skill.md`、`ch03_ch02_the_abstraction_of_industrial_work.md`、`ch05_ch04_office_technology_as_exile_and_integration.md`、`ch07_ch06_what_was_managerial_authority.md`、`ch09_ch08_limits_of_hierarchy_in_informated_org.md`、`ch12_conclusion_managing_informated_organization.md`、`ch13_appendices_notes_and_index.md`）

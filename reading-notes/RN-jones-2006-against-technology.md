@@ -1,3 +1,10 @@
+---
+id: RN-jones-2006-against-technology
+type: reading_note
+title: "精读札记：Steven E. Jones, *Against Technology: From the Luddites to Neo-Luddism* (2006)"
+updated_at: "2026-12-01"
+---
+
 # 精读札记：Steven E. Jones, *Against Technology: From the Luddites to Neo-Luddism* (2006)
 
 - **文献编号 / 书目信息**：Steven E. Jones, *Against Technology: From the Luddites to Neo-Luddism* (New York & London: Routledge, 2006)

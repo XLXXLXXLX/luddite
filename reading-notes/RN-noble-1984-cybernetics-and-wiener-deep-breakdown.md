@@ -1,3 +1,10 @@
+---
+id: RN-noble-1984-cybernetics-and-wiener-deep-breakdown
+type: reading_note
+title: "深度精读札记：David F. Noble (1984) *Forces of Production*（Part One 控制论与冷战军工谱系 & Epilogue 进步再审视）"
+updated_at: "2026-12-01"
+---
+
 # 深度精读札记：David F. Noble (1984) *Forces of Production*（Part One 控制论与冷战军工谱系 & Epilogue 进步再审视）
 
 > **来源路径**：`sources/monographs/noble_1984_forces_of_production/`（`ch05_forces_of_production.md` 至 `ch08_forces_of_production.md`、`ch18_forces_of_production.md`）
