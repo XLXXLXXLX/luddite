@@ -52,6 +52,9 @@ updated_at: '2026-11-30'
 | `EVT-1811-1816-luddite-risings` | historical-comparison | 1811–1816、1842 | 比较选择性毁机与停机施压，可见集中动力改变了抗争手段。 | `CLM-peel-1880-plug-riots-continuity` |
 | `CON-luddism` | qualifies-continuity | 1810年代至1842 | 社区组织和职业利益可以支撑局部动员，也可以阻止跨行业、跨镇联合。 | `CLM-calhoun-1982-critique-of-thompson-continuous-class-making` |
 | `CON-chartist-radicalism` | `political-ideology` | 1842-08 | 1842 停工潮集中折射宪章“普选先行”诉求与工厂工会/工头“唯工资”路线之间的策略张力及区域分化。 | `CLM-engels-1845-chartism-social-character-vs-owenism`, `CLM-reid-1979-stockport-manufacturers-and-chartist-divide` |
+| `CON-industrial-revolution-machinery-genealogy` | `material-precipitant` | 1815–1842 | 棉布每码毛利从8s.11d.跌至4d.、博尔顿手织工周薪跌至4s.1½d.的长期挤压，构成1842年兰开夏总罢工的深层物质导火索 | `CLM-hobsbawm-1962-en-cotton-profit-squeeze-handloom-collapse-and-petty-bourgeois-sympathy` |
+| `CON-mass-petitioning-and-subscriptional-culture` | `repertoire-convergence` | 1842-08 | 拔塞罢工将产业反减薪抗争与1842年《人民宪章》330万人全国请愿被拒后的政治总罢工动员直接合流 | `CLM-reid-1979-plug-drawing-tactical-evolution`, `DEB-chartism-property-socialism-and-suffrage` |
+| `THE-contentious-repertoire-and-wunc` | `repertoire-shift` | 1812–1842 | 从夜间秘密捣毁织机转向白昼跨城镇游行拔除锅炉水塞并召开公开代表大会，体现蒂利现代抗争剧目的转型 | `CLM-reid-1979-plug-drawing-tactical-evolution` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 

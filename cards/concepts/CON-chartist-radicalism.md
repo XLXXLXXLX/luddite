@@ -22,7 +22,7 @@ perspectives_missing:
 related_debates:
   - DEB-chartism-property-socialism-and-suffrage
   - DEB-luddite-ideology-and-rhetoric
-updated_at: "2026-11-27"
+updated_at: "2026-12-01"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -49,6 +49,9 @@ updated_at: "2026-11-27"
 | `POL-enclosure-acts` | `agrarian-grievance` | 1760s–1851 | 圈地剥夺公地与土地垄断记忆持续喂养宪章土地诉求，促成奥康诺土地计划（1845–1851）与 1851 土地国有化。 | `CLM-mill-1848-socialism-owenism-and-labor-property-principle`, `CLM-qian-1988-chartist-radical-property-ethic-vs-utopian-socialism` |
 | `LOC-lancashire` | `regional-stronghold` | 1838–1848 | 棉纺厂工与手织工密集交错区，既是 1838 克斯尔荒原集会与 1842 拔塞中心，也是宪章与欧文派/工会张力焦点。 | `CLM-engels-1845-chartism-social-character-vs-owenism`, `CLM-qian-1988-chartist-radical-property-ethic-vs-utopian-socialism` |
 | `LOC-west-riding` | `regional-stronghold` | 1838–1848 | 毛纺工匠与女工深度卷入宪章抗争、反新济贫法及 1842 政治化停工，呈现强政治动员特征。 | `CLM-peel-1880-plug-riots-continuity`, `CLM-qian-1988-chartist-radical-property-ethic-vs-utopian-socialism` |
+| `CON-industrial-revolution-machinery-genealogy` | `politicizes-machinery-squeeze` | 1830–1848 | 面对动力织机将博尔顿手织工周薪从33s.压至4s.1½d.及佩斯利1/3人口赤贫，宪章派将反机器抗争上升为夺取普选权以规制机器资本的政治纲领 | `CLM-hobsbawm-1962-en-cotton-profit-squeeze-handloom-collapse-and-petty-bourgeois-sympathy` |
+| `ORG-mechanics-institutes` | `builds-counter-publics` | 1830–1848 | 抵制资产阶级技工讲习所的去政治化训诫，苏格兰与北方宪章派织工自建400余个工人阅览室与《宪章派通讯》 | `CLM-hobsbawm-1962-en-cotton-profit-squeeze-handloom-collapse-and-petty-bourgeois-sympathy` |
+| `EVT-1831-1834-lyon-canut-revolts` | `transnational-resonance` | 1831–1848 | 英国宪章派报刊与里昂丝织工《工场回声报》共同构成1830–1840年代欧洲最成熟的“劳工世界”与跨国工人公共领域 | `CLM-hobsbawm-1962-en-cotton-profit-squeeze-handloom-collapse-and-petty-bourgeois-sympathy`, `CLM-frobert-2009-echo-de-la-fabrique-selective-technoprogressivism` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 

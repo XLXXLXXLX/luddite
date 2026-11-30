@@ -6,7 +6,7 @@ names:
   en: Sida Peng, Erik Brynjolfsson, Bharat Chandar & Guy Lichtinger
   aliases: ["Peng, Sida", "Chandar, Bharat", "Lichtinger, Guy"]
 tradition: ["quantitative-cliometric"]
-updated_at: "2026-11-28"
+updated_at: "2026-12-01"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -19,3 +19,5 @@ updated_at: "2026-11-28"
   - Seyed M. Hosseini & Guy Lichtinger (Harvard, 2025–2026), *Generative AI as Seniority-Biased Technological Change*。
 - **核心口径警示**：严格区分标准化独立任务沙盒（95 人写 HTTP 服务器提速 55.8%）与复杂存量仓库维护（METR 2025），并区分高自动化暴露岗位的初级招聘冻结（22–25 岁青年软件开发者就业相对基线下降约 19%）与全行业裁员口径。
 - **主要关联争鸣**：`DEB-software-engineering-labor-process-and-ai-coding`、`DEB-automation-productivity-bandwagon`。
+
+- `CLM-naur-1985-peng-2023-velocity-vs-unserializable-theory-building`（Wave 28 原典精读新增论断）

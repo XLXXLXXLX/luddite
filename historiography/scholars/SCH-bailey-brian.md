@@ -6,7 +6,7 @@ names:
   en: Brian Bailey
   aliases: ["布莱恩·贝利", "Brian J. Bailey"]
 tradition: ["historical-comparative", "weberian-institutional"]
-updated_at: "2026-11-23"
+updated_at: "2026-12-01"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -22,3 +22,5 @@ updated_at: "2026-11-23"
 - **主要关联争鸣与论断**：
   - 争鸣：`DEB-luddism-economic-vs-political`。
   - 论断：`CLM-bailey-1998-regional-luddism-repression-and-legacy`。
+
+- `CLM-bailey-1998-dumb-steeple-rawfolds-and-1813-york-frame-act-misappropriation`（Wave 28 原典精读新增论断）

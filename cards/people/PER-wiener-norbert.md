@@ -12,7 +12,7 @@ coverage_status: multi-perspective
 perspectives_present: ["sts-technopolitics", "marxist-labor-process", "historical-comparative", "neo-luddite-ecological"]
 perspectives_missing: ["quantitative-cliometric", "ethnographic-micro", "bourdieusian-field"]
 related_debates: ["DEB-automation-productivity-bandwagon", "DEB-luddism-to-neo-luddism-continuity"]
-updated_at: "2026-11-27"
+updated_at: "2026-12-01"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -36,6 +36,9 @@ MIT数学家、控制论奠基人。二战期间参与防空火控预测研究�
 | `CON-neo-luddism` | `postwar-precursor` | 1947–2025 | 确立“知其所以然”与技术拒绝/不合作先例，成为战后技术批判与当代 AI 拒绝政治的科学家先驱 | `DEB-luddism-to-neo-luddism-continuity`, `CLM-noble-1984-wiener-cybernetics-and-reuther-warning`, `CLM-jarrige-2016-interwar-rationalization-and-postwar-technocritique` |
 | `THE-automate-vs-informate` | `conceptual-bridge` | 1949 对照 1988 | 维纳强调人类“舵手”技艺与开放负反馈，预告了四十年后 Zuboff 对自动化抽空判断力与信息化学习的双轨剖析 | `DEB-automation-productivity-bandwagon`, `CLM-noble-1984-wiener-cybernetics-and-reuther-warning`, `CLM-zuboff-1988-automate-vs-informate-duality` |
 | `CON-algorithmic-management` | `historical-lineage` | 1948–2030 | 控制论反馈架构被冷战指挥系统吸收后下沉为算法监控，而维纳警示的“人类反应时间尺度失配”在高频算法中再现 | `DEB-automation-productivity-bandwagon`, `CLM-noble-1984-wiener-cybernetics-and-reuther-warning`, `CLM-crawford-2021-ai-classification-surveillance-and-state-power` |
+| `CON-vibe-coding-and-agentic-verification-tax` | `cybernetic-foreshadowing` | 1950–2026 | 维纳关于操作员过度依赖自动机反馈必致深层态势感知退化的警告，在2026年EEG脑电“Vibe悖论”（认知负荷0.94、代码审查降至32%）中得到印证 | `CLM-schutz-sarma-2026-eeg-vibe-paradox-interest-atrophy-and-cognitive-load`, `CLM-noble-1984-wiener-cybernetics-and-reuther-warning` |
+| `CON-accountability-sink-and-moral-crumple-zone` | `critiques-blackbox-delegation` | 1950–2026 | 维纳警告将价值判断委派给封闭控制回路会使人类沦为替罪羊并丧失纠偏能力 | `CLM-noble-1984-wiener-cybernetics-and-reuther-warning` |
+| `EVT-2025-2026-agentic-coding-transition-and-junior-squeeze` | `warns-of-apprenticeship-collapse` | 1950–2026 | 维纳关于自动机剥夺年轻工匠在试错中习得判断力的预言，在2026年初级程序员任务被“资深者+AI”工作流吸收（就业降27.5%）中应验 | `CLM-yu-moon-2026-junior-task-absorption-and-collective-grading-coercion`, `CLM-noble-1984-wiener-cybernetics-and-reuther-warning` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：维纳既是电子计算、伺服机构与反馈控制理论的核心奠基者，又是二战后罕见的在体制内部拒绝国防部与大企业工业自动化合同、并主动向工业工会发出结构性失业与民主政治预警的顶尖科学家。

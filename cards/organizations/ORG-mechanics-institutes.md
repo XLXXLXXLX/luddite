@@ -12,7 +12,7 @@ coverage_status: multi-perspective
 perspectives_present: ["sts-technopolitics", "marxist-labor-process", "moral-economy-labor-history", "historical-comparative", "weberian-institutional"]
 perspectives_missing: ["quantitative-cliometric", "ethnographic-micro", "bourdieusian-field"]
 related_debates: ["DEB-luddite-ideology-and-rhetoric", "DEB-automation-productivity-bandwagon"]
-updated_at: "2026-11-27"
+updated_at: "2026-12-01"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -35,6 +35,9 @@ updated_at: "2026-11-27"
 | `PER-ricardo-david` | `contested-doctrine-in` | 1825–1835 | 布鲁厄姆与自由派借李嘉图—萨伊式正统经济学布道，霍奇斯金则循劳动价值论翻转资本神话 | `DEB-luddite-ideology-and-rhetoric`, `CLM-berg-1980-artisan-radical-counter-economics`, `CLM-ricardo-1821-fixed-capital-conversion-and-luddite-vindication` |
 | `LOC-lancashire` | `regional-split-in` | 1825–1838 | 曼彻斯特银行家海伍德把持雇主版讲习所，激起德特罗西埃1829年另立新技工讲习所正面抗衡 | `DEB-luddite-ideology-and-rhetoric`, `CLM-berg-1980-mechanics-institutes-hodgskin-vs-brougham` |
 | `POL-1814-statute-of-artificers-repeal` | `post-repeal-context` | 1823–1840 | 在法定七年学徒制废除后，讲习所成为资本重构新型技术工人层级与替代旧行会教育的新场域 | `DEB-automation-productivity-bandwagon`, `CLM-berg-1980-mechanics-institutes-hodgskin-vs-brougham`, `CLM-thompson-1963-paternalism-vs-laissez-faire` |
+| `CON-chartist-radicalism` | `provokes-counter-institutions` | 1830–1848 | 技工讲习所排斥政治经济学激进争论，反向推动苏格兰亚麻织工与宪章派自建400余个工人阅览室与《宪章派通讯》 | `CLM-hobsbawm-1962-en-cotton-profit-squeeze-handloom-collapse-and-petty-bourgeois-sympathy`, `DEB-chartism-property-socialism-and-suffrage` |
+| `EVT-1831-1834-lyon-canut-revolts` | `contrasted-with-worker-press` | 1831–1834 | 英国技工讲习所逐渐被中产阶级收编为单向灌输机构，而同期里昂丝织工则通过自办《工场回声报》建立自主技术评估公共领域 | `CLM-hobsbawm-1962-en-cotton-profit-squeeze-handloom-collapse-and-petty-bourgeois-sympathy`, `CLM-frobert-2009-echo-de-la-fabrique-selective-technoprogressivism` |
+| `CON-standard-of-living-debate` | `masks-artisan-pauperization` | 1823–1848 | 讲习所宣扬“技术进步普遍造福工人”，掩盖了博尔顿手织工周薪跌至4s.1½d.与诺丁汉20%人口赤贫的分配危机 | `CLM-hobsbawm-1962-en-cotton-profit-squeeze-handloom-collapse-and-petty-bourgeois-sympathy` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：技工讲习所兴起于 1823 年前后，很快在“中产阶级自由派赞助控制”与“工匠互助自治/激进政治经济学”之间形成剧烈张力；到 1830 年代后期，多数传统讲习所流失了原有产业工人与熟练工核心群体，课程重心显著向文书、文科与温和理性娱乐偏移。

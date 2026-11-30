@@ -6,7 +6,7 @@ names:
   en: Peter Naur
   aliases: ["Naur", "Programming as Theory Building", "彼得·诺尔"]
 tradition: ["sts-technopolitics", "ethnographic-micro", "historical-comparative"]
-updated_at: "2026-11-28"
+updated_at: "2026-12-01"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -16,3 +16,5 @@ updated_at: "2026-11-28"
 - **代表著作**：*"Programming as Theory Building"*, *Microprocessing and Microprogramming* 15(5) (1985): 253–261（`source_tier: A`）。
 - **核心贡献**：彻底证伪将软件开发视为“按规格书生产文本工业品”的泰罗制幻想，指出任何文档与源码都是高度有损的投影；该文在 2025–2026 年程序员博客圈全面复兴，成为批判“不读代码的 Vibe Coding”、AI SOP 幻觉与初级程序员心智模型断层的头号认识论武器。
 - **主要关联争鸣与论断**：`DEB-software-engineering-labor-process-and-ai-coding`；`CLM-naur-1985-programming-as-theory-building-and-program-death`。
+
+- `CLM-naur-1985-peng-2023-velocity-vs-unserializable-theory-building`（Wave 28 原典精读新增论断）

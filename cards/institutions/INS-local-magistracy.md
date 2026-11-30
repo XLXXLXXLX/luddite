@@ -12,7 +12,7 @@ coverage_status: multi-perspective
 perspectives_present: ["moral-economy-labor-history", "weberian-institutional", "contentious-politics", "historical-comparative"]
 perspectives_missing: ["quantitative-cliometric", "marxist-labor-process", "ethnographic-micro"]
 related_debates: ["DEB-luddite-ideology-and-rhetoric", "DEB-luddism-economic-vs-political"]
-updated_at: "2026-11-27"
+updated_at: "2026-12-01"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -35,6 +35,9 @@ updated_at: "2026-11-27"
 | `POL-1799-1800-combination-acts` | `enforced-via` | 1799–1824 反工会司法 | 治安官在《反结社法》下积极惩罚工人结社，却对雇主联合压薪（如 1811 年袜商）拒不受理 | `DEB-luddism-economic-vs-political`, `CLM-thompson-1963-paternalism-vs-laissez-faire`, `CLM-hammond-1917-new-discipline-and-war-on-trade-unions` |
 | `EVT-1811-1816-luddite-risings` | `triggered-by-retreat` | 1811–1816 卢德爆发语境 | 治安官定薪/仲裁功能破产叠加议会否决针织业规范案，促使工匠转向直接行动 | `DEB-luddite-ideology-and-rhetoric`, `CLM-thompson-1963-paternalism-vs-laissez-faire`, `CLM-navickas-2009-1808-minimum-wage-crisis-and-ritual-subversion` |
 | `INS-british-army` | `requisitioned-by` | 1795–1830 秩序危机 | 在现代警政缺失下，治安官从早期不愿召兵（怕战后遭社区怨恨）转向依赖驻军与兵营镇压 | `DEB-luddism-economic-vs-political`, `CLM-thompson-1991-moral-economy-legitimation`, `CLM-hammond-1917-new-discipline-and-war-on-trade-unions` |
+| `POL-1812-frame-breaking-act` | `judicial-stretching` | 1812–1813 | 西区治安官与内政部协同，将法定仅适用于针织机的《1812年毁机法》与《血腥法典》重罪拼凑以镇压约克郡毛纺剪绒工 | `CLM-bailey-1998-dumb-steeple-rawfolds-and-1813-york-frame-act-misappropriation` |
+| `EVT-1813-york-trials` | `evidence-pipeline-for` | 1812–1813-01 | 约克郡治安官Joseph Radcliffe通过审讯、线人诱供与羁押为1813年1月约克特别法庭处决17名卢德分子构建核心案卷 | `CLM-bailey-1998-dumb-steeple-rawfolds-and-1813-york-frame-act-misappropriation` |
+| `EVT-1830-1832-captain-swing-riots` | `uneven-repression-in` | 1830–1831 | 斯温暴动初期部分怀有家长制同情的乡村治安官对毁机农工从轻发落，直至内政部特别巡回法庭接管严惩 | `CLM-hobsbawm-rude-1969-swing-social-composition-and-repression` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：18 世纪英国地方治安官在成文法上具备工资评定与面包价格监管权，但在 18 世纪后期工资条款已少有主动执行；1795–1814 年间，中央政府压制地方粮价干预并立法废除治安官定薪权。
