@@ -39,6 +39,9 @@ updated_at: "2026-11-27"
 | `CON-algorithmic-management` | `voice-synthesis-governance` | 2024–2025 | 将姓名提示词生成的 ICDR、300 行计酬与发行 90 天用量报告纳入劳资规制，排除常规音频修整。 | `CLM-svelch-sagaftra-2016-2025-video-game-strikes-and-voice-ai` |
 | `CON-neo-luddism` | `labor-guardrail-comparison` | 2024–2025 | 游戏表演者拒绝无条件充当声纹训练与实时合成替身底座，通过定价、知情同意与罢工中止权规制技术用途。 | `DEB-luddism-to-neo-luddism-continuity` |
 | `CON-technological-determinism` | `bargained-deployment` | 2024–2025 | 以集体协议界定传统修音与实时生成 AI 的补偿及同意边界，否定自动化替换表演者的技术必然性。 | `DEB-automation-productivity-bandwagon` |
+| `CON-creative-labor-residuals-and-digital-replicas` | `interactive-voice-replica-pricing` | 2024-07 至 2025-07 | 将影视数字替身规则延伸至互动游戏，确立 300 行配音计酬、750% 实时生成 AI 底薪溢价与发行 90 天用量报告，但以让渡未来罢工期撤回权为折中代价 | `DEB-creative-labor-ai-and-collective-bargaining`, `CLM-svelch-sagaftra-2016-2025-video-game-strikes-and-voice-ai`, `CLM-sagaftra-2026-no-scan-replicas-dubbing-consent-and-synthetic-damages` |
+| `ORG-wga` | `jurisdictional-contrast` | 2016–2025 游戏编剧非工会化对照 | 游戏配音与动捕演员依托 SAG-AFTRA 发动两轮 IMA 罢工，而电子游戏编剧长期被排除在 WGA 核心 MBA 管辖之外，呈现同行业创意劳工的组织化落差 | `DEB-creative-labor-ai-and-collective-bargaining`, `CLM-svelch-sagaftra-2016-2025-video-game-strikes-and-voice-ai`, `CLM-banks-fisk-wga-foundations-credits-and-separated-rights` |
+| `CON-collective-bargaining-by-riot` | `digital-boycott-and-recasting-backlash` | 2016–2025 玩家社群与声优纠察 | 2016–2017 年罢工中厂商启用非工会声优替换《奇异人生》主角引发粉丝抵制，2024–2025 年罢工则直接锁定生成式声纹克隆合同护栏 | `DEB-creative-labor-ai-and-collective-bargaining`, `CLM-svelch-sagaftra-2016-2025-video-game-strikes-and-voice-ai` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 

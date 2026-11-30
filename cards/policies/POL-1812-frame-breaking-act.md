@@ -32,6 +32,9 @@ updated_at: "2026-11-24"
 | `INS-home-office` | `legislative-instrument` | 1812-02 至 1813-01 | 成为内政部与财政部律师震慑工具之一，但司法实践仍采取避控叛逆、择案立威的务实策略 | `DEB-luddism-economic-vs-political`, `CLM-thomis-1970-law-order-and-suppression-limits` |
 | `EVT-1813-york-trials` | `capital-framework` | 1813-01 | 作为同时期严刑立法的背景。特别法庭各案的适用法条须按起诉书核对 | `DEB-luddism-economic-vs-political`, `CLM-thompson-1963-spies-archives-york-trials` |
 | `CON-moral-economy` | `legitimacy-clash` | 1812-02 起 | 议会严刑与卢德派援引1663年特许状及“行业共识”的反宣言正面碰撞，暴露国家与工匠法权撕裂 | `DEB-luddite-ideology-and-rhetoric`, `CLM-binfield-2004-midlands-charter-legality` |
+| `CON-automation-repression-and-state-coercion` | `statutory-trilogy-anchor` | 1812-03-20 至 1812-07-29 | 与同日御准的《巡夜与值守法》（c. 17）、7 月《非法宣誓死刑法》（c. 104）及《受扰三郡搜枪法》（c. 162）共同构筑摄政时期反卢德法制铁笼 | `DEB-luddism-economic-vs-political`, `CLM-uk-1812-statutes-c17-c104-c162-watch-oaths-and-arms-seizure`, `CLM-acemoglu-gitmez-shadmehr-2026-automation-and-repression` |
+| `INS-local-magistracy` | `summary-search-and-watch-powers` | 1812-03 至 1814-03 | 配套 c. 17 赋权 5 名治安法官强制 17 岁以上济贫税男丁轮值巡夜，c. 162 赋权北三郡单名法官仅凭怀疑昼夜破门搜缴窃藏武器 | `DEB-luddism-economic-vs-political`, `CLM-uk-1812-statutes-c17-c104-c162-watch-oaths-and-arms-seizure`, `CLM-thomis-1970-law-order-and-suppression-limits` |
+| `PER-ludd-ned` | `rhetorical-retaliation-target` | 1812-03 至 1812-06 | 死刑法颁布后，诺丁汉与北方卢德派以“内德·卢德将军”名义发布反宣言与处决通告，以民间衡平法权对抗议会绞刑恐吓 | `DEB-luddite-ideology-and-rhetoric`, `CLM-binfield-2004-midlands-charter-legality`, `CLM-thompson-1963-paternalism-vs-laissez-faire` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：该法系摄政内阁仓促祭出的死刑威慑，未能单靠重刑遏制北方骚乱或恢复地方治安（完整 `CLM-*` 挂载见 [T3]）。
@@ -52,3 +55,5 @@ updated_at: "2026-11-24"
   - **Historic Hansard Vol. 21 & `52 Geo. 3 c. 16`（1812，`S级`）**：完整呈现摄政内阁在未依 1788 旧法定罪一人且拒绝事实调查委员会下强推无教士特权死罪、24/48 小时强制报案轻罪、2 月 18 日否决被告律师条款及 Liverpool 承认照抄非死刑措辞；1812-02-27 拜伦处女演说痛斥“蜘蛛网货”与 18 年战争致贫（“十二个屠夫作陪审团、一个杰弗里斯作法官”），Holland/Grenville/Grey/Lauderdale 以 17:32 惜败并立 3 月 2 日书面抗议书（划清其宪政反战与古典机械教条边界）。
   - **Hammond（1919）与 Thompson（1975）**：Hammond 拆解议会秘密委员会恐慌与密探构陷氛围；Thompson（1975）“法治双重性”解释严刑下独立陪审团与衡平程序之制约空间。
   - **全量论断挂载索引**：`CLM-hansard-1812-byron-and-holland-opposition-to-frame-bill`, `CLM-hansard-1812-commons-lords-capital-punishment-debate`, `CLM-hammond-1919-luddism-spies-and-home-office-repression`, `CLM-thompson-1963-paternalism-vs-laissez-faire`, `CLM-thompson-1963-illegal-underground-oathing-tradition`, `CLM-thomis-1970-law-order-and-suppression-limits`, `CLM-thompson-1975-rule-of-law-ideology-and-double-edge`, `CLM-binfield-2004-textual-emendation-mr-smith-letter`。
+
+- **Wave 26 英国 1812 年三项配套高压制定法御用印本对勘（`CLM-uk-1812-statutes-c17-c104-c162-watch-oaths-and-arms-seizure`）**：（1）同日御准的 **`52 Geo. 3 c. 17`《巡夜与日间值守法》**（1812-03-20，有效期至 1814-03-01）由 5 名治安法官启动，强制 17 岁以上纳济贫税男子轮值并由教区配发摇铃、警棍与提灯（违者拘押 $\le 3$ 个月），绝非二手文献常混同的 7 月搜枪法；（2）**`52 Geo. 3 c. 104`《非法宣誓法》**（1812-07-09）将主持或协助主持重罪宣誓升格为无神职豁免死刑（自愿受誓者判终身或有期流放而非死刑，被迫受誓须 14 日内告发），且第 5 条规定起诉书免载誓词逐字原文、仅述大意即可定罪；（3）**`52 Geo. 3 c. 162`《受扰各郡公共安宁法》**（1812-07-29，有效期至 1813-03-25）直接点名柴郡、兰开夏与约克郡西莱丁（不含诺丁汉郡），第 1 条授权 1 名治安法官仅凭“怀疑（upon Suspicion）”签发令状昼夜强行破门搜缴窃藏枪械长矛，第 2 条授权 2 名法官仅限白昼破门强制代管守卫薄弱的民用武器。
