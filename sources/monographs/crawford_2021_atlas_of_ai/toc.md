@@ -2,13 +2,13 @@
 
 - **原始文件**: `Crawford_2021_Atlas_of_AI.epub`
 - **规整目录**: `sources/monographs/crawford_2021_atlas_of_ai`
-- **章节总数**: `16` | **总行数**: `9070` | **总字符数**: `597578` | **needs_ocr**: `false`
+- **章节总数**: `16` | **总行数**: `9070` | **总字符数**: `597579` | **needs_ocr**: `false`
 - **精读指引 (`close-reader`)**: 请直接按下方文件名使用 `read` 工具（`offset=1, limit=1800` 翻页）连续顺读整章，严禁使用 `grep` 断章取义。
 
 | 序号 | 章节文件 | 章节标题 | 页码/来源锚点 | 总行数 | 字符数 |
 | ---: | :--- | :--- | :--- | ---: | ---: |
 | 00 | `ch02_atlas_of_ai.md` | Atlas of AI | `epub:OEBPS/xhtml/title.html` | `8` | `271` |
-| 01 | `ch03_atlas_of_ai_power_politics_and_the_plane.md` | Atlas of AI: Power, Politics, and the Planetary Costs of Artificial Intelligence | `epub:OEBPS/xhtml/copy.html` | `24` | `1140` |
+| 01 | `ch03_atlas_of_ai_power_politics_and_the_plane.md` | Atlas of AI: Power, Politics, and the Planetary Costs of Artificial Intelligence | `epub:OEBPS/xhtml/copy.html` | `24` | `1141` |
 | 02 | `ch05_contents.md` | Contents | `epub:OEBPS/xhtml/contents.html` | `27` | `357` |
 | 03 | `ch07_introduction.md` | Introduction | `epub:OEBPS/xhtml/intro.html` | `183` | `35865` |
 | 04 | `ch09_1_earth.md` | 1 Earth | `epub:OEBPS/xhtml/ch01.html` | `268` | `51300` |

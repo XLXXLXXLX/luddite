@@ -2,7 +2,7 @@
 
 - **原始文件**: `hobsbawm_1968_industry_and_empire.epub`
 - **规整目录**: `sources/monographs/hobsbawm_1968_industry_and_empire`
-- **章节总数**: `42` | **总行数**: `18993` | **总字符数**: `866974` | **needs_ocr**: `false`
+- **章节总数**: `42` | **总行数**: `18993` | **总字符数**: `866941` | **needs_ocr**: `false`
 - **精读指引 (`close-reader`)**: 请直接按下方文件名使用 `read` 工具（`offset=1, limit=1800` 翻页）连续顺读整章，严禁使用 `grep` 断章取义。
 
 | 序号 | 章节文件 | 章节标题 | 页码/来源锚点 | 总行数 | 字符数 |
@@ -19,7 +19,7 @@
 | 09 | `ch09_4.md` | 4 | `epub:IndustryandEmpire/xhtml/chapter004.html` | `157` | `39948` |
 | 10 | `ch10_5.md` | 5 | `epub:IndustryandEmpire/xhtml/chapter005.html` | `111` | `25563` |
 | 11 | `ch11_6.md` | 6 | `epub:IndustryandEmpire/xhtml/chapter006.html` | `242` | `52479` |
-| 12 | `ch12_7.md` | 7 | `epub:IndustryandEmpire/xhtml/chapter007.html` | `204` | `43065` |
+| 12 | `ch12_7.md` | 7 | `epub:IndustryandEmpire/xhtml/chapter007.html` | `204` | `43061` |
 | 13 | `ch13_8.md` | 8 | `epub:IndustryandEmpire/xhtml/chapter008.html` | `159` | `39409` |
 | 14 | `ch14_9.md` | 9 | `epub:IndustryandEmpire/xhtml/chapter009.html` | `159` | `49184` |
 | 15 | `ch15_10.md` | 10 | `epub:IndustryandEmpire/xhtml/chapter010.html` | `89` | `22241` |
@@ -32,7 +32,7 @@
 | 22 | `ch22_conclusion.md` | CONCLUSION | `epub:IndustryandEmpire/xhtml/chapter017.html` | `62` | `17885` |
 | 23 | `ch23_diagrams.md` | DIAGRAMS | `epub:IndustryandEmpire/xhtml/appendix.html` | `406` | `11975` |
 | 24 | `ch24_further_reading.md` | FURTHER READING | `epub:IndustryandEmpire/xhtml/bibliography.html` | `151` | `6161` |
-| 25 | `ch25_index.md` | INDEX | `epub:IndustryandEmpire/xhtml/index.html` | `14711` | `84892` |
+| 25 | `ch25_index.md` | INDEX | `epub:IndustryandEmpire/xhtml/index.html` | `14711` | `84862` |
 | 26 | `ch26_footnote.md` | FOOTNOTE | `epub:IndustryandEmpire/xhtml/introduction-fn.html` | `9` | `622` |
 | 27 | `ch27_footnote.md` | FOOTNOTE | `epub:IndustryandEmpire/xhtml/chapter001-fn.html` | `42` | `1083` |
 | 28 | `ch28_footnote.md` | FOOTNOTE | `epub:IndustryandEmpire/xhtml/chapter002-fn.html` | `33` | `2313` |
@@ -48,4 +48,4 @@
 | 38 | `ch39_footnote.md` | FOOTNOTE | `epub:IndustryandEmpire/xhtml/chapter013-fn.html` | `246` | `4605` |
 | 39 | `ch40_footnote.md` | FOOTNOTE | `epub:IndustryandEmpire/xhtml/chapter014-fn.html` | `112` | `4270` |
 | 40 | `ch41_footnote.md` | FOOTNOTE | `epub:IndustryandEmpire/xhtml/chapter015-fn.html` | `36` | `2161` |
-| 41 | `ch42_footnote.md` | FOOTNOTE | `epub:IndustryandEmpire/xhtml/chapter017-fn.html` | `13` | `485` |
+| 41 | `ch42_footnote.md` | FOOTNOTE | `epub:IndustryandEmpire/xhtml/chapter017-fn.html` | `13` | `486` |

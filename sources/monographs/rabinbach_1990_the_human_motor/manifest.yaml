@@ -5,3 +5,6 @@ source_file: Rabinbach_1990_The_Human_Motor.pdf
 chapter_count: 18
 empty_page_ratio: 0.0046
 needs_ocr: false
+total_chapters: 18
+total_lines: 19808
+total_chars: 1103644

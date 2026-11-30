@@ -5,3 +5,6 @@ source_file: Crawford_2021_Atlas_of_AI.epub
 chapter_count: 16
 empty_page_ratio: 0.0
 needs_ocr: false
+total_chapters: 16
+total_lines: 9070
+total_chars: 597579

@@ -5,3 +5,6 @@ source_file: marx_1867_capital_vol1_pd.epub
 chapter_count: 51
 empty_page_ratio: 0.0
 needs_ocr: false
+total_chapters: 51
+total_lines: 37737
+total_chars: 2084403

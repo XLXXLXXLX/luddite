@@ -2,13 +2,13 @@
 
 - **原始文件**: `davies_2024_unaccountability_machine.epub`
 - **规整目录**: `sources/monographs/davies_2024_unaccountability_machine`
-- **章节总数**: `22` | **总行数**: `4536` | **总字符数**: `480744` | **needs_ocr**: `false`
+- **章节总数**: `22` | **总行数**: `4536` | **总字符数**: `480747` | **needs_ocr**: `false`
 - **精读指引 (`close-reader`)**: 请直接按下方文件名使用 `read` 工具（`offset=1, limit=1800` 翻页）连续顺读整章，严禁使用 `grep` 断章取义。
 
 | 序号 | 章节文件 | 章节标题 | 页码/来源锚点 | 总行数 | 字符数 |
 | ---: | :--- | :--- | :--- | ---: | ---: |
-| 00 | `ch00_the_unaccountability_machine.md` | The Unaccountability Machine | `epub:ops/xhtml/title.xhtml` | `8` | `248` |
-| 01 | `ch01_copyright_page.md` | Copyright Page | `epub:ops/xhtml/copy.xhtml` | `20` | `837` |
+| 00 | `ch00_the_unaccountability_machine.md` | The Unaccountability Machine | `epub:ops/xhtml/title.xhtml` | `8` | `250` |
+| 01 | `ch01_copyright_page.md` | Copyright Page | `epub:ops/xhtml/copy.xhtml` | `20` | `838` |
 | 02 | `ch02_dedication.md` | Dedication | `epub:ops/xhtml/ded.xhtml` | `7` | `329` |
 | 03 | `ch03_contents.md` | Contents | `epub:ops/xhtml/toc.xhtml` | `35` | `700` |
 | 04 | `ch04_author_s_note.md` | Author’s Note | `epub:ops/xhtml/fm01.xhtml` | `9` | `1356` |

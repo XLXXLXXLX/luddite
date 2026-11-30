@@ -5,3 +5,6 @@ source_file: sagaftra_2026_ai_explainer.pdf
 chapter_count: 1
 empty_page_ratio: 0.0
 needs_ocr: false
+total_chapters: 1
+total_lines: 56
+total_chars: 2916

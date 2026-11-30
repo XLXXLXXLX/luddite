@@ -2,7 +2,7 @@
 
 - **原始文件**: `Vibe Coding Building Production-Grade Software With GenAI, Chat, Agents, and Beyond (Gene Kim, Steve Yegge).epub`
 - **规整目录**: `sources/monographs/kim_yegge_2025_vibe_coding`
-- **章节总数**: `37` | **总行数**: `4639` | **总字符数**: `686788` | **needs_ocr**: `false`
+- **章节总数**: `37` | **总行数**: `4639` | **总字符数**: `686789` | **needs_ocr**: `false`
 - **精读指引 (`close-reader`)**: 请直接按下方文件名使用 `read` 工具（`offset=1, limit=1800` 翻页）连续顺读整章，严禁使用 `grep` 断章取义。
 
 | 序号 | 章节文件 | 章节标题 | 页码/来源锚点 | 总行数 | 字符数 |
@@ -43,4 +43,4 @@
 | 33 | `ch36_notes.md` | NOTES | `epub:e9781966280033/xhtml/endnotes.xhtml` | `253` | `7776` |
 | 34 | `ch37_bibliography.md` | BIBLIOGRAPHY | `epub:e9781966280033/xhtml/bibliography.xhtml` | `335` | `17275` |
 | 35 | `ch38_image_descriptions.md` | IMAGE DESCRIPTIONS | `epub:e9781966280033/xhtml/longdesc.xhtml` | `27` | `9139` |
-| 36 | `ch39_copyright.md` | Copyright | `epub:e9781966280033/xhtml/copyright.xhtml` | `18` | `810` |
+| 36 | `ch39_copyright.md` | Copyright | `epub:e9781966280033/xhtml/copyright.xhtml` | `18` | `811` |

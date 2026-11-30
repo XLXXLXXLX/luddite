@@ -5,3 +5,6 @@ source_file: Writings_of_the_Luddites.pdf
 chapter_count: 18
 empty_page_ratio: 0.0032
 needs_ocr: false
+total_chapters: 18
+total_lines: 12789
+total_chars: 679304
