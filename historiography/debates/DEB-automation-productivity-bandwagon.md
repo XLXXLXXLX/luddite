@@ -41,7 +41,7 @@ perspectives_present:
   - structural-functionalist
 perspectives_missing:
   - bourdieusian-field
-updated_at: "2026-11-27"
+updated_at: "2026-11-30"
 ---
 
 ## [T1] 核心问题定义
@@ -98,6 +98,7 @@ updated_at: "2026-11-27"
 | 竞争性任务置换与 SBTC 证伪计量派 | Daron Acemoglu & Pascual Restrepo (2022), *Econometrica* / NBER WP 28920 | 在静态竞争性劳动力市场下证实 1980–2016 美国 500 群体间工资不平等的 50%–70%（一般均衡 48.35%）源于任务置换，可在净 TFP 仅 +3.77% 时引发大面积实际工资绝对下跌；纳入任务置换后 SBTC 学历虚拟解释力由 55% 跌至 8%–9%，且独立于中国进口、一般 $K/L$ 与 49 行业去工会化变量 | `CLM-acemoglu-restrepo-2022-task-displacement-wage-inequality`, `CLM-acemoglu-restrepo-2022-automation-vs-sbte-empirical-decomposition` | 严守静态竞争性设定高估了净 TFP 并暂搁不完全市场租金消散（作者随后在 2024/2025 NBER 32536 中突破此假设） |
 | 平台算法老板与早期信息不对称民族志派 | Alex Rosenblat (2018), *Uberland* | 2014–2018 美加 25 城田野证 Uber 非中立“共享撮合”，而是借“终端用户”话术规避劳动法，凭盲派单、单边降薪、前置定价司乘脱钩、自动化欠薪与“兼职压全职”实施单向控制，构成向 2020s“算法工资歧视”演进的原型 | `CLM-rosenblat-2018-algorithmic-boss-and-information-asymmetry` | 2014–2018 窗口仍存公开基础费率（早于 Dubal 所记全个性化压价），且无法审计平台专有源码与完整内部账簿 |
 | 商业内容审核（CCM）与刻意隐形劳工派 | Sarah T. Roberts (2019), *Behind the Screen* | 创立 CCM 概念（区别于早期社区志愿审核），揭示驻场合同工/代理/BPO/微工四元体制借 NDA 与多级外包被“刻意设计为隐形”；因哈希与视觉算法在语境与反讽面前失灵且平台不愿减 UGC 流量，“AI 自动审核”仍须全球廉价人手托底 | `CLM-roberts-2019-commercial-content-moderation-hidden-labor` | 定稿于 2018 年夏（早于大模型与多模态分类器商用），但生成式 AI 时代红队与 RLHF 有毒内容过滤延续了该结构 |
+| 任务模型政治经济学扩展 / 自动化—镇压互补与长期收敛派（`A级`） | Daron Acemoglu, Ali K. Gitmez & Mehdi Shadmehr (2026, NBER w35336), *Automation and Repression* | 将任务自动化嵌入全局博弈起义框架，证资本存量、自动化与国家镇压存在严格单交叉互补性（$I^r > I_K > I^Y$）；随资本积累，资本主义国家终将从再分配转向镇压乃至反民主政变，且即便引入存在协调成本的新劳动密集型任务，优化后镇压门槛仍严格不变（$\tilde\beta(K) \equiv \bar\beta(K)$） | `CLM-acemoglu-gitmez-shadmehr-2026-automation-repression-complementarity`, `CLM-acemoglu-gitmez-shadmehr-2026-long-run-convergence-to-repression`, `CLM-acemoglu-gitmez-shadmehr-2026-democracy-erosion-and-coup` | 属纯形式化政治经济学理论模型，对 Acemoglu & Johnson (2023/2024) 改良主义议程构成严厉内部自我限定；现实政体转向还受跨国竞争、司法独立与工会制度缓冲制约 |
 | 长时段技术史 / 机械钟“文化准备”派 | Lewis Mumford (1934), *Technics and Civilization* | 反驳“18 世纪蒸汽机突发论”，论证现代工业的“关键机器”是源自中世纪修道院日课与城市钟楼的机械钟；西欧经七百年时间秩序、透视空间、复式簿记与军事操演先将人机械化，方造出并接纳大机器 | `CLM-mumford-1934-mechanical-clock-and-cultural-preparation` | 跨文明比较带有 1930 年代西欧中心视野；Federici（2004）反指被规训的“活体人类身体”甚至早于机械钟 |
 | 劳动科学思想史 / 热力学“人类发动机”与欧式疲劳科学派 | Anson Rabinbach (1990), *The Human Motor* | 19 世纪热力学革命将人体隐喻从钟表重塑为“人类发动机”并锻造横跨左右翼的生产主义 `Arbeitskraft` 范式，将懒惰道德谴责转为疲劳生理计量；欧洲学院派“劳动科学”（求国家立法长期保存劳动力）与美式泰勒制（求短期最大产出）激烈竞争，终经一战合流并在 1930s 德国被彻底政治化 | `CLM-rabinbach-1990-human-motor-thermodynamics-and-fatigue`, `CLM-rabinbach-1990-european-science-of-work-vs-taylorism` | 聚焦西欧重工业科学共同体与男性工人身体，对车间底层日常抵制与女性无酬照护耗竭着墨较简 |
 | 马克思主义女性主义 / 身体机械化第一台机器派 | Silvia Federici (2004), *Caliban and the Witch* | 修正芒福德钟表论：资本主义开发的第一台机器是“人类身体”——通过血腥流浪法、重商主义接管女性生育权、清剿大众魔法及笛卡尔（内化自规训）/霍布斯（国家绝对命令）机械哲学双模型，将有机身体改造成劳动与再生产机器，直通当代家务与数字再生产剥削 | `CLM-federici-2004-social-reproduction-and-body-mechanization` | 思想史与底层规训间部分环节属结构同源推论；猎巫人数采用旧口径且因果归因与主流早期现代史学存激烈争议 |

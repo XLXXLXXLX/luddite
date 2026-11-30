@@ -8,11 +8,11 @@ names:
 dates:
   start_ns: "1813-01-01"
   end_ns: "1814-12-31"
-coverage_status: grounded
-perspectives_present: ["moral-economy-labor-history", "weberian-institutional", "contentious-politics", "historical-comparative"]
-perspectives_missing: ["quantitative-cliometric", "marxist-labor-process", "ethnographic-micro"]
+coverage_status: multi-perspective
+perspectives_present: ["moral-economy-labor-history", "weberian-institutional", "contentious-politics", "historical-comparative", "marxist-labor-process", "quantitative-cliometric"]
+perspectives_missing: ["ethnographic-micro"]
 related_debates: ["DEB-luddite-ideology-and-rhetoric", "DEB-luddism-economic-vs-political"]
-updated_at: "2026-11-26"
+updated_at: "2026-11-30"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -21,20 +21,23 @@ updated_at: "2026-11-26"
 ## [T2] 核心脉络、时效关系边表与学术争鸣光谱
 
 ### 2.1 核心演化脉络 / 结构特征
-- **先后次序**：1813 年 `53 Geo. III c. 40` 先废除治安官核定工资权，1814 年 `54 Geo. III c. 96` 再废除一般学徒资格限制条款；两步不可倒置。此前 1809 年毛纺业已先行废除相关管制（见 `POL-1809-woollen-repeal-act`）。
+- **先后次序**：1813 年 `53 Geo. III c. 40` 先废除治安官核定工资权，1814 年 `54 Geo. III c. 96` 再废除一般学徒资格限制条款；两步不可倒置。此前 1809 年毛纺业已先行废除相关管制（见 `POL-1809-woollen-repeal-act`），而 1800 年《反结社法》三读时总检察长 Mitford 否决未来工资仲裁条款、仅保留既成契约仲裁，已实质宣告“身份让位于个体雇佣契约”（Orth 1991, pp. 59–60）。
 - **两波请愿**：1813 年工匠主动请愿，要求把 `5 Eliz.` 扩及全行业、月罚金提至 £50；John Rule 记伦敦有 62 个行业参与，外省有 70 地捐助筹款；全国请愿共征得 32,735 个签名，约半数来自伦敦以外，George Rose 称找他递交请愿者约 40,000 人。1814 年昂斯洛发出废法预告后，出现更大规模的防御性请愿：Peter Moore 在下院报出护法签名不少于 300,000，反请愿不超过 2,000。
 - **1814-04-27 下院辩论**：提案人 Serjeant Onslow 称技艺出自勤勉而非“羊皮纸契约”，把旧法比作“压扁未死仍能蛰人的毒虫”；代言制造商立场的 Phillips 称大制造商才是最合格的行业规制者，举阿克莱特与瓦特为例，把强制学徒制比作“印度种姓”，并反驳斯密关于雇主更易结社的判断；Rose 承认请愿者“提出了极其有力的论据”；Moore 以“牧师与律师何以无须七年学徒即可执业”讽刺双重标准；诺里奇议员 W. Smith 把 30 万签名称为“喧嚣”，预言投票赞成者将占多数。下院当场准许提出法案并完成一读。
-- **制度意义**：工资评定与学徒门槛是工匠援引的“习惯宪法”核心部分；两步废除标志国家从行业仲裁者转向劳动市场放任，同期又以《反结社法》与 1812 年死刑立法压制工人结社与毁机。
+- **制度意义**：工资评定与学徒门槛是工匠援引的“习惯宪法”核心部分；两步废除标志国家从行业仲裁者转向劳动市场放任，同期又以《反结社法》、主仆法刑事违约条款与 1812 年死刑立法压制工人结社与毁机。
 
 ### 2.2 时效关系摘要边表（Typed & Temporalized Edges）
 | 关联节点 ID | 关系类型 | 有效时段 / 情境 | 一句话关系实质摘要（防 N+1 盲跳） | 核心依据/争鸣 |
 | :--- | :--- | :--- | :--- | :--- |
 | `POL-1809-woollen-repeal-act` | `sectoral-precedent` | 1809 至 1814 | 毛纺业先行废除都铎管制，Rose 曾推动该案；1813–1814 年把废除扩展到全行业 | `DEB-luddism-economic-vs-political`, `CLM-randall-1995-state-shift-1809-defeat`, `CLM-apprentice-laws-1814-repeal-and-craft-petitioners` |
-| `POL-1799-1800-combination-acts` | `complementary-constraint` | 1799–1824 | 禁结社法封堵工会，学徒条款废除再撤去法定准入保护；Rule 认为后者对熟练工匠打击更大 | `DEB-luddite-ideology-and-rhetoric`, `CLM-rule-1986-property-of-skill-and-craft-custom`, `CLM-apprentice-laws-1814-free-labour-market-ideology` |
+| `POL-1799-1800-combination-acts` | `complementary-constraint` | 1799–1824 | 禁结社法封堵工会，学徒条款废除再撤去法定准入保护；Rule 认为后者对熟练工匠打击更大 | `DEB-luddite-ideology-and-rhetoric`, `CLM-rule-1986-property-of-skill-and-craft-custom`, `CLM-apprentice-laws-1814-free-labour-market-ideology`, `CLM-orth-1991-combination-acts-procedural-scope` |
 | `POL-1812-frame-breaking-act` | `repressive-counterpart` | 1812–1814 | 国家一面废止保护性立法，一面以死刑惩治毁机，构成同一时期家长制退场与刑罚升级的双轨 | `DEB-luddite-ideology-and-rhetoric`, `CLM-thompson-1963-paternalism-vs-laissez-faire` |
+| `POL-enclosure-acts` | `primitive-accumulation-pair` | 1750–1831 | 马克思将圈地剥夺公地与 1813 年废除工资管制法并置为“双重自由”雇佣劳动的制度成型：直接国家压薪退位给“经济关系的无声强制”与工厂私人立法 | `DEB-luddism-economic-vs-political`, `CLM-marx-1867-primitive-accumulation-and-bloody-legislation` |
 | `EVT-1811-1816-luddite-risings` | `legitimacy-erosion` | 1811–1816 | 卢德派文告援引旧法与特许状证明自身行动合法，学徒与工资条款的废除抽空了这一法律依据 | `DEB-luddite-ideology-and-rhetoric`, `CLM-thompson-1963-paternalism-vs-laissez-faire`, `CLM-binfield-2004-midlands-charter-legality` |
 | `CON-moral-economy` | `institutional-end` | 1813–1814 | 劳—资—国家三方裁判的工业道德经济失去成文法支点，国家退出仲裁角色 | `DEB-luddite-ideology-and-rhetoric`, `CLM-randall-1991-industrial-moral-economy`, `CLM-randall-2006-1790s-to-luddism-breakdown-of-paternalism` |
 | `CON-deskilling-labor-process` | `entry-barrier-removal` | 1814–1850 | 学徒门槛取消后，技能边界改由雇主与车间博弈决定，为未服学徒者、妇女与童工进入铺路 | `DEB-luddism-economic-vs-political`, `CLM-rule-1986-property-of-skill-and-craft-custom` |
+| `THE-babbage-principle` | `skill-cheapening-enabler` | 1814–1835 | 废除七年学徒法定门槛解除行业准入管制，使资本得以按巴贝奇原则拆分工序、以未服学徒者及低薪女童工替代高薪熟练工匠 | `DEB-luddism-economic-vs-political`, `CLM-babbage-1832-babbage-principle-skill-cheapening`, `CLM-braverman-1974-babbage-principle-and-labor-cheapening`, `CLM-rule-1986-property-of-skill-and-craft-custom` |
+| `CON-standard-of-living-debate` | `wage-shock-context` | 1811–1820 | 废法恰逢战时实际工资剧烈下挫（英国央行拼接序列 1811→1813 实际周薪由 £33.47 跌至 £29.27）与棉手织工工资崩塌期，加剧工匠生计危机 | `DEB-luddism-economic-vs-political`, `CLM-frey-2019-guild-political-equilibrium-vs-british-fiscal-state`, `DATA-01-luddism-wages-and-automation-series` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：1813 年与 1814 年两项法令先后废除工资评定与七年学徒强制条款；1814 年护法请愿签名规模远超反请愿，但未能改变下院表决。
@@ -42,20 +45,34 @@ updated_at: "2026-11-26"
   - **[Thompson 1963 / 家长制与放任的分水岭]**：1811–1813 年家长式保护立法骤然废弛，自由放任政治经济学被强加于劳工；卢德派既援引都铎旧法，又预示了工人阶级的政治经济学（参见 `CLM-thompson-1963-paternalism-vs-laissez-faire`）。
   - **[Rule 1986 / 技艺即财产]**：工匠以学徒身份与习惯单价守卫行业准入，1814 年废除学徒制对熟练工匠的打击大于《反结社法》（参见 `CLM-rule-1986-property-of-skill-and-craft-custom`、`CLM-rule-1986-early-trade-unions-and-luddism-synthesis`）。
   - **[Randall 1991/1995 / 工业道德经济]**：毛纺工人依托 70 余项管制法规构成的三方契约反对“不体面雇主”；1809 年毛纺废法标志国家放弃仲裁（参见 `CLM-randall-1991-industrial-moral-economy`、`CLM-randall-1995-state-shift-1809-defeat`）。
+  - **[马克思主义劳动过程与原始积累视角 / Marx 1867、Braverman 1974、Babbage 1832]**：马克思在《资本论》第 28 章剥离对《工匠法》的家长制浪漫想象，指出自 1349《劳工法》至伊丽莎白学徒法，国家定薪四百余年原本只设“最高工资上限”（收高薪罚 21 日监禁重于付高薪 10 日）；1813 年废除工资管制法并非仁慈放权，而是因为成熟资本主义已能凭相对过剩人口与**“经济关系的无声强制（dull compulsion of economic relations）”**及工厂主的“私人立法”控制劳工，同时保留了主仆法中对违约雇工施以刑事追诉的不对称条款（`marx_1867_capital_vol1_pd/ch39#L105-L122, L162-L213`；参见 `CLM-marx-1867-primitive-accumulation-and-bloody-legislation`）。学徒准入壁垒拆除后，资本得以全面按巴贝奇原则拆分高/低技能工序、以廉价未服学徒者与女童工稀释熟练工匠议价权（参见 `CLM-babbage-1832-babbage-principle-skill-cheapening`、`CLM-braverman-1974-babbage-principle-and-labor-cheapening`）。
+  - **[计量经济史与专利/工资结构视角 / Frey 2019、MacLeod、BoE/Allen/Clark 序列]**：计量史学把废除学徒法置于 18 世纪后半叶英国行会否决权崩溃与省工技术起飞的宏观拐点——Christine MacLeod 对 1663–1750 年 505 项专利的分类显示仅 **2%** 宣称省工，而 1750–1800 年行会衰落后省工专利占比**翻两番**（参见 `CLM-frey-2019-guild-political-equilibrium-vs-british-fiscal-state`）；宏观工资序列亦显示 1811–1814 年恰处战时通胀与实际周薪骤降窗口，而 1851 年全英非机械化手工业仍雇 550 万人（vs 机械厂矿 175 万人），说明废法冲击的不仅是少数旧行会，而是庞大的手工与外包血汗部门（`DATA-01` 表 2/表 10、`RN-rule-1986-labouring-classes.md#L54`）。
   - **[自由劳动市场意识形态 / 1814 年辩论本身]**：Onslow 以择业自由、移工与女性劳动者为旗帜，Phillips 则把废法与制造商自治、机械创新及瓦解工匠结社直接绑定（参见 `CLM-apprentice-laws-1814-free-labour-market-ideology`）。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
-1. **信源**：Historic Hansard，HC Deb 27 April 1814 vol 27 cc563–574（`S级`，Open Parliament Licence v3.0），本地档案 `sources/web-archive/parliament-and-law/1814-04-27-hc-apprentice-laws.md`。`54 Geo. 3 c. 96` 与 `53 Geo. 3 c. 40` 制定法正文未入库，条款细节与御准日期不在本卡给出；`dates` 字段按年度精度记录。
+1. **信源**：Historic Hansard，HC Deb 27 April 1814 vol 27 cc563–574（`S级`，Open Parliament Licence v3.0），本地档案 `sources/web-archive/parliament-and-law/1814-04-27-hc-apprentice-laws.md`。`54 Geo. 3 c. 96` 与 `53 Geo. 3 c. 40` 制定法正文未入库，条款细节与御准日期不在本卡给出；`dates` 字段按年度精度记录。新增专著信源：`marx_1867_capital_vol1_pd/ch39_chapter_28_bloody_legislation_against_th.md`（`S级`）、Orth (1991) `RN-orth-1991-combination-and-conspiracy.md`（`A级`）、Rule (1986) `RN-rule-1986-labouring-classes.md`（`A级`）、Frey (2019) `CLM-frey-2019-guild-political-equilibrium-vs-british-fiscal-state`（`A级`）及 `DATA-01` / `WB-H` 实际工资基准。
 2. **请愿数字口径**：
    | 波次 | 数字 | 来源 | 说明 |
    | :--- | :--- | :--- | :--- |
-   | 1813 年扩法请愿 | 32,735 个签名 | Rule 1986, Ch. 11 | 联合工匠委员会征集 |
+   | 1813 年扩法请愿 | 32,735 个签名 | Rule 1986, `ch21#L718-L819`（`DATA-01` 表 10） | 联合工匠委员会（伦敦 62 业、外省 70 地）征集 |
    | 1813 年扩法请愿 | 约 40,000 名工匠 | Rose, col. 571 | 本人估计 |
    | 1814 年护法请愿 | 不少于 300,000 | Moore, cc573–574 | Thompson 1963 所引约 30 万签名的议会源头 |
    | 1814 年反请愿 | 不超过 2,000 | Moore, cc573–574 | 由 Moore 定性为“非法、未服学徒与流动的”请愿者 |
-3. **原文直引**：
+3. **马克思主义劳动过程视角考证与原文直引（Marx 1867 & Rule 1986）**：
+   - 马克思（1867，《资本论》第一卷第 28 章，`ch39_chapter_28_bloody_legislation_against_th.md#L162-L165, L205-L213`）指出，伊丽莎白《学徒法》（第 18、19 条）原本对支付超额工资者处 10 日监禁、对收取超额工资者处 21 日监禁，本质上是原始积累期压低工资的工具；到 1813 年，资本家已凭工厂内部纪律与济贫税补贴农工完成对劳动的实质吸纳，成文定薪反而成为冗余异常，但**主仆法中对雇主仅民事追责、对雇工却刑事入罪的条文一直保留至 1873 年**：
+     > "Finally, in 1813, the laws for the regulation of wages were repealed. They were an absurd anomaly, since the capitalist regulated his factory by his private legislation, and could by the poor-rates make up the wage of the agricultural labourer to the indispensable minimum." `[Capital Vol. I, Ch. 28, ch39_chapter_28_bloody_legislation_against_th.md#L205-L209]`
+   - John Rule（1986）进一步指出，1814 年废除学徒条款不仅冲击机器工厂，更使**商业资本主导的成衣与手工血汗制（sweating system）**得以瓦解工坊委员会（Shop Committee）对雇人权的控制——1818 年考文垂丝织工即遭廉价无证劳工冲击沦为半失业，而 1852 年工程业大罢工后奥尔德姆 Platts 厂（2,000 人）至 1863 年彻底废除学徒制（`RN-rule-1986-labouring-classes.md#L54, L64, L74`）。1819 年曼彻斯特雕刻工案（*R. v. Ferguson and Edge*）亦证实，废除学徒法后工人为护岗限制学徒比例而罢工，仍遭普通法共谋罪定罪（Orth 1991, `RN-orth-1991-combination-and-conspiracy.md#L53`）。
+4. **计量经济史宏观窗口对照（严禁跨行焊接）**：
+   | 维度 | 已核量化数据 | 来源与分母边界 |
+   | :--- | :--- | :--- |
+   | **省工专利结构跃升** | `1663–1750` 年 `505` 项专利仅 **`2%`** 宣称省工（45% 增技能、37% 省资本）；`1750–1800` 年行会衰落后省工专利占比**翻两番** | Christine MacLeod 统计，Frey (2019) Ch. 3 转引（`frey_2019_technology_trap/ch08_3.md#L157`） |
+   | **废法前后英国实际周薪冲击** | 2015 年英镑计：`1811` **£33.47** → `1812` **£29.57**（单年 `-11.7%`）→ `1813` **£29.27** | Bank of England v3.1 / OWID 拼接序列（`WB-H` 第三节），反映战时通胀剧烈挤压窗口 |
+   | **棉手织工与全棉业工资崩塌** | 棉手织工名义周薪 `1806` `240d.` → `1820` `99d.`（`-58%`）；全棉业加权实际周薪同期下降约 `50%` | Wood 1910e / Acemoglu & Johnson 2024（`DATA-01` 表 2），仅限棉纺织部门 |
+   | **废法前夕劳资骚乱议题** | `1790–1810` 年英格兰与威尔士 `617` 起骚乱中，劳资纠纷 `44.5` 起（`7.2%`），其中工资纠纷 `36` 起、反机器 `7` 起、直接涉学徒 `1` 起 | Bohstedt (1983) Table 1 & pp. 216–217（`DATA-01` 表 10），反映工匠护法主要通过请愿与诉讼而非骚乱 |
+   | **非机械化手工业存量规模** | `1851` 年英国非机械化手工业仍雇 **`550 万`** 人 vs 机械化工业与采矿 **`175 万`** 人；`1780–1850` 劳动力供给激增 `143%` | Hopkins 统计 / Rule (1986) Introduction（`RN-rule-1986-labouring-classes.md#L53-L54`） |
+5. **1814 下院辩论原文直引**：
    > "There were not less than 300,000 in favour of the established law; while the illegitimate, unapprenticed, and itinerant counter-petitioners, coming forward against an existing right, did not exceed 2,000! ... it might be asked, what right parsons or lawyers have to practise their duties, without serving a seven years apprenticeship." `[Mr. Peter Moore, cc573–574]`
    > "The persons most competent to form regulations with respect to trade were the master manufacturers ... This principle went, in fact, to place the trading classes in this country on a level with the Indian castes." `[Mr. Phillips, col. 572]`
    > "He (Mr. Rose) did not at all wonder, that those who had served apprenticeships to a trade, and who had paid premiums to acquire it, knowing that a law existed, which gave to them, and to them only, a right to work at that trade, should avail themselves of it." `[Mr. Rose, cc570–571]`
-4. **辩论细节**：Onslow 指控近期起诉已成系统清剿——诺森伯兰郡起诉者把厨师判为需服学徒之业，并拟起诉扫烟囱工（cc565–566）；Lockhart 与 Rose 提醒，减少七年学徒将侵蚀伦敦城及法团城镇凭学徒身份获得的公民选举权与规费收入（cc569, 571）；W. Smith 称自己刚呈递诺里奇制造商的反对废法请愿，却以“独立议员”自居（col. 574）。下院随即准许提出法案并一读，定于 5 月 13 日二读。
-5. **本卡论断挂载索引**：`CLM-apprentice-laws-1814-repeal-and-craft-petitioners`, `CLM-apprentice-laws-1814-free-labour-market-ideology`, `CLM-thompson-1963-paternalism-vs-laissez-faire`, `CLM-rule-1986-property-of-skill-and-craft-custom`, `CLM-rule-1986-early-trade-unions-and-luddism-synthesis`, `CLM-randall-1991-industrial-moral-economy`, `CLM-randall-1995-state-shift-1809-defeat`, `CLM-randall-2006-1790s-to-luddism-breakdown-of-paternalism`, `CLM-binfield-2004-midlands-charter-legality`；读书札记：`reading-notes/RN-apprentice-laws-1814-repeal-debate.md`。
+6. **辩论细节**：Onslow 指控近期起诉已成系统清剿——诺森伯兰郡起诉者把厨师判为需服学徒之业，并拟起诉扫烟囱工（cc565–566）；Lockhart 与 Rose 提醒，减少七年学徒将侵蚀伦敦城及法团城镇凭学徒身份获得的公民选举权与规费收入（cc569, 571）；W. Smith 称自己刚呈递诺里奇制造商的反对废法请愿，却以“独立议员”自居（col. 574）。下院随即准许提出法案并一读，定于 5 月 13 日二读。
+7. **本卡论断挂载索引**：`CLM-apprentice-laws-1814-repeal-and-craft-petitioners`, `CLM-apprentice-laws-1814-free-labour-market-ideology`, `CLM-thompson-1963-paternalism-vs-laissez-faire`, `CLM-rule-1986-property-of-skill-and-craft-custom`, `CLM-rule-1986-early-trade-unions-and-luddism-synthesis`, `CLM-randall-1991-industrial-moral-economy`, `CLM-randall-1995-state-shift-1809-defeat`, `CLM-randall-2006-1790s-to-luddism-breakdown-of-paternalism`, `CLM-binfield-2004-midlands-charter-legality`, `CLM-marx-1867-primitive-accumulation-and-bloody-legislation`, `CLM-babbage-1832-babbage-principle-skill-cheapening`, `CLM-braverman-1974-babbage-principle-and-labor-cheapening`, `CLM-orth-1991-combination-acts-procedural-scope`, `CLM-frey-2019-guild-political-equilibrium-vs-british-fiscal-state`；定量参考：`DATA-01-luddism-wages-and-automation-series` 表 2、表 10；读书札记：`reading-notes/RN-apprentice-laws-1814-repeal-debate.md`, `reading-notes/RN-orth-1991-combination-and-conspiracy.md`, `reading-notes/RN-rule-1986-labouring-classes.md`。

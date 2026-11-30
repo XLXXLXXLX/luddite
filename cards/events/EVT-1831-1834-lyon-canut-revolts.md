@@ -10,10 +10,10 @@ dates:
   end_ns: "1834-04-14"
   precision: day
 coverage_status: multi-perspective
-perspectives_present: ["institutional", "labor-press", "iconographic", "comparative-gender-history"]
-perspectives_missing: ["direct-newspaper-series", "participant-complete-series"]
+perspectives_present: ["institutional", "labor-press", "iconographic", "comparative-gender-history", "historical-comparative", "contentious-politics", "sts-technopolitics"]
+perspectives_missing: ["direct-newspaper-series", "participant-complete-series", "quantitative-cliometric"]
 related_debates: ["DEB-luddism-economic-vs-political", "DEB-luddite-ideology-and-rhetoric"]
-updated_at: "2026-11-26"
+updated_at: "2026-11-30"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -37,18 +37,28 @@ updated_at: "2026-11-26"
 | `CON-machine-breaking` | contrasting-case | 1831–1835 | 工人报刊讨论并报道提花改良，Faucher 的事后焚机叙事缺乏同时代证实。 | Frobert 2010；Price 2010 |
 | `EVT-1811-1816-luddite-risings` | historical-comparison | 1811–1816、1831–1834 | 两案均涉及熟练纺织工的议价权，里昂的互助会、仲裁与公开报刊提供了另一组制度渠道。 | `DEB-luddism-economic-vs-political` |
 | `CON-technological-determinism` | contests | 1832 | Bouvery 把机器收益的分配与失业救济交给可争议的制度选择。 | Frobert 2010，pp. 345–363 |
+| `CAS-1844-silesian-weavers-uprising` | european-artisan-comparison | 1831–1844 欧陆手织工双极 | 里昂借互助会与报刊争最低费率，西里西亚焚毁商人账簿；马克思 1844 评里昂工人一度受“政治理智”蒙蔽。 | `CLM-marx-1844-silesian-weavers-and-account-books`, `CLM-hobsbawm-1962-labouring-poor-three-paths-and-labour-movement` |
+| `THE-contentious-repertoire-and-wunc` | repertoire-shift | 1831–1834 剧目转向 | 由 1831 年互助会和平议价与自律罢工转向 1834 年共和派结社起义，对照英国斯皮塔菲尔德 1773 法案五十年和平。 | `CLM-tilly-1995-wilkes-spitalfields-and-popular-vengeance-mutations`, `CLM-tilly-1995-repertoire-transformation-parochial-to-modular` |
+| `THE-social-shaping-of-technology` | branching-tree-exemplar | 1800–1834 柔性技术路径 | 小作坊主借《工场回声报》筛选 31 项兼容分散生产的渐进专利，印证法式“分叉树”与沙普塔尔利基工业化路径。 | `CLM-jarrige-2016-artisanal-sensory-knowledge-and-branching-paths`, `CLM-horn-2006-chaptal-institutions-and-troyes-niche-path` |
+| `INS-british-army` | state-repression-contrast | 1811–1834 英法镇压对照 | 英国以 12,000 驻军弹压卢德，法国 1789–1821 因“自下而上的威胁”屡向毁机妥协，至 1834 七月王朝转为严酷军事镇压。 | `CLM-horn-2006-threat-from-below-and-machine-breaking-1789`, `CLM-acemoglu-gitmez-shadmehr-2026-automation-repression-complementarity` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 
-- **行业自治与共和政治**：Frobert 从报刊、互助会和劳资仲裁庭出发，强调作坊制度内部的劳动定价与经济民主。Delpech 从两幅版画及事件脉络凸显 1834 年的共和政治和镇压力度。里昂市档案馆也对惯称“第二次丝织工起义”保留意见，指出有丝织工参加，但主体诉求已经转向共和政治。
-- **技术批判与工序差异**：Frobert 核对 1835 年 Léon Faucher 讣文与作坊主当月异议后，将沃土广场焚机说判为神话。Jarrige（2009、2013）则从法英实际毁机案例辨认技术冲击的行业与性别差异。1846 年埃尔伯夫羊毛分拣工序的冲突可作反例，说明里昂发现不能外推至法国所有纺织区。
+- **行业自治与共和政治**：Frobert 从报刊、互助会和劳资仲裁庭出发，强调作坊制度内部的劳动定价与经济民主。Delpech 从两幅版画及事件脉络凸显 1834 年的共和政治和镇压力度。里昂市档案馆也对惯称“第二次丝织工起义”保留意见，指出有丝织工参加，但主体诉求已经转向共和政治。马克思（1844）对比西里西亚织工焚毁商人账簿时指出，早期里昂工人因受“政治理智”蒙蔽而自以为只是共和国士兵、实为社会主义士兵（`RN-marx-1844-silesian-weavers-and-1847-machinery#L73`）。
+- **技术批判、分叉路径与工序差异（STS 与历史比较视角）**：Frobert 核对 1835 年 Léon Faucher 讣文与作坊主当月异议后，将沃土广场焚机说判为神话。Jarrige（2009、2013、2016）借 Sabel & Zeitlin“分叉树（branching tree）”与工匠具身感官技艺（*savoirs gestuels*）说明 19 世纪法国约 1850 年小手工业仍占劳动力 3/4 与工业产值 60%（`ch13#L122-L125, L192-L219`，`CLM-jarrige-2016-artisanal-sensory-knowledge-and-branching-paths`），里昂作坊筛选兼容小生产的渐进专利，但 1846 年埃尔伯夫羊毛分拣工序的冲突说明里昂发现不能外推至法国所有纺织区。
+- **国家强制力、抗争剧目与政治经济学镇压转折（比较政治与抗争政治视角）**：Horn（2006）指出，大革命遗留的“自下而上的威胁（*la menace d'en bas*）”迫使法国国家在 1789–1821 年对诺曼底、特鲁瓦及南方剪毛机毁机（仅毁 2 台、0 死、0 定罪，`ch06#L1376-L1380`，`PDF p. 135`）屡屡妥协，转而依托沙普塔尔制度走出利基工业化（`CLM-horn-2006-threat-from-below-and-machine-breaking-1789`）；而 1831 年多数被告获判无罪到 1834 年逾 300 死、严判流放与取缔结社报刊的急剧收紧，可与 Tilly（1995）所析英国斯皮塔菲尔德丝织工凭借 1773 年法定最低工资法案换取五十年制度和平形成跨海峡镜像（`ch12#L311-L312`，`CLM-tilly-1995-wilkes-spitalfields-and-popular-vengeance-mutations`），亦印证 Acemoglu, Gitmez & Shadmehr（2026）“当起义威胁越过临界值、再分配/妥协成本失衡时资本主义国家内生转向军事镇压”的理论机制（`CLM-acemoglu-gitmez-shadmehr-2026-automation-repression-complementarity`，`ch05`, pp. 19–21）。Hobsbawm（1962、1987）则将里昂丝织工定位于 1848 前手工业者先锋（`RN-hobsbawm-1962-age-of-revolution#L89`），并追踪其 1880 年代后退出克鲁瓦-鲁斯高地的空间外迁（`RN-hobsbawm-1987-age-of-empire#L76`）。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
 
 ### 工人报刊与原典定位
 
-- **130期是报刊样本**。Betsey Price 在 130 期《工场回声报》中识别 24 位丝织业发明者及 31 项丝织发明，其中 24 项有专利。织机改良 11 项、络丝与捻丝 8 项、提花织造 7 项、湿度调节 3 项、照明 2 项。计数反映报刊关注及作坊参与，不能量作实际装机率。报刊也登载劳资仲裁庭纪要。
-- **1832年9–11月的七篇辩论**。Pétetin 倚重集中生产及中央共和国分配，Bouvery 接受机械化已在进行，提出对富裕者征累进税、确立法定最低工资，并建以同等最低工资吸纳失业者的公共工程作坊。方案见报，实施情况另需证据。
-- **焚机传闻的对象与时间**。Faucher 于 1835 年 2 月在《里昂评论》发表提花讣文，把机器早期推广写成劳资仲裁委员会在沃土广场公开砸烧新织机。3 月 1 日《指示者报》一位匿名老作坊主反驳，并追述作坊主参与试机改良。Frobert 追出的传闻针对更早的机器引进，亦不能充作 1831 年或 1834 年起义的现场记录。
+- **130期是报刊样本**。Betsey Price 在 130 期《工场回声报》中识别 24 位丝织业发明者及 31 项丝织发明，其中 24 项有专利。织机改良 11 项、络丝与捻丝 8 项、提花织造 7 项、湿度调节 3 项、照明 2 项。24 人中 11 人居于起义核心区克鲁瓦-鲁斯，机械师 12 次、作坊主 3 人；L. David 于 1833-07-28 宣布以纸代纸板改良提花机。计数反映报刊关注及作坊参与，不能量作实际装机率。报刊也周复一周登载劳资仲裁庭（*Conseil des prud'hommes*）纪要。
+- **1832年9–11月的七篇辩论**。Pétetin 倚重集中生产（1833 年夏更鼓吹废除小作坊改建 40 家集中大型工场）及中央共和国分配，Bouvery 接受机械化已在进行，提出对富裕者征累进税、确立法定最低工资，并建以同等最低工资吸纳失业者的公共工程作坊。方案见报，实施情况另需证据。
+- **焚机传闻的对象与时间**。Faucher 于 1835 年 2 月在《里昂评论》（vol. 1, pp. 52–57）发表提花讣文，把机器早期推广写成劳资仲裁委员会在沃土广场公开砸烧新织机。3 月 1 日《指示者报》一位匿名老作坊主（*Un vieux solitaire des remparts*）反驳，指出作坊主参与试机改良多于丝商，且劳资仲裁委员会 1806 年方设立、存在明显时间错位；3 月 29 日出版人 Léon Boitel 被迫承认焚机说“大体纯属幻想（*en grande partie fantasmagorique*）”。Frobert 追出的传闻针对更早的机器引进，亦不能充作 1831 年或 1834 年起义的现场记录。
+
+### 跨国比较与史学回响考辨
+
+- **英法国家强制与行业制度双轨对照**：Horn（2006，`ch06#L59-L65, L1451-L1474`，`PDF pp. 103, 137–138`）揭示英国“自由放任”背后是 155 座兵营、60 余项反结社立法与 1812 年 12,000 驻军，而法国革命后“自下而上的威胁”令国家长期容忍分散作坊与柔性利基工业（`CLM-horn-2006-chaptal-institutions-and-troyes-niche-path`）。对照 Tilly（1995，`ch12#L311-L312`），伦敦斯皮塔菲尔德丝织工于 1760s 交替使用割布毁机与游行请愿，最终赢得 1773 年《斯皮塔菲尔德法案》确立官方仲裁与固定工资，换来半个世纪和平；而里昂 1831 年 10 月虽由省长主持达成 *tarif*，却遭中央政府以经济自由主义否决，直接引爆武装起事。
+- **手工业限产文化与当代技术批判记忆**：Jarrige（2016，`ch13#L206-L219`）记录同期巴黎、里昂、马赛制帽工亦协议限产每日 2 顶（能力 3 顶）以护卫具身技艺与价格底线；1998 年法国阿让反转基因玉米审判中，农民活动家 René Riesel 明确将毁坏 Novartis 试验田比作 19 世纪里昂丝织工抗争（`RN-jarrige-2016-technocritiques-deep-breakdown#L81`），显示“里昂丝织工”作为反技术支配符号在法国生态政治中的长程再生。另需注意霍布斯鲍姆《革命的年代》英文 EPUB 将 Saint-Marc Girardin 发表“城郊蛮族”评论的日期误排为 `December 8, 1931`（实为 `1831-12-08`，见 `RN-hobsbawm-macro-unread-land-decline-and-technoscience#L73`）。
 
 原刊单期与 Faucher、反驳者的文字据 ENS 学术章节及本库归档转引。[欧洲比较简报](../../reading-notes/web-briefs/WB-comparative-global-machine-breaking.md) · [Frobert，机器辩论与讣文考证](https://books.openedition.org/enseditions/6471) · [Price 的报刊统计](https://books.openedition.org/enseditions/6466) · [Delpech 的版画研究](https://histoire-image.org/etudes/revolte-canuts) · [里昂市档案馆（1831）](https://www.archives-lyon.fr/pages/1831-1834-la-revolte-des-canuts) · [里昂市档案馆（1834）](https://www.archives-lyon.fr/expos/les-origines-de-la-revolte-de-1834) · [Jarrige 研究档案](../../sources/web-archive/comparative-machine-breaking-and-datasets/jarrige_2009_2013_french_machine_breakers_openedition.md) · [欧洲比较编年](../../timeline/L2_chronicles/L2_1830_1844_european_labor_conflicts.md)

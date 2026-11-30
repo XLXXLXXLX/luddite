@@ -40,7 +40,7 @@ perspectives_present:
   - bourdieusian-field
 perspectives_missing:
   - structural-functionalist
-updated_at: "2026-11-27"
+updated_at: "2026-11-30"
 ---
 
 ## [T1] 核心问题定义
@@ -88,6 +88,7 @@ updated_at: "2026-11-27"
 | 古典政治经济学原典 / 雇主默契结社不对称派（`S级`） | Adam Smith (1776), *The Wealth of Nations*, Book I Ch. VIII | 早于 1799–1800《反结社法》23 年即揭示工业革命前夜劳动力市场三重结构性不对称（20:1 雇佣比、立法只禁工人涨薪结社不禁雇主压薪结社、积蓄耐耗时间差），指雇主恒处“默契的、经常而统一的结社”中，工人被迫诉诸喧闹联合 | `CLM-smith-1776-tacit-combinations-of-masters-vs-workmen` | 聚焦一般工资市场权力不对称，对 1799 后通用成文法与普通法共谋双轨程序须结合 Orth（1991）补校 |
 | 爱德华时代工业城镇社会史 / 工厂新纪律与反工会战争派（`A级`） | J. L. Hammond & Barbara Hammond (1917), *The Town Labourer, 1760–1832* | 指出 1760–1832 核心冲突系反抗“机器背后的资本权力”与严酷工厂新纪律（“物质对人的统治”）；借 1799–1800《反结社法》英国国家向雇主“退位”将私法升格为公法，辅以偏私治安官司法、155 座国内兵营与大规模童工剥削压制城镇劳工 | `CLM-hammond-1917-new-discipline-and-war-on-trade-unions` | 延续爱德华时代自由派—费边道德批判笔调，对 1760 前手工业与地方治安官分化（对比 Randall 2006、Orth 1991）刻画略偏同质 |
 | 英法双向比较工业史 / “自下而上的威胁”与国家强制悖论派（`A级`） | Jeff Horn (2006), *The Path Not Taken: French Industrialization in the Age of Revolution, 1750–1830* | 法国比英国早一代人（1780s）遭遇政治化“机器问题”；1789 大革命将毁机铸为“自下而上的威胁（*la menace d'en bas*）”，迫使法国国家妥协与企业家推迟英式机械化十余年；反衬出英国之所以能率先普及工厂制，恰因“奈德·卢德手头没有断头台”（英国工人叛乱而非革命）且汉诺威国家动用 155 座兵营、60+ 禁令与 12,000 驻军铁腕护厂 | `CLM-horn-2006-threat-from-below-and-machine-breaking-1789` | 沿袭 Manuel 低估了 1815–1850s 法国跨行业毁机的广度（须结合 Jarrige 2009/2016 校准） |
+| 形式化政治经济学 / 自动化、起义门槛与国家镇压互补派（`A级`） | Daron Acemoglu, Ali K. Gitmez & Mehdi Shadmehr (2026, NBER w35336), *Automation and Repression* | 以全局博弈起义模型形式化国家应对技术骚乱的三分法（事前限机 vs 再分配妥协 vs 铁腕镇压护厂），呼应韦斯帕芗/伊丽莎白一世拒机、1830 斯温暴动与汉诺威英国驻军护厂之体制跃迁，并证资本深化下高再分配民主制亦面临反民主政变风险 | `CLM-acemoglu-gitmez-shadmehr-2026-automation-repression-complementarity`, `CLM-acemoglu-gitmez-shadmehr-2026-democracy-erosion-and-coup` | 属抽象一般均衡—全局博弈模型，将文化道德经济与地方治安官分化压缩为起义协调参数，须与 Thompson / Randall / Navickas 微观档案互勘 |
 
 ## [T3] 学术史演进脉络与待检验关键材料
 ### 1. 学术史五阶段演进与理论坐标系重绘

@@ -356,3 +356,13 @@ entities:
     canonical_zh: "流浪工匠与工人贵族"
     en: "Tramping Artisans and the Aristocracy of Labour"
     aliases: ["行脚工匠", "跑码头工匠", "劳工贵族", "Tramping System", "Labour Aristocracy"]
+
+  CON-automation-repression-and-state-coercion:
+    canonical_zh: "自动化、技术骚乱与国家镇压机制"
+    en: "Automation, Technological Unrest, and State Repression"
+    aliases: ["自动化与镇压", "技术骚乱与国家强制", "Automation and Repression", "Threat from Below", "自下而上的威胁", "摇摆镇压"]
+
+  CON-creative-labor-residuals-and-digital-replicas:
+    canonical_zh: "创意劳动的雇佣创作反转、重播残值与 AI 数字替身边界"
+    en: "Creative Labor Work-for-Hire Inversion, Residuals, and AI Digital Replica Boundaries"
+    aliases: ["雇佣创作反转", "重播残值", "分离权利", "数字替身边界", "Work-for-Hire Inversion", "Residuals", "Separated Rights", "EBDR", "ICDR", "Synthetic Performer"]
