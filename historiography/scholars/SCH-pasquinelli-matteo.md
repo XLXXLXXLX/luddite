@@ -17,3 +17,5 @@ updated_at: "2026-11-26"
   - *The Eye of the Master: A Social History of Artificial Intelligence*（London & New York: Verso, 2023；本库收录原生英文 EPUB `sources/monographs/pasquinelli_2023_eye_of_the_master`，`A级`）。
 - **核心档案与经验方法**：结合意大利工人主义（*operaismo*）“一般智力”批判、科学史与计算史原典考据（普罗尼对数表工场、巴贝奇差分机与分析机、马克思《机器论片段》、麦卡洛克-皮茨神经元、罗森布拉特感知机），论证算法并非对生物大脑心智的模仿，而是对社会劳动分工度量与监督层级（“主人的眼睛”）的数学化与自动化。
 - **主要关联争鸣**：`DEB-luddism-to-neo-luddism-continuity`、`DEB-automation-productivity-bandwagon`。
+- `CLM-pasquinelli-2023-babbage-mental-labor-and-algorithm`
+- `CLM-pasquinelli-2023-perceptron-and-automation-of-collective-labor`

@@ -21,3 +21,4 @@ updated_at: "2026-12-01"
 - **主要关联争鸣**：`DEB-software-engineering-labor-process-and-ai-coding`、`DEB-automation-productivity-bandwagon`。
 
 - `CLM-naur-1985-peng-2023-velocity-vs-unserializable-theory-building`（Wave 28 原典精读新增论断）
+- `CLM-peng-2023-copilot-rct-sandbox-speedup-and-heterogeneity`

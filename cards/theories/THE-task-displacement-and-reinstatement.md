@@ -12,7 +12,7 @@ coverage_status: multi-perspective
 perspectives_present: ["quantitative-cliometric", "marxist-labor-process", "historical-comparative", "weberian-institutional"]
 perspectives_missing: ["ethnographic-micro", "sts-technopolitics", "bourdieusian-field"]
 related_debates: ["DEB-automation-productivity-bandwagon"]
-updated_at: "2026-11-30"
+updated_at: "2026-12-01"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -40,6 +40,9 @@ updated_at: "2026-11-30"
 | `CON-algorithmic-management` | `ai-application` | 2023–2030 | 生成式 AI 的宏观效应受 Hulten 约束，暴露任务以文职与认知任务为主，算法化管理正在改写这些任务的分配 | `DEB-automation-productivity-bandwagon`, `CLM-acemoglu-2024-hulten-theorem-modest-ai-tfp-gains`, `CLM-acemoglu-2024-ai-task-exposure-and-inequality-shift` |
 | `THE-babbage-principle` | `task-unit-lineage` | 1832 对照 2019 | 两者都以任务为分析单位，巴贝奇讨论任务间工资分档，任务模型讨论任务在人机间的分配 | `DEB-automation-productivity-bandwagon`, `CLM-babbage-1832-babbage-principle-skill-cheapening` |
 | `THE-social-shaping-of-technology` | `convergent-claim` | 2019–2024 | 技术方向可内生选择这一主张，与 SST 的设计选择论在经济学内部交汇 | `DEB-automation-productivity-bandwagon`, `CLM-acemoglu-johnson-2024-endogenous-direction-ai-choice` |
+| `EVT-2025-2026-agentic-coding-transition-and-junior-squeeze` | `explains-youth-hiring-freeze` | 2022–2026 | 截至2026年6月的ADP行政薪资数据证实，AI用于自动化替代（而非互补）的编码化知识岗位使22–25岁青年就业产生19%同步缺口，印证了“替代快于新任务创造”的阶段性失衡 | `CLM-brynjolfsson-chandar-chen-2026-adp-june2026-19pct-youth-gap-and-hiring-freeze-channel` |
+| `CON-vibe-coding-and-agentic-verification-tax` | `shifts-burden-to-maintenance` | 2025–2026 | 智能体虽在PR生成端替代部分编码任务，但合并后87.7%的修改提交与100%错误问责（R01）仍由人类承担，形成“低质量替代+高验证税”的畸形任务重构 | `CLM-rahman-shihab-2026-88-spec-curve-devin-cluster-null-and-87-7pct-human-maintenance`, `CLM-ververs-prechelt-2026-developer-agent-role-split-and-unanimous-human-accountability` |
+| `EVT-2023-hollywood-wga-sag-aftra-strikes` | `institutional-brake-on-so-so-automation` | 2023–2026 | WGA高预算流媒体制作期20周最低编剧配额与SAG-AFTRA严禁数字复刻冲抵群演名额，以集体合同强行阻遏阿西莫格鲁所批的“平庸自动化（so-so automation）” | `CLM-wga-2023-2026-ai-guide-no-forced-ai-gpt5-47pct-hallucination-and-20week-svod-staffing`, `CLM-sagaftra-2023-2026-tvth-ai-guide-48hr-background-notice-lip-upgrade-and-prompt-consent` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：1980 年代以来美国劳动份额下降、中等技能常规岗位收缩；自动化至少解释了部分工资结构变化；生成式 AI 的宏观生产率效应估计差异很大。

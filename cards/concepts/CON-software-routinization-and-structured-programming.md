@@ -12,7 +12,7 @@ coverage_status: multi-perspective
 perspectives_present: ["marxist-labor-process", "sts-technopolitics", "weberian-institutional", "ethnographic-micro", "quantitative-cliometric", "historical-comparative"]
 perspectives_missing: ["neo-luddite-ecological", "structural-functionalist", "bourdieusian-field"]
 related_debates: ["DEB-software-engineering-labor-process-and-ai-coding", "DEB-automation-productivity-bandwagon"]
-updated_at: "2026-11-28"
+updated_at: "2026-12-01"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -35,6 +35,9 @@ updated_at: "2026-11-28"
 | `CON-algorithmic-management` | `infrastructural-precursor` | 1965 OS/360 → 2010s oDesk监控 | 从OS/360接管操作员排程、77.7%企业电子监控到AllDone借oDesk截屏抓拍管理菲律宾远程计算劳工，奠定数字车间监控谱系 | `DEB-software-engineering-labor-process-and-ai-coding`, `CLM-greenbaum-1979-data-processing-taylorism-and-shopfloor-resistance`, `CLM-greenbaum-2004-office-reengineering-and-intensified-flexibility`, `CLM-shestakofsky-2024-venture-capital-computational-labor-and-chore-work` |
 | `CON-vibe-coding-and-agentic-verification-tax` | `historical-sequel` | 2021–2026 智能体编程转型 | LLM消解语法偶发复杂性后，布鲁克斯1/2测试铁律、DORA反LOC/小批量原则与维护冰山以“10:1审读验证税”和初级断梯形态全面回归 | `DEB-software-engineering-labor-process-and-ai-coding`, `CLM-brooks-1995-brooks-law-conceptual-integrity-and-no-silver-bullet`, `CLM-forsgren-2018-dora-four-keys-batch-size-and-generative-culture`, `CLM-kim-yegge-2025-vibe-coding-chop-and-head-chef-orchestration` |
 | `ORG-tech-worker-coalition-and-unions` | `dialectical-countermovement` | 1970s 反工会伪专业主义 → 1998–2026 建会 | 早期管理层借“伪专业主义”与FLSA豁免切分瓦解美国DP工会，后在永久临时工、外包贬值与AI监控冲击下催生WashTech、TWC与CWA科技工会 | `DEB-software-engineering-labor-process-and-ai-coding`, `CLM-kraft-1977-systems-analyst-coder-fragmentation-and-professionalism`, `CLM-greenbaum-2004-office-reengineering-and-intensified-flexibility` |
+| `EVT-2025-2026-agentic-coding-transition-and-junior-squeeze` | `historical-parallel-of-fragmentation` | 1979–2026 | 1960年代拆分系统分析与机房操作以消除工匠程序员“温和勒索”，在2026年演变为资深者+AI吸收初级任务（22–25岁高暴露就业缺口达19%） | `CLM-greenbaum-1979-2004-dp-conception-execution-split-ota-paradox-and-95pct-pc-shift`, `CLM-brynjolfsson-chandar-chen-2026-adp-june2026-19pct-youth-gap-and-hiring-freeze-channel` |
+| `CON-accountability-sink-and-moral-crumple-zone` | `separates-execution-from-liability` | 1979–2026 | 从1980年代抹杀后台隐形决策的“防呆软件”到2026年编码智能体承担代码生成但人类承担87.7%后续维护与全票错误问责（R01），一脉相承地将执行与担责剥离 | `CLM-greenbaum-1979-2004-dp-conception-execution-split-ota-paradox-and-95pct-pc-shift`, `CLM-ververs-prechelt-2026-developer-agent-role-split-and-unanimous-human-accountability` |
+| `PER-wiener-norbert` | `validates-cybernetic-deskilling-warning` | 1950–2004 | 格林鲍姆考证的1960–1990年代数据处理车间“构想-执行分离”与“防呆系统”，印证了维纳1950年关于数字计算机将脑力劳动推入泰罗化贬值的警告 | `CLM-greenbaum-1979-2004-dp-conception-execution-split-ota-paradox-and-95pct-pc-shift`, `CLM-noble-1984-wiener-cybernetics-and-reuther-warning` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：计算机编程诞生于二战女性计算员与早期无分工工匠实践；1950 年代末起军事与商业管理层持续推行分工分级、模块化、流程再造与跨国外包以压降对个体程序员的依赖，但大型软件开发始终面临高昂的沟通协调开销与超过半数全周期预算的适应性维护重担。

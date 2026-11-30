@@ -18,3 +18,5 @@ updated_at: "2026-11-28"
   - *Windows on the Workplace: Technology, Jobs, and the Organization of Office Work*（2nd ed., Monthly Review Press, 2004，`A级`）。
 - **核心经验方法与论点**：凭自身自 1960 年代起的商业数据处理从业经验与跨企业访谈，揭示 IBM OS/360 时代如何以工种切分、工时定额和薪资等级终结早期机房共同体自治，同时记录程序员与操作员拒绝文档化、私藏诀窍等车间日常抵抗；在 1995/2004 年著作中进一步追踪管理策略从刚性分工转向“业务流程再造”、跨职能团队与弹性外包后引发的无边界工时强化。
 - **主要关联争鸣**：`DEB-software-engineering-labor-process-and-ai-coding`、`DEB-automation-productivity-bandwagon`。
+- `CLM-greenbaum-1979-data-processing-taylorism-and-shopfloor-resistance`
+- `CLM-greenbaum-2004-office-reengineering-and-intensified-flexibility`

@@ -19,3 +19,7 @@ updated_at: "2026-11-28"
   - Nakul Rajpal, *From Producing to Validating: How AI Is Deskilling Freelancers*（`arXiv:2608.26089`, Aug 2026，`A级`）；
   - Olivia Schutz et al., *The Vibe Paradox: What EEG Reveals About Your Brain When Vibe Coding*（`arXiv:2611.02087`, Nov 2026，`A级`）。
 - **主要关联争鸣**：`DEB-software-engineering-labor-process-and-ai-coding`。
+- `CLM-rajpal-2026-producing-to-validating-freelancer-deskilling`
+- `CLM-schutz-2026-vibe-paradox-eeg-cognitive-load-and-disengagement`
+- `CLM-ververs-prechelt-2026-developer-coding-agent-role-split`
+- `CLM-yu-moon-2026-junior-to-senior-pathway-erosion-in-se`

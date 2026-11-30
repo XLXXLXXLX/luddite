@@ -24,3 +24,7 @@ updated_at: "2026-11-27"
   - 实体与事件：`ORG-wga`、`ORG-sag-aftra`、`ORG-amptp`、`EVT-2023-hollywood-wga-sag-aftra-strikes`、`EVT-2024-2025-sag-aftra-video-game-strike`。
   - 精读札记：`RN-wga-sagaftra-2023-2026-ai-collective-bargaining`、`RN-wga-foundations-banks-fisk-and-governance`、`RN-wga-strikes-2007-2026-and-primary-moas`、`RN-sag-aftra-foundations-segrave-prindle-horne-fortmueller`、`RN-sagaftra-2016-2026-video-games-and-primary-moas`。
   - 争鸣与论断：`DEB-luddism-to-neo-luddism-continuity`、`DEB-automation-productivity-bandwagon`；`CLM-wga-2023-2026-ai-guardrails-and-licensing-notice`、`CLM-wga-2023-2026-primary-moa-ai-guardrails-and-licensing`、`CLM-sagaftra-2023-digital-replicas-and-consent-boundaries`、`CLM-sagaftra-2023-2026-primary-moa-replicas-synthetics-and-pensions`、`CLM-banks-fisk-wga-foundations-credits-and-separated-rights`、`CLM-fisk-wga-work-for-hire-governance-and-working-rules`、`CLM-fortmueller-working-actors-precarity-and-2012-sag-aftra-merger`、`CLM-svelch-sagaftra-2016-2025-video-game-strikes-and-voice-ai`。
+- `CLM-sagaftra-2023-2026-tvth-ai-guide-48hr-background-notice-lip-upgrade-and-prompt-consent`
+- `CLM-sagaftra-2023-ai-replica-carveouts-and-background-rules`
+- `CLM-sagaftra-2023-wages-streaming-bonus-and-labor-package`
+- `CLM-wga-2023-2026-ai-guide-no-forced-ai-gpt5-47pct-hallucination-and-20week-svod-staffing`

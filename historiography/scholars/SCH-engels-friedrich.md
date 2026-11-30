@@ -18,3 +18,5 @@ updated_at: "2026-11-24"
   - 以 James Leach 35 厂纱锭增 10% 而纺工减逾 60%、Ashley 1839 工厂普查成年男工不足四分之一（96,569/419,560）及 1843 曼彻斯特机器致残 962 例，正面驳斥 Dr. Andrew Ure（1835）（`CLM-engels-1845-industrial-proletariat-and-machinery-displacement`）。
   - 将 1811–1817 毁机定性为劳工反抗的“孤立幼稚初级阶段”与工厂工人先锋论，与 Hobsbawm（1952）、Thompson（1963）、Randall（1991）及 Calhoun（1982）构成经典史学对照（`CLM-engels-1845-machine-breaking-stage-to-labour-movements`）。
 - **主要关联争鸣与论断**：`DEB-automation-productivity-bandwagon`、`DEB-luddism-economic-vs-political`；`CLM-engels-1845-industrial-proletariat-and-machinery-displacement`、`CLM-engels-1845-machine-breaking-stage-to-labour-movements`。
+- `CLM-engels-1845-anti-corn-law-league-and-wages`
+- `CLM-engels-1845-chartism-social-character-vs-owenism`

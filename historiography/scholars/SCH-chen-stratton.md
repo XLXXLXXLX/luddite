@@ -16,3 +16,6 @@ updated_at: "2026-11-30"
 - **代表著作**：Fiona Chen & James Stratton, *Artificial Intelligence in the Firm: Bottlenecks in Software Production*（Harvard University Job Market Paper, First: January 7, 2026; Current: November 19, 2026，共 122 页，`A级`）。
 - **核心档案/经验方法**：将工程分析平台 Jellyfish 的全流程内部日志（GitHub/GitLab/Bitbucket 提交与 PR、Jira/Azure DevOps 工单与 Epic、Google Calendar 会议记录，以及 GitHub Copilot、Cursor、Claude Code 等企业许可 API 与 GitHub 机器人/签名信号）与 Revelio Labs 的 LinkedIn 雇员面板及 21 位软件工程从业者定性访谈结合；利用企业安全、法务与采购审批周期的外生差异开展交错 DiD 与 2SLS-IV 因果识别，并构建“编码—审查两阶段 Leontief 互补投入 + Little's Law 排队积压 + 线性产品需求弹性”结构模型，通过最小距离法反推未观测的生产率变化与企业内部劳动重配。
 - **主要关联争鸣**：`DEB-software-engineering-labor-process-and-ai-coding`、`DEB-automation-productivity-bandwagon`。
+- `CLM-chen-stratton-2026-code-review-bottleneck-and-human-in-the-loop`
+- `CLM-chen-stratton-2026-code-surge-vs-output-employment-null`
+- `CLM-chen-stratton-2026-structural-reallocation-and-long-run-scenarios`

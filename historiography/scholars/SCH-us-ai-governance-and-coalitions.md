@@ -18,3 +18,8 @@ updated_at: "2026-11-27"
   - 运动、工会与追踪卷宗（`A/B级`）：*Data Center Watch*（2025–2026）、NAACP/SELC 诉孟菲斯 xAI 案、Food & Water Watch 全国暂停联署、DSA 地方反超算运动与全国护士联合会（NNU）/ NABTU 立场文件（归档于 `sources/web-archive/anti-data-center-and-ai-restraint/`）。
 - **核心用途与边界**：作为制度与运动行动者一手文献锚点，须严格区分成文法/行政令效力、待审提案、电网清算数据与倡议组织估算口径。
 - **主要关联争鸣**：`DEB-luddism-to-neo-luddism-continuity`、`DEB-automation-productivity-bandwagon`、`DEB-luddism-economic-vs-political`。
+- `CLM-dsa-ej-2025-2026-public-power-xai-turbinelawsuit-and-labor-split`
+- `CLM-pjm-dcw-2024-2026-capacity-cost-shift-and-project-blockages`
+- `CLM-us-2025-2026-dual-ai-moratoriums-and-state-preemption`
+- `CLM-wave23-mobley-2025-scale-immunity-rejection-and-equal-footing-standing`
+- `CLM-wave23-mobley-2025-vendor-agency-and-csm-recommendation-scope`

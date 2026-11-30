@@ -17,3 +17,5 @@ updated_at: "2026-11-27"
   - *Empire of AI: Dreams and Nightmares in Sam Altman's OpenAI*（New York: Penguin Press, 2025；本库收录原生英文 EPUB `sources/monographs/hao_2025_empire_of_ai`，`B级`深度调查专著）。
 - **核心档案与经验方法**：基于对 OpenAI 内部前高管与研究员、肯尼亚和拉美数据清洗外包劳工、智利圣地亚哥与美国中西部反数据中心水电抗争社区的多地深度访谈及内部文件，将大模型竞赛定性为依赖“算力、数据圈占、血汗标注与水电抽取”的新型资源帝国，为反数据中心运动提供一线调查证据（引用时须区分调查报道与同行评议计量研究）。
 - **主要关联争鸣**：`DEB-luddism-to-neo-luddism-continuity`、`DEB-automation-productivity-bandwagon`。
+- `CLM-hao-2025-hyperscale-compute-water-and-energy-extraction`
+- `CLM-hao-2025-imperial-scale-and-global-south-data-labor`

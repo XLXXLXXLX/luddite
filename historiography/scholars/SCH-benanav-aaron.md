@@ -24,3 +24,4 @@ updated_at: "2026-11-22"
   - 争鸣：`DEB-automation-productivity-bandwagon`。
   - 精读札记：`RN-benanav-2020-automation-and-the-future-of-work`。
   - 论断：`CLM-benanav-2020-automation-discourse-vs-deindustrialization`、`CLM-benanav-2020-underemployment-and-post-scarcity-critique`。
+- `CLM-endnotes-benanav-winant-2010-2024-surplus-population-stagnation-and-care-economy`

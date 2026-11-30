@@ -17,3 +17,5 @@ updated_at: "2026-11-26"
   - *The Path Not Taken: French Industrialization in the Age of Revolution, 1750–1830*（Cambridge, MA: MIT Press, 2006；本库收录原生英文 PDF `sources/monographs/horn_2006_path_not_taken`，`A级`）。
 - **核心档案与经验方法**：依托法国国家档案馆（`AN F12` 商业与工业档案）、诺曼底/特鲁瓦/圣艾蒂安省市地方档案与英法比较经济史数据，挑战以英国自由放任加暴力镇压为唯一标尺的“法国工业落后论”，证明 1789 年革命政治赋予底层工人的集体行动威慑（“另一种大恐惧”与毁机浪潮）重塑了法国国家与企业家的技术采纳策略。
 - **主要关联争鸣**：`DEB-luddism-economic-vs-political`、`DEB-automation-productivity-bandwagon`。
+- `CLM-horn-2006-chaptal-institutions-and-troyes-niche-path`
+- `CLM-horn-2006-threat-from-below-and-machine-breaking-1789`

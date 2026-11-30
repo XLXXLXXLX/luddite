@@ -22,3 +22,6 @@ updated_at: "2026-11-28"
   - **隐性知识编码化、离职率与替代张力**：平均建议采纳率 38%，系统宕机 3 个月后仍保留持久学习效应，低高技能文本相似度由 0.55 升至 0.61，客户情绪改善 +0.5 SD、转主管降 25%、<6 月新手离职率降 10 pp（-40%）；但在需求无弹性假设下企业可缩减 **12%** 工时，直指熟练工隐性知识被无偿抽吸与技能溢价被抹平的分配张力（`CLM-brynjolfsson-2024-tacit-knowledge-codification-and-turnover`）。
   - **早期职业程序员“金丝雀”断层与企业采购周期因果识别（2025–2026.11）**：Stanford DEL（2026-08 修订版，ADP 月均 350 万–500 万全职雇员至 2026-06）证实高 AI 暴露职业（软件开发与客服为震中）**22–25 岁青年“同步基准缺口”扩至 `-19%`**，自动化暴露（`-8.4%***`）打击青年而增强暴露（`+2.4%***`）利好 41–49 岁资深群体；MIT/Microsoft Raymond & Dillon（2026-11-06，5,414 家跨国企业采购审查周期 IV）首次因果证实采纳 GitHub Copilot 一年后**季度技术岗位招聘下降 `29%`** 且精确集中于纯编码占比最高的初级技术岗（`CLM-brynjolfsson-raymond-2026-canaries-and-copilot-iv-junior-hiring-drop`）。
 - **主要关联争鸣与论断**：`DEB-automation-productivity-bandwagon`、`DEB-luddism-to-neo-luddism-continuity`、`DEB-software-engineering-labor-process-and-ai-coding`；`CLM-brynjolfsson-2024-genai-skill-compression-novice-gains`、`CLM-brynjolfsson-2024-tacit-knowledge-codification-and-turnover`、`CLM-brynjolfsson-raymond-2026-canaries-and-copilot-iv-junior-hiring-drop`。
+- `CLM-brynjolfsson-chandar-chen-2026-canaries-six-facts-and-codified-tacit-split`
+- `CLM-raymond-dillon-2026-copilot-procurement-iv-junior-code-intensive-drop`
+- `CLM-raymond-dillon-2026-experienced-swe-bar-raising-and-internal-sourcing`

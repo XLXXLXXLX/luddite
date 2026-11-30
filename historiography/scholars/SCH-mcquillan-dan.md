@@ -17,3 +17,5 @@ updated_at: "2026-11-27"
   - *Resisting AI: An Anti-fascist Approach to Artificial Intelligence*（Bristol: Bristol University Press, 2022；本库收录原生英文 EPUB `sources/monographs/mcquillan_2022_resisting_ai`，`A级`）。
 - **核心档案与经验方法**：从深度学习算子结构、福利分拣风险评分、碳排算力扩张与历史反法西斯/卢德工团传统切入，论证当代 AI 并非中立工具而是一套强化紧缩治理与威权等级的社会—技术装置，提出结合车间工人委员会（workers' councils）、民众评议会（people's councils）与互助重组的激进抵制纲领。
 - **主要关联争鸣**：`DEB-luddism-to-neo-luddism-continuity`、`DEB-luddite-ideology-and-rhetoric`。
+- `CLM-mcquillan-2022-statistical-violence-austerity-and-decomputing`
+- `CLM-mcquillan-2022-workers-and-peoples-councils-vs-ai-ethics`

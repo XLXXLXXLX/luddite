@@ -16,3 +16,4 @@ updated_at: "2026-11-28"
 - **代表著作**：*The Quantified Worker: Law and Technology in the Modern Workplace*（Cambridge University Press, 2023；本地全本 `sources/monographs/ajunwa_2023_quantified_worker`，`source_tier: A`）。
 - **核心贡献**：剖析自动简历筛选（ATS）、性格测试、AI 视频面试与车间/白领全方位遥测监控（bossware）的法律漏洞与“量化泰罗主义”，为分析 2025–2026 年科技业 AI 简历/面试军备竞赛（*Mobley v. Workday*）及 IDE 行为轨迹采集训练提供制度法学基石。
 - **主要关联争鸣与论断**：`DEB-software-engineering-labor-process-and-ai-coding`、`DEB-automation-productivity-bandwagon`；`CLM-ajunwa-2023-automated-hiring-platforms-and-algorithmic-discrimination`、`CLM-ajunwa-2023-workplace-bossware-and-worker-data-expropriation`。
+- `CLM-cursor-copilot-workday-eu-2025-2026-ai-hr-and-trajectory-capture`

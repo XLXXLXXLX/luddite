@@ -16,3 +16,6 @@ updated_at: "2026-11-28"
 - **代表著作**：*Behind the Startup: How Venture Capital Shapes Work, Innovation, and Inequality*（University of California Press, 2024，`A级`）。
 - **核心经验方法与论点**：作为参与者观察员深入初创平台“AllDone”19个月，追踪旧金山软件团队、菲律宾马尼拉数据与算法人工补足团队及拉斯维加斯电话客服中心。证明软件自动化并非线性替代人力，而是在风险投资追求指数级增长指标的压力下，不断催生弥补软件能力缺口的低薪“计算劳动（computational labor）”与频繁战略转向（pivots），加剧科技企业内部结构性不平等。
 - **主要关联争鸣**：`DEB-software-engineering-labor-process-and-ai-coding`、`DEB-automation-productivity-bandwagon`。
+- `CLM-shestakofsky-2024-computational-vs-relational-labor-complementarity`
+- `CLM-shestakofsky-2024-valuation-lag-and-deferred-automation`
+- `CLM-shestakofsky-2024-venture-capital-computational-labor-and-chore-work`

@@ -20,7 +20,7 @@ perspectives_present:
 perspectives_missing:
   - structural-functionalist
   - bourdieusian-field
-updated_at: "2026-11-27"
+updated_at: "2026-12-01"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -44,6 +44,9 @@ updated_at: "2026-11-27"
 | `CON-algorithmic-management` | `contemporary-testbed` | 1980s–2030 AI 路径选择 | AI 走向监控/替代抑或“机器有用性（MU）”，叠加 Winner 技术梦游与 Zuboff 双重潜能，取决于权力与制度而非单路径宿命 | `DEB-automation-productivity-bandwagon`, `CLM-acemoglu-johnson-2023-ai-illusion-and-machine-usefulness`, `CLM-autor-2015-polanyi-paradox-and-complementarity`, `CLM-benanav-2020-automation-discourse-vs-deindustrialization`, `CLM-winner-1986-technological-somnambulism-and-mythinformation`, `CLM-zuboff-1988-automate-vs-informate-duality` |
 | `POL-1809-woollen-repeal-act` | `political-construction` | 1809 国家立法干预 | 证伪机械化纯靠“市场自然效率”胜出：实乃 1688 后资本主导国家主动废法与军警护航打破“技术陷阱”的政治选择 | `DEB-luddism-economic-vs-political`, `CLM-randall-1995-state-shift-1809-defeat`, `CLM-frey-2019-labor-replacing-vs-enabling-and-luddite-trap` |
 | `CON-industrial-revolution-machinery-genealogy` | `empirical-counterevidence` | 1709–1867 时滞与逆向替代 | 瓦特 1769 年冷凝器专利至 1840 年代工厂动力转型的数十年时滞、过剩廉价劳力阻滞碎石机与动力织机及 1864 工厂法 推动制陶与火柴机械化（16 个月指陶业），证伪单线效率决定论 | `DEB-automation-productivity-bandwagon`, `CLM-frey-2019-labor-replacing-vs-enabling-and-luddite-trap`, `CLM-horn-2006-threat-from-below-and-machine-breaking-1789`, `CLM-marx-1867-machinery-as-weapon-against-strikes-and-ure` |
+| `CON-software-routinization-and-structured-programming` | `refuted-by-essence-and-ota-paradox` | 1979–2018 | 美国国会OTA证实未重构流程的办公室自动化反令企业处境更糟，而Brooks证明次要编码工作<=50%封死了10倍银弹神话，从实证与算术上击穿软件技术决定论 | `CLM-greenbaum-1979-2004-dp-conception-execution-split-ota-paradox-and-95pct-pc-shift`, `CLM-brooks-1995-forsgren-2018-accidental-under-half-90pct-threshold-and-queue-utilization-infinity` |
+| `EVT-2025-2026-agentic-coding-transition-and-junior-squeeze` | `unmasked-by-88-spec-survival-curve` | 2025–2026 | 88规格生存曲线证实Devin自主代码与人类代码在仓库内0差异且87.7%后续修改仍靠人类完成，拆穿“自主智能体已全面取代人类维护”的决定论宣传 | `CLM-rahman-shihab-2026-88-spec-curve-devin-cluster-null-and-87-7pct-human-maintenance` |
+| `EVT-2023-hollywood-wga-sag-aftra-strikes` | `countered-by-collective-bargaining` | 2023–2026 | WGA与SAG-AFTRA通过禁止强制用AI、20周制作期编剧最低配额与群演复刻红线，证明生成式AI的职场部署取决于劳资博弈而非技术必然律 | `CLM-wga-2023-2026-ai-guide-no-forced-ai-gpt5-47pct-hallucination-and-20week-svod-staffing`, `CLM-sagaftra-2023-2026-tvth-ai-guide-48hr-background-notice-lip-upgrade-and-prompt-consent` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：本库涵盖的多数当代学术流派均已放弃粗糙的“技术单向决定社会”假定，一致承认技术开发、扩散方向与分配后果高度受精英愿景、制度、军工补贴、法律与权力关系中介（但主流金融自由市场普及话语仍坚持市场补偿与涟漪适应论）。

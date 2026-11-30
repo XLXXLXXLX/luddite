@@ -21,3 +21,5 @@ updated_at: "2026-11-27"
   - **核心实证命题**：（1）驳斥古典片厂“福特制长约常态”神话（1947 年巅峰长约仅 742 人，1956 年跌至 229 人；1924 年“freelance”已入行），揭露“轮转拍摄（rotation shooting）”、群演外貌“类型化”及 1926 年 CCB 以电话派工与道德规训替代劳工赋权（1934 年 17,000 人日均仅 ~4% 派工）；（2）追踪 1960 年后演员工会转向“残值管理与专业主义合作”，如何庇护白人男性中坚配角而放任 SEG（1945–1992）失落与边缘群演排斥（1973 年广告配音 93% 为男性），并记录 2003 年线上选角将自录设备（$300–$1,200）、衣柜录音与社媒营销转嫁个体及 2014–2017 年游戏配音罢工（`#performancematters`）；（3）剖析 76 工作日/$15,100 医保门槛下 **Membership First** 挫败 1998/2003 合并、2008–09 年 83% 新剧试播迁往 AFTRA 催生 **Unite for Strength** 在 2012 年以多元联盟翻盘的政治过程。
 - **样本与分母边界**：2014–2018 年滚雪球访谈样本 `N=25`（多因担忧被标记“难合作”而匿名），具高度微观劳动过程效度而不代表全会 ~160,000 会员收入分布；2014 年引 Damon Romine“61% 电视 vs 11% 新媒体”仅限工会报工笔数分母。
 - **主要关联争鸣与论断**：`DEB-automation-productivity-bandwagon`、`DEB-luddism-to-neo-luddism-continuity`；`CLM-fortmueller-working-actors-precarity-and-2012-sag-aftra-merger`。
+- `CLM-fortmueller-2021-working-actors-extras-and-tech-precarity`
+- `CLM-sagaftra-2026-no-scan-replicas-dubbing-consent-and-synthetic-damages`

@@ -12,7 +12,7 @@ coverage_status: multi-perspective
 perspectives_present: ["marxist-labor-process", "historical-comparative", "contentious-politics", "moral-economy-labor-history", "weberian-institutional"]
 perspectives_missing: ["quantitative-cliometric", "ethnographic-micro"]
 related_debates: ["DEB-luddism-economic-vs-political", "DEB-rural-vs-industrial-luddism"]
-updated_at: "2026-11-30"
+updated_at: "2026-12-01"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -38,6 +38,9 @@ updated_at: "2026-11-30"
 | `EVT-1831-1834-lyon-canut-revolts` | `regime-channel-contrast` | 1831/1834 法国对照 1844 普鲁士 | 里昂丝织工依托劳资仲裁庭与工人报刊争夺费率表，西里西亚在普鲁士专制与残缺行会体制下缺乏调解与代议通道 | `DEB-luddism-economic-vs-political`, `CLM-katznelson-1986-state-regime-and-work-community-split`, `CLM-marx-1844-silesian-weavers-and-account-books` |
 | `POL-1814-statute-of-artificers-repeal` | `guild-dismantling-contrast` | 1811 普鲁士改革对照 1814 英国废法 | 英国经议会彻底废除学徒条款，普鲁士 1811 年仅废强制入行会却在 1845/1849 年部分恢复师傅特权、同时解散帮工兄弟会 | `DEB-luddism-economic-vs-political`, `CLM-frey-2019-guild-political-equilibrium-vs-british-fiscal-state`, `CLM-katznelson-1986-state-regime-and-work-community-split` |
 | `CAS-1970s-sedaka-combine-harvester-sabotage` | `typological-contrast` | 1844 对照 1976–1980 | 西里西亚公开毁机毁账簿与穆达稻区匿名破坏形成对照。斯科特记录了塞达卡村民转述的邻村事件，未能确定塞达卡村内是否发生毁机 | `DEB-rural-vs-industrial-luddism`, `CLM-scott-1985-sedaka-combine-harvester-barriers`, `CLM-scott-1985-everyday-resistance-and-covert-sabotage` |
+| `CON-industrial-revolution-machinery-genealogy` | `continental-export-shock` | 1815–1844 | 英国棉亚麻机械化出口倾销（棉制品占英国出口40–50%、每码毛利压至4d.）直接击穿西里西亚手工麻织工生计，触发1844年彼得斯瓦尔道与兰根比劳捣毁账房与机器 | `CLM-hobsbawm-1962-en-cotton-profit-squeeze-handloom-collapse-and-petty-bourgeois-sympathy` |
+| `CON-chartist-radicalism` | `divergent-political-trajectory` | 1838–1844 | 英国手织工痛苦在1838–1842年汇入宪章派议会普选权请愿与拔塞总罢工，而专制普鲁士治下的西里西亚织工起义则被马克思与海涅升华为德国无产阶级政治觉醒的起点 | `CLM-hobsbawm-1962-en-cotton-profit-squeeze-handloom-collapse-and-petty-bourgeois-sympathy`, `DEB-chartism-property-socialism-and-suffrage` |
+| `EVT-1812-rawfolds-mill` | `parallel-armed-mill-siege` | 1812 vs 1844 | 1844年西里西亚织工围攻Zwanziger与Dierig宅邸并遭普鲁士军队开枪镇压，与1812年约克郡剪绒工在Dumb Steeple集结夜袭罗福兹厂呈现跨国工业前夜抗争剧目同构 | `CLM-bailey-1998-dumb-steeple-rawfolds-and-1813-york-frame-act-misappropriation` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：1844 年 6 月西里西亚家庭手织工发生起义，打击对象包括厂主住宅、机器与商业账簿，并遭普鲁士军队镇压；起义迅速成为德意志社会问题与早期社会主义论战的焦点。

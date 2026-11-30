@@ -21,3 +21,4 @@ updated_at: "2026-12-01"
 - **挂载论断卡与关联节点**：
   - 论断卡：`CLM-schutz-sarma-2026-eeg-vibe-paradox-interest-atrophy-and-higher-cognitive-load`
   - 关联节点：`CON-vibe-coding-and-agentic-verification-tax`, `THE-automate-vs-informate`, `EVT-2025-2026-agentic-coding-transition-and-junior-squeeze`, `DEB-software-engineering-labor-process-and-ai-coding`
+- `CLM-schutz-sarma-2026-eeg-vibe-paradox-interest-atrophy-and-cognitive-load`

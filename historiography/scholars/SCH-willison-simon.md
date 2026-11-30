@@ -18,3 +18,5 @@ updated_at: "2026-11-28"
   - 资深从业者与行业遥测文本（`B级`）：Simon Willison（编码智能体工程边界与 Slopsquatting）、Daniel Stenberg（curl 遭遇 AI 伪造安全漏洞报告风暴）、Birgitta Böckeler / Thoughtworks（规范驱动开发与上下文工程）、DORA 2026（J曲线与 Tokenmaxxing 警示）、GitClear 可维护性报告及 Hacker News / X 资深工程师审查倦怠讨论。
 - **使用边界**：严格区分开源项目成文治理规则（`S级`）与从业者个体在场体验/公共评论（`B级`），不将单篇博客感受直接外推为全行业统计均值。
 - **主要关联争鸣**：`DEB-software-engineering-labor-process-and-ai-coding`、`DEB-luddism-to-neo-luddism-continuity`。
+- `CLM-oss-policies-2024-2026-gentoo-zig-kernel-ghostty-dco-and-curl`
+- `CLM-willison-ronacher-karpathy-2025-2026-agentic-loop-and-review-deviance`

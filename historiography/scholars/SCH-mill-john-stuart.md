@@ -18,3 +18,4 @@ updated_at: "2026-11-24"
   - **流动资本转固定资本与反自动补偿**：以 2,000 夸脱谷物算例演示固定资本转化如何令总产由 2,400 跌至 1,500、雇工腰斩而利润率反由 20% 升至 25%；以“商品需求不等于劳动需求”击穿消费降价自动补偿论，并指出虽在富国可借年度储蓄溢出缓和，立法者仍负有放缓冲击速率与扶助被牺牲工人的义务（`CLM-mill-1848-fixed-capital-conversion-and-labor-harm`）。
   - **停滞状态与未减轻的劳役**：批判“践踏竞逐”增长崇拜并捍卫生态与独处空间；写下经典判词 *"Hitherto [1848] it is questionable if all the mechanical inventions yet made have lightened the day's toil of any human being"*，主张借公正分配与合作社令机器真正缩短劳动（`CLM-mill-1848-stationary-state-and-unlightened-toil`）。
 - **主要关联争鸣与论断**：`DEB-automation-productivity-bandwagon`；`CLM-mill-1848-fixed-capital-conversion-and-labor-harm`、`CLM-mill-1848-stationary-state-and-unlightened-toil`。
+- `CLM-mill-1848-socialism-owenism-and-labor-property-principle`

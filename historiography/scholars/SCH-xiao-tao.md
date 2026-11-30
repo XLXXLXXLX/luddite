@@ -19,3 +19,5 @@ updated_at: "2026-11-30"
   - Tao Xiao, Christoph Treude, Hideaki Hata & Kenichi Matsumoto, *DevGPT: Studying Developer-ChatGPT Conversations*（MSR 2024，`A级`）。
 - **核心档案/经验方法**：大规模 GitHub 工程化软件仓库分层筛选（Dabic 检索器与 Munaiah 工程化过滤标准）、正则表达式与启发式规则结合多标注者人工复核（Fleiss' $\kappa$ 检验）、开放编码与卡片分类法构建多维分类体系、仓库治理文档与开发者问卷质性分析，以及以项目首次显式披露提交为截断点的周粒度断点回归设计（RDD）与多带宽/安慰剂稳健性检验。
 - **主要关联争鸣**：`DEB-software-engineering-labor-process-and-ai-coding`。
+- `CLM-xiao-2026-oss-code-churn-rdd-vs-gitclear`
+- `CLM-xiao-2026-self-admitted-genai-taxonomy-and-oss-governance`

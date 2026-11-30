@@ -19,3 +19,5 @@ updated_at: "2026-11-26"
   - 另著有 *Feminism Confronts Technology*（1991）、*Pressed for Time: The Acceleration of Life in Digital Capitalism*（2015）等。
 - **核心档案与经验方法**：融合科学技术研究（STS）社会建构论、劳动过程性别分工史与数字工作场所民族志，批判早期生态/文化女性主义将技术本质化为父权统治工具的悲观宿命论，同时纠正 1990 年代唐娜·哈拉维式赛博女性主义脱离物质生产关系与全球性别分工的数字乌托邦倾向。
 - **主要关联争鸣**：`DEB-luddism-to-neo-luddism-continuity`、`DEB-automation-productivity-bandwagon`。
+- `CLM-wajcman-2004-cyberfeminism-vs-materialist-labor`
+- `CLM-wajcman-2004-mutual-shaping-gender-and-technology`

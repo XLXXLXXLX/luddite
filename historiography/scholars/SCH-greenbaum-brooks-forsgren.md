@@ -22,3 +22,5 @@ updated_at: "2026-12-01"
 - **挂载论断卡与关联节点**：
   - 论断卡：`CLM-greenbaum-1979-data-processing-taylorism-and-shopfloor-resistance`, `CLM-greenbaum-2004-office-reengineering-and-intensified-flexibility`, `CLM-brooks-1995-brooks-law-conceptual-integrity-and-no-silver-bullet`, `CLM-forsgren-2018-dora-four-keys-batch-size-and-generative-culture`
   - 关联节点：`CON-software-routinization-and-structured-programming`, `CON-vibe-coding-and-agentic-verification-tax`, `CON-deskilling-labor-process`, `DEB-software-engineering-labor-process-and-ai-coding`
+- `CLM-brooks-1995-forsgren-2018-accidental-under-half-90pct-threshold-and-queue-utilization-infinity`
+- `CLM-greenbaum-1979-2004-dp-conception-execution-split-ota-paradox-and-95pct-pc-shift`

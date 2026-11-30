@@ -25,3 +25,4 @@ updated_at: "2026-11-22"
   - 争鸣：`DEB-luddite-ideology-and-rhetoric`、`DEB-automation-productivity-bandwagon`、`DEB-luddism-to-neo-luddism-continuity`。
   - 精读札记：`RN-merchant-2023-blood-in-the-machine`。
   - 论断：`CLM-merchant-2023-entrepreneurs-vs-luddites-legacy`、`CLM-merchant-2023-platform-algorithmic-control-analogy`、`CLM-merchant-2023-generative-ai-and-new-luddite-repoliticization`。
+- `CLM-merchant-sadowski-2024-2025-democratic-tech-and-luddite-renaissance`

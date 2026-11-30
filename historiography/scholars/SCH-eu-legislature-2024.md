@@ -20,3 +20,4 @@ updated_at: "2026-12-01"
 - **主要关联争鸣与论断**：`DEB-automation-productivity-bandwagon`、`DEB-luddism-to-neo-luddism-continuity`；`CLM-eu-2024-platform-directive-algorithmic-prohibitions`、`CLM-eu-2024-human-oversight-and-automated-dismissal-ban`。
 
 - `CLM-eu-2026-1744-digital-omnibus-high-risk-delay-smes-and-aih-0401-agentic-ai`（Wave 28 原典精读新增论断）
+- `CLM-wave23-eu-2026-1744-high-risk-postponement-and-grandfathering`

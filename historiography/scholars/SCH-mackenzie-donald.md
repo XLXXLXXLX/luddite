@@ -17,3 +17,4 @@ updated_at: "2026-11-22"
 - **核心档案/经验方法**：技术史案例比较与科学社会学（STS）理论综合，结合唯物实在论、路径依赖与劳工过程批判，修正社会建构论（SCOT）忽视被排斥群体的局限。
 - **主要关联争鸣**：`DEB-automation-productivity-bandwagon`、`DEB-luddism-to-neo-luddism-continuity`。
 - **核心论断卡**：`CLM-mackenzie-wajcman-1999-technological-determinism-partial-truth`、`CLM-mackenzie-wajcman-1999-social-shaping-of-design`、`CLM-mackenzie-wajcman-1999-economic-calculation-as-social-shaping`。
+- `CLM-mackenzie-1996-2004-certainty-trough-and-sociology-of-technical-proof`

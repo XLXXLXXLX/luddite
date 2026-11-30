@@ -21,3 +21,8 @@ updated_at: "2026-11-28"
   - Gratiana Fu, Josh Beitler & Brian Houck, *DevEx is for Humans, AX is for Agents*（`arXiv:2611.33480`, Nov 2026，`A级`）；
   - Sandeep Dhuri, *Markdown Is Not a Firewall*（`arXiv:2611.27112`, Nov 2026，`A级`）；Vicente Pelechano et al., *The Handover Problem*（`arXiv:2610.10352`, Oct 2026，`A级`）。
 - **主要关联争鸣**：`DEB-software-engineering-labor-process-and-ai-coding`。
+- `CLM-dao-monperrus-cra-2026-pr-attention-tax-vs-end-of-code-review`
+- `CLM-fu-dhuri-pelechano-2026-ax-context-health-rules-firewall-and-handover`
+- `CLM-goel-shen-2026-agent-over-editing-and-plausible-wrong-review-effort`
+- `CLM-liu-2026-copilot-or-culprit-ai-oss-bug-reporting-burden`
+- `CLM-rahman-shihab-2026-agent-code-survival-measurement-sensitivity`

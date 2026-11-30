@@ -23,3 +23,4 @@ updated_at: "2026-11-23"
 - **主要关联争鸣与论断**：
   - 争鸣：`DEB-luddism-to-neo-luddism-continuity`、`DEB-luddism-economic-vs-political`。
   - 论断：`CLM-woodcock-2021-digital-workerism-and-class-composition`、`CLM-woodcock-2021-platform-strikes-and-algorithmic-resistance`。
+- `CLM-woodcock-2026-social-composition-and-platform-inquiry`

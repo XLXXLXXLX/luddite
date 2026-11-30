@@ -12,7 +12,7 @@ coverage_status: multi-perspective
 perspectives_present: ["moral-economy-labor-history", "ethnographic-micro", "quantitative-cliometric", "contentious-politics", "historical-comparative"]
 perspectives_missing: ["sts-technopolitics", "bourdieusian-field", "structural-functionalist"]
 related_debates: ["DEB-rural-vs-industrial-luddism", "DEB-luddism-economic-vs-political", "DEB-automation-productivity-bandwagon"]
-updated_at: "2026-11-24"
+updated_at: "2026-12-01"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -36,6 +36,9 @@ updated_at: "2026-11-24"
 | `CON-machine-breaking` | `unrest-amplifier` | 1800–1834 | 1820 前高圈地教区剥夺公地退路放大 1830 脱粒机骚乱（OLS 启发性证据，弱 IV $F=2.6$），暴动亦未阻挡 1834《新济贫法》 | `DEB-rural-vs-industrial-luddism`, `CLM-caprettini-voth-2020-alternative-employment-and-unrest-buffer`, `CLM-caprettini-voth-2020-threshing-machines-and-swing-riots`, `CLM-hobsbawm-rude-1969-threshing-machine-paradoxical-aftermath` |
 | `EVT-1811-1816-luddite-risings` | `structural-background` | 1787–1816 | 构成跨十余年累积的生存脆弱性底座，将工作场所工资危机转化为全面生存危机与乡村恐怖 | `DEB-rural-vs-industrial-luddism`, `CLM-roberts-2017-contracting-makeshift-economy`, `CLM-navickas-2011-semi-rural-taskscapes-defence` |
 | `CON-moral-economy` | `customary-erosion` | 1727–1816 | 圈地与道路收费剥夺普通法公权、济贫税上升打破乡村互惠契约，引发乡民低礼让直攻领主与治安法官 | `DEB-rural-vs-industrial-luddism`, `CLM-roberts-2017-contracting-makeshift-economy`, `CLM-randall-1995-state-shift-1809-defeat`, `CLM-randall-2006-enclosure-food-and-industrial-protest-continuum` |
+| `CON-standard-of-living-debate` | `strips-commons-cushion` | 1760–1845 | 议会圈地法剥夺公地拾穗与放牧权，使农村家庭完全暴露于货币工资波动与博尔顿手织工周薪跌至4s.1½d.的贫困冲击之下 | `CLM-hobsbawm-1962-enclosure-land-transformation-and-continental-lag`, `CLM-hobsbawm-1962-en-cotton-profit-squeeze-handloom-collapse-and-petty-bourgeois-sympathy` |
+| `INS-local-magistracy` | `enforced-by-landed-justices` | 1760–1832 | 兼任圈地专员与治安法官的乡村绅士阶层利用治安权与《血腥法典》镇压反圈地抗争及随后的斯温船长毁机运动 | `CLM-hobsbawm-rude-1969-swing-social-composition-and-repression` |
+| `CON-ai-infrastructure-and-resource-extraction` | `historical-analog-of-commons-enclosure` | 1760–2026 | 18世纪议会圈地剥夺农村公地与2023–2026年生成式AI大模型无偿抓取公共版权语料、抢夺社区水电容量构成跨世纪的“公地圈占”同构 | `CLM-wga-2023-2026-ai-guide-no-forced-ai-gpt5-47pct-hallucination-and-20week-svod-staffing`, `DEB-luddism-to-neo-luddism-continuity` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：议会圈地在拿破仑战争期间达到高潮，显著削弱了工业乡村底层通过公地放牧、拾柴与菜园补贴现金工资的能力；旧济贫法在 1811–1817 年剧烈通胀与失业潮下亦不堪重负。

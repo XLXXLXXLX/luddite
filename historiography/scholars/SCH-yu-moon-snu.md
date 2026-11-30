@@ -21,3 +21,4 @@ updated_at: "2026-12-01"
 - **挂载论断卡与关联节点**：
   - 论断卡：`CLM-yu-moon-2026-genai-absorption-lost-productive-failure-and-classroom-curve-coercion`
   - 关联节点：`EVT-2025-2026-agentic-coding-transition-and-junior-squeeze`, `CON-vibe-coding-and-agentic-verification-tax`, `CON-deskilling-labor-process`, `DEB-software-engineering-labor-process-and-ai-coding`
+- `CLM-yu-moon-2026-junior-task-absorption-and-collective-grading-coercion`
