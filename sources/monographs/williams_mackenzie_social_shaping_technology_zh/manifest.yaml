@@ -5,8 +5,8 @@ source_file: 技术的社会形成 ([英]R·威廉姆斯  译者 殷登祥) (z-l
 chapter_count: 22
 empty_page_ratio: 0.0148
 needs_ocr: false
-total_lines: 16407
-total_chars: 458483
+total_lines: 18751
+total_chars: 476365
 ocr_engine: rapidocr-onnxruntime
 ocr_dpi: 145
 ocr_use_angle_cls: false
