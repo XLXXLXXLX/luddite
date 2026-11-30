@@ -9,10 +9,10 @@ dates:
   start_ns: "2024-10-23"
   end_ns: "2026-12-02"
 coverage_status: multi-perspective
-perspectives_present: ["weberian-institutional", "sts-technopolitics", "marxist-labor-process"]
-perspectives_missing: ["quantitative-cliometric", "ethnographic-micro", "contentious-politics"]
-related_debates: ["DEB-automation-productivity-bandwagon", "DEB-luddism-to-neo-luddism-continuity"]
-updated_at: "2026-11-26"
+perspectives_present: ["weberian-institutional", "sts-technopolitics", "marxist-labor-process", "ethnographic-micro", "contentious-politics", "historical-comparative"]
+perspectives_missing: ["quantitative-cliometric"]
+related_debates: ["DEB-automation-productivity-bandwagon", "DEB-luddism-to-neo-luddism-continuity", "DEB-creative-labor-ai-and-collective-bargaining", "DEB-software-engineering-labor-process-and-ai-coding"]
+updated_at: "2026-11-30"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -35,29 +35,38 @@ updated_at: "2026-11-26"
 | `CON-neo-luddism` | `institutionalized-demand` | 2024–2030 | 把反对算法黑箱的劳工诉求转为人类决定权与工会协商等制度条款，路径是规制而非拒斥技术 | `DEB-luddism-to-neo-luddism-continuity`, `CLM-eu-2024-human-oversight-and-automated-dismissal-ban` |
 | `CAS-2022-2024-nairobi-ai-data-labor-and-moderation` | `jurisdictional-boundary` | 2024 起 | 指令针对在欧盟境内履行的平台工作，难以直接覆盖全球南方的外包标注与审核链条 | `DEB-luddism-to-neo-luddism-continuity`, `CLM-roberts-2019-global-outsourcing-and-psychological-toll`, `CLM-gray-suri-2019-automation-last-mile-and-ghost-work` |
 | `POL-1814-statute-of-artificers-repeal` | `long-run-contrast` | 1814 对照 2024 | 1814 年国家撤出行业准入与工资规制，2024 年以成文法重新介入数字劳动过程；两者方向相反，属长时段比较 | `DEB-luddism-to-neo-luddism-continuity`, `CLM-apprentice-laws-1814-free-labour-market-ideology`, `CLM-eu-2024-platform-directive-algorithmic-prohibitions` |
+| `CAS-2024-2026-ai-hr-hiring-arms-race-and-perf-surveillance` | `regulatory-asymmetry` | 2024–2028 欧盟双轨规制剪刀差 | 本指令维持 `2026-12-02` 转换硬底线，而欧盟《人工智能数字综合法案》（`Regulation (EU) 2026/1744`）将附件 III 招聘/考评高风险 AI 义务延至 `2027-12-02` 并设同型号祖父豁免 | `DEB-automation-productivity-bandwagon`, `CLM-wave23-eu-2026-1744-high-risk-postponement-and-grandfathering`, `CLM-eu-2024-human-oversight-and-automated-dismissal-ban` |
+| `CON-accountability-sink-and-moral-crumple-zone` | `liability-piercing-pair` | 2024–2026 欧美责任穿透对照 | 欧盟以第 10(5) 条人类决定权与监督员解雇保护在制定法层面堵死平台责任黑洞，与美国 *Mobley v. Workday*（2025）司法击穿第三方 SaaS“11 亿拒信规模豁免”形成跨大西洋呼应 | `DEB-software-engineering-labor-process-and-ai-coding`, `CLM-eu-2024-human-oversight-and-automated-dismissal-ban`, `CLM-wave23-mobley-2025-vendor-agency-and-csm-recommendation-scope`, `CLM-wave23-mobley-2025-scale-immunity-rejection-and-equal-footing-standing` |
+| `POL-2025-2026-us-ai-moratorium-and-ratepayer-acts` | `transatlantic-contrast` | 2024–2026 欧美规制路径分化 | 欧盟依托超国家劳动指令直接介入算法监控与解雇底线，美国因联邦职场 AI 立法停滞转向州级算力电费分摊、地方暂停令与联邦反歧视集体诉讼 | `DEB-luddism-to-neo-luddism-continuity`, `CLM-eu-2024-platform-directive-algorithmic-prohibitions`, `CLM-us-2025-2026-dual-ai-moratoriums-and-state-preemption`, `CLM-wave23-mobley-2025-scale-immunity-rejection-and-equal-footing-standing` |
+| `CON-creative-labor-residuals-and-digital-replicas` | `statutory-vs-bargained-guardrails` | 2024–2030 制定法 vs 集体合同规制 | 本指令以跨国制定法硬性禁止平台纯自动化解雇与情绪数据采集，而美国好莱坞工会在联邦立法缺位下依托集体谈判（WGA Art. 72 / SAG-AFTRA Sec. 64）建构程序化协商与分类计价护栏 | `DEB-creative-labor-ai-and-collective-bargaining`, `CLM-eu-2024-human-oversight-and-automated-dismissal-ban`, `CLM-wga-2023-2026-primary-moa-ai-guardrails-and-licensing` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：该指令是欧盟首部专门规制平台工作中算法管理的法律；第 7 条禁区与第 10(5) 条人类决定条款在条文层面已经确定，实际效果取决于成员国转换。
-- **主要解释分歧**（详参 `DEB-automation-productivity-bandwagon`、`DEB-luddism-to-neo-luddism-continuity`）：
+- **主要解释分歧**（详参 `DEB-automation-productivity-bandwagon`、`DEB-luddism-to-neo-luddism-continuity`、`DEB-creative-labor-ai-and-collective-bargaining`）：
   - **[制度规制进展论]**：指令突破了 GDPR 以个体同意与事后解释为主的范式，对部分数据直接禁止采集，并以第 9(6) 条数据可携、第 10(5) 条禁止自动封号/限流与第 13 条专家费用改善集体能力（参见 `CLM-eu-2024-platform-directive-algorithmic-prohibitions`、`CLM-eu-2024-human-oversight-and-automated-dismissal-ban`）。
+  - **[欧盟双轨松绑与跨大西洋司法抗争比较 / `Regulation (EU) 2026/1744` & *Mobley v. Workday* 2025 (`S级`)]**：2026 年 7 月欧盟《人工智能数字综合法案》虽未中止本指令 `2026-12-02` 转换期，却将《AI 法案》附件 III 招聘/员工管理高风险义务推迟至 `2027-12-02` 并创设“同类型同型号祖父豁免”、降级雇主 AI 素养义务且明示偏见检测非强制，暴露欧洲在一般职场 AI 规制上的明显松绑；对照之下，美国联邦立法缺位迫使劳工与求职者转向集体诉讼动员——*Mobley v. Workday*（`Doc. 128`, 2025-05-16）划定“Excel 电子表格 vs 参与决策 AI 推荐系统”界碑并驳回“11 亿份被拒申请无法通知”的规模豁免抗辩，从司法端击穿第三方 SaaS 责任黑洞（参见 `CLM-wave23-eu-2026-1744-high-risk-postponement-and-grandfathering`、`CLM-wave23-mobley-2025-vendor-agency-and-csm-recommendation-scope`、`CLM-wave23-mobley-2025-scale-immunity-rejection-and-equal-footing-standing`）。
+  - **[微观民族志与隐蔽人工回环视角 / Benjamin Shestakofsky 2024 (`A级`)]**：*Behind the Startup* 田野民族志揭示，平台算法的平稳运转并非纯代码自动执行，而是高度依赖离岸“计算劳动”（菲律宾团队日均处理逾 10,000 项买卖匹配以吸收“技术拖拽”）与前线“关系劳动”（拉斯维加斯客服以无脚本人性关怀吸收“信任拖拽”），且不同岗位按对组织动荡的“暴露度”与“控制权”分化出截然不同的顺从与焦虑心态——这意味着即便欧盟指令严管境内前端派单算法，平台仍可将大量隐蔽维护与情绪劳动外包至域外低薪节点（参见 `CLM-shestakofsky-2024-computational-vs-relational-labor-complementarity`）。
   - **[算法工资批评 / Dubal 2023]**：指令未禁止动态算法计价，个性化派单与变动薪酬仍可迭代得快于两周复核与两年评估（参见 `CLM-dubal-2023-algorithmic-wage-discrimination-mechanism`）。
-  - **[外包与身份规避批评]**：第 2(1)(e) 条与序言 (55) 已把签约中介与分包链纳入覆盖，并规定第三方代管系统不免除平台义务；但若平台把劳动者维持在非雇员身份，第 12–13 条保护即不适用，且境外外包链条难以被覆盖。上述批评主要来自库内札记对条文结构的分析，尚无转换后的实证研究。
-  - **[劳动过程视角]**：指令针对监控与处分环节，未触及任务切分与按件计价本身，与巴贝奇—布雷弗曼所述的分工降价机制并行存在（参见 `CLM-braverman-1974-babbage-principle-and-labor-cheapening`）。
+  - **[外包与身份规避批评 / 劳动过程视角]**：第 2(1)(e) 条与序言 (55) 虽把签约中介与分包链纳入覆盖并规定第三方代管不免责，但若平台把劳动者维持在非雇员身份，第 12–13 条保护即不适用，且指令未触及任务切分与按件计价本身，与巴贝奇—布雷弗曼分工降价机制并行存在（参见 `CLM-braverman-1974-babbage-principle-and-labor-cheapening`）。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
-1. **信源**：欧盟出版物局 CELLAR 官方英文 OJ XHTML（`S级`），本地档案 `sources/web-archive/parliament-and-law/2024-eu-directive-2024-2831-chapter-iii-algorithmic-management.md`（含第 2 条、序言 40–65 中涉及算法管理部分与第 III 章全文；未含第 II 章、第 IV–VI 章与附件）。读书札记：`reading-notes/RN-eu-2024-platform-work-directive.md`。
+1. **信源**：欧盟出版物局 CELLAR 官方英文 OJ XHTML（`S级`），本地档案 `sources/web-archive/parliament-and-law/2024-eu-directive-2024-2831-chapter-iii-algorithmic-management.md`（含第 2 条、序言 40–65 中涉及算法管理部分与第 III 章全文；未含第 II 章、第 IV–VI 章与附件）。读书札记：`reading-notes/RN-eu-2024-platform-work-directive.md`、`reading-notes/RN-wave23-primary-legal-and-petitioning-oa.md`。
 2. **条文直引**：
    > "Digital labour platforms shall not, by means of automated monitoring systems or automated decision-making systems: (a) process any personal data on the emotional or psychological state of a person performing platform work; (b) process any personal data in relation to private conversations, including exchanges with other persons performing platform work and the representatives of persons performing platform work; ..." `[Art. 7(1)]`
    > "The persons charged by the digital labour platform with the function of oversight and evaluation shall have the competence, training and authority necessary to exercise that function, including for overriding automated decisions. Those persons shall enjoy protection from dismissal or its equivalent, disciplinary measures and other adverse treatment where they exercise their functions. ... Any decision to restrict, suspend or terminate the contractual relationship or the account of a person performing platform work or any other decision of equivalent detriment shall be taken by a human being." `[Art. 10(2), 10(5)]`
 3. **条款结构表**：
    | 防线 | 条款 | 内容 | 适用人群 |
    | :--- | :--- | :--- | :--- |
-   | 数据处理限制 | 第 7 条 | 六项数据禁区，自招聘或遴选程序开始适用 | 全部平台劳动者 |
+   | 数据处理限制 | 第 7 条 | 六项数据禁区，自招聘或遴选程序开始适用（含禁止预测结社与集体行动） | 全部平台劳动者 |
    | 事前评估 | 第 8 条 | 法定高风险 DPIA，征求并交付工人代表 | 全部平台劳动者 |
    | 透明与可携 | 第 9 条 | 披露自动化决策的主要参数及相对重要性；含评分和评论的数据可携 | 全部平台劳动者 |
    | 事中监督 | 第 10 条 | 覆写权、监督员保护、两年评估、修改或停用、人类决定 | 全部平台劳动者 |
    | 事后复核 | 第 11 条 | 指定联系人、特定决定的书面理由、两周内答复复核请求、两周内纠正侵权决定或赔偿 | 平台劳动者，兼具法定经营用户身份者除外 |
    | 职安与协商 | 第 12–13 条 | 禁止不当压力；事前协商；在相关成员国雇员逾 250 人的平台承担合比例的专家费用 | 仅雇员身份的 platform workers |
 4. **序言 (46)**：把“限制账号”界定为包括限制登录账号或限制获取工作任务，用以涵盖隐性限流。
-5. **待核事项**：第 II 章雇佣关系法律推定的条号、触发事实与举证责任分配；第 1 条地域适用范围的确切措辞；各成员国转换立法进度。上述内容在库内均未直读，本卡只作结构性提示。
-6. **本卡论断挂载索引**：`CLM-eu-2024-platform-directive-algorithmic-prohibitions`, `CLM-eu-2024-human-oversight-and-automated-dismissal-ban`, `CLM-dubal-2023-algorithmic-wage-discrimination-mechanism`, `CLM-roberts-2019-global-outsourcing-and-psychological-toll`, `CLM-gray-suri-2019-automation-last-mile-and-ghost-work`, `CLM-apprentice-laws-1814-free-labour-market-ideology`, `CLM-braverman-1974-babbage-principle-and-labor-cheapening`。
+5. **Wave 23 跨法案与跨大西洋一手司法对勘（`S/A级`）**：
+   - **欧盟《人工智能数字综合法案》（`Regulation (EU) 2026/1744`, `OJ L 2026/1744`, `2026-07-08` 通过 / `2026-07-24` 刊报 / `2026-07-27` 生效，`S级`）**：第 1(40)(a) 条维持职场情绪识别禁令（`Art. 5(1)(f)`）自 `2025-02-02` 有效，但第 1(40)(b) 条将附件 III 高风险 AI（含就业与工人管理）推迟至 **`2027-12-02`**（附件 I 推迟至 `2028-08-02`）；序言第 39 点与修订第 111(2) 条设立**“同类型同型号”祖父豁免**（只要至少一个单体在适用日前合法投放且设计未重大变更，同型号可继续免认证投放，仅公共部门须于 `2030-08-02` 前合规）；修订第 4(1) 条排除雇主 AI 素养结果担保责任，新增第 4a(2) 条明示不创设强制偏见检测义务。须严守法域边界：该条例**不中止**本指令 `2026-12-02` 转换期，使平台工人在欧盟法下出现“专项劳动指令硬约束提前落地、一般职场高风险 AI 义务后延松绑”的剪刀差（`CLM-wave23-eu-2026-1744-high-risk-postponement-and-grandfathering`）。
+   - **美国 *Mobley v. Workday, Inc.* 初步集体认证令（`Case No. 3:23-cv-00770-RFL`, `Doc. 128`, `2025-05-16`, `S级`）**：Rita F. Lin 法官划出“雇主自操作 Excel 电子表格”与“参与决策的 AI 推荐系统（如 CSM 六档评分输出 `'low'`）”法理界碑，裁定“参与决策”宽于自动拒绝；同时击溃 Workday 援引 **`11 亿份`被拒申请**主张“规模过大无法通知（too big to notify）”的抗辩，将 ADEA 差异影响禁令起诉资格锚定于“平等竞争机会的剥夺”并允许穿透客户保密协议的法院命令例外，呈现美国在联邦立法缺位下依托抗争性集体诉讼穿透第三方算法代理责任的路径（`CLM-wave23-mobley-2025-vendor-agency-and-csm-recommendation-scope`, `CLM-wave23-mobley-2025-scale-immunity-rejection-and-equal-footing-standing`）。
+   - **平台人工回环的跨国分工盲区（Shestakofsky 2024, `A级`）**：实证追踪美国平台企业在菲律宾雇佣 125–200 名时薪约 `$2`（经 oDesk 抽成 `10%`）的大学学历女性承担后台计算劳动，与拉斯维加斯前线关系劳动互补兜底算法故障，印证欧盟境内规制难以自动触及平台全球价值链底端的域外人工基础设施（`CLM-shestakofsky-2024-computational-vs-relational-labor-complementarity`）。
+6. **待核事项**：第 II 章雇佣关系法律推定的条号、触发事实与举证责任分配；第 1 条地域适用范围的确切措辞；各成员国转换立法进度。上述内容在库内均未直读，本卡只作结构性提示。
+7. **本卡论断挂载索引**：`CLM-eu-2024-platform-directive-algorithmic-prohibitions`, `CLM-eu-2024-human-oversight-and-automated-dismissal-ban`, `CLM-dubal-2023-algorithmic-wage-discrimination-mechanism`, `CLM-roberts-2019-global-outsourcing-and-psychological-toll`, `CLM-gray-suri-2019-automation-last-mile-and-ghost-work`, `CLM-apprentice-laws-1814-free-labour-market-ideology`, `CLM-braverman-1974-babbage-principle-and-labor-cheapening`, `CLM-wave23-eu-2026-1744-high-risk-postponement-and-grandfathering`, `CLM-wave23-mobley-2025-vendor-agency-and-csm-recommendation-scope`, `CLM-wave23-mobley-2025-scale-immunity-rejection-and-equal-footing-standing`, `CLM-shestakofsky-2024-computational-vs-relational-labor-complementarity`, `CLM-us-2025-2026-dual-ai-moratoriums-and-state-preemption`, `CLM-wga-2023-2026-primary-moa-ai-guardrails-and-licensing`。

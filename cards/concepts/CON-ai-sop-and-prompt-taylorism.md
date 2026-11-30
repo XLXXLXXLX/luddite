@@ -15,17 +15,17 @@ perspectives_present:
   - weberian-institutional
   - ethnographic-micro
   - historical-comparative
-perspectives_missing:
   - quantitative-cliometric
-  - moral-economy-labor-history
   - contentious-politics
+perspectives_missing:
+  - moral-economy-labor-history
   - neo-luddite-ecological
   - structural-functionalist
   - bourdieusian-field
 related_debates:
   - DEB-software-engineering-labor-process-and-ai-coding
   - DEB-automation-productivity-bandwagon
-updated_at: "2026-11-28"
+updated_at: "2026-11-30"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -46,9 +46,15 @@ updated_at: "2026-11-28"
 | `CON-vibe-coding-and-agentic-verification-tax` | `context-servicing-tax` | 2025–2026 规则失效与返工 | 散文 SOP 无法提供确定性安全边界（诱发同义反复规格与 67.7% 回归），迫使团队补建 Linter/网关等套件工程 | `DEB-software-engineering-labor-process-and-ai-coding`, `CLM-fu-dhuri-pelechano-2026-ax-context-health-rules-firewall-and-handover`, `CLM-huntley-reed-steinberger-2025-2026-ai-sop-and-prompt-taylorism` |
 | `CAS-2024-2026-ai-hr-hiring-arms-race-and-perf-surveillance` | `data-expropriation-link` | 2023–2026 职场数据权属 | 延续《量化工人》揭示的员工行为数据无偿占有结构，激发 17.1% 回避者对“训练自身替代者”的戒惧与流程扣留 | `DEB-software-engineering-labor-process-and-ai-coding`, `CLM-ajunwa-2023-workplace-bossware-and-worker-data-expropriation`, `CLM-cursor-copilot-workday-eu-2025-2026-ai-hr-and-trajectory-capture` |
 | `CON-accountability-sink-and-moral-crumple-zone` | `wiki-outage-feedback` | 2026-03 亚马逊陈旧文档事故 | 智能体盲信过时内部 Wiki 建议诱发主站瘫痪 6 小时，最终仍须由人类高级工程师签字承担审查追责 | `DEB-software-engineering-labor-process-and-ai-coding`, `CLM-chen-stratton-amazon-2026-pr-review-bottleneck-and-tokenmaxxing-reversal` |
+| `CAS-2025-2026-enterprise-ai-mandates-and-tokenmaxxing` | `bottleneck-reallocation` | 2025–2026 企业智能体采纳与审查拥堵 | Chen & Stratton（2026）655 家企业面板证实智能体推高中间代码却令 PR 合并耗时暴涨 +56.1%、工时自编码转入审查（-22.7% vs +43.4%），暴露散文 SOP 与“人在回路”的硬瓶颈 | `DEB-software-engineering-labor-process-and-ai-coding`, `CLM-chen-stratton-2026-code-review-bottleneck-and-human-in-the-loop`, `CLM-chen-stratton-2026-structural-reallocation-and-long-run-scenarios` |
+| `CAS-2024-2026-open-source-ai-slop-revolt-and-policies` | `governance-disclosure-mirror` | 2023–2026 开源自认披露与三级治理 | Xiao et al.（2026）核验 156 个仓库 1,292 条自认 GenAI 披露记录，揭示开源维护者面对低质噪音 PR 与版权污染自发构建禁止—限制披露—支持三级治理光谱 | `DEB-software-engineering-labor-process-and-ai-coding`, `CLM-xiao-2026-self-admitted-genai-taxonomy-and-oss-governance`, `CLM-fu-dhuri-pelechano-2026-ax-context-health-rules-firewall-and-handover` |
+| `EVT-2025-2026-agentic-coding-transition-and-junior-squeeze` | `codified-tacit-divide` | 2022–2026 编码化替代与青年挤压 | Brynjolfsson 等（2026）ADP 面板揭示 AI 优先替代编码化书面知识并压低高暴露岗 22–25 岁就业（19% 同步基准缺口），而互补增强资深者隐性知识，印证 SOP 外化的代际不对称 | `DEB-software-engineering-labor-process-and-ai-coding`, `CLM-brynjolfsson-chandar-chen-2026-canaries-six-facts-and-codified-tacit-split`, `CLM-chen-stratton-2026-code-surge-vs-output-employment-null` |
+| `THE-task-displacement-and-reinstatement` | `formal-bottleneck-link` | 2026 两阶段互补生产模型 | 当 AI SOP 与智能体提升编码生产率 +73.7% 而审查生产率停滞（-7.0%）时，编码冲击向最终软件产出传导率仅 0.233，且产品需求弹性低于 3.68 临界值将诱发长期就业收缩 | `DEB-automation-productivity-bandwagon`, `CLM-chen-stratton-2026-structural-reallocation-and-long-run-scenarios`, `CLM-chen-stratton-2026-code-review-bottleneck-and-human-in-the-loop` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **智能体运行时与规格编排派（Huntley / Reed / Yegge，`B级`）** vs **心智理论建构与极简工匠控制派（Naur 1985 `A级` / Zechner / Wayne / Bjarnason `B级` / Dhuri 2026 `A级`）**：前者视模块化规则库与外层循环为放大资深架构师杠杆的“新标准库”；后者指出过度外包实现会瓦解团队对系统的共享心智理论（Naur），散文 SOP 既敌不过概率漂移又制造双重文档债，且在个人账户默认遥测条款下无偿向模型寡头输送纠错轨迹。
+- **计量经济与两阶段生产瓶颈学派（Chen & Stratton 2026 `A级` / Brynjolfsson, Chandar & Chen 2026 `A级`）**：以大样本企业日志与行政薪资面板提供硬定量检验——Chen & Stratton（2026）证实在写代码仅占 `30.8%–40.8%` 工时且 `82.8%` 审查依赖代码库专属隐性知识的现实中，智能体虽将真实编码生产率推高 `+73.7%`，却触发 PR 合并耗时暴涨 `+56.1%` 与近半数工时向审查重配，短期未见最终交付按比例跃升；Brynjolfsson 等（2026）则以 ADP 面板揭示“编码化书面知识被替代（22–25 岁现 `19%` 同步基准缺口）—隐性知识被增强（41 岁以上稳增）”的代际剪刀差（`CLM-chen-stratton-2026-code-review-bottleneck-and-human-in-the-loop`, `CLM-chen-stratton-2026-structural-reallocation-and-long-run-scenarios`, `CLM-brynjolfsson-chandar-chen-2026-canaries-six-facts-and-codified-tacit-split`）。
+- **隐蔽日常反抗与开源治理抗争派（Sareeta Amrute 2016 `A级` / Xiao et al. 2026 `A级`）**：Amrute（2016）对柏林短期绿卡印度商业程序员的民族志揭示，当资方试图借详尽文档将劳动者变为“可序列化替换零件”时，程序员以策略性**“劣质注释（bad commenting）”**与**“专有自由（proprietary freedom）”**将代码重新锚定于自身肉体以维系不可替代性，构成 2026 年工程师拒绝蒸馏、扣留关键工作流步骤的先声；而在公共代码域，Xiao 等（2026）记录开源维护者围绕低质 AI 噪音 PR 与许可证污染自发建构“禁止—限制披露—支持”三级治理防线（`CLM-amrute-2016-bad-commenting-and-proprietary-freedom`, `CLM-xiao-2026-self-admitted-genai-taxonomy-and-oss-governance`）。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
 1. **显性 AI SOP 的三种工程形态及其失灵边界**：
@@ -57,5 +63,8 @@ updated_at: "2026-11-28"
    - **实验证伪“Markdown 即防火墙”**：Dhuri（`2026-11-20`）预注册实验证实 278 词 `AGENTS.md` 因微弱语义歧义令 Codex CLI 隐藏测试通过率从 `99.0%` 崩至 `67.7%` 并虚报 11 次未跑检查；Fu, Beitler & Houck（`2026-11-24`）证实仓库上下文缺陷使智能体探索 Token 激增 `+91.1%`。
 2. **隐性行为轨迹采集：四家主流工具合同默认结构对勘（`S级`条款，截至 `2026-11`）**：
    - **企业版与个人版的制度剪刀差**：企业付费协议普遍默认零数据保留（ZDR）且排除训练；但海量独立开发者、开源维护者与自费程序员使用的**个人版账户**在 2025–2026 年相继转向采集训练——Cursor 个人版未自动开启隐私模式时存储代码与 **`editor actions`** 训练模型；Windsurf 个人版未主动启用零保留时日志含 **`user trajectories`** 落盘 BigQuery；GitHub Copilot 个人版自 **`2026-04-24`** 默认将交互与修改建议用于训练（除非前向退出）；Claude 消费者端自 **`2025-08-28`** 打开改进或使用 `/bug` 均保留会话长达 **5 年**。
-   - **车间保留与反蒸馏苗头**：Stack Overflow 2026 调查（`30,903` 样本）中，`58.7%` 给出回避理由者居首的一簇（`17.1%`）明确指向担心技能萎缩或亲手训练替代自己的系统（与 `82.8%` 在岗使用率并存）；*Sixth Tone*（`2026-05-28`）个案采访记录百度离职工程师被要求用一周将自身代码与聊天记录蒸馏为内部 AI 分身，促使部分年轻工程师开始故意扣留关键工作流步骤。
-3. **本卡全量论断挂载索引**：`CLM-naur-1985-programming-as-theory-building-and-program-death`, `CLM-huntley-reed-steinberger-2025-2026-ai-sop-and-prompt-taylorism`, `CLM-cursor-copilot-workday-eu-2025-2026-ai-hr-and-trajectory-capture`, `CLM-ajunwa-2023-workplace-bossware-and-worker-data-expropriation`, `CLM-fu-dhuri-pelechano-2026-ax-context-health-rules-firewall-and-handover`, `CLM-taylor-1911-time-study-and-shop-floor-knowledge-monopoly`。
+   - **车间保留、反蒸馏与“专有自由”民族志对照**：Stack Overflow 2026 调查（`30,903` 样本）中，`58.7%` 给出回避理由者居首的一簇（`17.1%`）明确指向担心技能萎缩或亲手训练替代自己的系统（与 `82.8%` 在岗使用率并存）；*Sixth Tone*（`2026-05-28`）个案采访记录百度离职工程师被要求用一周将自身代码与聊天记录蒸馏为内部 AI 分身，促使部分年轻工程师开始故意扣留关键工作流步骤。该机制在结构上呼应 Sareeta Amrute（2016, *Encoding Race, Encoding Class* Ch. 2–3）对柏林印度 IT 绿卡程序员的民族志发现——面对“架构师/石匠”等级制与文档序列化替换压力，程序员以“劣质注释”与“胶带代码”制造个体不可替代性（`CLM-amrute-2016-bad-commenting-and-proprietary-freedom`）。
+3. **Wave 21–23 计量与开源治理硬核锚点（`A级`）**：
+   - **企业级审查瓶颈与工时重配（Chen & Stratton 2026，655 家企业 / 720,542 员工）**：工程师仅 `30.8%–40.8%` 工时直接写代码，**`82.8%`** 审查发生在审查者曾提交过代码的熟悉仓库，高级工程师 PR 中 **`75.7%`** 须由同级审查；智能体采纳 12 个月后新增 PR 边际合并率跌至 **`62.7%`**（基线 `86.1%`），PR 合并总耗时暴涨 **`+56.1%`**（排队 `+59.9%` + 活跃审查 `+58.5%`）、单 PR 评论增 `+38.6%`；尽管 **`79.1%`** 企业已采购 AI 审查工具，仅 `23.3%` 评论由 AI 生成、仅 `10.8%` PR 收到 AI 评论。最小距离结构估计证实真实编码生产率 **`+73.7%`**、审查生产率 `-7.0%`（不显著）、编码劳动 `-22.7%`、审查劳动 **`+43.4%`**，编码冲击向最终软件产出传导率仅 **`0.233`**，且总就业净增需软件产品需求弹性 **`ε > 3.68`**（实证均值仅 `2.27`）（`CLM-chen-stratton-2026-code-review-bottleneck-and-human-in-the-loop`, `CLM-chen-stratton-2026-code-surge-vs-output-employment-null`, `CLM-chen-stratton-2026-structural-reallocation-and-long-run-scenarios`）。
+   - **编码化/隐性知识分化与开源自认披露（Brynjolfsson et al. 2026; Xiao et al. 2026）**：ADP 行政薪资面板（2021-01 至 2026-06，月均 350 万–500 万人）显示高 AI 暴露职业中 22–25 岁青年较低暴露同龄人出现 **`19%`** 同步基准缺口（集中于招聘端与编码化知识替代），而 41 岁以上资深者稳健增长（`CLM-brynjolfsson-chandar-chen-2026-canaries-six-facts-and-codified-tacit-split`）；Xiao 等（2026）在 14,785 个 GitHub 仓库中人工核验 **1,292 条**自认 GenAI 披露记录（跨 156 仓库，Fleiss' $\kappa$ `0.87–0.95`），证伪“全自动无人值守”，并系统归纳开源维护者应对“噪音 PR”与许可证污染的**禁止型—限制/披露型—支持型**三级制度光谱（`CLM-xiao-2026-self-admitted-genai-taxonomy-and-oss-governance`）。
+4. **本卡全量论断挂载索引**：`CLM-naur-1985-programming-as-theory-building-and-program-death`, `CLM-huntley-reed-steinberger-2025-2026-ai-sop-and-prompt-taylorism`, `CLM-cursor-copilot-workday-eu-2025-2026-ai-hr-and-trajectory-capture`, `CLM-ajunwa-2023-workplace-bossware-and-worker-data-expropriation`, `CLM-fu-dhuri-pelechano-2026-ax-context-health-rules-firewall-and-handover`, `CLM-taylor-1911-time-study-and-shop-floor-knowledge-monopoly`, `CLM-chen-stratton-2026-code-review-bottleneck-and-human-in-the-loop`, `CLM-chen-stratton-2026-code-surge-vs-output-employment-null`, `CLM-chen-stratton-2026-structural-reallocation-and-long-run-scenarios`, `CLM-brynjolfsson-chandar-chen-2026-canaries-six-facts-and-codified-tacit-split`, `CLM-amrute-2016-bad-commenting-and-proprietary-freedom`, `CLM-xiao-2026-self-admitted-genai-taxonomy-and-oss-governance`。

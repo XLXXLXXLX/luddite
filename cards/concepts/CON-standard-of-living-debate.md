@@ -15,10 +15,14 @@ perspectives_present:
   - marxist-labor-process
   - weberian-institutional
   - historical-comparative
+  - bourdieusian-field
+  - contentious-politics
 perspectives_missing:
   - ethnographic-micro
-  - bourdieusian-field
-updated_at: "2026-11-28"
+related_debates:
+  - DEB-automation-productivity-bandwagon
+  - DEB-luddism-economic-vs-political
+updated_at: "2026-11-30"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -39,17 +43,28 @@ updated_at: "2026-11-28"
 | `POL-1815-1846-corn-laws` | `price-wedge-mechanism` | 1815–1846 谷物保护与食品权重 | 面包占底层家庭预算逾半，战后谷物法护盘与零售价差使棉布煤炭降价红利难以惠及纯买粮赤贫户 | `DEB-automation-productivity-bandwagon`, `CLM-hobsbawm-1968-corn-laws-and-high-farming`, `CLM-taylor-neale-1975-regional-five-class-disaggregation-and-wage-index-limits` |
 | `CON-moral-economy` | `incommensurable-dimension` | 1780–1850 独立性溢价与规训 | 爱尔兰女织工拒翻倍工资进厂与手艺人反习艺所抗争证明，工时自主、职业尊严与社区网络无法被边沁式货币指数通约 | `DEB-automation-productivity-bandwagon`, `CLM-hobsbawm-1975-standard-of-living-postscript-and-social-disruption`, `CLM-thompson-1991-time-work-discipline` |
 | `PER-ricardo-david` | `theoretical-correlate` | 1821–1848 要素份额转移 | 李嘉图固定资本转化降劳动需求模型与 1801–1848 顶层 1.1% 富人所得税份额从 25.4% 升至 34.9% 互相印证 | `DEB-automation-productivity-bandwagon`, `CLM-ricardo-1821-machinery-reduces-gross-produce-and-labor`, `CLM-taylor-neale-1975-regional-five-class-disaggregation-and-wage-index-limits` |
+| `POL-1814-statute-of-artificers-repeal` | `deregulation-wage-shock` | 1811–1820 废法与战时工资下挫 | 1814 年废除《工匠法》学徒与工资规制恰逢战时实际周薪剧跌与棉手织工崩盘，撤除传统底薪缓冲并构成悲观派论证制度解体加剧恶化的关键节点 | `DEB-luddism-economic-vs-political`, `CLM-apprentice-laws-1814-free-labour-market-ideology`, `CLM-frey-2019-guild-political-equilibrium-vs-british-fiscal-state` |
+| `CON-automation-repression-and-state-coercion` | `distributional-repression-coupling` | 1780–1850 恩格斯停顿与国家强制 | 当机械化导致劳动份额萎缩与两代人实际工资停滞时，英国国家借兵营、死刑法与司法流放压制分配抗争，印证 Acemoglu 等（2026）“自动化压低劳动份额—镇压替代再分配”的内生耦合 | `DEB-automation-productivity-bandwagon`, `CLM-acemoglu-gitmez-shadmehr-2026-automation-repression-complementarity`, `CLM-frey-2019-guild-political-equilibrium-vs-british-fiscal-state` |
+| `CON-collective-bargaining-by-riot` | `historiographical-twin-origin` | 1952–1957 冷战史学同源链 | Evans（2019）据未刊档案证实霍布斯鲍姆 1952〈机器破坏者〉、1955 书稿遭冷战经济史家否决与 1957 EHR 生活水平大辩论属同一史学突围链条，并催化 1963 年与汤普森的方法论分岔 | `DEB-luddism-economic-vs-political`, `CLM-evans-2019-cphg-1956-crisis-and-standard-of-living-origins`, `CLM-hobsbawm-1952-collective-bargaining-by-riot` |
+| `THE-task-displacement-and-reinstatement` | `formal-engels-pause-model` | 1780–1840 恩格斯停顿机制 | 现代任务替代/复归模型将生活水平大辩论的核心悬案（人均产出 +46% 而实际周薪仅 +12%）形式化为“省工替代长期领先于新任务创造”的技术—制度失衡 | `DEB-automation-productivity-bandwagon`, `CLM-acemoglu-johnson-2023-casualties-of-progress-and-vision`, `CLM-acemoglu-restrepo-2019-task-content-displacement-vs-reinstatement` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：（1）1840s 中期以后（尤其中维多利亚繁荣期）英国工人平均实际工资与茶糖消费确有显著持续上升；（2）1790–1820 年拿破仑战争与战后初期存在剧烈通胀、重税挤压与手织工等群体绝对恶化；（3）单凭批发物价指数或 `1800–01` 饥荒基期测算的早期“实际工资暴涨论”存在严重统计失真。
-- **主要解释分歧**（详参 `DEB-automation-productivity-bandwagon`）：
+- **主要解释分歧**（详参 `DEB-automation-productivity-bandwagon`、`DEB-luddism-economic-vs-political`）：
   - **[悲观/社会瓦解派 / Hammonds, E. J. Hobsbawm, E. P. Thompson]**：坚持 1790–1840s 多数劳动贫民物质消费无实质改善且承受骇人周期失业、高婴儿死亡率、身高回落与四重社会贫困化瓦解（`CLM-hobsbawm-1964-british-standard-of-living-pessimist-case`, `CLM-hobsbawm-1968-human-results-standard-of-living-debate`, `CLM-hobsbawm-1975-standard-of-living-postscript-and-social-disruption`）。
   - **[乐观/反事实增长派 / T. S. Ashton, R. M. Hartwell, Stanley L. Engerman]**：强调工业化在人口翻番压力下避免了马尔萨斯饥荒，人均真实产出上升、资本产出比低无需压消费，苦难主因系战争封锁与城市公共工程技术滞后等外生冲击（`CLM-hartwell-engerman-1975-optimist-rising-living-standards-and-immiseration-critique`）。
   - **[区域—分层—年龄队列与“恩格斯停顿”综合派 / Arthur J. Taylor, R. S. Neale, Robert C. Allen, Daron Acemoglu & Simon Johnson]**：打破全国均值，区分零售 vs 批发平减、熟练机匠 vs 手织工/南部雇农/巴斯杂工、满工无孩期 vs 育儿/45岁体衰期，并以“恩格斯停顿”锁定两代人生产力与工资脱钩的制度权力根源（`CLM-taylor-neale-1975-regional-five-class-disaggregation-and-wage-index-limits`, `CLM-acemoglu-johnson-2023-casualties-of-progress-and-vision`）。
+  - **[冷战学术场域与史学知识社会学派 / Richard J. Evans 2019 (`A级`), Emile Chabal 2026 (`A级`)]**：从布尔迪厄式学术场域守门与冷战政治档案重构大辩论起源——Evans 查证 1955 年霍布斯鲍姆未刊教材 *The Rise of the Wage-Worker* 遭冷战经济史家（推断为 W. H. Chaloner 与 W. O. Henderson）以“偏颇”否决，直接触发其 1957 年在 *Economic History Review* 正面迎战 Hartwell；而 1963 年 E. P. Thompson 私信批评霍布斯鲍姆“过多在对手选定的定量阵地上作战”，暴露出 1956 年 CPHG 分裂后“定量经济史迎战 vs 本土道德经验重构”的场域分岔；Chabal（2026）进一步以文本异文与回忆录对勘提示须剥离霍布斯鲍姆晚年 *ego-histoire* 叙事过滤（`CLM-evans-2019-cphg-1956-crisis-and-standard-of-living-origins`, `CLM-chabal-2026-prepolitical-enclave-and-biographical-verification`, `CLM-evans-2019-forward-march-of-labour-halted-1978`）。
+  - **[自动化—镇压动态政治经济学延伸 / Acemoglu, Gitmez & Shadmehr 2026 (`A级`)]**：将“恩格斯停顿”式的劳动份额萎缩嵌入全局博弈起义模型，证明当省工自动化推高起义威胁与再分配税率成本时，固定产出成本比例 $R$ 的国家镇压与资本积累形成内生互补性，为 1790–1832 年英国分配恶化伴随军事/司法高压提供形式化抗争政治解释（`CLM-acemoglu-gitmez-shadmehr-2026-automation-repression-complementarity`）。
 
 ## [T3] 深度考证、田野/档案细节与原文引证库
 1. **平减指数与基期敏感性硬核对照（Taylor 1975 p. xxv; Neale 1966 pp. 154–178）**：同一 Wood–Bowley 货币工资序列，配 Gayer–Rostow–Schwarz 批发指数在 `1790–1840` 涨 `+25%`（`1790–1850` `+75%`、`1800–1850` `+115%`），改配 Wood 零售指数仅涨 **`+5%`**（`1790–1850` **`+14%`**）；巴斯 Walcot 公路劳工若取 `1780=100`（周薪 `8s.`）而非 `1800` 饥荒年，至 `1812` 跌至 **`53`**，直至 `1839–44` 方超越 1780 水平。
 2. **失业与家庭生命周期贫困普查（Hobsbawm 1964 Ch. 5 & 1975 Postscript）**：1841–42 萧条普查中博尔顿棉厂工失业 `60%`、木匠 `84%`、砖匠 `87%`，斯托克波特 `8,215` 名壮劳力全失业 `50.5%`、半工 `34.9%`；Foster 奥尔德姆调查显示好年 `1849` `20%`、坏年 `1847` `~50%` 人口破贫困线，Anderson 普雷斯顿研究证满工育儿家庭仍有 `52%` 处于或低于贫困线。
-3. **关键原典直引**：
+3. **Wave 21–23 史学档案与冷战学术场域溯源（Evans 2019 & Chabal 2026, `A级`）**：
+   - **1955 未刊书稿拒稿与 1957 辩论引爆点**：霍布斯鲍姆 1954 年与 Hutchinson 签约撰写 *The Rise of the Wage-Worker*，1955 年 8 月交稿后遭匿名审稿人以“偏颇”否决并获赔 25 畿尼；Evans 在沃里克大学 MRC 案卷中查实，霍布斯鲍姆把致 W. H. Chaloner 的反驳长信归入该纠纷档（直指 Chaloner 与 W. O. Henderson 在 *History Today* 联名美化工业革命），未刊稿已依据死亡率、消费与征兵身高断言 1800–1850 年生活恶化，拒稿事件遂直接促使霍布斯鲍姆转入 *Economic History Review* 公开反击 Hartwell（`CLM-evans-2019-cphg-1956-crisis-and-standard-of-living-origins`）。
+   - **战后白领化余续与传记文本勘误**：Evans（2019 Ch. 8）同时梳理霍布斯鲍姆 1978 年〈劳工的前进受阻了吗？〉讲座对二战后白领扩张与工业体力工人萎缩的结构诊断（`CLM-evans-2019-forward-march-of-labour-halted-1978`），可与工业革命早期工人阶级形成期的生活水平论战构成前后两百年对照；Chabal（2026）则通过比勘 1949/1964 文本异文与 2002 回忆录《趣味横生的时光》（`B级`），提醒研究者不可将当事人事后回忆直接等同于 1950 年代学术场域的原貌（`CLM-chabal-2026-prepolitical-enclave-and-biographical-verification`）。
+4. **关键原典直引**：
    - Hobsbawm (1975 Postscript, `p. 182`): 指出真正亟待解释的核心历史问题并非平均指数微升微降，而是 Hicks 所言为何在工业起飞整整两代人里工人实际工资显著滞后于产出与劳动生产率跃升（`CLM-hobsbawm-1975-standard-of-living-postscript-and-social-disruption`）。
    - Taylor (1975 Preface, `p. viii`): `"Professor Hobsbawm and Mr Edward Thompson are marching off this particular battlefield under a banner which reads 'Thou shalt not judge by real wage indexes alone'."`
+   - E. P. Thompson 1963 年致霍布斯鲍姆私信（转引自 Evans 2019, Ch. 6, Sec. II, `ch08_6.md#L228-L229`）：`"On the other hand, I have felt that you have fought too much on the ground which they chose, rather than on traditional (or new) grounds of our own..."`
+5. **本卡全量论断挂载索引**：`CLM-hobsbawm-1964-british-standard-of-living-pessimist-case`, `CLM-hobsbawm-1968-human-results-standard-of-living-debate`, `CLM-hobsbawm-1968-industrial-revolution-origins-and-cotton`, `CLM-hobsbawm-1968-corn-laws-and-high-farming`, `CLM-hobsbawm-1975-standard-of-living-postscript-and-social-disruption`, `CLM-hartwell-engerman-1975-optimist-rising-living-standards-and-immiseration-critique`, `CLM-taylor-neale-1975-regional-five-class-disaggregation-and-wage-index-limits`, `CLM-thompson-1991-time-work-discipline`, `CLM-ricardo-1821-machinery-reduces-gross-produce-and-labor`, `CLM-apprentice-laws-1814-free-labour-market-ideology`, `CLM-frey-2019-guild-political-equilibrium-vs-british-fiscal-state`, `CLM-acemoglu-johnson-2023-casualties-of-progress-and-vision`, `CLM-acemoglu-restrepo-2019-task-content-displacement-vs-reinstatement`, `CLM-acemoglu-gitmez-shadmehr-2026-automation-repression-complementarity`, `CLM-evans-2019-cphg-1956-crisis-and-standard-of-living-origins`, `CLM-evans-2019-forward-march-of-labour-halted-1978`, `CLM-chabal-2026-prepolitical-enclave-and-biographical-verification`, `CLM-hobsbawm-1952-collective-bargaining-by-riot`。
