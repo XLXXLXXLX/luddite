@@ -5,7 +5,7 @@ scholar: SCH-qian-chengdan
 work_title: "工业革命与英国工人阶级"
 publication_year: 1988
 source_tier: A
-local_source_path: "sources/monographs/qian_1988_industrial_revolution_working_class_zh/ch04_part2_ch04_01_undercurrents_and_luddism.md"
+local_source_path: "sources/monographs/qian_1988_industrial_revolution_working_class_zh/ch04_part2_ch04_01_undercurrents_and_luddism.md#L205-L415"
 original_pages: "Book pp. 10–36, 132–146 (PDF pp. 19–45, 141–155)"
 targets_cards:
   - EVT-1811-1816-luddite-risings

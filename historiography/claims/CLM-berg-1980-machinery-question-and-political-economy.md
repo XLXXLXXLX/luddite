@@ -5,7 +5,7 @@ scholar: SCH-berg-maxine
 work_title: "The Machinery Question and the Making of Political Economy, 1815–1848"
 publication_year: 1980
 source_tier: A
-local_source_path: "sources/monographs/berg_1980_machinery_question/ch01_introduction.md"
+local_source_path: "sources/monographs/berg_1980_machinery_question/ch01_introduction.md#L65-L340"
 original_pages: "Book pp. 1–8, 9–19, 35–48, 110–118, 296–313, 338–342 (PDF pp. 15–22, 23–33, 49–62, 124–132, 310–327, 352–356)"
 targets_cards:
   - CON-technological-determinism

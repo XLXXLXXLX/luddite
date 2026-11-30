@@ -5,7 +5,7 @@ scholar: SCH-berg-maxine
 work_title: "The Machinery Question and the Making of Political Economy, 1815–1848"
 publication_year: 1980
 source_tier: A
-local_source_path: "sources/monographs/berg_1980_machinery_question/ch11_ch10_the_handloom_weavers.md"
+local_source_path: "sources/monographs/berg_1980_machinery_question/ch11_ch10_the_handloom_weavers.md#L760-L1281"
 original_pages: "Book pp. 16–17, 148–172, 226–252, 269–290, 314 (PDF pp. 30–31, 162–186, 240–266, 283–304, 328)"
 targets_cards:
   - CON-luddism

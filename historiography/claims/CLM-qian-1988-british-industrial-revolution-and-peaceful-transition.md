@@ -5,7 +5,7 @@ scholar: SCH-qian-chengdan
 work_title: "工业革命与英国工人阶级"
 publication_year: 1988
 source_tier: A
-local_source_path: "sources/monographs/qian_1988_industrial_revolution_working_class_zh/ch06_part2_ch04_03_peterloo_and_institutional_flexibility.md"
+local_source_path: "sources/monographs/qian_1988_industrial_revolution_working_class_zh/ch06_part2_ch04_03_peterloo_and_institutional_flexibility.md#L61-L333"
 original_pages: "Book pp. 58–77, 119–125, 160–162, 179–188, 219–243 (PDF pp. 67–86, 128–134, 169–171, 188–197, 228–252)"
 targets_cards:
   - CON-luddism

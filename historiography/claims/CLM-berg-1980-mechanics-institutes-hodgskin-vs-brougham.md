@@ -5,7 +5,7 @@ scholar: SCH-berg-maxine
 work_title: The Machinery Question and the Making of Political Economy, 1815–1848
 publication_year: 1980
 source_tier: A
-local_source_path: sources/monographs/berg_1980_machinery_question/ch08_ch07_the_scientific_movement.md
+local_source_path: "sources/monographs/berg_1980_machinery_question/ch08_ch07_the_scientific_movement.md#L1250-L1547"
 original_pages: Book pp. 145–178, 272–276, 291–294 (PDF pp. 159–192, 286–290
 targets_cards:
 - ORG-mechanics-institutes

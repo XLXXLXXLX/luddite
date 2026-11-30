@@ -5,7 +5,7 @@ scholar: SCH-qian-chengdan
 work_title: 工业革命与英国工人阶级
 publication_year: 1988
 source_tier: A
-local_source_path: sources/monographs/qian_1988_industrial_revolution_working_class_zh/ch08_part2_ch06_chartism_1833_1850.md
+local_source_path: "sources/monographs/qian_1988_industrial_revolution_working_class_zh/ch08_part2_ch06_chartism_1833_1850.md#L522-L1666"
 original_pages: Book pp. 54–77, 163–175, 197–209, 234–243 (PDF pp. 63–86, 172–
 targets_cards:
 - ORG-london-corresponding-society-and-hampden-clubs

@@ -5,7 +5,7 @@ scholar: SCH-randall-adrian
 work_title: 'Before the Luddites: Custom, Community and Machinery in the English Woollen Industry, 1776–1809'
 publication_year: 1991
 source_tier: A
-local_source_path: sources/monographs/randall_1991_before_the_luddites/ch03_ch02_machinery_factory_and_labour_displacement.md
+local_source_path: "sources/monographs/randall_1991_before_the_luddites/ch03_ch02_machinery_factory_and_labour_displacement.md#L430-L2018"
 original_pages: Book pp. 44–68, 69–72, 119–122 (PDF pp. 64–88, 89–92, 139–142)
 targets_cards:
 - EVT-1802-wiltshire-shearmen-outrages

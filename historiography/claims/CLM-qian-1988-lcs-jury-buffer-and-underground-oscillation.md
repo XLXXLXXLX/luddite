@@ -5,7 +5,7 @@ scholar: SCH-qian-chengdan
 work_title: 工业革命与英国工人阶级
 publication_year: 1988
 source_tier: A
-local_source_path: sources/monographs/qian_1988_industrial_revolution_working_class_zh/ch03_part2_ch03_early_trials_1789_1799.md
+local_source_path: "sources/monographs/qian_1988_industrial_revolution_working_class_zh/ch03_part2_ch03_early_trials_1789_1799.md#L310-L1273"
 original_pages: Book pp. 83–125, 129–132, 147–152, 158–162 (PDF pp. 92–134, 13
 targets_cards:
 - ORG-london-corresponding-society-and-hampden-clubs

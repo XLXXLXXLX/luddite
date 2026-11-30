@@ -5,7 +5,7 @@ scholar: SCH-berg-maxine
 work_title: "The Machinery Question and the Making of Political Economy, 1815–1848"
 publication_year: 1980
 source_tier: A
-local_source_path: "sources/monographs/berg_1980_machinery_question/ch05_ch04_ricardos_chapter.md"
+local_source_path: "sources/monographs/berg_1980_machinery_question/ch05_ch04_ricardos_chapter.md#L333-L1350"
 original_pages: "Book pp. 65–73, 106–108, 113–132, 181–189, 197–202 (PDF pp. 79–87, 120–122, 127–146, 195–203, 211–216)"
 targets_cards:
   - PER-ricardo-david
