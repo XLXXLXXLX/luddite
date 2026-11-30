@@ -4,16 +4,30 @@ type: event
 title: 罗福尔兹磨坊夜袭
 names:
   en: Attack on Rawfolds Mill
-  aliases: ["Rawfolds Mill attack", "罗福尔兹之战", "罗福尔兹工厂夜袭"]
+  aliases:
+  - Rawfolds Mill attack
+  - 罗福尔兹之战
+  - 罗福尔兹工厂夜袭
 dates:
-  start_ns: "1812-04-11"
-  end_ns: "1812-04-11"
+  start_ns: '1812-04-11'
+  end_ns: '1812-04-11'
   precision: day
 coverage_status: multi-perspective
-perspectives_present: ["conflict-critical", "institutional", "archival-micro", "spatial-rural"]
-perspectives_missing: ["participant-complete-series", "defender-complete-series"]
-related_debates: ["DEB-luddism-economic-vs-political", "DEB-rural-vs-industrial-luddism", "DEB-luddite-ideology-and-rhetoric"]
-updated_at: "2026-11-22"
+perspectives_present:
+- moral-economy-labor-history
+- weberian-institutional
+- contentious-politics
+- ethnographic-micro
+- marxist-labor-process
+perspectives_missing:
+- quantitative-cliometric
+- bourdieusian-field
+- structural-functionalist
+related_debates:
+- DEB-luddism-economic-vs-political
+- DEB-rural-vs-industrial-luddism
+- DEB-luddite-ideology-and-rhetoric
+updated_at: '2026-11-30'
 ---
 
 ## [T1] 60秒定性微摘要

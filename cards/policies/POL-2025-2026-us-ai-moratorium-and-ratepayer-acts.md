@@ -12,7 +12,7 @@ coverage_status: multi-perspective
 perspectives_present: ["weberian-institutional", "contentious-politics", "sts-technopolitics", "quantitative-cliometric", "neo-luddite-ecological"]
 perspectives_missing: ["ethnographic-micro", "bourdieusian-field", "historical-comparative"]
 related_debates: ["DEB-luddism-to-neo-luddism-continuity", "DEB-automation-productivity-bandwagon"]
-updated_at: "2026-11-27"
+updated_at: "2026-11-30"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -37,6 +37,9 @@ updated_at: "2026-11-27"
 | `POL-2024-eu-platform-work-directive` | `transatlantic-contrast` | 2024–2026 欧美规制对照 | 欧盟以超国家指令硬性设定职场算法数据禁区与人工覆写权，美国则因联邦僵局转向州级电费分摊、透明度与物理许可博弈 | `DEB-luddism-to-neo-luddism-continuity`, `CLM-eu-2024-platform-directive-algorithmic-prohibitions`, `CLM-us-2025-2026-dual-ai-moratoriums-and-state-preemption` |
 | `CON-neo-luddism` | `legislative-translation` | 2025–2026 减速议程入法 | 将当代新卢德减速与社区否决诉求转译为 S.4214 物理算力暂停门槛，但在实践落地中与高门槛行政令及丰裕派激烈拉锯 | `DEB-luddism-to-neo-luddism-continuity`, `CLM-mueller-2021-high-tech-luddism-and-decelerationist-politics`, `CLM-klein-thompson-2025-clean-energy-buildout-and-ai-data-center-imperative` |
 | `THE-social-shaping-of-technology` | `institutional-selection` | 2025–2026 | 功率刀口、前沿算力阈值与高校/制造豁免清单直接重塑 AI 产业在集中超算与分散低耗能之间的技术演进方向 | `DEB-automation-productivity-bandwagon`, `CLM-narayanan-kapoor-2024-existential-risk-distraction-vs-institutional-regulation`, `CLM-noble-1984-anti-determinism-and-social-choice-of-technology` |
+| `CAS-2025-2026-enterprise-ai-mandates-and-tokenmaxxing` | `corporate-demand-driver` | 2025–2026 企业算力狂欢 | 大厂Token榜单（Meta月烧60.2万亿Token、Uber Q1耗尽预算）推高算力负荷与电费转嫁，倒逼州级费率隔离与暂停令 | `DEB-automation-productivity-bandwagon`, `CLM-em-2025-2026-dora-j-curve-kirorank-outages-and-player-coach-flattening`, `CLM-us-2025-2026-dual-ai-moratoriums-and-state-preemption` |
+| `ORG-tech-worker-coalition-and-unions` | `labor-policy-resonance` | 2025–2026 劳工护栏联动 | S.4214/H.R.9442将防AI失业与工会岗列为新建前置条件，呼应科技劳工反强制Tokenmaxxing与建筑工会博弈 | `DEB-luddism-to-neo-luddism-continuity`, `CLM-us-2025-2026-dual-ai-moratoriums-and-state-preemption`, `CLM-dsa-ej-2025-2026-public-power-xai-turbinelawsuit-and-labor-split` |
+| `CON-technological-determinism` | `statutory-counterweight` | 2025–2026 立法破除宿命论 | 参院99:1否决十年禁州规制与蓝州20/50 MW环评及费率法，从制度上破除“算力扩张成本必须社会化”的技术决定论 | `DEB-luddism-to-neo-luddism-continuity`, `CLM-us-2025-2026-dual-ai-moratoriums-and-state-preemption`, `CLM-continental-1831-1844-lyon-canuts-usterbrand-and-jarrige-machine-pedagogy` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：2025-07-01 参议院 `99:1` 否决十年州权禁令保留了美国联邦制下的州级治理试验场；2025–2026 年公用事业账单跳涨促使政策重心从抽象 AGI 安全转向“大负荷用户公平付费”与环境许可审查，但国会层面高强度暂停法案与强制费率法案均未成法。
@@ -65,3 +68,4 @@ updated_at: "2026-11-27"
 4. **本地档案来源与本卡全量论断挂载索引**：
    - 本地档案：`sources/web-archive/anti-data-center-and-ai-restraint/2025-2026-sanders-aoc-ai-moratorium-and-help-report.md`、`2025-2026-federal-preemption-99-1-and-ratepayer-bills.md`、`2025-2026-state-moratoriums-ny-eo62-ca-sb53-elections.md`、`reading-notes/RN-us-2024-2026-data-center-moratorium-and-ai-restraint.md`。
    - 挂载论断：`CLM-us-2025-2026-dual-ai-moratoriums-and-state-preemption`, `CLM-pjm-dcw-2024-2026-capacity-cost-shift-and-project-blockages`, `CLM-dsa-ej-2025-2026-public-power-xai-turbinelawsuit-and-labor-split`, `CLM-klein-thompson-2025-abundance-agenda-and-veto-points-critique`, `CLM-klein-thompson-2025-clean-energy-buildout-and-ai-data-center-imperative`, `CLM-narayanan-kapoor-2024-existential-risk-distraction-vs-institutional-regulation`, `CLM-bender-hanna-2025-workplace-deskilling-and-refusal-playbook`, `CLM-eu-2024-platform-directive-algorithmic-prohibitions`, `CLM-mueller-2021-high-tech-luddism-and-decelerationist-politics`, `CLM-noble-1984-anti-determinism-and-social-choice-of-technology`。
+5. **Wave 27 算力狂欢与历史对照**：Meta月烧60.2T Token、Uber Q1耗尽预算与KiroRank解释了扩建数据中心推力（`CLM-em-2025-2026-dora-j-curve-kirorank-outages-and-player-coach-flattening`）；S.4214防失业前提呼应1832里昂Bouvery累进税与公共工场诉求（`CLM-continental-1831-1844-lyon-canuts-usterbrand-and-jarrige-machine-pedagogy`）。

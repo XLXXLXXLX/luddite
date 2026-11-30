@@ -12,7 +12,7 @@ coverage_status: multi-perspective
 perspectives_present: ["moral-economy-labor-history", "weberian-institutional", "contentious-politics", "historical-comparative", "ethnographic-micro"]
 perspectives_missing: ["quantitative-cliometric", "sts-technopolitics", "bourdieusian-field"]
 related_debates: ["DEB-luddism-economic-vs-political", "DEB-luddite-ideology-and-rhetoric"]
-updated_at: "2026-11-27"
+updated_at: "2026-11-30"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -37,6 +37,9 @@ updated_at: "2026-11-27"
 | `EVT-1811-1816-luddite-risings` | `post-luddite-aftermath` | 1817-04 至 1817-11 | 切入旧卢德核心区战后激进地下网络，在彭特里奇与弗利会堂触发由秘密毁机向公开政治起义的裂变 | `DEB-luddism-economic-vs-political`, `CLM-thompson-1963-oliver-spy-and-pentrich-provocation-controversy`, `CLM-thomis-1970-no-revolutionary-conspiracy` |
 | `INS-british-army` | `coordinated-with` | 1817-06 | 6月4日密会北方司令宾将军，6月6日军方包围桑希尔利斯会场却纵其逃脱，反成身份暴露关键破绽 | `DEB-luddism-economic-vs-political`, `CLM-hammond-1919-lancashire-yorkshire-magistrates-and-informer-system`, `CLM-thompson-1963-oliver-spy-and-pentrich-provocation-controversy` |
 | `CON-luddism` | `politicization-boundary` | 1817 | 史学界借1817年奥利弗与彭特里奇案争论经典卢德与战后暴力革命密谋的延续性及边界 | `DEB-luddism-economic-vs-political`, `CLM-thomis-1970-no-revolutionary-conspiracy`, `CLM-qian-1988-luddism-craft-decline-and-reform-turn` |
+| `INS-local-magistracy` | `jurisdictional-friction` | 1817-05 设菲尔德险遭误捕 | 设菲尔德治安官帕克因不知其内政部卧底身份险些于5月29日将其拘捕，迫使西德默思5月31日发密信（HO 79/3）亲承“O.系我雇用” | `DEB-luddism-economic-vs-political`, `CLM-hammond-1919-lancashire-yorkshire-magistrates-and-informer-system`, `CLM-thompson-1963-oliver-spy-and-pentrich-provocation-controversy` |
+| `ORG-london-corresponding-society-and-hampden-clubs` | `infiltrated-network` | 1817-03 至 1817-06 激进网络渗透 | 借雅各宾派老鞋匠彭德里尔与米切尔打入战后汉普顿俱乐部与激进改革联络网，利用外省与伦敦的信息孤岛虚构14万起义军 | `DEB-luddism-economic-vs-political`, `CLM-thompson-1963-oliver-spy-and-pentrich-provocation-controversy`, `CLM-qian-1988-luddism-craft-decline-and-reform-turn` |
+| `PER-henson-gravener` | `parallel-repression-victim` | 1817 《人身保护法》中止期 | 奥利弗北巡诱爆彭特里奇前夕，拒绝暴力路线的诺丁汉立宪工会领袖汉森亦在《人身保护法》中止令下被内政部无审羁押7个月，印证双轨镇压 | `DEB-luddism-economic-vs-political`, `CLM-thompson-1963-oliver-spy-and-pentrich-provocation-controversy`, `CLM-thomis-1970-trade-union-substitute-and-henson` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：奥利弗受内政部直接派遣并获阿丁顿介绍信、在各地虚构数万伦敦起义军、于桑希尔利斯获军方纵放并在 6 月 14 日被《利兹水星报》揭发，以及当局在 10 月德比审判中刻意回避任何牵出奥利弗的起诉，均为内政部与财政部司法处档案（`HO 40/42/79`、`TS 11/351`）所确证。
@@ -63,3 +66,4 @@ updated_at: "2026-11-27"
     > “即便没有奥利弗的巧妙煽动，某种形式的暴动也可能发生，而且成功的机会也许会多一些。”
   - **钱乘旦（1988）**（`sources/monographs/qian_1988_industrial_revolution_working_class_zh/ch05_part2_ch04_02_postwar_years_hampden_clubs.md#L358-L361`）：
     > “实际上，有大量事实说明，早在奥利弗出动之前，北、中部的工人阶级已经在蕴酿起义了。奥利弗的作用只是使暴力派更加盲目乐观，错误估计形势，因而在时机不成熟时急于采取轻率行动罢了。”
+- **Wave 27 蒂利信任网络与国家能力补充**：对照蒂利《欧洲的抗争与民主》《社会运动》中译本，1817年奥利弗密探案与德比审判屏蔽恰处英国国家从战时高压线人渗透向1828–1832年容忍大众社团与WUNC公开集会的转折前夜（`CLM-tilly-2004-contention-and-democracy-zh-trust-networks-and-swiss-british-comparison`, `CLM-tilly-2004-social-movements-zh-wunc-1768-1834-and-digital-screening-dilemmas`）。

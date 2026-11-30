@@ -4,16 +4,29 @@ type: event
 title: 1842年拔塞大罢工
 names:
   en: Plug Plot / General Strike of 1842
-  aliases: ["拔塞暴动", "Plug Riots"]
+  aliases:
+  - 拔塞暴动
+  - Plug Riots
 dates:
-  start_ns: "1842-08-01"
-  end_ns: "1842-08-31"
+  start_ns: '1842-08-01'
+  end_ns: '1842-08-31'
   precision: month
 coverage_status: multi-perspective
-perspectives_present: ["archival-micro", "oral-history", "labor-history", "class-formation"]
-perspectives_missing: ["national-plant-level-series", "women-participant-register"]
-related_debates: ["DEB-luddism-economic-vs-political", "DEB-rural-vs-industrial-luddism", "DEB-chartism-property-socialism-and-suffrage"]
-updated_at: "2026-11-26"
+perspectives_present:
+- moral-economy-labor-history
+- contentious-politics
+- marxist-labor-process
+- ethnographic-micro
+- historical-comparative
+perspectives_missing:
+- quantitative-cliometric
+- bourdieusian-field
+- structural-functionalist
+related_debates:
+- DEB-luddism-economic-vs-political
+- DEB-rural-vs-industrial-luddism
+- DEB-chartism-property-socialism-and-suffrage
+updated_at: '2026-11-30'
 ---
 
 ## [T1] 60秒定性微摘要

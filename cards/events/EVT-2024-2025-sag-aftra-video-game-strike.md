@@ -4,16 +4,29 @@ type: event
 title: 2024–2025年SAG-AFTRA电子游戏（IMA）罢工与语音AI谈判
 names:
   en: 2024-2025 SAG-AFTRA Interactive Media Agreement (IMA) video game strike
-  aliases: ["2024–2025年电子游戏罢工", "SAG-AFTRA IMA strike", "电子游戏配音与动捕罢工"]
+  aliases:
+  - 2024–2025年电子游戏罢工
+  - SAG-AFTRA IMA strike
+  - 电子游戏配音与动捕罢工
 dates:
-  start_ns: "2024-07-26"
-  end_ns: "2025-06-11"
+  start_ns: '2024-07-26'
+  end_ns: '2025-06-11'
   precision: day
 coverage_status: multi-perspective
-perspectives_present: ["contentious-politics", "sts-technopolitics", "marxist-labor-process", "weberian-institutional", "contract-text"]
-perspectives_missing: ["developer-side-internal-archives", "post-2025-compliance-audit"]
-related_debates: ["DEB-luddism-to-neo-luddism-continuity", "DEB-automation-productivity-bandwagon"]
-updated_at: "2026-11-27"
+perspectives_present:
+- contentious-politics
+- sts-technopolitics
+- marxist-labor-process
+- weberian-institutional
+- historical-comparative
+perspectives_missing:
+- quantitative-cliometric
+- ethnographic-micro
+- bourdieusian-field
+related_debates:
+- DEB-luddism-to-neo-luddism-continuity
+- DEB-automation-productivity-bandwagon
+updated_at: '2026-11-30'
 ---
 
 ## [T1] 60秒定性微摘要

@@ -4,16 +4,28 @@ type: event
 title: 斯温船长农业抗议（1830–1832）
 names:
   en: Captain Swing riots
-  aliases: ["斯温暴动", "Swing riots"]
+  aliases:
+  - 斯温暴动
+  - Swing riots
 dates:
-  start_ns: "1830-08-28"
-  end_ns: "1832-09-03"
+  start_ns: '1830-08-28'
+  end_ns: '1832-09-03'
   precision: day
 coverage_status: multi-perspective
-perspectives_present: ["archival-social-history", "institutional", "quantitative-economic-history"]
-perspectives_missing: ["participant-complete-series", "household-employment-panel"]
-related_debates: ["DEB-rural-vs-industrial-luddism", "DEB-luddism-economic-vs-political"]
-updated_at: "2026-11-26"
+perspectives_present:
+- moral-economy-labor-history
+- weberian-institutional
+- quantitative-cliometric
+- contentious-politics
+- historical-comparative
+perspectives_missing:
+- ethnographic-micro
+- bourdieusian-field
+- structural-functionalist
+related_debates:
+- DEB-rural-vs-industrial-luddism
+- DEB-luddism-economic-vs-political
+updated_at: '2026-11-30'
 ---
 
 ## [T1] 60秒定性微摘要

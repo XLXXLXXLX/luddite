@@ -27,3 +27,4 @@ updated_at: "2026-11-22"
   - 争鸣：`DEB-automation-productivity-bandwagon`。
   - 精读札记：`RN-burawoy-1979-manufacturing-consent`。
   - 论断：`CLM-burawoy-1979-making-out-game-obscuring-and-securing-surplus`、`CLM-burawoy-1979-internal-labor-market-and-internal-state`、`CLM-burawoy-1979-critique-of-braverman-coercion-and-consent`。
+- **Wave 27 新增挂载论断**：`CLM-burawoy-2004-zh-preface-allis-chalmers-closure-hegemonic-despotism-and-painting-socialism`

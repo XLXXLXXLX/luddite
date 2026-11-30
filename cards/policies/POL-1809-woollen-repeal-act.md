@@ -12,7 +12,7 @@ coverage_status: multi-perspective
 perspectives_present: ["moral-economy-labor-history", "weberian-institutional", "contentious-politics", "marxist-labor-process", "historical-comparative"]
 perspectives_missing: ["quantitative-cliometric", "ethnographic-micro", "bourdieusian-field"]
 related_debates: ["DEB-luddism-economic-vs-political", "DEB-luddite-ideology-and-rhetoric"]
-updated_at: "2026-11-24"
+updated_at: "2026-11-30"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -34,6 +34,9 @@ updated_at: "2026-11-24"
 | `POL-1799-1800-combination-acts` | `regulatory-pincer` | 1809–1814 | 与《反结社法》构成“废除国家保护 + 禁止劳工自救”双面夹击，堵死一切合法博弈通道 | `DEB-luddism-economic-vs-political`, `CLM-thompson-1963-paternalism-vs-laissez-faire`, `CLM-randall-1991-industrial-moral-economy` |
 | `CON-moral-economy` | `state-repudiation` | 1809 起 | 国家公然背弃“劳—资—国家裁判”三方契约、拒绝承认“技艺即财产”，在极短时间内由父权仲裁者转为资本执行者 | `DEB-luddism-economic-vs-political`, `CLM-randall-1991-industrial-moral-economy`, `CLM-randall-1995-state-shift-1809-defeat`, `CLM-thompson-1963-paternalism-vs-laissez-faire` |
 | `PER-ludd-ned` | `rhetorical-catalyst` | 1812-03 至 1812-05 | 约克郡丧失成文法依据后，催生剪绒工借“诺丁汉修辞”与“衡平法庭”诉诸卢德符号的独特策略 | `DEB-luddite-ideology-and-rhetoric`, `CLM-binfield-2004-yorkshire-nottingham-trope-expansion` |
+| `POL-1814-statute-of-artificers-repeal` | `legislative-sequel` | 1809–1814 废法连锁反应 | 1809年一次性废除逾70项毛纺保护法直接开启1813年废除治安官定薪条款与1814年废除一般学徒资格限制的全面自由化清场 | `DEB-luddism-economic-vs-political`, `CLM-apprentice-laws-1814-repeal-and-craft-petitioners`, `CLM-rule-1986-property-of-skill-and-craft-custom` |
+| `POL-1812-frame-breaking-act` | `coercive-escalation` | 1809–1812 弃法与死刑闭环 | 国家在1809年抛弃父权行业仲裁规则后，面对被逼入直接行动的工匠于1812年诉诸死刑成文法与万名正规军镇压 | `DEB-luddism-economic-vs-political`, `CLM-randall-1995-state-shift-1809-defeat`, `CLM-thompson-1963-paternalism-vs-laissez-faire` |
+| `EVT-1802-wiltshire-shearmen-outrages` | `regional-divergence-baseline` | 1802–1812 西英格兰vs约克郡 | 1802年威尔特郡骚动的威慑记忆使西英格兰呢商在1809废法后仍推迟装机，而约克郡则因废法后迅速推广起绒机与剪毛架引爆1812军事化夜袭 | `DEB-rural-vs-industrial-luddism`, `CLM-randall-1991-pre-luddite-continuity`, `CLM-randall-1991-regional-structure-divergence` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：1809 年废除毛纺旧法是英国工业政策史上的剧烈拐点，它并非缓慢的自然淘汰，而是议会主动清场、确立无约束资本支配权的关键立法动作。
@@ -58,3 +61,4 @@ updated_at: "2026-11-24"
 - **Wave 13B 1800《反结社法》与 1814 废学徒法一手议会档案衔接（`S级`）**：
   - **1800 契约转折上游（`39 & 40 Geo. 3 c. 106` 残篇）**：第 I 条仅豁免个体合同、第 XVIII 条英格兰仲裁严限于“已实际完成工作（`work actually done`）”而不含未来定薪，开启了 1800→1809→1813→1814 瓦解身份定薪与行业护法的完整立法链条（`CLM-combination-acts-1800-arbitration-and-prohibition`）。
   - **1814-04-27 下院废学徒法立案辩论（`HC Deb vol 27 cc563–574`）**：继 1809 毛纺废法与 1813 废治安官定薪权（`53 Geo. III c. 40`）之后，催生 1814 年 `54 Geo. III c. 96` 废除一般学徒资格限制——前废法推动者 George Rose 听证后倒戈认可学费/技艺财产权与约 40,000 工匠合宪请愿（对应 Rule 1986 录 1813 年 32,735 签名），Peter Moore 当庭报出 1814 防御护法签名不少于 300,000（对反请愿 ≤2,000）并讽问“牧师或律师”何凭无七年学徒执业，诺里奇议员 W. Smith 仍拒受选民约束并预言投票压倒性通过（`CLM-apprentice-laws-1814-repeal-and-craft-petitioners`）；同场辩论亦裸露自由劳动市场双面意识形态合流——Onslow 以“技艺出自勤勉而非羊皮纸契约”、女工/苏爱移工与 1814 春伯明翰战后军工裁员正当化废法，制造商代言人 Phillips 则高举大制造商自治、颂阿克莱特/瓦特发明、斥学徒制为“印度种姓”并公然反驳亚当·斯密以瓦解工坊委员会，而 Lockhart/Atkins 反以父权青年规训护法（`CLM-apprentice-laws-1814-free-labour-market-ideology`）。
+- **Wave 27 欧陆自由主义裂痕与宏观工资挤压**：1809英国废毛纺法与1831法国废里昂计件费率表（*tarif*）、1832瑞士苏黎世自由派拒禁机械织机（触发乌斯特焚毁Corrodi & Pfister厂）高度同构（`CLM-continental-1831-1844-lyon-canuts-usterbrand-and-jarrige-machine-pedagogy`, `CLM-tilly-2004-contention-and-democracy-zh-trust-networks-and-swiss-british-comparison`）；BoE千年数据证1812年CPI涨13.2%令实际周薪骤降11.7%（£33.47→£29.57），叠加Voth年工时258→336天挤压（`CLM-allen-clark-broadberry-boe-1750-1870-real-wages-and-industrious-revolution`）。

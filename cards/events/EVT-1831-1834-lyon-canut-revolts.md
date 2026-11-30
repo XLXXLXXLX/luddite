@@ -4,16 +4,29 @@ type: event
 title: 里昂丝织工起义（1831、1834）
 names:
   en: Lyon Canut revolts, 1831 and 1834
-  aliases: ["里昂织工起义", "Révoltes des canuts"]
+  aliases:
+  - 里昂织工起义
+  - Révoltes des canuts
 dates:
-  start_ns: "1831-11-21"
-  end_ns: "1834-04-14"
+  start_ns: '1831-11-21'
+  end_ns: '1834-04-14'
   precision: day
 coverage_status: multi-perspective
-perspectives_present: ["institutional", "labor-press", "iconographic", "comparative-gender-history", "historical-comparative", "contentious-politics", "sts-technopolitics"]
-perspectives_missing: ["direct-newspaper-series", "participant-complete-series", "quantitative-cliometric"]
-related_debates: ["DEB-luddism-economic-vs-political", "DEB-luddite-ideology-and-rhetoric"]
-updated_at: "2026-11-30"
+perspectives_present:
+- historical-comparative
+- contentious-politics
+- sts-technopolitics
+- moral-economy-labor-history
+- weberian-institutional
+- marxist-labor-process
+perspectives_missing:
+- quantitative-cliometric
+- ethnographic-micro
+- bourdieusian-field
+related_debates:
+- DEB-luddism-economic-vs-political
+- DEB-luddite-ideology-and-rhetoric
+updated_at: '2026-11-30'
 ---
 
 ## [T1] 60秒定性微摘要

@@ -4,17 +4,33 @@ type: event
 title: 经典卢德运动（1811–1816）
 names:
   en: Luddite Risings, 1811–1816
-  aliases: ["经典卢德运动", "卢德骚动", "Luddism proper"]
+  aliases:
+  - 经典卢德运动
+  - 卢德骚动
+  - Luddism proper
 dates:
-  start_ns: "1811-03-11"
-  end_ns: "1816-12-31"
+  start_ns: '1811-03-11'
+  end_ns: '1816-12-31'
   start_precision: day
   end_precision: year
 coverage_status: multi-perspective
-perspectives_present: ["conflict-critical", "institutional", "archival-micro", "spatial-rural", "rhetorical-cultural"]
-perspectives_missing: ["systematic-gender-comparison", "participant-complete-series"]
-related_debates: ["DEB-luddism-economic-vs-political", "DEB-rural-vs-industrial-luddism", "DEB-luddite-ideology-and-rhetoric", "DEB-luddism-to-neo-luddism-continuity"]
-updated_at: "2026-11-24"
+perspectives_present:
+- moral-economy-labor-history
+- weberian-institutional
+- contentious-politics
+- ethnographic-micro
+- historical-comparative
+- marxist-labor-process
+perspectives_missing:
+- quantitative-cliometric
+- bourdieusian-field
+- structural-functionalist
+related_debates:
+- DEB-luddism-economic-vs-political
+- DEB-rural-vs-industrial-luddism
+- DEB-luddite-ideology-and-rhetoric
+- DEB-luddism-to-neo-luddism-continuity
+updated_at: '2026-11-30'
 ---
 
 ## [T1] 60秒定性微摘要

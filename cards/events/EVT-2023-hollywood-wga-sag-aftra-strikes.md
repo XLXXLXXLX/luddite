@@ -4,16 +4,29 @@ type: event
 title: 2023年好莱坞编剧与演员工会双罢工
 names:
   en: 2023 Hollywood WGA and SAG-AFTRA strikes
-  aliases: ["好莱坞双罢工", "2023 Hollywood labor disputes"]
+  aliases:
+  - 好莱坞双罢工
+  - 2023 Hollywood labor disputes
 dates:
-  start_ns: "2023-05-02"
-  end_ns: "2023-11-09"
+  start_ns: '2023-05-02'
+  end_ns: '2023-11-09'
   precision: day
 coverage_status: multi-perspective
-perspectives_present: ["collective-bargaining", "contract-text", "labor-process", "public-commentary", "weberian-institutional", "sts-technopolitics", "marxist-labor-process"]
-perspectives_missing: ["industry-wide-compliance-series", "non-signatory-employment-outcomes"]
-related_debates: ["DEB-luddism-to-neo-luddism-continuity", "DEB-automation-productivity-bandwagon"]
-updated_at: "2026-11-27"
+perspectives_present:
+- weberian-institutional
+- sts-technopolitics
+- marxist-labor-process
+- contentious-politics
+- historical-comparative
+- quantitative-cliometric
+perspectives_missing:
+- neo-luddite-ecological
+- bourdieusian-field
+- structural-functionalist
+related_debates:
+- DEB-luddism-to-neo-luddism-continuity
+- DEB-automation-productivity-bandwagon
+updated_at: '2026-11-30'
 ---
 
 ## [T1] 60秒定性微摘要

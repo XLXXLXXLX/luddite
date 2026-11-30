@@ -4,16 +4,30 @@ type: event
 title: 1813年约克特别法庭审判
 names:
   en: York Special Commission, January 1813
-  aliases: ["约克特别巡回审判", "约克卢德审判", "York Luddite Trials"]
+  aliases:
+  - 约克特别巡回审判
+  - 约克卢德审判
+  - York Luddite Trials
 dates:
-  start_ns: "1813-01-01"
-  end_ns: "1813-01-31"
+  start_ns: '1813-01-01'
+  end_ns: '1813-01-31'
   precision: month
 coverage_status: multi-perspective
-perspectives_present: ["institutional", "conflict-critical", "archival-micro", "rhetorical-cultural"]
-perspectives_missing: ["defendant-complete-case-matrix", "verdict-transcript-comparison"]
-related_debates: ["DEB-luddism-economic-vs-political", "DEB-luddite-ideology-and-rhetoric", "DEB-rural-vs-industrial-luddism"]
-updated_at: "2026-11-22"
+perspectives_present:
+- weberian-institutional
+- moral-economy-labor-history
+- contentious-politics
+- ethnographic-micro
+- historical-comparative
+perspectives_missing:
+- quantitative-cliometric
+- bourdieusian-field
+- structural-functionalist
+related_debates:
+- DEB-luddism-economic-vs-political
+- DEB-luddite-ideology-and-rhetoric
+- DEB-rural-vs-industrial-luddism
+updated_at: '2026-11-30'
 ---
 
 ## [T1] 60秒定性微摘要

@@ -19,7 +19,7 @@ perspectives_present:
 perspectives_missing:
   - structural-functionalist
   - bourdieusian-field
-updated_at: "2026-11-24"
+updated_at: "2026-11-30"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -41,6 +41,9 @@ updated_at: "2026-11-24"
 | `POL-1799-1800-combination-acts` | `institutional-precondition` | 1799–1824 禁止合法结社 | 与普通法共谋罪双轨封堵公开工会罢工渠道并确立个体雇佣契约，促使劳资博弈转入地下宣誓或毁机威慑 | `DEB-luddism-economic-vs-political`, `CLM-orth-1991-common-law-conspiracy-vs-statutes`, `CLM-thomis-1970-trade-union-substitute-and-henson`, `CLM-thompson-1963-illegal-underground-oathing-tradition` |
 | `ORG-croppers-institution` | `empirical-test-case` | 1796–1812 约克西区毛纺 | 利兹强分支借威慑和平挡机、哈德斯菲尔德弱分支诉诸毁机，成为检验“替代论 vs 并行论”的关键样本 | `DEB-luddism-economic-vs-political`, `CLM-thomis-1970-trade-union-substitute-and-henson`, `CLM-randall-1995-selective-restraint-and-moral-economy` |
 | `PER-henson-gravener` | `tactical-contrast` | 1812–1816 诺丁汉博弈 | 1812 年力推议会行业规范请愿并与毁机保持战术距离，1814–1816 年诺丁汉则出现准工会委员会与毁机交织 | `DEB-luddism-economic-vs-political`, `CLM-thomis-1970-trade-union-substitute-and-henson`, `CLM-roberts-2017-violent-rural-notts-vs-constitutional-myth` |
+| `EVT-1842-plug-plot-general-strike` | `steam-era-mutation` | 1842-08 拔塞停机总罢工 | 霍布斯鲍姆2009年巴黎访谈将1811–1812卢德毁机与1842年拔掉蒸汽机锅炉塞实现跨厂停工并列为不同技术条件下使罢工奏效的理性技术 | `DEB-luddism-economic-vs-political`, `CLM-continental-1831-1844-lyon-canuts-usterbrand-and-jarrige-machine-pedagogy`, `CLM-reid-1979-plug-drawing-tactical-evolution` |
+| `EVT-1831-1834-lyon-canut-revolts` | `continental-counterpart` | 1831–1834 里昂费率起义 | 里昂丝织工在最低计件费率表（tarif）遭废除后由“元示威”升级为武装占领市政厅，并与《工场回声报》选择性专利创新及仲裁庭博弈并行 | `DEB-luddism-economic-vs-political`, `CLM-continental-1831-1844-lyon-canuts-usterbrand-and-jarrige-machine-pedagogy`, `CLM-tilly-2004-social-movements-zh-wunc-1768-1834-and-digital-screening-dilemmas` |
+| `CAS-1844-silesian-weavers-uprising` | `account-book-escalation` | 1844-06 西里西亚既毁机又焚账 | 青年马克思指出西里西亚织工不仅砸毁作为竞争对手的机器，更焚毁商人账簿与所有权凭证以打击隐藏银行家，突破单纯局部经济议价边界 | `DEB-luddism-economic-vs-political`, `CLM-marx-1844-silesian-weavers-and-account-books`, `CLM-continental-1831-1844-lyon-canuts-usterbrand-and-jarrige-machine-pedagogy` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：在 1811–1812 年东米德兰，宽幅袜机已存在数十年，砸机直接指向拒付标准计件工资、收取高额机租与生产劣质裁片袜的雇主，确曾在短期内逼迫诺丁汉部分袜商（如 M3 所列 52 名同意加薪 6d. 的袜商）暂时让步；且该机制更适配应对工资突降或年度契约续签等间歇性施压。
@@ -75,3 +78,4 @@ updated_at: "2026-11-24"
    - **1800 & 1824–1825 议会一手档案（`S级`）**：1800《反结社法》残篇（`39 & 40 Geo. 3 c. 106`）第 I 条仅豁免个体雇佣合同、雇主压薪仅罚 £20 对工人 2–3 月监禁/苦役，第 XVIII 条将英格兰仲裁严格限于“已实际完成工作（`work actually done`）”不含未来定薪（`CLM-combination-acts-1800-arbitration-and-prohibition`）；1824 Hume 委员会决议自承旧法无力禁止结社反倒催化暴力且雇主无一受罚，1825 Wallace 与首相 Liverpool 随以“双重废除+普通法复归”与单证人即决管辖将合法结社收窄至纯工资协商并捍卫资本管理权（`CLM-combination-acts-1824-1825-repeal-and-reconstraint`）。
    - **Marx（1844，`S级`）与 WGA（2023/2026，`B级`）**：青年马克思以 1844 西里西亚织工既毁机器又焚商人账簿（指向隐藏银行家）论证早期直接行动的理论自觉，限定将毁机单线视作“前政治”暴动谈判的读法（`CLM-marx-1844-silesian-weavers-and-account-books`）；当代好莱坞 WGA 则展示制度化行业集体谈判如何借 148 天罢工锁定 AI 非“编剧/文学材料”并绑定编剧室编制底线，于 2026 MBA 进一步将防线推进至商用训练许可书面通知与编剧报酬说明义务（`CLM-wga-2023-2026-ai-guardrails-and-licensing-notice`）。
 6. **Wave 13D 亚当·斯密雇主默契结社原典（防 N+1 无损下沉）**：Adam Smith（1776《国富论》Book I Ch. VIII，`S级`）早在 1799《反结社法》前 23 年即揭示欧洲 20:1 雇佣比、立法只禁工人涨薪结社不禁雇主压薪结社与积蓄耐耗差（一两年 vs 一周）三重不对称，指出雇主恒处“默契的、经常而统一的结社”之中，工人因无法长久忍饥且遭法律封堵，被迫诉诸喧闹、暴烈与即刻施压的联合行动，构成“以暴动行集体谈判”的古典政治经济学源头注脚（`CLM-smith-1776-tacit-combinations-of-masters-vs-workmen`）。
+7. **Wave 27 雅里热英法比百案与霍布斯鲍姆2009再界定**：Jarrige（2009/2013）证跨国同业毁机相似性高于同国跨业，1846埃尔伯夫反羊毛分拣机案被捕109人中女性占21%（重罪受审18人仅1女）；霍布斯鲍姆2009巴黎访谈将1811卢德、1842拔塞、1930s占厂与21世纪法国扣押老板（*bossnapping*）列为同一理性谈判技术谱系（`CLM-continental-1831-1844-lyon-canuts-usterbrand-and-jarrige-machine-pedagogy`）。

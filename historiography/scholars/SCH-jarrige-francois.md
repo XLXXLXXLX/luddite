@@ -22,3 +22,4 @@ updated_at: "2026-11-27"
   - 争鸣：`DEB-luddism-economic-vs-political`、`DEB-luddism-to-neo-luddism-continuity`、`DEB-luddite-ideology-and-rhetoric`。
   - 精读札记：`RN-jarrige-2016-technocritiques`、`RN-jarrige-2016-technocritiques-deep-breakdown`。
   - 论断：`CLM-jarrige-2016-artisanal-sensory-knowledge-and-branching-paths`、`CLM-jarrige-2016-governing-critique-and-technological-fatalism`、`CLM-jarrige-2016-colonial-and-gendered-global-machine-refusals`、`CLM-jarrige-2016-interwar-rationalization-and-postwar-technocritique`。
+- **Wave 27 新增挂载论断**：`CLM-continental-1831-1844-lyon-canuts-usterbrand-and-jarrige-machine-pedagogy`
