@@ -38,6 +38,9 @@ updated_at: "2026-11-26"
 | `EVT-1811-1816-luddite-risings` | historical-comparison | 1811–1816、1830–1832 | 两案均有选择性毁机，斯温的季节就业、农场规模和济贫税机制须单独分析。 | `DEB-rural-vs-industrial-luddism` |
 | `INS-home-office` | documented-by | 1830–1832 | 内政部档案提供地方治安与司法线索，完整受审规模依赖多地法庭与澳洲记录补证。 | `CLM-hobsbawm-rude-1969-swing-social-composition-and-repression` |
 | `CON-technological-determinism` | qualifies | 1830–1832（2020年检验） | 近制造业中心的教区中机器与骚乱的关系较弱，劳动力市场改变冲击后果。 | `CLM-caprettini-voth-2020-alternative-employment-and-unrest-buffer` |
+| `CON-tramping-artisan-and-labour-aristocracy` | `village-artisan-vanguard` | 1830–1832 南部与东安格利亚 | 识字且经济相对独立于农场主的乡村鞋匠、铁匠、木匠与车匠（受审比例达 142/1,000，骚乱教区鞋匠密度高 2–4 倍）充当雇农抗争的基层组织核心 | `DEB-rural-vs-industrial-luddism`, `CLM-hobsbawm-rude-1969-speenhamland-and-village-artisan-vanguard`, `CLM-hobsbawm-scott-1984-political-shoemakers-and-mechanization` |
+| `CON-collective-bargaining-by-riot` | `open-customary-negotiation` | 1830-08 至 1830-12 | 不同于工业卢德的夜间蒙面秘密突袭，斯温雇农多在白昼列队游行、吹号向农场主与牧师公开索要 2 先令至 2 先令 6 便士日薪及什一税减免，属古典公开骚乱谈判 | `DEB-rural-vs-industrial-luddism`, `CLM-hobsbawm-rude-1969-swing-pattern-and-rural-machine-breaking`, `CLM-hobsbawm-1952-two-types-of-machine-breaking` |
+| `CON-automation-repression-and-state-coercion` | `judicial-terror-and-paradox` | 1830–1832 特别巡回法庭 | 辉格党政府动用特别法庭审理 1,976 人（处死 19 人、流放澳洲 481 人、监禁 644 人），虽扑灭公开抗争，却使脱粒机在南部推广反而停滞十余年 | `DEB-rural-vs-industrial-luddism`, `CLM-hobsbawm-rude-1969-swing-social-composition-and-repression`, `CLM-hobsbawm-rude-1969-threshing-machine-paradoxical-aftermath` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 
@@ -55,3 +58,5 @@ updated_at: "2026-11-26"
 | “自发弃机”与复装 | *Auto-Luddism* 指向部分农场主的行为。约二十年是南部若干郡复装迟缓的历史判断，适用范围须保留东盎格利亚的例外。 | Hobsbawm & Rudé，ch21#L244–L284、附录IV（ch25） |
 
 [《斯温船长》精读](../../reading-notes/RN-hobsbawm-rude-1969-captain-swing.md) · [《乡村劳工》精读](../../reading-notes/RN-hammond-1911-village-labourer.md) · [Caprettini 与 Voth 精读](../../reading-notes/RN-caprettini-voth-2020-rage-against-the-machines.md) · [期刊论文](https://www.aeaweb.org/articles?id=10.1257/aeri.20190385) · [欧洲比较编年](../../timeline/L2_chronicles/L2_1830_1844_european_labor_conflicts.md)
+
+- **Wave 24–25 霍布斯鲍姆原典与镇压模型联动**：结合 `CLM-hobsbawm-1959-labour-sects-primitive-methodism-and-cadre-school`（1830 年斯温暴动期间伯克郡 Sutton Wick 报告指责原始卫理公会“咆哮派 Ranters”宣道鼓动农工焚烧干草垛，而 1872 年林肯郡农业劳工联盟骨干如 Joseph Chapman 正出自该派三十余年地方宣道师）与 `CON-automation-repression-and-state-coercion` 的对比，斯温暴动展现了“国家严刑流放扑灭运动组织、但农村地主因恐惧纵火报复而暂缓机器普及”的独特历史张力。

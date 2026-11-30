@@ -34,6 +34,9 @@ updated_at: "2026-11-21"
 | `LOC-lancashire` | `field-assessment` | 1812-05 至 1812-08 | 亲赴西北评估后判定兰开夏缺乏严密革命机器，并记录土豆价涨三倍等直接饥荒诱因 | `DEB-luddism-economic-vs-political`, `CLM-thomis-1970-decentralized-local-organization`, `CLM-thomis-1970-regional-fragmentation-war-crisis` |
 | `LOC-west-riding` | `pacification-theater` | 1812-05 至 1813-01 | 协调约克郡西区驻军与菲茨威廉/拉德克利夫防务，配合瓦解哈德斯菲尔德与斯彭谷地夺枪潮 | `DEB-luddism-economic-vs-political`, `CLM-thomis-1970-law-order-and-suppression-limits`, `CLM-thompson-1963-spies-archives-york-trials` |
 | `EVT-1813-york-trials` | `precursor-pacification` | 1812-10 至 1813-01 | 1812年夏秋机动巡逻与精准缉捕核心嫌疑人，直接促成约克特别法庭集中定罪与秩序恢复 | `DEB-luddism-economic-vs-political`, `CLM-thomis-1970-law-order-and-suppression-limits` |
+| `CON-automation-repression-and-state-coercion` | `military-intelligence-calibration` | 1812-05 至 1813-01 | 作为掌管 12,000 驻军的战区主帅，一面以机动骑兵巡逻替代静态驻防实施高压震慑，一面冷静拆穿地方治安官与计件密探的“全国革命阴谋”谎报 | `DEB-luddism-economic-vs-political`, `CLM-thomis-1970-no-revolutionary-conspiracy`, `CLM-thomis-1970-law-order-and-suppression-limits` |
+| `PER-cartwright-william` | `tactical-exemplar` | 1812-04 至 1812-10 | 高度赞赏卡特赖特在罗福尔兹毛纺厂的武装据守，借助厂主主动自卫与军方快速反应相结合扭转约克郡西区治安态势 | `DEB-luddism-economic-vs-political`, `CLM-thomis-1970-law-order-and-suppression-limits`, `CLM-thompson-1963-croppers-organization-rawfolds` |
+| `POL-1812-frame-breaking-act` | `operational-enforcer` | 1812-05 至 1813-01 | 配合 1812 年毁机死刑法、《非法宣誓法》与《治安维持与守望法》三联高压立法，在西北与约克郡执行搜捕、宵禁与特别法庭移送 | `DEB-luddism-economic-vs-political`, `CLM-thomis-1970-law-order-and-suppression-limits`, `CLM-darvall-1934-home-office-and-military-deployment` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：梅特兰并非盲目恐慌的军阀，而是内政部档案（HO 40/42）中极具条理与经验敏锐度的高级军官；其关于饥荒粮价、治安官失职与无全国革命总司令部的报告具有极高史料价值。
