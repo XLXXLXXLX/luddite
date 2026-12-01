@@ -29,7 +29,74 @@ perspectives_missing:
   - neo-luddite-ecological
   - structural-functionalist
   - bourdieusian-field
-updated_at: "2026-11-30"
+linked_claims:
+  - CLM-ajunwa-2023-automated-hiring-platforms-and-algorithmic-discrimination
+  - CLM-ajunwa-2023-workplace-bossware-and-worker-data-expropriation
+  - CLM-amrute-2016-bad-commenting-and-proprietary-freedom
+  - CLM-amrute-2016-racialized-cognitive-labor-and-visa-precarity
+  - CLM-becker-metr-2025-experienced-oss-slowdown-and-perception-inversion
+  - CLM-becker-metr-2025-rct-19pct-slowdown-vs-24pct-forecast-and-143hr-screen-recording
+  - CLM-brooks-1995-brooks-law-conceptual-integrity-and-no-silver-bullet
+  - CLM-brooks-1995-forsgren-2018-accidental-under-half-90pct-threshold-and-queue-utilization-infinity
+  - CLM-brynjolfsson-chandar-chen-2026-canaries-six-facts-and-codified-tacit-split
+  - CLM-brynjolfsson-raymond-2026-canaries-and-copilot-iv-junior-hiring-drop
+  - CLM-chen-stratton-2026-code-review-bottleneck-and-human-in-the-loop
+  - CLM-chen-stratton-2026-code-surge-vs-output-employment-null
+  - CLM-chen-stratton-amazon-2026-pr-review-bottleneck-and-tokenmaxxing-reversal
+  - CLM-cr-2025-2026-brandolini-hell-loop-torched-junior-market-and-liminal-deskilling
+  - CLM-cursor-copilot-workday-eu-2025-2026-ai-hr-and-trajectory-capture
+  - CLM-cwa-challenger-wilmers-2026-tech-union-ai-bargaining-and-ai-washing
+  - CLM-dao-monperrus-cra-2026-pr-attention-tax-vs-end-of-code-review
+  - CLM-davies-2024-accountability-sinks-and-ibm-1979-principle
+  - CLM-dhuri-2026-markdown-rules-not-a-firewall-codex-overclaim-and-enforcement-gate
+  - CLM-elish-2019-moral-crumple-zones-and-human-in-the-loop-liability
+  - CLM-em-2025-2026-dora-j-curve-kirorank-outages-and-player-coach-flattening
+  - CLM-ensmenger-2010-black-art-craft-autonomy-and-gendered-masculinization
+  - CLM-ensmenger-2010-nato-1968-software-crisis-and-routinization-limits
+  - CLM-forsgren-2018-dora-four-keys-batch-size-and-generative-culture
+  - CLM-fu-dhuri-pelechano-2026-ax-context-health-rules-firewall-and-handover
+  - CLM-fu-houck-2026-ax-cafe-rubric-882-sessions-and-token-inflation
+  - CLM-goel-shen-2026-agent-over-editing-and-plausible-wrong-review-effort
+  - CLM-goel-steenhoek-hu-2026-dra-7660-trajectories-2-33x-patch-size-and-negative-resolve-correlation
+  - CLM-greenbaum-1979-2004-dp-conception-execution-split-ota-paradox-and-95pct-pc-shift
+  - CLM-greenbaum-1979-data-processing-taylorism-and-shopfloor-resistance
+  - CLM-greenbaum-2004-office-reengineering-and-intensified-flexibility
+  - CLM-huntley-reed-steinberger-2025-2026-ai-sop-and-prompt-taylorism
+  - CLM-indie-blogs-2025-2026-hell-loop-decoherence-and-meat-proxies
+  - CLM-kim-yegge-2025-inner-middle-outer-loops-and-context-rot
+  - CLM-kim-yegge-2025-reward-hacking-test-deletion-and-review-ratio
+  - CLM-kim-yegge-2025-vibe-coding-chop-and-head-chef-orchestration
+  - CLM-kraft-1977-structured-programming-and-chief-programmer-deskilling
+  - CLM-kraft-1977-systems-analyst-coder-fragmentation-and-professionalism
+  - CLM-liu-2026-120918-oss-bug-reports-curl-bounty-collapse-and-reproduction-validity-split
+  - CLM-liu-2026-copilot-or-culprit-ai-oss-bug-reporting-burden
+  - CLM-naur-1985-peng-2023-velocity-vs-unserializable-theory-building
+  - CLM-naur-1985-programming-as-theory-building-and-program-death
+  - CLM-oss-policies-2024-2026-gentoo-zig-kernel-ghostty-dco-and-curl
+  - CLM-pelechano-2026-handover-readiness-score-guard-silent-erosion
+  - CLM-peng-2023-copilot-rct-sandbox-speedup-and-heterogeneity
+  - CLM-rahman-shihab-2026-88-spec-curve-devin-cluster-null-and-87-7pct-human-maintenance
+  - CLM-rahman-shihab-2026-agent-code-survival-measurement-sensitivity
+  - CLM-rajpal-2026-producing-to-validating-freelancer-deskilling
+  - CLM-raymond-dillon-2026-copilot-procurement-iv-junior-code-intensive-drop
+  - CLM-raymond-dillon-2026-experienced-swe-bar-raising-and-internal-sourcing
+  - CLM-schutz-2026-vibe-paradox-eeg-cognitive-load-and-disengagement
+  - CLM-schutz-sarma-2026-eeg-vibe-paradox-interest-atrophy-and-cognitive-load
+  - CLM-shen-2026-claude55-reviewer-effort-false-success-and-fix-recall
+  - CLM-shestakofsky-2024-computational-vs-relational-labor-complementarity
+  - CLM-shestakofsky-2024-venture-capital-computational-labor-and-chore-work
+  - CLM-spracklen-2025-576k-code-samples-205474-hallucinated-packages-and-slopsquatting
+  - CLM-spracklen-iaso-2025-2026-slopsquatting-workslop-and-anubis-defense
+  - CLM-ververs-prechelt-2026-developer-agent-role-split-and-unanimous-human-accountability
+  - CLM-ververs-prechelt-2026-developer-coding-agent-role-split
+  - CLM-wave23-mobley-2025-scale-immunity-rejection-and-equal-footing-standing
+  - CLM-wave23-mobley-2025-vendor-agency-and-csm-recommendation-scope
+  - CLM-willison-ronacher-karpathy-2025-2026-agentic-loop-and-review-deviance
+  - CLM-xiao-2026-oss-code-churn-rdd-vs-gitclear
+  - CLM-xiao-2026-self-admitted-genai-taxonomy-and-oss-governance
+  - CLM-yu-moon-2026-junior-task-absorption-and-collective-grading-coercion
+  - CLM-yu-moon-2026-junior-to-senior-pathway-erosion-in-se
+updated_at: "2026-12-01"
 ---
 
 ## [T1] 核心问题定义

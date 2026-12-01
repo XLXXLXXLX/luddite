@@ -29,7 +29,18 @@ perspectives_missing:
   - structural-functionalist
   - bourdieusian-field
   - ethnographic-micro
-updated_at: "2026-11-30"
+linked_claims:
+  - CLM-banks-ertan-2010-2021-wga-digital-picket-and-dynamic-network-autocorrelation
+  - CLM-horne-2001-csu-iatse-jurisdictional-war-and-blacklist
+  - CLM-lawson-1977-swg-1933-founding-50pct-paycut-and-company-union-defeat
+  - CLM-littleton-2012-2007-2008-wga-new-media-residuals-strike
+  - CLM-prindle-1988-sag-internal-stratification-and-ideological-factions
+  - CLM-sagaftra-2023-2026-tvth-ai-guide-48hr-background-notice-lip-upgrade-and-prompt-consent
+  - CLM-sagaftra-2026-no-scan-replicas-dubbing-consent-and-synthetic-damages
+  - CLM-segrave-2009-ampas-company-union-1933-cut-and-1937-sag-guild-shop
+  - CLM-wga-2023-2026-ai-guide-no-forced-ai-gpt5-47pct-hallucination-and-20week-svod-staffing
+  - CLM-wga-sagaftra-constitutions-and-2026-mba-streaming-credit-parity-and-discipline
+updated_at: "2026-12-01"
 ---
 
 ## [T1] 核心问题定义

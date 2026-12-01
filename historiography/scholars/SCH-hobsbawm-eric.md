@@ -43,3 +43,4 @@ updated_at: "2026-12-01"
 - `CLM-evans-2019-forward-march-of-labour-halted-1978`
 - `CLM-hobsbawm-1959-labour-sects-primitive-methodism-and-cadre-school`
 - `CLM-hobsbawm-2002-autobiographical-framing-1956-and-historians-group`
+- `CLM-hobsbawm-rude-1969-pdf-kent-five-phases-lower-hardres-and-hired-machine-targeting`

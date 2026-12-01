@@ -18,7 +18,12 @@ perspectives_present:
 perspectives_missing:
   - quantitative-cliometric
   - ethnographic-micro
-updated_at: "2026-11-27"
+linked_claims:
+  - CLM-engels-1845-anti-corn-law-league-and-wages
+  - CLM-engels-1845-chartism-social-character-vs-owenism
+  - CLM-evans-2019-forward-march-of-labour-halted-1978
+  - CLM-mill-1848-socialism-owenism-and-labor-property-principle
+updated_at: "2026-12-01"
 ---
 
 ## [T1] 核心问题定义

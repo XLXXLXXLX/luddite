@@ -24,7 +24,7 @@ related_debates:
   - DEB-luddism-economic-vs-political
   - DEB-luddite-ideology-and-rhetoric
   - DEB-chartism-property-socialism-and-suffrage
-updated_at: "2026-11-27"
+updated_at: "2026-12-01"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -52,6 +52,9 @@ updated_at: "2026-11-27"
 | `ORG-london-corresponding-society-and-hampden-clubs` | `organizational-incubator` | 1792–1819 改革社团请愿 | 通讯会与平民汉普登俱乐部依托1便士会费与跨区通讯网组织1817年527份（60–100万签）普选请愿，奠定工人独立请愿模板 | `DEB-luddite-ideology-and-rhetoric`, `CLM-qian-1988-hampden-club-1817-revolt-and-plebeian-autonomy`, `CLM-dinwiddy-1979-politicization-after-repression-and-orders-in-council` |
 | `POL-1799-1800-combination-acts` | `legal-loophole-and-constraint` | 1799–1825 禁社法夹缝 | 在反结社法与煽动集会法高压下，“筹备向议会请愿”凭1689《权利法案》成为合法集会、筹款与维系准工会的关键制度依托 | `DEB-luddism-economic-vs-political`, `CLM-orth-1991-combination-acts-procedural-scope`, `CLM-tilly-2004-sm-inventions-1768-1834-vs-direct-action` |
 | `EVT-1811-1816-luddite-risings` | `politicization-feedback` | 1811–1816 卢德与请愿受挫 | 1809/1811/1812/1814请愿屡遭自由放任体制冷漠驳回，既在局部催生毁机，更催化北方劳工告别家长制幻想、转向普选激进政治 | `DEB-luddism-economic-vs-political`, `CLM-dinwiddy-1979-politicization-after-repression-and-orders-in-council`, `CLM-thompson-1963-paternalism-vs-laissez-faire` |
+| `EVT-1842-plug-plot-general-strike` | `escalates-after-petition-rejection` | 1842-05 至 1842-08 | 1842年5月逾330万签名的第二份《人民宪章》全国请愿遭下议院否决后，直接触发8月兰开夏拔塞跨行业政治总罢工 | `CLM-qian-1988-1832-reform-crisis-and-chartist-threat-tactics`, `CLM-hobsbawm-1962-en-cotton-profit-squeeze-handloom-collapse-and-petty-bourgeois-sympathy` |
+| `EVT-1831-1834-lyon-canut-revolts` | `transnational-tarif-petitioning` | 1831–1834 | 里昂丝织工作坊主与帮工联名向罗纳省长请愿制定最低丝织价目表（tarif）并创办《工场回声报》，与英国工匠护法请愿形成跨海峡呼应 | `CLM-frobert-2009-echo-de-la-fabrique-selective-technoprogressivism` |
+| `EVT-1813-york-trials` | `clemency-petitions-rejected` | 1813-01 | 约克特别法庭判处17名卢德分子死刑后，地方民众与同情者发起的宽恕请愿遭内政部与法官驳回以维持死刑威慑 | `CLM-bailey-1998-dumb-steeple-rawfolds-and-1813-york-frame-act-misappropriation` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 

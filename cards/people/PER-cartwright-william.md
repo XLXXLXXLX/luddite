@@ -12,7 +12,7 @@ coverage_status: multi-perspective
 perspectives_present: ["moral-economy-labor-history", "contentious-politics", "marxist-labor-process", "historical-comparative"]
 perspectives_missing: ["quantitative-cliometric", "ethnographic-micro", "bourdieusian-field"]
 related_debates: ["DEB-luddism-economic-vs-political", "DEB-luddite-ideology-and-rhetoric"]
-updated_at: "2026-11-21"
+updated_at: "2026-12-01"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -35,6 +35,9 @@ updated_at: "2026-11-21"
 | `INS-home-office` | `elite-realignment` | 1812-04 起 | 与托利党乡绅、教士及约克郡治安官哈蒙德·罗伯森/拉德克利夫结成反卢德治安同盟 | `DEB-luddism-economic-vs-political`, `CLM-thompson-1963-spies-archives-york-trials`, `CLM-thomis-1970-historical-efficacy-and-class-realignment` |
 | `ORG-croppers-institution` | `adversary-of` | 1812-01 至 1812-05 | 拒绝剪绒工行业习俗与拆机要求，迫使斯彭谷地弱工会作坊转向夜袭攻厂与暗杀报复 | `DEB-luddism-economic-vs-political`, `CLM-thomis-1970-trade-union-substitute-and-henson`, `CLM-randall-1995-selective-restraint-and-moral-economy` |
 | `CON-moral-economy` | `violator-in-discourse` | 1812-02 至 1812-05 | 在剪绒工道德经济话语中被定性为背叛行业互惠伦理的“无约束革新资本家” | `DEB-luddite-ideology-and-rhetoric`, `CLM-thompson-1963-paternalism-vs-laissez-faire`, `CLM-randall-1995-selective-restraint-and-moral-economy` |
+| `PER-mellor-george` | `mortal-adversary` | 1812-04-11 至 1813-01 | 梅勒在Dumb Steeple集结队伍夜袭卡特赖特设防的罗福兹厂失利后转向刺杀霍斯福尔，最终在卡特赖特出庭指证的约克审判中被处决 | `CLM-bailey-1998-dumb-steeple-rawfolds-and-1813-york-frame-act-misappropriation` |
+| `INS-local-magistracy` | `allied-with-radcliffe` | 1812–1813 | 卡特赖特与米尔布里奇治安官Joseph Radcliffe及内政部紧密配合，推动将仅适用于针织机的《1812年毁机法》与血腥法典延伸用于镇压西区毛纺工人 | `CLM-bailey-1998-dumb-steeple-rawfolds-and-1813-york-frame-act-misappropriation` |
+| `CON-industrial-revolution-machinery-genealogy` | `fortified-shearing-frame-pioneer` | 1811–1813 | 以武装驻军与铁门改造水力驱动的罗福兹毛纺整染厂，成为机器资本打破地方行会道义妥协的军事化样板 | `CLM-bailey-1998-dumb-steeple-rawfolds-and-1813-york-frame-act-misappropriation` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：卡特赖特是 1812 年约克郡工业抗争的核心转折人物——罗福尔兹保卫战不仅系统反驳剪绒工对大工厂的心理威慑，也成为整个英国工业革命早期资本方武装自卫的标志事件（后来亦成为夏洛蒂·勃朗特小说《雪莉》中厂主罗伯特·摩尔的历史原型）。

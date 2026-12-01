@@ -30,7 +30,49 @@ perspectives_missing:
   - weberian-institutional
   - quantitative-cliometric
   - bourdieusian-field
-updated_at: "2026-11-27"
+linked_claims:
+  - CLM-apprentice-laws-1814-free-labour-market-ideology
+  - CLM-bender-hanna-2025-training-data-theft-and-science-hype
+  - CLM-berg-1980-artisan-radical-counter-economics
+  - CLM-berg-1980-mechanics-institutes-hodgskin-vs-brougham
+  - CLM-binfield-2004-discursive-continuity-eponym
+  - CLM-binfield-2004-midlands-charter-legality
+  - CLM-binfield-2004-yorkshire-nottingham-trope-expansion
+  - CLM-continental-1831-1844-lyon-canuts-usterbrand-and-jarrige-machine-pedagogy
+  - CLM-doctorow-2025-ai-bubble-vs-labor-discipline-myth
+  - CLM-efstathiou-thompson-popular-front-and-new-left-politics
+  - CLM-hammond-1917-mind-of-the-rich-and-two-nations
+  - CLM-hammond-1919-nottingham-hosiers-cut-ups-and-parliamentary-betrayal
+  - CLM-hansard-1812-byron-and-holland-opposition-to-frame-bill
+  - CLM-hobsbawm-1952-against-blind-technophobia-myth
+  - CLM-hobsbawm-1959-labour-sects-and-primitive-methodism
+  - CLM-hobsbawm-1959-labour-sects-primitive-methodism-and-cadre-school
+  - CLM-hobsbawm-1959-ritual-and-secret-oaths
+  - CLM-hobsbawm-1969-noble-robber-myth-and-luddite-parallels
+  - CLM-hobsbawm-1997-history-from-below-and-society-total-history
+  - CLM-hobsbawm-1998-may-day-invented-ritual-and-uncommon-agency
+  - CLM-jarrige-2016-artisanal-sensory-knowledge-and-branching-paths
+  - CLM-merchant-2023-entrepreneurs-vs-luddites-legacy
+  - CLM-navickas-2005-general-ludd-mythology-and-regional-variation
+  - CLM-navickas-2005-militarization-and-luddite-self-fashioning
+  - CLM-peel-1880-west-riding-luddite-memory-and-oath
+  - CLM-qian-1988-chartist-radical-property-ethic-vs-utopian-socialism
+  - CLM-qian-1988-dual-stream-radicalism-vs-factory-unionism
+  - CLM-qian-1988-hampden-club-1817-revolt-and-plebeian-autonomy
+  - CLM-randall-1991-industrial-moral-economy
+  - CLM-randall-1991-weavers-statute-campaign-and-1806-committee
+  - CLM-randall-2006-hanoverian-crowd-law-and-negotiation
+  - CLM-sale-1995-moral-rebellion-and-normative-leap
+  - CLM-scott-1985-resistance-definition-and-pragmatic-compliance
+  - CLM-stedman-jones-1983-rethinking-chartism-political-language
+  - CLM-thompson-1963-mellor-rawfolds-horsfall-and-moral-consensus
+  - CLM-thompson-1963-paternalism-vs-laissez-faire
+  - CLM-thompson-1975-rule-of-law-ideology-and-double-edge
+  - CLM-thompson-1991-custom-arena-of-contestation
+  - CLM-thompson-1991-moral-economy-boundaries
+  - CLM-thompson-1991-moral-economy-legitimation
+  - CLM-tilly-2004-sm-wunc-and-campaign-repertoire
+updated_at: "2026-12-01"
 ---
 
 ## [T1] 核心问题定义

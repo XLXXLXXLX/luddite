@@ -37,7 +37,67 @@ perspectives_present:
 perspectives_missing:
   - bourdieusian-field
   - structural-functionalist
-updated_at: "2026-11-30"
+linked_claims:
+  - CLM-banks-2015-screenwriters-residuals-and-credit-arbitration
+  - CLM-banks-fisk-wga-foundations-credits-and-separated-rights
+  - CLM-bender-hanna-2025-workplace-deskilling-and-refusal-playbook
+  - CLM-butler-1863-darwin-among-the-machines-evolutionary-fear
+  - CLM-ca-ab701-cait-nairobi-india-2022-2025-warehouse-quotas-tech-actions-and-global-south-supply-chain
+  - CLM-cant-2019-workerist-inquiry-and-deliveroo-strike-repertoire
+  - CLM-crawford-2021-ai-classification-surveillance-and-state-power
+  - CLM-crawford-2021-training-data-capture-and-ekman-affect-myth
+  - CLM-donovan-2020-modern-luddites-as-prejudice-against-human-capital
+  - CLM-dsa-ej-2025-2026-public-power-xai-turbinelawsuit-and-labor-split
+  - CLM-eu-2024-human-oversight-and-automated-dismissal-ban
+  - CLM-fisk-2016-work-for-hire-nlra-employee-status-reversal
+  - CLM-fisk-wga-work-for-hire-governance-and-working-rules
+  - CLM-flynn-1917-iww-sabotage-and-industrial-efficiency-withdrawal
+  - CLM-fortmueller-2021-working-actors-extras-and-tech-precarity
+  - CLM-fortmueller-working-actors-precarity-and-2012-sag-aftra-merger
+  - CLM-hao-2025-hyperscale-compute-water-and-energy-extraction
+  - CLM-hobsbawm-1973-cities-insurrections-and-urban-spatial-technology
+  - CLM-hobsbawm-1984-london-labour-market-rituals-and-1970s-rank-and-file
+  - CLM-hobsbawm-1994-sorcerers-apprentices-technoscience-and-pre-marxian-socialism
+  - CLM-hobsbawm-2011-history-from-below-and-working-class-crisis
+  - CLM-jarrige-2016-governing-critique-and-technological-fatalism
+  - CLM-jarrige-2016-interwar-rationalization-and-postwar-technocritique
+  - CLM-jones-2006-luddite-to-neo-luddism-discontinuity
+  - CLM-jones-2006-sixties-two-countercultures-and-liquid-technology
+  - CLM-jones-2021-algorithmic-piecework-and-luddite-parallels
+  - CLM-klein-thompson-2025-clean-energy-buildout-and-ai-data-center-imperative
+  - CLM-mackenzie-wajcman-1999-social-shaping-of-design
+  - CLM-mcquillan-2022-statistical-violence-austerity-and-decomputing
+  - CLM-mcquillan-2022-workers-and-peoples-councils-vs-ai-ethics
+  - CLM-merchant-2023-generative-ai-and-new-luddite-repoliticization
+  - CLM-merchant-sadowski-2024-2025-democratic-tech-and-luddite-renaissance
+  - CLM-morris-1884-useful-work-machine-ethics-and-craft
+  - CLM-mueller-2021-high-tech-luddism-and-decelerationist-politics
+  - CLM-mueller-2021-marxist-productivism-vs-deceleration
+  - CLM-mumford-1934-eotechnic-paleotechnic-neotechnic-phases
+  - CLM-mumford-illich-berry-pynchon-joy-joerges-1964-2000-technics-conviviality-and-luddite-genealogy
+  - CLM-noble-1995-ideology-of-progress-and-luddite-stigmatization
+  - CLM-noble-1995-present-tense-luddism
+  - CLM-prindle-segrave-horne-sag-origins-democracy-and-cold-war
+  - CLM-roberts-2019-global-outsourcing-and-psychological-toll
+  - CLM-robins-webster-1999-cybernetic-capitalism-and-neo-luddite-critique
+  - CLM-rosenblat-2018-surge-pricing-ratings-and-driver-resistance
+  - CLM-sagaftra-2023-2026-primary-moa-replicas-synthetics-and-pensions
+  - CLM-sagaftra-2023-ai-replica-carveouts-and-background-rules
+  - CLM-sagaftra-2023-digital-replicas-and-consent-boundaries
+  - CLM-sagaftra-2023-wages-streaming-bonus-and-labor-package
+  - CLM-sale-1995-neo-luddite-manifesto-and-lessons
+  - CLM-sale-1995-technology-non-neutrality
+  - CLM-silver-2003-polanyi-vs-marx-type-labor-unrest
+  - CLM-svelch-sagaftra-2016-2025-video-game-strikes-and-voice-ai
+  - CLM-tilly-2004-social-movements-zh-wunc-1768-1834-and-digital-screening-dilemmas
+  - CLM-us-2025-2026-dual-ai-moratoriums-and-state-preemption
+  - CLM-wajcman-2004-mutual-shaping-gender-and-technology
+  - CLM-wga-2007-2008-new-media-strike-and-solidarity-networks
+  - CLM-wga-2023-2026-ai-guardrails-and-licensing-notice
+  - CLM-wga-2023-2026-primary-moa-ai-guardrails-and-licensing
+  - CLM-winner-1986-technological-somnambulism-and-mythinformation
+  - CLM-woodcock-2021-digital-workerism-and-class-composition
+updated_at: "2026-12-01"
 ---
 
 ## [T1] 核心问题定义

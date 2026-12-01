@@ -12,7 +12,7 @@ coverage_status: multi-perspective
 perspectives_present: ["marxist-labor-process", "sts-technopolitics", "contentious-politics", "weberian-institutional", "ethnographic-micro", "historical-comparative"]
 perspectives_missing: ["quantitative-cliometric"]
 related_debates: ["DEB-automation-productivity-bandwagon", "DEB-luddism-to-neo-luddism-continuity"]
-updated_at: "2026-11-30"
+updated_at: "2026-12-01"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -37,6 +37,9 @@ updated_at: "2026-11-30"
 | `POL-2024-eu-platform-work-directive` | `jurisdictional-boundary` | 2024-10 起 | 欧盟指令针对在欧盟境内履行的平台工作，肯尼亚外包审核与标注主要依赖本国劳动法院与诉讼，二者不可互相替代 | `DEB-luddism-to-neo-luddism-continuity`, `CLM-eu-2024-human-oversight-and-automated-dismissal-ban` |
 | `EVT-1811-1816-luddite-risings` | `historical-piecework-comparison` | 1811–1816 对照 2021–2024 | 琼斯与郝将内罗毕外包标注定额与前工厂外包计件制（putting-out）及殖民劳工套利对勘，但在组织形式上内罗毕工人采取劳动法院诉讼与参与式工人调查而非毁机 | `DEB-luddism-to-neo-luddism-continuity`, `CLM-jones-2021-algorithmic-piecework-and-luddite-parallels`, `CLM-hao-2025-imperial-scale-and-global-south-data-labor` |
 | `CON-neo-luddism` | `label-boundary` | 2023–2024 | 工人采取诉讼、工会与数据请求，并未毁坏设备；将其称为卢德分子属话语挪用，须在命名上保持克制 | `DEB-luddism-to-neo-luddism-continuity`, `CLM-roberts-2019-global-outsourcing-and-psychological-toll`, `CLM-woodcock-2021-platform-strikes-and-algorithmic-resistance` |
+| `ORG-tech-worker-coalition-and-unions` | `african-content-moderators-union` | 2023-05 至 2025 | 150余名内罗毕Sama与Majorel前审核员组建非洲内容审核员工会并在肯尼亚就业与劳动关系法院起诉Meta与外包商非法解雇 | `CLM-ca-ab701-cait-nairobi-india-2022-2025-warehouse-quotas-tech-actions-and-global-south-supply-chain` |
+| `CON-accountability-sink-and-moral-crumple-zone` | `bpo-liability-shield` | 2022–2024 | 硅谷大模型与社交平台通过内罗毕BPO转包合同与严苛保密协议，将心理创伤与劳工诉讼责任转嫁给第三方外包缓冲层 | `CLM-ca-ab701-cait-nairobi-india-2022-2025-warehouse-quotas-tech-actions-and-global-south-supply-chain` |
+| `CON-creative-labor-residuals-and-digital-replicas` | `supply-chain-polar-opposite` | 2022–2026 | 北美演职员通过工会罢工赢得数字复刻同意权与残值分红，而同处生成式AI供应链底端的内罗毕数据标注员却被排除在版权与集体合同保护之外 | `CLM-ca-ab701-cait-nairobi-india-2022-2025-warehouse-quotas-tech-actions-and-global-south-supply-chain`, `DEB-creative-labor-ai-and-collective-bargaining` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：生成式 AI 与社交平台依赖全球南方外包工人从事标注与审核；内罗毕是 Sama 等 BPO 的重要节点；两组事件均经调查报道或诉讼进入公共视野。

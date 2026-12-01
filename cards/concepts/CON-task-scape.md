@@ -19,7 +19,7 @@ perspectives_missing:
   - marxist-labor-process
   - structural-functionalist
   - bourdieusian-field
-updated_at: "2026-11-24"
+updated_at: "2026-12-01"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -44,6 +44,9 @@ updated_at: "2026-11-24"
 | `LOC-west-riding` | `pennine-exemplar` | 1809–1812 奔宁山区 | 斯彭谷地、霍伯里与 Soothill 林缘荒原成为依托地形对抗重甲骑兵、保卫劳作景观与反击脱粒机的典型场域 | `DEB-rural-vs-industrial-luddism`, `CLM-navickas-2011-moorland-topography-and-enclosure-reclamation`, `CLM-navickas-2011-agricultural-machinery-and-rumour-panic` |
 | `LOC-nottinghamshire` | `makeshift-exemplar` | 1787–1817 东米德兰乡村 | 两轮高峰期郡内 123 起毁机事件中 16 起发生在诺丁汉市，城西北针织村镇借森林河道地形阻力与权宜生计收缩催生高烈度乡村恐怖 | `DEB-rural-vs-industrial-luddism`, `CLM-roberts-2017-rural-geography-and-terrain-friction`, `CLM-roberts-2017-contracting-makeshift-economy` |
 | `LOC-lancashire` | `cross-regional-echo` | 1812-04 博尔顿与坎布里亚 | 博尔顿荒原新圈地茅屋纵火与坎布里亚 Ulverston 谷仓纵火证明乡村辅助抗议跨越核心工业区扩散 | `DEB-rural-vs-industrial-luddism`, `CLM-navickas-2011-incendiarism-ancillary-continuum` |
+| `EVT-1830-1832-captain-swing-riots` | `parish-threshing-consensus` | 1830-08 至 1830-10 | 东肯特下哈德雷斯与埃尔汉姆农工依托村庄酒馆与教区会议共同体空间，精准惩罚违背教区停机决议而租用脱粒机的农场主，放过守约自有机 | `CLM-hobsbawm-rude-1969-pdf-kent-five-phases-lower-hardres-and-hired-machine-targeting` |
+| `EVT-1812-rawfolds-mill` | `dumb-steeple-rallying-landscape` | 1812-04-11 | 西区剪绒工利用米尔菲尔德郊外Dumb Steeple石碑与荒原小径完成跨城镇夜间秘密集结与按武器编队，体现半乡村地形对卢德军事行动的支撑 | `CLM-bailey-1998-dumb-steeple-rawfolds-and-1813-york-frame-act-misappropriation` |
+| `CAS-1844-silesian-weavers-uprising` | `dispersed-mountain-putting-out-ecology` | 1844-06 | 西里西亚欧伦山麓彼得斯瓦尔道与兰根比劳沿溪谷分布的家庭外包织机聚落，塑造了织工跨村集结围攻包买商宅邸的空间路径 | `CLM-hobsbawm-1962-en-cotton-profit-squeeze-handloom-collapse-and-petty-bourgeois-sympathy` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：1811–1817 年卢德核心涉案群体远未完成现代意义上的完全城市化；自然地形、分散村落建筑形态、圈地剥夺、前工业任务节律与农村生存危机显著影响了动员形态与国家镇压难度。

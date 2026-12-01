@@ -12,7 +12,7 @@ coverage_status: multi-perspective
 perspectives_present: ["moral-economy-labor-history", "contentious-politics", "weberian-institutional", "ethnographic-micro", "historical-comparative"]
 perspectives_missing: ["quantitative-cliometric", "sts-technopolitics", "bourdieusian-field"]
 related_debates: ["DEB-luddism-economic-vs-political", "DEB-rural-vs-industrial-luddism", "DEB-luddite-ideology-and-rhetoric"]
-updated_at: "2026-11-24"
+updated_at: "2026-12-01"
 ---
 
 ## [T1] 60秒定性微摘要
@@ -35,6 +35,9 @@ updated_at: "2026-11-24"
 | `INS-home-office` | `monitored-and-jailed-by` | 1812–1817 | 在上院遭到否决，纽卡斯尔公爵疑其跨郡联络为卢德串连，1817年赴京请愿被关押18个月 | `DEB-luddism-economic-vs-political`, `CLM-thomis-1970-decentralized-local-organization`, `CLM-thompson-1963-spies-archives-york-trials` |
 | `CON-moral-economy` | `constitutional-advocate` | 1812–1823 | 以防止欺诈、规范品质与反对实物工资将道德经济转译为务实的议会行业规范法案 | `DEB-luddite-ideology-and-rhetoric`, `CLM-thompson-1963-paternalism-vs-laissez-faire`, `CLM-randall-1995-selective-restraint-and-moral-economy` |
 | `CON-collective-bargaining-by-riot` | `constitutional-counterpart` | 1812–1816 | 代表合法请愿与正规工会路线，与暴力毁机形成既交替互补又内在紧张的双轨博弈 | `DEB-luddism-economic-vs-political`, `CLM-thomis-1970-trade-union-substitute-and-henson` |
+| `POL-1814-statute-of-artificers-repeal` | `constitutional-craft-defender` | 1812–1814 | 亨森借鉴伊丽莎白时代学徒与行业规章传统起草《防止针织与花边欺诈法案》，与全国30万工匠护法请愿遥相呼应 | `CLM-orth-1991-combination-acts-procedural-scope` |
+| `CON-industrial-revolution-machinery-genealogy` | `historian-of-framework-knitting` | 1811–1831 | 亨森于1831年撰写《针织与花边业政治、道德与商业史》，系统记录自备织机工（周薪可达30s.）沦为袜商高额机租与宽幅劣质裁剪品奴隶的退化过程 | `CLM-bailey-1998-dumb-steeple-rawfolds-and-1813-york-frame-act-misappropriation` |
+| `EVT-1842-plug-plot-general-strike` | `precedent-for-craft-to-mass-transition` | 1812–1842 | 亨森从1812年行业请愿到1817年遭羁押的挫败轨迹，预示了工匠护法运动向1842年宪章派跨行业总罢工的结构性演进 | `CLM-qian-1988-1832-reform-crisis-and-chartist-threat-tactics` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：亨森是 19 世纪初英国最熟稔法律条文、议会程序与行业史的工人知识分子之一，其 1812 年跨郡请愿与 1823 年立法倡议证明诺丁汉针织工高层具备高度的组织理性与制度想象力。

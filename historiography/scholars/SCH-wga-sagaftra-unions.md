@@ -28,3 +28,4 @@ updated_at: "2026-11-27"
 - `CLM-sagaftra-2023-ai-replica-carveouts-and-background-rules`
 - `CLM-sagaftra-2023-wages-streaming-bonus-and-labor-package`
 - `CLM-wga-2023-2026-ai-guide-no-forced-ai-gpt5-47pct-hallucination-and-20week-svod-staffing`
+- `CLM-wga-sagaftra-constitutions-and-2026-mba-streaming-credit-parity-and-discipline`

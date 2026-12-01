@@ -30,7 +30,42 @@ perspectives_present:
 perspectives_missing:
   - structural-functionalist
   - bourdieusian-field
-updated_at: "2026-11-27"
+linked_claims:
+  - CLM-caprettini-voth-2020-threshing-machines-and-swing-riots
+  - CLM-federici-2004-primitive-accumulation-enclosures-and-gender
+  - CLM-hammond-1911-last-labourers-revolt-1830-swing
+  - CLM-hammond-1911-parliamentary-enclosures-and-village-loss
+  - CLM-hobsbawm-1952-efficacy-and-state-boundary
+  - CLM-hobsbawm-1969-social-banditry-and-preindustrial-protest
+  - CLM-hobsbawm-1998-peasant-politics-land-occupations-and-rules-of-violence
+  - CLM-hobsbawm-rude-1969-appendix-i-ii-county-matrix
+  - CLM-hobsbawm-rude-1969-east-anglian-precursors-and-regional-contagion
+  - CLM-hobsbawm-rude-1969-pdf-kent-five-phases-lower-hardres-and-hired-machine-targeting
+  - CLM-hobsbawm-rude-1969-speenhamland-and-village-artisan-vanguard
+  - CLM-hobsbawm-rude-1969-swing-pattern-and-rural-machine-breaking
+  - CLM-hobsbawm-rude-1969-swing-social-composition-and-repression
+  - CLM-hobsbawm-rude-1969-threshing-machine-paradoxical-aftermath
+  - CLM-jarrige-2016-colonial-and-gendered-global-machine-refusals
+  - CLM-marx-1867-primitive-accumulation-and-bloody-legislation
+  - CLM-navickas-2011-agricultural-machinery-and-rumour-panic
+  - CLM-navickas-2011-incendiarism-ancillary-continuum
+  - CLM-navickas-2011-moorland-topography-and-enclosure-reclamation
+  - CLM-navickas-2011-semi-rural-taskscapes-defence
+  - CLM-polanyi-1944-speenhamland-and-fictitious-commodities
+  - CLM-randall-1991-regional-structure-divergence
+  - CLM-randall-2006-enclosure-food-and-industrial-protest-continuum
+  - CLM-roberts-2017-contracting-makeshift-economy
+  - CLM-roberts-2017-rough-culture-and-lifecycle-poverty
+  - CLM-roberts-2017-rural-geography-and-terrain-friction
+  - CLM-roberts-2017-violent-rural-notts-vs-constitutional-myth
+  - CLM-scott-1985-everyday-resistance-and-covert-sabotage
+  - CLM-scott-1985-sedaka-combine-harvester-barriers
+  - CLM-scott-1998-legibility-high-modernism-and-standardization
+  - CLM-thompson-1975-black-act-customary-rights-and-enclosure
+  - CLM-tilly-1995-1826-powerloom-discipline-and-swing-arson-cycle
+  - CLM-tilly-1995-contentious-gatherings-catalog-methodology
+  - CLM-tilly-1995-repertoire-transformation-parochial-to-modular
+updated_at: "2026-12-01"
 ---
 
 ## [T1] 核心问题定义
