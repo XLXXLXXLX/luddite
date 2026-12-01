@@ -52,6 +52,7 @@ linked_claims:
 - CLM-navickas-2011-incendiarism-ancillary-continuum
 - CLM-navickas-2011-moorland-topography-and-enclosure-reclamation
 - CLM-navickas-2011-semi-rural-taskscapes-defence
+- CLM-neeson-1993-northamptonshire-2179-land-tax-entries-and-enclosure-expropriation-of-commoners
 - CLM-polanyi-1944-speenhamland-and-fictitious-commodities
 - CLM-randall-1991-regional-structure-divergence
 - CLM-randall-2006-enclosure-food-and-industrial-protest-continuum

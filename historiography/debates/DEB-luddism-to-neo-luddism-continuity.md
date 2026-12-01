@@ -56,11 +56,13 @@ linked_claims:
 - CLM-flynn-1917-iww-sabotage-and-industrial-efficiency-withdrawal
 - CLM-fortmueller-2021-working-actors-extras-and-tech-precarity
 - CLM-fortmueller-working-actors-precarity-and-2012-sag-aftra-merger
+- CLM-glendinning-1990-46-tech-survivors-30m-vdt-workers-and-neo-luddite-trauma
 - CLM-hao-2025-hyperscale-compute-water-and-energy-extraction
 - CLM-hobsbawm-1973-cities-insurrections-and-urban-spatial-technology
 - CLM-hobsbawm-1984-london-labour-market-rituals-and-1970s-rank-and-file
 - CLM-hobsbawm-1994-sorcerers-apprentices-technoscience-and-pre-marxian-socialism
 - CLM-hobsbawm-2011-history-from-below-and-working-class-crisis
+- CLM-illich-1973-two-watersheds-1913-1955-radical-monopoly-and-convivial-tools
 - CLM-jarrige-2016-governing-critique-and-technological-fatalism
 - CLM-jarrige-2016-interwar-rationalization-and-postwar-technocritique
 - CLM-jones-2006-luddite-to-neo-luddism-discontinuity

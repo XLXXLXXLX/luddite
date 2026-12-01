@@ -25,15 +25,17 @@ perspectives_present:
 - moral-economy-labor-history
 - quantitative-cliometric
 - bourdieusian-field
-perspectives_missing:
 - neo-luddite-ecological
+perspectives_missing:
 - structural-functionalist
 - ethnographic-micro
 linked_claims:
 - CLM-banks-ertan-2010-2021-wga-digital-picket-and-dynamic-network-autocorrelation
 - CLM-bourdieu-dorschel-symbolic-capital-and-classification-struggles-in-creative-and-luddite-fields
+- CLM-glendinning-1990-46-tech-survivors-30m-vdt-workers-and-neo-luddite-trauma
 - CLM-horne-2001-1945-csu-strike-bank-of-america-blacklist-and-polonsky-craft-unions
 - CLM-horne-2001-csu-iatse-jurisdictional-war-and-blacklist
+- CLM-illich-1973-two-watersheds-1913-1955-radical-monopoly-and-convivial-tools
 - CLM-lawson-1977-swg-1933-founding-50pct-paycut-and-company-union-defeat
 - CLM-littleton-2012-2007-2008-wga-new-media-residuals-strike
 - CLM-prindle-1988-fortmueller-2016-sag-two-party-democracy-and-2012-60pct-merger-ratification
@@ -61,8 +63,9 @@ updated_at: '2026-12-01'
 | 抗争政治、数字动员与动态团结网络派（`A/B级`） | Miranda J. Banks (2010); Gunes Ertan et al. (2021); Cynthia Littleton (2012 `B级`); Jan & Jaroslav Švelch (2020) | 解释碎片化零工创意劳工如何突破集体行动困境：2007–2008 WGA 罢工靠“人物—言说—影像”数字反攻与第 5–6 周自下而上涌现的纠察同伴网络（$\rho=0.6314^* / 0.8124^{***}$）而非战前态度维持坚持，撬开 `2% distributor's gross` 新媒体缺口；但在低工会密度的电子游戏业，2016–2017 配音罢工虽以 96.52% 授权并借头牌声优“关系劳动”声援，仍因非工会替演与开发者社群零和反弹而无功于销量重播税 | `CLM-wga-2007-2008-new-media-strike-and-solidarity-networks`, `CLM-svelch-sagaftra-2016-2025-video-game-strikes-and-voice-ai` | Ertan 定量网络模型仅直接检验 `n=620` 电影编剧，未能剥离线上论坛交互；好莱坞文化资本与明星曝光度难以直接平移至普通平台零工部门 |
 | 契约护栏实务派与“新卢德再政治化”肯定派（`S/B级`） | WGA / SAG-AFTRA 2023 & 2026 MBA/MOA、2025 IMA 复工协议与四大工会 2026 OpenAI 法庭之友 (`S/B级`); Brian Merchant (2023) | 主张 2023–2026 谈判并非盲目反技术，而是通过法律范畴划界（AI 非“writer”/非“literary material”阻断廉价改写、编剧室 3/5/6 人保底 20 周）、三元替身分类（EBDR/ICDR/Synthetic）、2026 补堵“无扫描替身”与事后改稿漏洞、游戏实时生成 `750%`（`7.5x`）底薪及商业训练“书面通知+保密协商”（WGA Art. 72.G.2 / SAG-AFTRA Sec. 64.1.D），把 AI 租金纳入集体谈判疆域 | `CLM-wga-2023-2026-ai-guardrails-and-licensing-notice`, `CLM-wga-2023-2026-primary-moa-ai-guardrails-and-licensing`, `CLM-sagaftra-2023-wages-streaming-bonus-and-labor-package`, `CLM-merchant-2023-generative-ai-and-new-luddite-repoliticization` | 工会对外传播摘要（`B级`）存在拔高护栏效力的修辞偏移（如将 `Synthetic` 简化为“仅真正必要时可用”），容易淡化福利让步与法条豁免带 |
 | 劳动过程批判、STS 豁免审计与“版权扩张”审慎派（`S/A/B级`） | SAG-AFTRA 2023 FAQ/18 页摘要与 2026 MOA 逐条对勘 (`S/B级`); Cory Doctorow (2025); Ursula Huws (2014) | 揭露现行联邦劳动法与雇佣版权下的硬天花板：雇主仍拥有拍摄素材法定所有权且可因演员拒扫而拒聘；2023–2026 条款保留 Schedule F 免付、生前同意死后延续、背景 `tiling` 与动捕排除、`Footnote 12` 将数字替身纳入“人类表演”、违约救济限于金钱赔偿（不可禁演）、`Sec. 64.1.A.(1)` 于 2030 日落、游戏实时生成并入即永失罢工撤回权；Doctorow 更警示扩大 AI 训练版权反易巩固片厂寡头而非保护个体创作者 | `CLM-sagaftra-2023-ai-replica-carveouts-and-background-rules`, `CLM-sagaftra-2023-digital-replicas-and-consent-boundaries`, `CLM-sagaftra-2023-2026-primary-moa-replicas-synthetics-and-pensions`, `CLM-doctorow-2025-reverse-centaur-and-accountability-sink`, `CLM-huws-2014-commodification-of-unpaid-and-creative-labor` | 对“程序性协商权”长期演化潜力可能估计偏低（正如 2008 年看似微薄的 `2%` 探门条款最终成长为占 WGA 总重播费近三分之二的制度支柱） |
-
 | 布尔迪厄场域象征资本与“铭写权力”分类斗争派（`A级`） | Pierre Bourdieu (2005); Robert Dorschel (2025) | 将好莱坞 WGA 匿名银幕署名仲裁、2023/2026 MBA 将 AI 排除出法定“作者/文学材料”分类、SAG-AFTRA 电影与电视艺人地位张力及科技劳工“铭写权力”，界定为围绕文化资本、法律资本与象征资本贬值展开的场域分类斗争 | （见 YAML `linked_claims`） | 强调象征分类与场域内部等级（如电影演员 vs 广播艺人、数据科学家 vs UX 设计师），需与集体谈判重播残值现金流核算结合 |
+
+| 新卢德主义技术创伤、“欢愉工具”与反“激进垄断”生态学派（`A级`） | Chellis Glendinning (1990), *When Technology Wounds*; Ivan Illich (1973), *Tools for Conviviality*; Jacques Ellul (1954/1964) | Glendinning 访谈 `46` 名技术幸存者并揭示 `3,000 万` VDT 终端工与 `50 万`半导体工的身心耗竭；Illich“双重分水岭（1913/1955）”与 Ellul 自主技术论指出，片厂将声纹/肖像扫描与合成表演者变为排斥人类独立创作的“激进垄断”，工会护栏须捍卫“欢愉工具”自主权与生态算力上限 | （见 YAML `linked_claims`） | 强调技术系统的自主增殖与身心/生态创伤，对《瓦格纳法》强制谈判项下的具体重播费率折算需结合劳动法学派 |
 
 ## [T3] 学术史演进脉络与待检验关键材料
 1. **第一阶段（1912–1988）：雇佣创作法定失权下的“准产权”创制与民主—冷战拉锯**：

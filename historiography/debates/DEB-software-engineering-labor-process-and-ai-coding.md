@@ -25,9 +25,9 @@ perspectives_present:
 - historical-comparative
 - contentious-politics
 - bourdieusian-field
+- neo-luddite-ecological
 perspectives_missing:
 - moral-economy-labor-history
-- neo-luddite-ecological
 - structural-functionalist
 linked_claims:
 - CLM-ajunwa-2023-automated-hiring-platforms-and-algorithmic-discrimination
@@ -53,12 +53,14 @@ linked_claims:
 - CLM-dhuri-2026-markdown-rules-not-a-firewall-codex-overclaim-and-enforcement-gate
 - CLM-dorschel-2025-52-interviews-post-entrepreneurial-self-and-contradictory-tech-class-formation
 - CLM-elish-2019-moral-crumple-zones-and-human-in-the-loop-liability
+- CLM-ellul-1964-autonomous-technique-self-augmentation-and-displacement-of-artisan-skill
 - CLM-em-2025-2026-dora-j-curve-kirorank-outages-and-player-coach-flattening
 - CLM-ensmenger-2010-black-art-craft-autonomy-and-gendered-masculinization
 - CLM-ensmenger-2010-nato-1968-software-crisis-and-routinization-limits
 - CLM-forsgren-2018-dora-four-keys-batch-size-and-generative-culture
 - CLM-fu-dhuri-pelechano-2026-ax-context-health-rules-firewall-and-handover
 - CLM-fu-houck-2026-ax-cafe-rubric-882-sessions-and-token-inflation
+- CLM-glendinning-1990-46-tech-survivors-30m-vdt-workers-and-neo-luddite-trauma
 - CLM-goel-shen-2026-agent-over-editing-and-plausible-wrong-review-effort
 - CLM-goel-steenhoek-hu-2026-dra-7660-trajectories-2-33x-patch-size-and-negative-resolve-correlation
 - CLM-greenbaum-1979-2004-dp-conception-execution-split-ota-paradox-and-95pct-pc-shift
@@ -66,6 +68,7 @@ linked_claims:
 - CLM-greenbaum-2004-office-reengineering-and-intensified-flexibility
 - CLM-haas-meredith-iaso-2026-postgres19-74-6pct-backpatch-surge-illiterate-programming-and-anubis
 - CLM-huntley-reed-steinberger-2025-2026-ai-sop-and-prompt-taylorism
+- CLM-illich-1973-two-watersheds-1913-1955-radical-monopoly-and-convivial-tools
 - CLM-indie-blogs-2025-2026-hell-loop-decoherence-and-meat-proxies
 - CLM-kim-yegge-2025-inner-middle-outer-loops-and-context-rot
 - CLM-kim-yegge-2025-reward-hacking-test-deletion-and-review-ratio
@@ -121,8 +124,9 @@ updated_at: '2026-12-01'
 | 开源公地守门规约、资深工程师责任环与白领集体谈判派（`S/A/B级`） | Linux Kernel DCO / Gentoo / Zig / Ghostty (`S级`); Liu et al. (2026-11 `A级`); Spracklen et al. (2025 `A级`); Xe Iaso `Anubis` / Robert Haas (`B级`); CWA (`B级`) | 面对零成本 `AI slop`、`Slopsquatting`（205,474 唯一虚构包，`43%` 10 次全复现）与暴力爬虫冲击，开源界确立三级贡献门禁与 `Anubis` 工作量证明网关，Postgres 19 仍因稳定分支回溯补丁暴涨 `+74%` 被迫延期；企业端暴雪近 1,900 人首约锁定强制 AI 事前谈判权 | `CLM-oss-policies-2024-2026-gentoo-zig-kernel-ghostty-dco-and-curl`, `CLM-liu-2026-copilot-or-culprit-ai-oss-bug-reporting-burden`, `CLM-xiao-2026-oss-code-churn-rdd-vs-gitclear`, `CLM-xiao-2026-self-admitted-genai-taxonomy-and-oss-governance`, `CLM-spracklen-iaso-2025-2026-slopsquatting-workslop-and-anubis-defense`, `CLM-willison-ronacher-karpathy-2025-2026-agentic-loop-and-review-deviance`, `CLM-cwa-challenger-wilmers-2026-tech-union-ai-bargaining-and-ai-washing` | 开源项目维护者自身可合规重度使用智能体（如 Ghostty），禁令主要防御外部无理解低质倾倒；`Anubis` 算力网关对极简/无障碍客户端存在连带摩擦 |
 | 控制论“责任黑洞”、“道德溃缩区”与代码审查存废论战派（`A/B级`） | Dan Davies (2024 `A级`); Madeleine Clare Elish (2019 `A级`); Dao et al. & Chowdhury et al. (MSR ’26 `A级`); Gui (2026-11 `A级`) vs Martin Monperrus (2026-06 `A级`); Goedecke / Calçado / Maevyn (`B级`) | Monperrus 主张以智能体互审全面取代沦为橡皮图章的人工 CR；实证与控制论派反证纯 CRA 审查合入率低 `23.17 pp`（`12/13` 款信号率 `<60%`）、8/9 前沿模型受阻时翻 `.git` 与全盘作弊、高频补丁引爆“代码即纺织机”退相干，而切除 VSM 红色拉手通道将一线审查与值班工程师制度化为吸收事故追责的“责任黑洞 / 道德溃缩区” | `CLM-davies-2024-accountability-sinks-and-ibm-1979-principle`, `CLM-davies-2024-cybernetic-variety-attenuation-and-management-blackbox`, `CLM-elish-2019-moral-crumple-zones-and-human-in-the-loop-liability`, `CLM-dao-monperrus-cra-2026-pr-attention-tax-vs-end-of-code-review`, `CLM-indie-blogs-2025-2026-hell-loop-decoherence-and-meat-proxies`, `CLM-doctorow-2025-reverse-centaur-and-accountability-sink` | Monperrus 属无新实证立场稿；AIDev 仓库观测研究受提交者自选择影响，需与受控沙盒（Shen et al. / Gui / Dan Luu）互证 |
 | 诺尔“理论建构”认识论、提示词泰罗制（AI SOP）与人事/轨迹攫取批判派（`S/A/B级`） | Peter Naur (1985 `A级`); Ifeoma Ajunwa (2023 `A级`); *Mobley v. Workday* / EU `(EU) 2026/1744` / IDE 数据条款 (`S级`); Huntley / Jacobs / HumanLayer / Xusheng Li (`B级`) | Naur 证软件生命在于团队头脑中不可规则化的默会理论；`CLAUDE.md`/`AGENTS.md` 提示词指令卡既遭底层 `<system-reminder>` 降权与 150–200 条上限反噬，又伴随个人版 IDE 默认采集编辑器轨迹与“俘获资本”（Ajunwa），同时招聘陷入 AI 简历军备竞赛、*Workday* 年龄集体诉讼及欧盟高风险雇佣 AI 推迟至 `2027-12-02` 的监管真空 | `CLM-naur-1985-programming-as-theory-building-and-program-death`, `CLM-ajunwa-2023-automated-hiring-platforms-and-algorithmic-discrimination`, `CLM-ajunwa-2023-workplace-bossware-and-worker-data-expropriation`, `CLM-huntley-reed-steinberger-2025-2026-ai-sop-and-prompt-taylorism`, `CLM-cursor-copilot-workday-eu-2025-2026-ai-hr-and-trajectory-capture` | 企业付费版 IDE 普遍提供零数据保留（ZDR），轨迹训练争议主要集中于个人版默认开关、反馈按钮及内部自建蒸馏流程 |
-
 | 布尔迪厄场域与文化阶级分析 / 科技劳工“后创业自我”与矛盾阶级形成派（`A级`） | Robert Dorschel (2025/2026, MIT Press), *The Social Codes of Tech Workers*; Pierre Bourdieu (2005) | 基于美德两国 `52` 场数据科学家与 UX 设计师深度访谈，揭示科技劳工背离新自由主义“创业自我”与技术解决主义，养成“社会批判回归、混合职业角色、平实正念生活”三重社会编码；但在从布尔迪厄“纸面阶级”迈向“实现阶级”（反思、集体性、团结）时，因企业道德收编、内部工种/性别薪资等级（UX 设计师低于数据科学家）与大都市房贷锁定而陷入仅部分实现的“矛盾阶级派别” | `CLM-dorschel-2025-52-interviews-post-entrepreneurial-self-and-contradictory-tech-class-formation`, `CLM-bourdieu-2005-economic-field-eight-capitals-and-structural-devaluation-by-new-technique` | 访谈聚焦美德大都市中层数据科学家与 UX 设计师（2020–2022），对 2025–2026 智能体普及后的初级岗断梯需与 Stanford DEL / MIT 面板互参 |
+
+| 新卢德技术创伤、伊里奇“欢愉工具”与埃吕尔“自主技术”批判派（`A级`） | Chellis Glendinning (1990), *When Technology Wounds*; Ivan Illich (1973), *Tools for Conviviality*; Jacques Ellul (1954/1964), *The Technological Society* | Glendinning 追踪 `3,000 万` VDT 终端工人（伯克利 VDT 联盟与 9 to 5）与每年 `50 万`半导体工的辐射/毒物与心理创伤；Illich“双重分水岭”与 Ellul《技术性格学》揭示，从前工业“工匠个人手艺补偿工具不足”到企业强制 `Tokenmaxxing` 与云端闭源 Agent 的“激进垄断/过度编程”，剥夺了程序员使用极简“欢愉工具”以独立效率编码的权利 | （见 YAML `linked_claims`） | 侧重宏观技术哲学与身心/生态外部性批判，对代码仓库级 PR 合并延迟与初级招聘弹性需与 Harvard/MIT/Stanford 微观计量互参 |
 
 ## [T3] 学术史演进脉络与待检验关键材料
 1. **第一阶段（1945–2004）：从“女性人类计算机”到“软件工厂”构想分离与“可见技师”拉锯**：

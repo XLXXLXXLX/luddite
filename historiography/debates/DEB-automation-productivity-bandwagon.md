@@ -109,6 +109,7 @@ linked_claims:
 - CLM-dubal-2023-breaking-wage-time-link-and-legal-remedy
 - CLM-edwards-1979-technical-control-and-segmented-labor-markets
 - CLM-edwards-1979-three-regimes-of-workplace-control
+- CLM-ellul-1964-autonomous-technique-self-augmentation-and-displacement-of-artisan-skill
 - CLM-endnotes-benanav-winant-2010-2024-surplus-population-stagnation-and-care-economy
 - CLM-engels-1845-industrial-proletariat-and-machinery-displacement
 - CLM-eu-2024-platform-directive-algorithmic-prohibitions
