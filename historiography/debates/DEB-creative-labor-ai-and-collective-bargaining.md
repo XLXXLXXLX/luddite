@@ -1,47 +1,51 @@
 ---
 id: DEB-creative-labor-ai-and-collective-bargaining
 type: debate
-title: "好莱坞创意劳动、雇佣创作反转与 AI 集体谈判之争：从银幕署名、重播残值到数字替身护栏与豁免边界"
-era: "1912-2030"
+title: 好莱坞创意劳动、雇佣创作反转与 AI 集体谈判之争：从银幕署名、重播残值到数字替身护栏与豁免边界
+era: 1912-2030
 core_cards:
-  - CON-creative-labor-residuals-and-digital-replicas
-  - ORG-wga
-  - ORG-sag-aftra
-  - ORG-amptp
-  - EVT-2023-hollywood-wga-sag-aftra-strikes
-  - EVT-2024-2025-sag-aftra-video-game-strike
-  - CON-deskilling-labor-process
-  - CON-algorithmic-management
-  - CON-neo-luddism
-  - CON-collective-bargaining-by-riot
-  - CON-moral-economy
+- CON-creative-labor-residuals-and-digital-replicas
+- ORG-wga
+- ORG-sag-aftra
+- ORG-amptp
+- EVT-2023-hollywood-wga-sag-aftra-strikes
+- EVT-2024-2025-sag-aftra-video-game-strike
+- CON-deskilling-labor-process
+- CON-algorithmic-management
+- CON-neo-luddism
+- CON-collective-bargaining-by-riot
+- CON-moral-economy
 coverage_status: multi-perspective
 perspectives_present:
-  - weberian-institutional
-  - marxist-labor-process
-  - contentious-politics
-  - sts-technopolitics
-  - historical-comparative
-  - moral-economy-labor-history
-  - quantitative-cliometric
+- weberian-institutional
+- marxist-labor-process
+- contentious-politics
+- sts-technopolitics
+- historical-comparative
+- moral-economy-labor-history
+- quantitative-cliometric
 perspectives_missing:
-  - neo-luddite-ecological
-  - structural-functionalist
-  - bourdieusian-field
-  - ethnographic-micro
+- neo-luddite-ecological
+- structural-functionalist
+- bourdieusian-field
+- ethnographic-micro
 linked_claims:
-  - CLM-banks-ertan-2010-2021-wga-digital-picket-and-dynamic-network-autocorrelation
-  - CLM-horne-2001-csu-iatse-jurisdictional-war-and-blacklist
-  - CLM-lawson-1977-swg-1933-founding-50pct-paycut-and-company-union-defeat
-  - CLM-littleton-2012-2007-2008-wga-new-media-residuals-strike
-  - CLM-prindle-1988-sag-internal-stratification-and-ideological-factions
-  - CLM-sagaftra-2023-2026-tvth-ai-guide-48hr-background-notice-lip-upgrade-and-prompt-consent
-  - CLM-sagaftra-2026-no-scan-replicas-dubbing-consent-and-synthetic-damages
-  - CLM-segrave-2009-ampas-company-union-1933-cut-and-1937-sag-guild-shop
-  - CLM-wga-2023-2026-ai-guide-no-forced-ai-gpt5-47pct-hallucination-and-20week-svod-staffing
-  - CLM-wga-sagaftra-constitutions-and-2026-mba-streaming-credit-parity-and-discipline
-updated_at: "2026-12-01"
+- CLM-banks-ertan-2010-2021-wga-digital-picket-and-dynamic-network-autocorrelation
+- CLM-horne-2001-1945-csu-strike-bank-of-america-blacklist-and-polonsky-craft-unions
+- CLM-horne-2001-csu-iatse-jurisdictional-war-and-blacklist
+- CLM-lawson-1977-swg-1933-founding-50pct-paycut-and-company-union-defeat
+- CLM-littleton-2012-2007-2008-wga-new-media-residuals-strike
+- CLM-prindle-1988-fortmueller-2016-sag-two-party-democracy-and-2012-60pct-merger-ratification
+- CLM-prindle-1988-sag-internal-stratification-and-ideological-factions
+- CLM-sagaftra-2023-2026-tvth-ai-guide-48hr-background-notice-lip-upgrade-and-prompt-consent
+- CLM-sagaftra-2026-no-scan-replicas-dubbing-consent-and-synthetic-damages
+- CLM-segrave-2009-ampas-company-union-1933-cut-and-1937-sag-guild-shop
+- CLM-wga-2023-2026-ai-guide-no-forced-ai-gpt5-47pct-hallucination-and-20week-svod-staffing
+- CLM-wga-2023-usco-data-laundering-2026-openai-amicus-250k-members-and-wgae-17-5pct-dues-drop
+- CLM-wga-sagaftra-constitutions-and-2026-mba-streaming-credit-parity-and-discipline
+updated_at: '2026-12-01'
 ---
+
 
 ## [T1] 核心问题定义
 聚焦1912至2026年好莱坞编剧与演员如何在雇佣作品法定失权与高度流动零工市场中，借雇员身份反转、银幕署名、分离权利与重播残值维系集体议价权；以及2016至2026年游戏配音与影视AI集体谈判究竟建立了有效反替代护栏，抑或落入雇主豁免、金钱救济封顶与训练许可程序化的折中边界。

@@ -37,6 +37,9 @@ updated_at: "2026-11-27"
 | `INS-british-army` | `deployed-against` | 1802-07 至 1802-09 | 政府急调11支骑兵连（加布里斯托7支预备队）及2支步兵连驻守Staverton等巨厂以威慑复工 | `DEB-luddism-economic-vs-political`, `CLM-randall-1991-brief-institution-and-1802-wiltshire-outrages` |
 | `CON-collective-bargaining-by-riot` | `revised-concept-via` | 1802 | 证实“暴动式集体谈判”并非前工会原始替代物，而是成熟强工会在大厂主拒不让步时的可控武器 | `DEB-luddism-economic-vs-political`, `CLM-randall-1991-brief-institution-and-1802-wiltshire-outrages`, `CLM-hobsbawm-1952-collective-bargaining-by-riot` |
 | `CON-deskilling-labor-process` | `craft-resistance-against` | 1802–1803 | 针对淘汰逾6/7至8/9整理男工的起绒机与剪绒机展开先发抵制，捍卫成年男工技艺垄断与习俗节奏 | `DEB-automation-productivity-bandwagon`, `CLM-randall-1991-superfine-broadcloth-displacement-and-gig-mill`, `CLM-rule-1986-property-of-skill-and-craft-custom` |
+| `CON-moral-economy` | `exemplified-industrial-pact` | 1799–1802 | 威尔特郡剪绒工将跨区工会 Brief Institution、议会请愿与选择性毁机融为一体，践行三方工业道德经济 | `DEB-luddism-economic-vs-political`, `CLM-randall-1991-brief-institution-and-1802-wiltshire-outrages` |
+| `INS-local-magistracy` | `pressured-mediators` | 1802-07 至 1802-09 | 西部乡绅与包买商治安官在调停工价与请求内政部派兵之间分化，暴露出地方家长制权威裂痕 | `DEB-rural-vs-industrial-luddism`, `CLM-randall-1991-regional-structure-divergence` |
+| `CON-mass-petitioning-and-subscriptional-culture` | `financed-parliamentary-lobby` | 1802–1806 | 西英格兰与约克郡剪绒工依托工会会费筹措 £10,000–£12,000 经费开展长达四年的议会护法游说 | `DEB-luddism-economic-vs-political`, `CLM-randall-1991-weavers-statute-campaign-and-1806-committee` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：1802 年威尔特郡暴动以抵制起绒机与剪绒机为核心，造成 Clifford、Littleton 等磨坊焚毁并引发大规模骑兵驻防与赫利克受绞，其后约克郡与英格兰西部毛纺工人耗资逾万英镑在议会展开了长达数年的护法游说。

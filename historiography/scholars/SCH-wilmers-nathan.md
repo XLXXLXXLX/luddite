@@ -21,3 +21,4 @@ MIT 斯隆管理学院劳动与组织社会学家（及德国 WZB 克日夫津�
   - **剥离“AI 洗白”与初级冻结**：58 家企业 66 场访谈证实本土直接由 AI 触发的在岗裁员极少，真实调整体现为冻结新人招聘、削减海外外包及算力预算挤压传统部门；与 Challenger 2026 年“AI 归因裁员”从 5 月 `38,579` 人暴跌至 10 月 `1,265` 人相互印证。
   - **集体谈判与共同决定护栏**：追踪科技工运从伦理抗议向正式工会转化（6–12 个月滞后），以及 2026 年暴雪首约强制 AI 事前谈判权、NYT Tech Guild 起诉秘密 AI 绩效监控与德国企业委员会 AI 介入。
 - **主要关联争鸣与论断**：`DEB-software-engineering-labor-process-and-ai-coding`、`DEB-luddism-to-neo-luddism-continuity`；`CLM-cwa-challenger-wilmers-2026-tech-union-ai-bargaining-and-ai-washing`。
+  - `CLM-amrute-2016-anthropic-wilmers-2026-cognitariat-45min-horizon-and-58firm-offshore-cuts`

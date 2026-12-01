@@ -2,71 +2,73 @@
 id: DEB-rural-vs-industrial-luddism
 type: debate
 title: 卢德空间与社会根基之争：城市工厂冲突 vs 半乡村“劳作景观”、权宜生计与粗糙文化
-era: "1776-1830"
+era: 1776-1830
 core_cards:
-  - CON-task-scape
-  - CON-luddism
-  - CON-machine-breaking
-  - CON-moral-economy
-  - LOC-nottinghamshire
-  - LOC-west-riding
-  - LOC-lancashire
-  - POL-enclosure-acts
-  - EVT-1811-1816-luddite-risings
-  - EVT-1830-1832-captain-swing-riots
-  - CAS-1970s-sedaka-combine-harvester-sabotage
-  - PER-henson-gravener
-  - EVT-1802-wiltshire-shearmen-outrages
-  - THE-contentious-repertoire-and-wunc
+- CON-task-scape
+- CON-luddism
+- CON-machine-breaking
+- CON-moral-economy
+- LOC-nottinghamshire
+- LOC-west-riding
+- LOC-lancashire
+- POL-enclosure-acts
+- EVT-1811-1816-luddite-risings
+- EVT-1830-1832-captain-swing-riots
+- CAS-1970s-sedaka-combine-harvester-sabotage
+- PER-henson-gravener
+- EVT-1802-wiltshire-shearmen-outrages
+- THE-contentious-repertoire-and-wunc
 coverage_status: multi-perspective
 perspectives_present:
-  - contentious-politics
-  - ethnographic-micro
-  - moral-economy-labor-history
-  - weberian-institutional
-  - quantitative-cliometric
-  - historical-comparative
-  - marxist-labor-process
+- contentious-politics
+- ethnographic-micro
+- moral-economy-labor-history
+- weberian-institutional
+- quantitative-cliometric
+- historical-comparative
+- marxist-labor-process
+- structural-functionalist
 perspectives_missing:
-  - structural-functionalist
-  - bourdieusian-field
+- bourdieusian-field
 linked_claims:
-  - CLM-caprettini-voth-2020-threshing-machines-and-swing-riots
-  - CLM-federici-2004-primitive-accumulation-enclosures-and-gender
-  - CLM-hammond-1911-last-labourers-revolt-1830-swing
-  - CLM-hammond-1911-parliamentary-enclosures-and-village-loss
-  - CLM-hobsbawm-1952-efficacy-and-state-boundary
-  - CLM-hobsbawm-1969-social-banditry-and-preindustrial-protest
-  - CLM-hobsbawm-1998-peasant-politics-land-occupations-and-rules-of-violence
-  - CLM-hobsbawm-rude-1969-appendix-i-ii-county-matrix
-  - CLM-hobsbawm-rude-1969-east-anglian-precursors-and-regional-contagion
-  - CLM-hobsbawm-rude-1969-pdf-kent-five-phases-lower-hardres-and-hired-machine-targeting
-  - CLM-hobsbawm-rude-1969-speenhamland-and-village-artisan-vanguard
-  - CLM-hobsbawm-rude-1969-swing-pattern-and-rural-machine-breaking
-  - CLM-hobsbawm-rude-1969-swing-social-composition-and-repression
-  - CLM-hobsbawm-rude-1969-threshing-machine-paradoxical-aftermath
-  - CLM-jarrige-2016-colonial-and-gendered-global-machine-refusals
-  - CLM-marx-1867-primitive-accumulation-and-bloody-legislation
-  - CLM-navickas-2011-agricultural-machinery-and-rumour-panic
-  - CLM-navickas-2011-incendiarism-ancillary-continuum
-  - CLM-navickas-2011-moorland-topography-and-enclosure-reclamation
-  - CLM-navickas-2011-semi-rural-taskscapes-defence
-  - CLM-polanyi-1944-speenhamland-and-fictitious-commodities
-  - CLM-randall-1991-regional-structure-divergence
-  - CLM-randall-2006-enclosure-food-and-industrial-protest-continuum
-  - CLM-roberts-2017-contracting-makeshift-economy
-  - CLM-roberts-2017-rough-culture-and-lifecycle-poverty
-  - CLM-roberts-2017-rural-geography-and-terrain-friction
-  - CLM-roberts-2017-violent-rural-notts-vs-constitutional-myth
-  - CLM-scott-1985-everyday-resistance-and-covert-sabotage
-  - CLM-scott-1985-sedaka-combine-harvester-barriers
-  - CLM-scott-1998-legibility-high-modernism-and-standardization
-  - CLM-thompson-1975-black-act-customary-rights-and-enclosure
-  - CLM-tilly-1995-1826-powerloom-discipline-and-swing-arson-cycle
-  - CLM-tilly-1995-contentious-gatherings-catalog-methodology
-  - CLM-tilly-1995-repertoire-transformation-parochial-to-modular
-updated_at: "2026-12-01"
+- CLM-caprettini-voth-2020-threshing-machines-and-swing-riots
+- CLM-federici-2004-primitive-accumulation-enclosures-and-gender
+- CLM-hammond-1911-last-labourers-revolt-1830-swing
+- CLM-hammond-1911-parliamentary-enclosures-and-village-loss
+- CLM-hobsbawm-1952-efficacy-and-state-boundary
+- CLM-hobsbawm-1969-social-banditry-and-preindustrial-protest
+- CLM-hobsbawm-1998-peasant-politics-land-occupations-and-rules-of-violence
+- CLM-hobsbawm-rude-1969-appendix-i-ii-county-matrix
+- CLM-hobsbawm-rude-1969-east-anglian-precursors-and-regional-contagion
+- CLM-hobsbawm-rude-1969-pdf-kent-five-phases-lower-hardres-and-hired-machine-targeting
+- CLM-hobsbawm-rude-1969-speenhamland-and-village-artisan-vanguard
+- CLM-hobsbawm-rude-1969-swing-pattern-and-rural-machine-breaking
+- CLM-hobsbawm-rude-1969-swing-social-composition-and-repression
+- CLM-hobsbawm-rude-1969-threshing-machine-paradoxical-aftermath
+- CLM-jarrige-2016-colonial-and-gendered-global-machine-refusals
+- CLM-marx-1867-primitive-accumulation-and-bloody-legislation
+- CLM-navickas-2011-agricultural-machinery-and-rumour-panic
+- CLM-navickas-2011-incendiarism-ancillary-continuum
+- CLM-navickas-2011-moorland-topography-and-enclosure-reclamation
+- CLM-navickas-2011-semi-rural-taskscapes-defence
+- CLM-polanyi-1944-speenhamland-and-fictitious-commodities
+- CLM-randall-1991-regional-structure-divergence
+- CLM-randall-2006-enclosure-food-and-industrial-protest-continuum
+- CLM-roberts-2017-contracting-makeshift-economy
+- CLM-roberts-2017-rough-culture-and-lifecycle-poverty
+- CLM-roberts-2017-rural-geography-and-terrain-friction
+- CLM-roberts-2017-violent-rural-notts-vs-constitutional-myth
+- CLM-scott-1985-everyday-resistance-and-covert-sabotage
+- CLM-scott-1985-sedaka-combine-harvester-barriers
+- CLM-scott-1998-legibility-high-modernism-and-standardization
+- CLM-smelser-1959-family-economy-differentiation-151-lancashire-mills-and-self-actor-strikes
+- CLM-thompson-1975-black-act-customary-rights-and-enclosure
+- CLM-tilly-1995-1826-powerloom-discipline-and-swing-arson-cycle
+- CLM-tilly-1995-contentious-gatherings-catalog-methodology
+- CLM-tilly-1995-repertoire-transformation-parochial-to-modular
+updated_at: '2026-12-01'
 ---
+
 
 ## [T1] 核心问题定义
 争论焦点在于经典卢德运动究竟属于现代城市工业劳资冲突的先声，还是深植于半乡村“劳作景观”、圈地、济贫和家庭“权宜生计”变化与底层“粗糙文化”中的传统乡村暴力与空间保卫连续谱。
@@ -93,6 +95,8 @@ updated_at: "2026-12-01"
 | 爱德华时代农村社会史原点 / 议会圈地剥夺与 1830 斯温起义派 | J. L. Hammond & Barbara Hammond (1911), *The Village Labourer, 1760–1832* | 首度系统剖析 1760–1832 议会私法案按财产加权与圈地专员制度性剥夺如何摧毁公地及“乡村阶梯”、借 1795 斯平汉姆兰造就“普遍贫民化监狱”；将 1830“最后的劳工起义”（斯温暴动）定性为无议会代表雇农的“1789 陈情书”，以理性毁脱粒机保卫冬季打谷维生、全程未致当局一人死伤却遭格雷—墨尔本辉格内阁严酷流放绞刑 | `CLM-hammond-1911-parliamentary-enclosures-and-village-loss`, `CLM-hammond-1911-last-labourers-revolt-1830-swing` | 经济史修正派（Chambers/Mingay）批评其对圈地前乡村共同体略带田园色彩且高估圈地即时排斥人数；须与 Hobsbawm & Rudé（1969）及 Caprettini & Voth（2020）互校 |
 | 比较农村社会史 / “社会盗匪”前工业过渡与国家缺口派 | Eric J. Hobsbawm (1969/2000), *Bandits* | 界定农牧过渡社会中被国家定罪却嵌入农民道德宇宙（*ehrlich*）的“社会盗匪”（常态占比 ≤0.1%，严别掠民黑道 *unehrlich*）：本身属恢复旧秩序的保守自助而非现代组织，唯抵御颠覆性外力或汇入农民革命方成变革力量；2000 版吸纳 Anton Blok 批评，将其全面重嵌于国家强制力缺口与地方权力博弈框架 | `CLM-hobsbawm-1969-social-banditry-and-preindustrial-protest` | 17 世纪初后英格兰已无真实社会盗匪，须严守与 1811–1816 工业—半乡村工匠组织化毁机的社会形态分界 |
 | 经典马克思主义原典 / 原始积累与血腥立法派（`S级`） | Karl Marx (1867/1887), *Capital* Vol. I, Ch. 26–28 | 击破古典“节俭田园童话”，揭示英格兰借 15–16 世纪圈地劫掠教产、1688 盗窃国有地、18 世纪“法律本身沦为窃地工具”的议会圈地与苏格兰高地清扫领地强行制造“双重自由”无产者，并辅以血腥流浪法及五百年单向最高工资法与反结社法，直至“经济关系的无声强制”接替直接国家暴力 | `CLM-marx-1867-primitive-accumulation-and-bloody-legislation` | 侧重剥夺与暴力主线，须与 Federici（2004）性别“差异积累”及经济史学对圈地即时排斥幅度的区域计量校准并置 |
+
+| 结构功能主义 / 家庭经济分化与 1834 年 `151` 棉厂童工雇佣反转派（`A级`） | Neil J. Smelser (1959), *Social Change in the Industrial Revolution* | 早期走锭纺纱由男工自雇子女延续厂内父权；1820s–30s 长走锭机（1829/36/37 罢工加速自动走锭机）与动力织机将童工雇佣权转归厂主（1834 年 Stanway `151` 厂普查：纺纱部 18 岁以下男/女童由工人雇佣占 `88.7%` [`5,852/6,599`] 与 `86.1%` [`2,284/2,654`]，动力织机部由厂主雇佣反占 `60.5%` [`986/1,631`] 与 `69.1%` [`2,538/3,674`]），触发十小时运动 | `CLM-smelser-1959-family-economy-differentiation-151-lancashire-mills-and-self-actor-strikes` | 以家庭功能分化解释十小时运动，相对淡化剩余价值榨取与工资父权制（对比 Federici 2004） |
 
 ## [T3] 学术史演进脉络与待检验关键材料
 ### 1. 空间转向与“城乡二分”的瓦解

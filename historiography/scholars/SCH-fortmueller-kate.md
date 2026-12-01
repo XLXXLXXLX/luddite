@@ -23,3 +23,4 @@ updated_at: "2026-11-27"
 - **主要关联争鸣与论断**：`DEB-automation-productivity-bandwagon`、`DEB-luddism-to-neo-luddism-continuity`；`CLM-fortmueller-working-actors-precarity-and-2012-sag-aftra-merger`。
 - `CLM-fortmueller-2021-working-actors-extras-and-tech-precarity`
 - `CLM-sagaftra-2026-no-scan-replicas-dubbing-consent-and-synthetic-damages`
+  - `CLM-prindle-1988-fortmueller-2016-sag-two-party-democracy-and-2012-60pct-merger-ratification`

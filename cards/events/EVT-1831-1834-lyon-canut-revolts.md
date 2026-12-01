@@ -54,6 +54,9 @@ updated_at: '2026-11-30'
 | `THE-contentious-repertoire-and-wunc` | repertoire-shift | 1831–1834 剧目转向 | 由 1831 年互助会和平议价与自律罢工转向 1834 年共和派结社起义，对照英国斯皮塔菲尔德 1773 法案五十年和平。 | `CLM-tilly-1995-wilkes-spitalfields-and-popular-vengeance-mutations`, `CLM-tilly-1995-repertoire-transformation-parochial-to-modular` |
 | `THE-social-shaping-of-technology` | branching-tree-exemplar | 1800–1834 柔性技术路径 | 小作坊主借《工场回声报》筛选 31 项兼容分散生产的渐进专利，印证法式“分叉树”与沙普塔尔利基工业化路径。 | `CLM-jarrige-2016-artisanal-sensory-knowledge-and-branching-paths`, `CLM-horn-2006-chaptal-institutions-and-troyes-niche-path` |
 | `INS-british-army` | state-repression-contrast | 1811–1834 英法镇压对照 | 英国以 12,000 驻军弹压卢德，法国 1789–1821 因“自下而上的威胁”屡向毁机妥协，至 1834 七月王朝转为严酷军事镇压。 | `CLM-horn-2006-threat-from-below-and-machine-breaking-1789`, `CLM-acemoglu-gitmez-shadmehr-2026-automation-repression-complementarity` |
+| `EVT-1811-1816-luddite-risings` | `comparative-tariff-counterpart` | 1811–1834 | 里昂丝工起义以《里昂回声报》公开争取最低工价税则，与英格兰地下卢德的诺丁汉足价诉求形成跨海峡工匠互参 | `DEB-luddism-economic-vs-political`, `CLM-horn-2006-threat-from-below-and-machine-breaking-1789` |
+| `CON-collective-bargaining-by-riot` | `insurrectionary-tariff-escalation` | 1831-11 至 1834-04 | 1831 年包买商撕毁省长调停的最低工价表（tarif），迫使作坊主与徒工联手武装占领里昂市政厅 | `DEB-luddism-economic-vs-political`, `CLM-hobsbawm-1962-labouring-poor-three-paths-and-labour-movement` |
+| `CON-automation-repression-and-state-coercion` | `garrisoned-by-20000-troops` | 1831-12 至 1834-04 | 七月王朝先后调集苏尔特元帅 20,000 大军与 1834 年内政部长基佐重炮血洗里昂工人街区，废除协商工价并加速丝织外迁乡村 | `DEB-automation-productivity-bandwagon`, `CLM-acemoglu-gitmez-shadmehr-2026-automation-repression-complementarity` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 

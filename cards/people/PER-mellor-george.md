@@ -36,6 +36,9 @@ updated_at: "2026-11-27"
 | `CON-moral-economy` | `tested-boundary-of` | 1812-04 至 1813-01 | 社区道德法典赞许毁机并放逐告密者沃克，但对伏杀乡邻雇主霍斯福尔划出清晰道义红线 | `DEB-luddite-ideology-and-rhetoric`, `CLM-thompson-1963-mellor-rawfolds-horsfall-and-moral-consensus` |
 | `EVT-1811-1816-luddite-risings` | `key-figure-in` | 1812-02 至 1813-01 | 代表约克郡西区由高度纪律化产业毁机向反叛、夺枪与激进政治化跃迁的关键转折节点 | `DEB-luddism-economic-vs-political`, `CLM-thompson-1963-three-county-luddite-organizational-differentiation`, `CLM-qian-1988-luddism-craft-decline-and-reform-turn` |
 | `INS-home-office` | `pursued-by` | 1812-05 至 1813-01 | 内政部依托财政部司法处、越境律师劳埃德与驻军搜捕半年未果，终靠污点证人瓦解其团伙 | `DEB-luddism-economic-vs-political`, `CLM-hammond-1919-lancashire-yorkshire-magistrates-and-informer-system`, `CLM-thompson-1968-peel-oral-tradition-historiography` |
+| `PER-ludd-ned` | `invoked-eponymous-authority` | 1812-02 至 1812-04 | 以“卢德将军”西莱丁地方指挥官身份统合跨作坊修剪工分队并签发夜间警告 | `DEB-luddite-ideology-and-rhetoric`, `CLM-navickas-2005-general-ludd-mythology-and-regional-variation` |
+| `CON-task-scape` | `mobilized-pennine-moorlands` | 1812-02 至 1812-04 | 依托朗罗伊德桥修剪作坊、Dumb Steeple 集结地与奔宁荒原小径组织跨村夜袭网络 | `DEB-rural-vs-industrial-luddism`, `CLM-navickas-2011-moorland-topography-and-enclosure-reclamation` |
+| `CON-mass-petitioning-and-subscriptional-culture` | `drafted-york-castle-reform-petition` | 1812-10 至 1813-01 | 在约克城堡狱中与 38 名难友联署议会改革请愿书（`Radcliffe MSS 126`），展现工匠毁机与激进宪政交织 | `DEB-luddism-economic-vs-political`, `CLM-thompson-1968-peel-oral-tradition-historiography` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：梅勒是 1812 年哈德斯菲尔德剪绒工毁机与罗福尔兹夜袭的核心行动组织者、霍斯福尔遇刺案主谋，其在 1813 年 1 月约克特别法庭拒不招供并受绞的史实及狱中关注议会改革请愿书的档案证据均无争议。

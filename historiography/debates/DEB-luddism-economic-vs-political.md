@@ -2,164 +2,166 @@
 id: DEB-luddism-economic-vs-political
 type: debate
 title: 经典卢德运动本质之争：行会谈判/行业衰退 vs 准起义激进政治 vs 工业道德经济
-era: "1811-1817"
+era: 1811-1817
 core_cards:
-  - CON-luddism
-  - CON-machine-breaking
-  - CON-collective-bargaining-by-riot
-  - CON-moral-economy
-  - EVT-1811-1816-luddite-risings
-  - EVT-1812-rawfolds-mill
-  - EVT-1813-york-trials
-  - ORG-croppers-institution
-  - POL-1799-1800-combination-acts
-  - POL-1809-woollen-repeal-act
-  - POL-1812-frame-breaking-act
-  - INS-home-office
-  - INS-british-army
-  - PER-henson-gravener
-  - PER-maitland-thomas
-  - EVT-1831-1834-lyon-canut-revolts
-  - EVT-1842-plug-plot-general-strike
-  - CAS-1844-silesian-weavers-uprising
-  - POL-1814-statute-of-artificers-repeal
-  - PER-mellor-george
-  - PER-oliver-the-spy
-  - EVT-1802-wiltshire-shearmen-outrages
-  - THE-contentious-repertoire-and-wunc
-  - CON-tramping-artisan-and-labour-aristocracy
-  - CON-standard-of-living-debate
+- CON-luddism
+- CON-machine-breaking
+- CON-collective-bargaining-by-riot
+- CON-moral-economy
+- EVT-1811-1816-luddite-risings
+- EVT-1812-rawfolds-mill
+- EVT-1813-york-trials
+- ORG-croppers-institution
+- POL-1799-1800-combination-acts
+- POL-1809-woollen-repeal-act
+- POL-1812-frame-breaking-act
+- INS-home-office
+- INS-british-army
+- PER-henson-gravener
+- PER-maitland-thomas
+- EVT-1831-1834-lyon-canut-revolts
+- EVT-1842-plug-plot-general-strike
+- CAS-1844-silesian-weavers-uprising
+- POL-1814-statute-of-artificers-repeal
+- PER-mellor-george
+- PER-oliver-the-spy
+- EVT-1802-wiltshire-shearmen-outrages
+- THE-contentious-repertoire-and-wunc
+- CON-tramping-artisan-and-labour-aristocracy
+- CON-standard-of-living-debate
 coverage_status: multi-perspective
 perspectives_present:
-  - moral-economy-labor-history
-  - weberian-institutional
-  - marxist-labor-process
-  - contentious-politics
-  - quantitative-cliometric
-  - historical-comparative
-  - bourdieusian-field
-perspectives_missing:
-  - structural-functionalist
+- moral-economy-labor-history
+- weberian-institutional
+- marxist-labor-process
+- contentious-politics
+- quantitative-cliometric
+- historical-comparative
+- bourdieusian-field
+- structural-functionalist
+perspectives_missing: []
 linked_claims:
-  - CLM-acemoglu-gitmez-shadmehr-2026-democracy-erosion-and-coup
-  - CLM-anderson-1964-early-industrialization-aristocratic-hegemony
-  - CLM-anderson-1964-premature-proletariat-corporate-consciousness
-  - CLM-anderson-1987-thompson-debate-and-corporate-labour-limits
-  - CLM-apprentice-laws-1814-repeal-and-craft-petitioners
-  - CLM-bailey-1998-dumb-steeple-rawfolds-and-1813-york-frame-act-misappropriation
-  - CLM-bailey-1998-regional-luddism-repression-and-legacy
-  - CLM-binfield-2004-northwest-metonym-oblique-threats
-  - CLM-binfield-2004-textual-emendation-mr-smith-letter
-  - CLM-bohstedt-1983-community-politics-vs-moral-economy
-  - CLM-bohstedt-1983-from-riot-protocol-to-modern-politics
-  - CLM-bohstedt-1983-lancashire-weavers-and-1812-reprise
-  - CLM-bonnell-1983-artisans-vs-factory-workers-organization
-  - CLM-bonnell-1983-roots-artisan-factory-union-pioneers
-  - CLM-bonnell-1983-roots-autocracy-trade-unionism-to-radicalism
-  - CLM-bonnell-1983-state-repression-and-labor-radicalization
-  - CLM-calhoun-1982-critique-of-thompson-continuous-class-making
-  - CLM-calhoun-1982-populism-vs-class-politics-and-reformism
-  - CLM-calhoun-1982-reactionary-radicalism-and-community-foundations
-  - CLM-chabal-2026-prepolitical-enclave-and-biographical-verification
-  - CLM-combination-acts-1800-arbitration-and-prohibition
-  - CLM-combination-acts-1824-1825-repeal-and-reconstraint
-  - CLM-dinwiddy-1979-middle-ground-thompson-vs-thomis
-  - CLM-dinwiddy-1979-politicization-after-repression-and-orders-in-council
-  - CLM-efstathiou-thompson-agency-consciousness-and-blindspots
-  - CLM-engels-1845-machine-breaking-stage-to-labour-movements
-  - CLM-evans-2019-cphg-1956-crisis-and-standard-of-living-origins
-  - CLM-evans-chabal-hobsbawm-cpgb-historians-group-and-thompson-divergence
-  - CLM-frey-2019-guild-political-equilibrium-vs-british-fiscal-state
-  - CLM-hammond-1917-new-discipline-and-war-on-trade-unions
-  - CLM-hammond-1919-lancashire-yorkshire-magistrates-and-informer-system
-  - CLM-hammond-1919-luddism-spies-and-home-office-repression
-  - CLM-hammond-1919-skilled-artisans-machinery-and-wage-collapse
-  - CLM-hansard-1812-commons-lords-capital-punishment-debate
-  - CLM-hobsbawm-1952-collective-bargaining-by-riot
-  - CLM-hobsbawm-1952-two-types-machine-breaking
-  - CLM-hobsbawm-1959-prepolitical-mob-and-transition
-  - CLM-hobsbawm-1962-en-cotton-profit-squeeze-handloom-collapse-and-petty-bourgeois-sympathy
-  - CLM-hobsbawm-1962-enclosure-land-transformation-and-continental-lag
-  - CLM-hobsbawm-1962-labouring-poor-three-paths-and-labour-movement
-  - CLM-hobsbawm-1964-economic-fluctuations-and-social-movement-leaps
-  - CLM-hobsbawm-1964-fabian-technocracy-sdf-and-british-labour-traditions
-  - CLM-hobsbawm-1964-labour-aristocracy-1954-strata-and-wage-differentials
-  - CLM-hobsbawm-1968-corn-laws-and-high-farming
-  - CLM-hobsbawm-1973-british-radicalism-marx-and-lenin-labour-aristocracy
-  - CLM-hobsbawm-1975-world-of-labour-and-post-1848-integration
-  - CLM-hobsbawm-1984-artisan-labour-aristocracy-and-class-making
-  - CLM-hobsbawm-1984-custom-trade-unionism-and-workers-worlds
-  - CLM-hobsbawm-1987-mass-labour-parties-and-new-unionism
-  - CLM-hobsbawm-2002-autobiographical-framing-1956-and-historians-group
-  - CLM-hobsbawm-rude-1969-australian-transportation-and-moral-rehabilitation
-  - CLM-hobsbawm-scott-1984-political-shoemakers-and-mechanization
-  - CLM-horn-2006-threat-from-below-and-machine-breaking-1789
-  - CLM-jones-2006-mythmaking-carnival-subculture
-  - CLM-jones-2006-novelization-and-historiography
-  - CLM-joyce-1980-lancashire-factory-paternalism-and-deference
-  - CLM-joyce-1980-mechanization-and-post-1850-employer-hegemony
-  - CLM-katznelson-1986-critique-of-english-model-and-exceptionalism
-  - CLM-katznelson-1986-four-levels-of-class-formation
-  - CLM-katznelson-1986-state-regime-and-work-community-split
-  - CLM-marx-1844-silesian-weavers-and-account-books
-  - CLM-marx-1867-capitalist-use-of-machinery-vs-luddite-target
-  - CLM-mueller-2021-luddism-as-class-composition
-  - CLM-navickas-2009-1808-minimum-wage-crisis-and-ritual-subversion
-  - CLM-navickas-2009-lancashire-luddism-radical-overlap
-  - CLM-navickas-2009-lancashire-unions-and-combinations
-  - CLM-navickas-2009-loyalist-magistracy-orangeism-and-repression-geography
-  - CLM-orth-1991-1824-1825-repeal-and-recalibration
-  - CLM-orth-1991-combination-acts-procedural-scope
-  - CLM-orth-1991-common-law-conspiracy-vs-statutes
-  - CLM-orth-1991-revising-thompson-webbs-and-george
-  - CLM-peel-1880-plug-riots-continuity
-  - CLM-polanyi-1944-double-movement-and-social-protection
-  - CLM-qian-1988-1832-reform-crisis-and-chartist-threat-tactics
-  - CLM-qian-1988-british-industrial-revolution-and-peaceful-transition
-  - CLM-qian-1988-four-strata-working-class-and-artisan-leadership
-  - CLM-qian-1988-lcs-jury-buffer-and-underground-oscillation
-  - CLM-qian-1988-luddism-craft-decline-and-reform-turn
-  - CLM-randall-1991-brief-institution-and-1802-wiltshire-outrages
-  - CLM-randall-1991-pre-luddite-continuity
-  - CLM-randall-1995-selective-restraint-and-moral-economy
-  - CLM-randall-1995-state-shift-1809-defeat
-  - CLM-randall-1995-work-structure-and-community-tradition
-  - CLM-randall-2006-1790s-to-luddism-breakdown-of-paternalism
-  - CLM-reid-1979-plug-drawing-tactical-evolution
-  - CLM-reid-1979-stockport-manufacturers-and-chartist-divide
-  - CLM-rule-1986-early-trade-unions-and-luddism-synthesis
-  - CLM-smith-1776-corn-bounties-and-monopoly
-  - CLM-smith-1776-tacit-combinations-of-masters-vs-workmen
-  - CLM-stedman-jones-1983-critique-of-social-determinism-and-class-experience
-  - CLM-thomis-1970-decentralized-local-organization
-  - CLM-thomis-1970-historical-efficacy-and-class-realignment
-  - CLM-thomis-1970-law-order-and-suppression-limits
-  - CLM-thomis-1970-no-revolutionary-conspiracy
-  - CLM-thomis-1970-regional-fragmentation-war-crisis
-  - CLM-thomis-1970-trade-union-substitute-and-henson
-  - CLM-thompson-1963-class-as-historical-relationship
-  - CLM-thompson-1963-illegal-underground-oathing-tradition
-  - CLM-thompson-1963-oliver-spy-and-pentrich-provocation-controversy
-  - CLM-thompson-1963-quasi-insurrectionary-luddism
-  - CLM-thompson-1963-spies-archives-york-trials
-  - CLM-thompson-1963-three-county-luddite-organizational-differentiation
-  - CLM-thompson-1968-peel-oral-tradition-historiography
-  - CLM-tilly-1995-capitalist-proletarianization-and-fiscal-military-state
-  - CLM-tilly-1995-from-donkeying-to-demonstrating-and-citizenship
-  - CLM-tilly-1995-machine-breaking-structural-position
-  - CLM-tilly-1995-war-mobilization-parliamentarization-and-nonrevolution
-  - CLM-tilly-1995-wilkes-spitalfields-and-popular-vengeance-mutations
-  - CLM-tilly-2004-british-state-capacity-and-contention
-  - CLM-tilly-2004-contention-and-democracy-zh-trust-networks-and-swiss-british-comparison
-  - CLM-tilly-2004-sm-inventions-1768-1834-vs-direct-action
-  - CLM-tilly-2004-trust-networks-and-public-politics
-  - CLM-tna-1812-frame-breaking-rewards-and-local-evidence
-  - CLM-tna-ho42-luddite-primary-demands-and-surveillance
-  - CLM-uk-1812-statutes-c17-c104-c162-watch-oaths-and-arms-seizure
-  - CLM-woodcock-2021-platform-strikes-and-algorithmic-resistance
-  - CLM-woodcock-2026-social-composition-and-platform-inquiry
-updated_at: "2026-12-01"
+- CLM-acemoglu-gitmez-shadmehr-2026-democracy-erosion-and-coup
+- CLM-anderson-1964-early-industrialization-aristocratic-hegemony
+- CLM-anderson-1964-premature-proletariat-corporate-consciousness
+- CLM-anderson-1987-thompson-debate-and-corporate-labour-limits
+- CLM-apprentice-laws-1814-repeal-and-craft-petitioners
+- CLM-bailey-1998-dumb-steeple-rawfolds-and-1813-york-frame-act-misappropriation
+- CLM-bailey-1998-regional-luddism-repression-and-legacy
+- CLM-binfield-2004-northwest-metonym-oblique-threats
+- CLM-binfield-2004-textual-emendation-mr-smith-letter
+- CLM-bohstedt-1983-community-politics-vs-moral-economy
+- CLM-bohstedt-1983-from-riot-protocol-to-modern-politics
+- CLM-bohstedt-1983-lancashire-weavers-and-1812-reprise
+- CLM-bonnell-1983-artisans-vs-factory-workers-organization
+- CLM-bonnell-1983-roots-artisan-factory-union-pioneers
+- CLM-bonnell-1983-roots-autocracy-trade-unionism-to-radicalism
+- CLM-bonnell-1983-state-repression-and-labor-radicalization
+- CLM-calhoun-1982-critique-of-thompson-continuous-class-making
+- CLM-calhoun-1982-populism-vs-class-politics-and-reformism
+- CLM-calhoun-1982-reactionary-radicalism-and-community-foundations
+- CLM-chabal-2026-prepolitical-enclave-and-biographical-verification
+- CLM-combination-acts-1800-arbitration-and-prohibition
+- CLM-combination-acts-1824-1825-repeal-and-reconstraint
+- CLM-dinwiddy-1979-middle-ground-thompson-vs-thomis
+- CLM-dinwiddy-1979-politicization-after-repression-and-orders-in-council
+- CLM-efstathiou-thompson-agency-consciousness-and-blindspots
+- CLM-engels-1845-machine-breaking-stage-to-labour-movements
+- CLM-evans-2019-cphg-1956-crisis-and-standard-of-living-origins
+- CLM-evans-chabal-hobsbawm-cpgb-historians-group-and-thompson-divergence
+- CLM-frey-2019-guild-political-equilibrium-vs-british-fiscal-state
+- CLM-hammond-1917-new-discipline-and-war-on-trade-unions
+- CLM-hammond-1919-lancashire-yorkshire-magistrates-and-informer-system
+- CLM-hammond-1919-luddism-spies-and-home-office-repression
+- CLM-hammond-1919-skilled-artisans-machinery-and-wage-collapse
+- CLM-hansard-1812-commons-lords-capital-punishment-debate
+- CLM-hobsbawm-1952-collective-bargaining-by-riot
+- CLM-hobsbawm-1952-two-types-machine-breaking
+- CLM-hobsbawm-1959-prepolitical-mob-and-transition
+- CLM-hobsbawm-1962-en-cotton-profit-squeeze-handloom-collapse-and-petty-bourgeois-sympathy
+- CLM-hobsbawm-1962-enclosure-land-transformation-and-continental-lag
+- CLM-hobsbawm-1962-labouring-poor-three-paths-and-labour-movement
+- CLM-hobsbawm-1964-economic-fluctuations-and-social-movement-leaps
+- CLM-hobsbawm-1964-fabian-technocracy-sdf-and-british-labour-traditions
+- CLM-hobsbawm-1964-labour-aristocracy-1954-strata-and-wage-differentials
+- CLM-hobsbawm-1968-corn-laws-and-high-farming
+- CLM-hobsbawm-1973-british-radicalism-marx-and-lenin-labour-aristocracy
+- CLM-hobsbawm-1975-world-of-labour-and-post-1848-integration
+- CLM-hobsbawm-1984-artisan-labour-aristocracy-and-class-making
+- CLM-hobsbawm-1984-custom-trade-unionism-and-workers-worlds
+- CLM-hobsbawm-1987-mass-labour-parties-and-new-unionism
+- CLM-hobsbawm-2002-autobiographical-framing-1956-and-historians-group
+- CLM-hobsbawm-rude-1969-australian-transportation-and-moral-rehabilitation
+- CLM-hobsbawm-scott-1984-political-shoemakers-and-mechanization
+- CLM-horn-2006-threat-from-below-and-machine-breaking-1789
+- CLM-jones-2006-mythmaking-carnival-subculture
+- CLM-jones-2006-novelization-and-historiography
+- CLM-joyce-1980-lancashire-factory-paternalism-and-deference
+- CLM-joyce-1980-mechanization-and-post-1850-employer-hegemony
+- CLM-katznelson-1986-critique-of-english-model-and-exceptionalism
+- CLM-katznelson-1986-four-levels-of-class-formation
+- CLM-katznelson-1986-state-regime-and-work-community-split
+- CLM-marx-1844-silesian-weavers-and-account-books
+- CLM-marx-1867-capitalist-use-of-machinery-vs-luddite-target
+- CLM-mueller-2021-luddism-as-class-composition
+- CLM-navickas-2009-1808-minimum-wage-crisis-and-ritual-subversion
+- CLM-navickas-2009-lancashire-luddism-radical-overlap
+- CLM-navickas-2009-lancashire-unions-and-combinations
+- CLM-navickas-2009-loyalist-magistracy-orangeism-and-repression-geography
+- CLM-orth-1991-1824-1825-repeal-and-recalibration
+- CLM-orth-1991-combination-acts-procedural-scope
+- CLM-orth-1991-common-law-conspiracy-vs-statutes
+- CLM-orth-1991-revising-thompson-webbs-and-george
+- CLM-peel-1880-plug-riots-continuity
+- CLM-polanyi-1944-double-movement-and-social-protection
+- CLM-qian-1988-1832-reform-crisis-and-chartist-threat-tactics
+- CLM-qian-1988-british-industrial-revolution-and-peaceful-transition
+- CLM-qian-1988-four-strata-working-class-and-artisan-leadership
+- CLM-qian-1988-lcs-jury-buffer-and-underground-oscillation
+- CLM-qian-1988-luddism-craft-decline-and-reform-turn
+- CLM-randall-1991-brief-institution-and-1802-wiltshire-outrages
+- CLM-randall-1991-pre-luddite-continuity
+- CLM-randall-1995-selective-restraint-and-moral-economy
+- CLM-randall-1995-state-shift-1809-defeat
+- CLM-randall-1995-work-structure-and-community-tradition
+- CLM-randall-2006-1790s-to-luddism-breakdown-of-paternalism
+- CLM-reid-1979-plug-drawing-tactical-evolution
+- CLM-reid-1979-stockport-manufacturers-and-chartist-divide
+- CLM-rule-1986-early-trade-unions-and-luddism-synthesis
+- CLM-smelser-1959-seven-step-structural-differentiation-and-step2-luddite-disturbances
+- CLM-smith-1776-corn-bounties-and-monopoly
+- CLM-smith-1776-tacit-combinations-of-masters-vs-workmen
+- CLM-stedman-jones-1983-critique-of-social-determinism-and-class-experience
+- CLM-thomis-1970-decentralized-local-organization
+- CLM-thomis-1970-historical-efficacy-and-class-realignment
+- CLM-thomis-1970-law-order-and-suppression-limits
+- CLM-thomis-1970-no-revolutionary-conspiracy
+- CLM-thomis-1970-regional-fragmentation-war-crisis
+- CLM-thomis-1970-trade-union-substitute-and-henson
+- CLM-thompson-1963-class-as-historical-relationship
+- CLM-thompson-1963-illegal-underground-oathing-tradition
+- CLM-thompson-1963-oliver-spy-and-pentrich-provocation-controversy
+- CLM-thompson-1963-quasi-insurrectionary-luddism
+- CLM-thompson-1963-spies-archives-york-trials
+- CLM-thompson-1963-three-county-luddite-organizational-differentiation
+- CLM-thompson-1968-peel-oral-tradition-historiography
+- CLM-tilly-1995-capitalist-proletarianization-and-fiscal-military-state
+- CLM-tilly-1995-from-donkeying-to-demonstrating-and-citizenship
+- CLM-tilly-1995-machine-breaking-structural-position
+- CLM-tilly-1995-war-mobilization-parliamentarization-and-nonrevolution
+- CLM-tilly-1995-wilkes-spitalfields-and-popular-vengeance-mutations
+- CLM-tilly-2004-british-state-capacity-and-contention
+- CLM-tilly-2004-contention-and-democracy-zh-trust-networks-and-swiss-british-comparison
+- CLM-tilly-2004-sm-inventions-1768-1834-vs-direct-action
+- CLM-tilly-2004-trust-networks-and-public-politics
+- CLM-tna-1812-frame-breaking-rewards-and-local-evidence
+- CLM-tna-ho42-luddite-primary-demands-and-surveillance
+- CLM-uk-1812-statutes-c17-c104-c162-watch-oaths-and-arms-seizure
+- CLM-woodcock-2021-platform-strikes-and-algorithmic-resistance
+- CLM-woodcock-2026-social-composition-and-platform-inquiry
+updated_at: '2026-12-01'
 ---
+
 
 ## [T1] 核心问题定义
 争论焦点在于 1811–1817 年英国卢德运动究竟是受战争危机触发的分散工具性毁机与工会替代品，还是根植于家长制瓦解与地下宣誓传统的准起义激进政治，抑或跨越合法请愿与克制暴力的工业道德经济实践与阶级构成行动。
@@ -208,6 +210,8 @@ updated_at: "2026-12-01"
 | 英法双向比较工业史 / “自下而上的威胁”与国家强制悖论派（`A级`） | Jeff Horn (2006), *The Path Not Taken: French Industrialization in the Age of Revolution, 1750–1830* | 法国比英国早一代人（1780s）遭遇政治化“机器问题”；1789 大革命将毁机铸为“自下而上的威胁（*la menace d'en bas*）”，迫使法国国家妥协与企业家推迟英式机械化十余年；反衬出英国之所以能率先普及工厂制，恰因“奈德·卢德手头没有断头台”（英国工人叛乱而非革命）且汉诺威国家动用 155 座兵营、60+ 禁令与 12,000 驻军铁腕护厂 | `CLM-horn-2006-threat-from-below-and-machine-breaking-1789` | 沿袭 Manuel 低估了 1815–1850s 法国跨行业毁机的广度（须结合 Jarrige 2009/2016 校准） |
 | 形式化政治经济学 / 自动化、起义门槛与国家镇压互补派（`A级`） | Daron Acemoglu, Ali K. Gitmez & Mehdi Shadmehr (2026, NBER w35336), *Automation and Repression* | 以全局博弈起义模型形式化国家应对技术骚乱的三分法（事前限机 vs 再分配妥协 vs 铁腕镇压护厂），呼应韦斯帕芗/伊丽莎白一世拒机、1830 斯温暴动与汉诺威英国驻军护厂之体制跃迁，并证资本深化下高再分配民主制亦面临反民主政变风险 | `CLM-acemoglu-gitmez-shadmehr-2026-automation-repression-complementarity`, `CLM-acemoglu-gitmez-shadmehr-2026-democracy-erosion-and-coup` | 属抽象一般均衡—全局博弈模型，将文化道德经济与地方治安官分化压缩为起义协调参数，须与 Thompson / Randall / Navickas 微观档案互勘 |
 
+| 结构功能主义 / 帕森斯 AGIL 七步分化与“第 2 步失调症状”派（`A级`） | Neil J. Smelser (1959), *Social Change in the Industrial Revolution* | 将帕森斯 AGIL 与七步结构分化应用于 1770–1840 棉业，把卢德毁机、最低工资请愿与早期欧文合作社定性为角色分化张力下第 2 步“缺乏正当理由的消极情绪与不切实际愿望”失调症状（及危机期爆发性退行），由第 3 步军警治安官与卫斯理公会疏导 | `CLM-smelser-1959-seven-step-structural-differentiation-and-step2-luddite-disturbances` | 将工匠抗争病理化为情绪退行，成 Thompson 道德经济、Calhoun 反动激进主义与 Navickas 神话共构论批判靶标 |
+
 ## [T3] 学术史演进脉络与待检验关键材料
 ### 1. 学术史五阶段演进与理论坐标系重绘
 1. **一手内政部档案（`S级`）与早期辉格/费边正统（1808–1934）**：英国国家档案馆 `HO 40 / HO 42` 原始文书直接划出了争论的经验底线：一方面，`HO 40/1/1, pt.2 f.6`（1812-03-06 Linthwaite 精准毁 10 剪 1 刷机无杀伤）、`HO 42/119 f.135`（1812-01-25 悬赏通告迫使受害袜商刊表自证“足价”）与 `HO 42/120 f.3-4`（Clifton 错拿布匹次日送还）证实了卢德的选择性克制与足价道德经济准绳；另一方面，治安官 Robert Baker（1812-02-06）明言严密侦缉外地组织唆使却查无实据，而 `HO 42/95 f.375`（1808-05-30 Royton 合宪反战传单）更证实劳工内部早已存在合宪和平与直接行动的分化（`CLM-tna-ho42-luddite-primary-demands-and-surveillance`）。早期辉格与费边正统（Hammonds 1919 / Darvall 1934 / George 1927）据此倾向将卢德切割为纯经济骚动，将政治起义线索一概归咎密探挑唆。
@@ -232,4 +236,4 @@ updated_at: "2026-12-01"
 
 ### 2. 待补采与待检验关键材料
 - **一手档案与议会文献**：托马斯·梅特兰将军（General Thomas Maitland）1812 年战地报告全件、1806 年下院毛纺业调查委员会证词全录、1813 年 1 月约克特别巡回法庭（`EVT-1813-york-trials`）逐案庭审原录，以及更多 `HO 40 / HO 42` 1812 春夏北方密件；
-- **缺口视角文献**：待补采结构功能主义原典（Neil Smelser 1959，当前仅经 Calhoun 1982 与 Navickas 2005 间接收录对话）以补全最后一项视角缺口。
+- **八大理论视角 100% 满配闭环（Wave 31 已补齐 Neil J. Smelser 1959 结构功能主义原典）**：随着 `sources/monographs/smelser_1959_social_change_industrial_revolution/`（476 页全本）入库并精读建卡（`CLM-smelser-1959-seven-step-structural-differentiation-and-step2-luddite-disturbances`），本争鸣卡已实现八大史学与社会学视角（`perspectives_missing: []`）100% 原典覆盖。

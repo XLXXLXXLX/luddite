@@ -39,6 +39,9 @@ updated_at: "2026-11-30"
 | `THE-social-shaping-of-technology` | `technopolitical-instance` | 1966–1980 穆达绿色革命 | 单台约 20 万马元的西式联合收割机与高现代主义双季稻灌溉网在物理尺度与资本门槛上结构性偏向大农场主，与温纳“加州番茄收割机”同构 | `DEB-rural-vs-industrial-luddism`, `CLM-winner-1986-artifacts-have-politics-and-forms-of-life`, `CLM-scott-1998-legibility-high-modernism-and-standardization` |
 | `CAS-1844-silesian-weavers-uprising` | `typological-contrast` | 1844 对照 1976–1980 | 公开焚毁账簿与夜间匿名拆件并置，说明行动公开度受国家形态与劳动市场结构制约 | `DEB-rural-vs-industrial-luddism`, `CLM-marx-1844-silesian-weavers-and-account-books` |
 | `THE-task-displacement-and-reinstatement` | `analytical-bridge` | 1976–1980 | 收割任务被机器整体置换而村内未生成新的劳动密集任务，可作替代效应无复归的乡村样本；属本卡跨学科比附 | `DEB-automation-productivity-bandwagon`, `CLM-acemoglu-restrepo-2019-task-content-displacement-vs-reinstatement` |
+| `CON-collective-bargaining-by-riot` | `covert-sabotage-contrast` | 1976–1980 | 塞达卡贫农因机械化将其直接移出生产现场且面临跨村/泰国劳工替代，只能采取夜间油箱灌沙等隐蔽破坏而非公开暴动谈判 | `DEB-rural-vs-industrial-luddism`, `CLM-scott-1985-sedaka-combine-harvester-barriers` |
+| `POL-enclosure-acts` | `green-revolution-dispossession-parallel` | 1970–1980 | 穆达灌溉区联合收割机剥夺贫农割稻工资与妇女插秧、拾穗习惯权利，与 18 世纪英格兰议会圈地摧毁公地权宜生计结构同构 | `DEB-rural-vs-industrial-luddism`, `CLM-scott-1985-everyday-resistance-and-covert-sabotage` |
+| `CON-automation-repression-and-state-coercion` | `deterred-open-machine-breaking` | 1976–1980 | 威权治安法与警察逮捕威慑封堵了 1830 年斯温式白昼集体砸机，将抗争压缩至“隐藏文本”与乡邻共谋沉默 | `DEB-rural-vs-industrial-luddism`, `CLM-scott-1985-sedaka-combine-harvester-barriers` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：吉打稻区存在针对联合收割机的夜间破坏，烈度始终低于 1830 年代英格兰砸毁脱粒机的水平；据斯科特记录，1977 年塞达卡妇女插秧抵制在两个多星期后瓦解。
