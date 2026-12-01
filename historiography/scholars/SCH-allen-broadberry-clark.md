@@ -22,5 +22,5 @@ updated_at: "2026-11-30"
   - **四套分母严格隔离**：① BoE 全英拼接平均周薪（2015 年英镑计价：1750 年 `£43.32` → 1800 年战时粮价谷底 `£24.95` → 1811 年 `£33.47` → **1812 年《破坏织机法》年 CPI 暴涨 `+13.2%` 致实际周薪单年骤降 `-11.7%` 至 `£29.57`** → 1840 年 `£37.20` → **1850 年 `£50.19` 首次显著突破 1750 年基准**）；② Feinstein (1998) 全经济拉氏物价指数序列（1770s–1860s `+47%`）；③ Clark (2005) `46,000+` 条建筑工日薪与几何物价指数序列（1770s–1860s `+70%`，但 1750s–1800s 工匠指数反从 `57.8` 跌至 `54.3`，至 1820s `68.9` 才超 18 世纪中叶）；④ Broadberry et al. 产出法三部门 GDP（1800s–1830s 人均 GDP 年增仅 `0.42%`，1830s–1860s 首次破 1% 达 `1.17% p.a.`）。
   - **“勤勉革命”与三大背离机制**：Broadberry et al. 援引 Voth (1998/2001) 证明英格兰人均年工作天数从 **1760 年 `258` 天飙升至 1800 年 `333` 天、1830 年 `336` 天**（人均劳动供给 $+13.4\%$），叠加消费品相对涨价（$+9.2\%$），解释了为何 `1750s–1800s` 人均 GDP 增长 $+19.6\%$ 而实际日工资反跌 $-3.6\%$。
 - **挂载论断卡与关联节点**：
-  - 论断卡：`CLM-allen-clark-broadberry-boe-1750-1870-real-wages-and-industrious-revolution`
+  - 论断卡：`CLM-allen-clark-broadberry-boe-1750-1870-real-wages-and-industrious-revolution`, `CLM-clark-2007-cotton-18-to-1-5-manhours-14x-efficiency-and-0-33pct-aggregate-tfp`, `CLM-allen-2009-high-wage-cheap-energy-and-16-count-cotton-cost-35d-to-18-22d`
   - 关联节点：`CON-standard-of-living-debate`, `PER-ricardo-david`, `EVT-1811-1816-luddite-risings`, `EVT-1830-1832-captain-swing-riots`, `DEB-automation-productivity-bandwagon`

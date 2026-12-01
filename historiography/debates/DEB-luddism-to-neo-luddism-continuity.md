@@ -2,103 +2,106 @@
 id: DEB-luddism-to-neo-luddism-continuity
 type: debate
 title: 从经典卢德到新卢德主义之争：概念污名化、文化断裂 vs 生态纲领与劳动过程阶级连续谱
-era: "1811-2030"
+era: 1811-2030
 core_cards:
-  - CON-luddism
-  - CON-neo-luddism
-  - CON-machine-breaking
-  - CON-technological-determinism
-  - CON-deskilling-labor-process
-  - CON-algorithmic-management
-  - EVT-1811-1816-luddite-risings
-  - EVT-2023-hollywood-wga-sag-aftra-strikes
-  - EVT-2024-2026-us-data-center-backlash-and-moratoriums
-  - CAS-2022-2024-nairobi-ai-data-labor-and-moderation
-  - CAS-2025-2026-southaven-xai-turbines-and-tucson-project-blue
-  - POL-2024-eu-platform-work-directive
-  - POL-2025-2026-us-ai-moratorium-and-ratepayer-acts
-  - CON-ai-infrastructure-and-resource-extraction
-  - THE-social-shaping-of-technology
-  - PER-wiener-norbert
-  - THE-automate-vs-informate
-  - THE-contentious-repertoire-and-wunc
-  - CAS-2024-2026-open-source-ai-slop-revolt-and-policies
-  - ORG-tech-worker-coalition-and-unions
-  - EVT-2025-2026-agentic-coding-transition-and-junior-squeeze
+- CON-luddism
+- CON-neo-luddism
+- CON-machine-breaking
+- CON-technological-determinism
+- CON-deskilling-labor-process
+- CON-algorithmic-management
+- EVT-1811-1816-luddite-risings
+- EVT-2023-hollywood-wga-sag-aftra-strikes
+- EVT-2024-2026-us-data-center-backlash-and-moratoriums
+- CAS-2022-2024-nairobi-ai-data-labor-and-moderation
+- CAS-2025-2026-southaven-xai-turbines-and-tucson-project-blue
+- POL-2024-eu-platform-work-directive
+- POL-2025-2026-us-ai-moratorium-and-ratepayer-acts
+- CON-ai-infrastructure-and-resource-extraction
+- THE-social-shaping-of-technology
+- PER-wiener-norbert
+- THE-automate-vs-informate
+- THE-contentious-repertoire-and-wunc
+- CAS-2024-2026-open-source-ai-slop-revolt-and-policies
+- ORG-tech-worker-coalition-and-unions
+- EVT-2025-2026-agentic-coding-transition-and-junior-squeeze
 coverage_status: multi-perspective
 perspectives_present:
-  - sts-technopolitics
-  - marxist-labor-process
-  - neo-luddite-ecological
-  - historical-comparative
-  - weberian-institutional
-  - ethnographic-micro
-  - contentious-politics
+- sts-technopolitics
+- marxist-labor-process
+- neo-luddite-ecological
+- historical-comparative
+- weberian-institutional
+- ethnographic-micro
+- contentious-politics
+- bourdieusian-field
 perspectives_missing:
-  - bourdieusian-field
-  - structural-functionalist
+- structural-functionalist
 linked_claims:
-  - CLM-banks-2015-screenwriters-residuals-and-credit-arbitration
-  - CLM-banks-fisk-wga-foundations-credits-and-separated-rights
-  - CLM-bender-hanna-2025-workplace-deskilling-and-refusal-playbook
-  - CLM-butler-1863-darwin-among-the-machines-evolutionary-fear
-  - CLM-ca-ab701-cait-nairobi-india-2022-2025-warehouse-quotas-tech-actions-and-global-south-supply-chain
-  - CLM-cant-2019-workerist-inquiry-and-deliveroo-strike-repertoire
-  - CLM-crawford-2021-ai-classification-surveillance-and-state-power
-  - CLM-crawford-2021-training-data-capture-and-ekman-affect-myth
-  - CLM-donovan-2020-modern-luddites-as-prejudice-against-human-capital
-  - CLM-dsa-ej-2025-2026-public-power-xai-turbinelawsuit-and-labor-split
-  - CLM-eu-2024-human-oversight-and-automated-dismissal-ban
-  - CLM-fisk-2016-work-for-hire-nlra-employee-status-reversal
-  - CLM-fisk-wga-work-for-hire-governance-and-working-rules
-  - CLM-flynn-1917-iww-sabotage-and-industrial-efficiency-withdrawal
-  - CLM-fortmueller-2021-working-actors-extras-and-tech-precarity
-  - CLM-fortmueller-working-actors-precarity-and-2012-sag-aftra-merger
-  - CLM-hao-2025-hyperscale-compute-water-and-energy-extraction
-  - CLM-hobsbawm-1973-cities-insurrections-and-urban-spatial-technology
-  - CLM-hobsbawm-1984-london-labour-market-rituals-and-1970s-rank-and-file
-  - CLM-hobsbawm-1994-sorcerers-apprentices-technoscience-and-pre-marxian-socialism
-  - CLM-hobsbawm-2011-history-from-below-and-working-class-crisis
-  - CLM-jarrige-2016-governing-critique-and-technological-fatalism
-  - CLM-jarrige-2016-interwar-rationalization-and-postwar-technocritique
-  - CLM-jones-2006-luddite-to-neo-luddism-discontinuity
-  - CLM-jones-2006-sixties-two-countercultures-and-liquid-technology
-  - CLM-jones-2021-algorithmic-piecework-and-luddite-parallels
-  - CLM-klein-thompson-2025-clean-energy-buildout-and-ai-data-center-imperative
-  - CLM-mackenzie-wajcman-1999-social-shaping-of-design
-  - CLM-mcquillan-2022-statistical-violence-austerity-and-decomputing
-  - CLM-mcquillan-2022-workers-and-peoples-councils-vs-ai-ethics
-  - CLM-merchant-2023-generative-ai-and-new-luddite-repoliticization
-  - CLM-merchant-sadowski-2024-2025-democratic-tech-and-luddite-renaissance
-  - CLM-morris-1884-useful-work-machine-ethics-and-craft
-  - CLM-mueller-2021-high-tech-luddism-and-decelerationist-politics
-  - CLM-mueller-2021-marxist-productivism-vs-deceleration
-  - CLM-mumford-1934-eotechnic-paleotechnic-neotechnic-phases
-  - CLM-mumford-illich-berry-pynchon-joy-joerges-1964-2000-technics-conviviality-and-luddite-genealogy
-  - CLM-noble-1995-ideology-of-progress-and-luddite-stigmatization
-  - CLM-noble-1995-present-tense-luddism
-  - CLM-prindle-segrave-horne-sag-origins-democracy-and-cold-war
-  - CLM-roberts-2019-global-outsourcing-and-psychological-toll
-  - CLM-robins-webster-1999-cybernetic-capitalism-and-neo-luddite-critique
-  - CLM-rosenblat-2018-surge-pricing-ratings-and-driver-resistance
-  - CLM-sagaftra-2023-2026-primary-moa-replicas-synthetics-and-pensions
-  - CLM-sagaftra-2023-ai-replica-carveouts-and-background-rules
-  - CLM-sagaftra-2023-digital-replicas-and-consent-boundaries
-  - CLM-sagaftra-2023-wages-streaming-bonus-and-labor-package
-  - CLM-sale-1995-neo-luddite-manifesto-and-lessons
-  - CLM-sale-1995-technology-non-neutrality
-  - CLM-silver-2003-polanyi-vs-marx-type-labor-unrest
-  - CLM-svelch-sagaftra-2016-2025-video-game-strikes-and-voice-ai
-  - CLM-tilly-2004-social-movements-zh-wunc-1768-1834-and-digital-screening-dilemmas
-  - CLM-us-2025-2026-dual-ai-moratoriums-and-state-preemption
-  - CLM-wajcman-2004-mutual-shaping-gender-and-technology
-  - CLM-wga-2007-2008-new-media-strike-and-solidarity-networks
-  - CLM-wga-2023-2026-ai-guardrails-and-licensing-notice
-  - CLM-wga-2023-2026-primary-moa-ai-guardrails-and-licensing
-  - CLM-winner-1986-technological-somnambulism-and-mythinformation
-  - CLM-woodcock-2021-digital-workerism-and-class-composition
-updated_at: "2026-12-01"
+- CLM-banks-2015-screenwriters-residuals-and-credit-arbitration
+- CLM-banks-fisk-wga-foundations-credits-and-separated-rights
+- CLM-bender-hanna-2025-workplace-deskilling-and-refusal-playbook
+- CLM-bourdieu-2005-economic-field-eight-capitals-and-structural-devaluation-by-new-technique
+- CLM-butler-1863-darwin-among-the-machines-evolutionary-fear
+- CLM-ca-ab701-cait-nairobi-india-2022-2025-warehouse-quotas-tech-actions-and-global-south-supply-chain
+- CLM-cant-2019-workerist-inquiry-and-deliveroo-strike-repertoire
+- CLM-crawford-2021-ai-classification-surveillance-and-state-power
+- CLM-crawford-2021-training-data-capture-and-ekman-affect-myth
+- CLM-donovan-2020-modern-luddites-as-prejudice-against-human-capital
+- CLM-dorschel-2025-52-interviews-post-entrepreneurial-self-and-contradictory-tech-class-formation
+- CLM-dsa-ej-2025-2026-public-power-xai-turbinelawsuit-and-labor-split
+- CLM-eu-2024-human-oversight-and-automated-dismissal-ban
+- CLM-fisk-2016-work-for-hire-nlra-employee-status-reversal
+- CLM-fisk-wga-work-for-hire-governance-and-working-rules
+- CLM-flynn-1917-iww-sabotage-and-industrial-efficiency-withdrawal
+- CLM-fortmueller-2021-working-actors-extras-and-tech-precarity
+- CLM-fortmueller-working-actors-precarity-and-2012-sag-aftra-merger
+- CLM-hao-2025-hyperscale-compute-water-and-energy-extraction
+- CLM-hobsbawm-1973-cities-insurrections-and-urban-spatial-technology
+- CLM-hobsbawm-1984-london-labour-market-rituals-and-1970s-rank-and-file
+- CLM-hobsbawm-1994-sorcerers-apprentices-technoscience-and-pre-marxian-socialism
+- CLM-hobsbawm-2011-history-from-below-and-working-class-crisis
+- CLM-jarrige-2016-governing-critique-and-technological-fatalism
+- CLM-jarrige-2016-interwar-rationalization-and-postwar-technocritique
+- CLM-jones-2006-luddite-to-neo-luddism-discontinuity
+- CLM-jones-2006-sixties-two-countercultures-and-liquid-technology
+- CLM-jones-2021-algorithmic-piecework-and-luddite-parallels
+- CLM-klein-thompson-2025-clean-energy-buildout-and-ai-data-center-imperative
+- CLM-mackenzie-wajcman-1999-social-shaping-of-design
+- CLM-mcquillan-2022-statistical-violence-austerity-and-decomputing
+- CLM-mcquillan-2022-workers-and-peoples-councils-vs-ai-ethics
+- CLM-merchant-2023-generative-ai-and-new-luddite-repoliticization
+- CLM-merchant-sadowski-2024-2025-democratic-tech-and-luddite-renaissance
+- CLM-morris-1884-useful-work-machine-ethics-and-craft
+- CLM-mueller-2021-high-tech-luddism-and-decelerationist-politics
+- CLM-mueller-2021-marxist-productivism-vs-deceleration
+- CLM-mumford-1934-eotechnic-paleotechnic-neotechnic-phases
+- CLM-mumford-illich-berry-pynchon-joy-joerges-1964-2000-technics-conviviality-and-luddite-genealogy
+- CLM-noble-1995-ideology-of-progress-and-luddite-stigmatization
+- CLM-noble-1995-present-tense-luddism
+- CLM-prindle-segrave-horne-sag-origins-democracy-and-cold-war
+- CLM-roberts-2019-global-outsourcing-and-psychological-toll
+- CLM-robins-webster-1999-cybernetic-capitalism-and-neo-luddite-critique
+- CLM-rosenblat-2018-surge-pricing-ratings-and-driver-resistance
+- CLM-sagaftra-2023-2026-primary-moa-replicas-synthetics-and-pensions
+- CLM-sagaftra-2023-ai-replica-carveouts-and-background-rules
+- CLM-sagaftra-2023-digital-replicas-and-consent-boundaries
+- CLM-sagaftra-2023-wages-streaming-bonus-and-labor-package
+- CLM-sale-1995-neo-luddite-manifesto-and-lessons
+- CLM-sale-1995-technology-non-neutrality
+- CLM-silver-2003-polanyi-vs-marx-type-labor-unrest
+- CLM-svelch-sagaftra-2016-2025-video-game-strikes-and-voice-ai
+- CLM-tilly-2004-social-movements-zh-wunc-1768-1834-and-digital-screening-dilemmas
+- CLM-us-2025-2026-dual-ai-moratoriums-and-state-preemption
+- CLM-wajcman-2004-mutual-shaping-gender-and-technology
+- CLM-wga-2007-2008-new-media-strike-and-solidarity-networks
+- CLM-wga-2023-2026-ai-guardrails-and-licensing-notice
+- CLM-wga-2023-2026-primary-moa-ai-guardrails-and-licensing
+- CLM-winner-1986-technological-somnambulism-and-mythinformation
+- CLM-woodcock-2021-digital-workerism-and-class-composition
+updated_at: '2026-12-01'
 ---
+
 
 ## [T1] 核心问题定义
 争论焦点在于 1811–1817 年熟练工匠的集体劳资抗争与 1990 年代以降的“新卢德主义”及当代数字/AI 职场抵抗之间，究竟是经由文化误读与逆向构词形成的根本概念断裂，还是深生态反工业纲领与反抗资本实质吸纳的劳动过程连续谱。
@@ -139,6 +142,8 @@ updated_at: "2026-12-01"
 | 美国反数据中心暂停令、DSA 公有电力与工会路线分化档案群（`S级`/`B级`） | U.S. Congress S.4214 / H.R.9442, NY EO 62, NAACP v. xAI, DSA & NNU vs NABTU (2025–2026) | 区分 2025 参院 99:1 挫败“联邦禁州规制暂停”与 2026 进步派《AI 数据中心暂停法案》（S.4214 绑安全审批、防失业、零转嫁电费与社区否决权）及纽约 EO 62（50 MW+ 折中搁置）；基层由图森 7:0 停供水谈判、DSA 公有电力与 Southaven xAI 27 台燃气轮机诉讼推进，工会则裂变为 NNU/AAUP 背书暂停 vs NABTU 签项目劳工协议促建 | `CLM-us-2025-2026-dual-ai-moratoriums-and-state-preemption`, `CLM-dsa-ej-2025-2026-public-power-xai-turbinelawsuit-and-labor-split` | S.4214 尚处委员会待审，HELP 报告“9,700 万岗位”系 ChatGPT 模型打分而非普查；Southaven xAI 2026-10-30 裁定仅驳回移动源撤诉动议而非终局违法判决 |
 | 好莱坞百年工会化（WGA & SAG-AFTRA）与 AI/电子游戏集体谈判制度派（`S/A/B级`） | Banks (2015), Fisk (2016), Prindle (1988), Horne (2001), Segrave (2009), Fortmueller (2021), Švelch (2020), Ertan (2021), WGA/SAG-AFTRA 2023–2026 MOAs (`S级`) | 从 1933 年借“雇员从属性”证实 NLRA 谈判权并自设银幕署名私设产权、重播残值与分离权利，演进至 2007–08 新媒体数字动员、2012 SAG-AFTRA 包容合并、2016–25 游戏 IMA 声优反替代，及 2023/2026 `S级` MOA 中的作者身份排他、编制底线、第三方训练书面通知与协商（`Art. 72.G.2` / `Sec. 64.1.D`）与 `750%` 实时生成/合成分担机制 | `CLM-banks-fisk-wga-foundations-credits-and-separated-rights`, `CLM-fisk-wga-work-for-hire-governance-and-working-rules`, `CLM-wga-2007-2008-new-media-strike-and-solidarity-networks`, `CLM-wga-2023-2026-primary-moa-ai-guardrails-and-licensing`, `CLM-prindle-segrave-horne-sag-origins-democracy-and-cold-war`, `CLM-fortmueller-working-actors-precarity-and-2012-sag-aftra-merger`, `CLM-svelch-sagaftra-2016-2025-video-game-strikes-and-voice-ai`, `CLM-sagaftra-2023-2026-primary-moa-replicas-synthetics-and-pensions` | 严格隔离 `B级` 三折页宣传口径（如“禁止替代真人”）与 `S级` MOA 法条实际边界（10/15/20 日谈判窗、`2030-06-30` 日落失效、实时生成让渡罢工停用权、通知协商绝非全面禁训） |
 | 开源公地反 AI Slop 守门规约与科技/游戏白领工会谈判派（`S/A/B级`） | Gentoo/Zig/QEMU/Linux Kernel DCO/Ghostty (`S级`), Liu et al. (2026-11 `A级`), Krzywdzinski & Wotschack (2026-10 `A级`), NYT Tech Guild / Blizzard-CWA / Challenger (2026 `B级`) | 面对零边际成本 `AI slop` 将验证税转嫁开源维护者（2026-09 AI 缺陷报告达 `11.1%` 零提效、curl 停赏金），开源社区确立全面禁令（Gentoo/Zig/QEMU）与人类 DCO 法律全责制（Linux 内核/Ghostty）；企业端则爆发 NYT Tech Guild 起诉秘密 AI 绩效监控、暴雪近 1,900 人首约写入强制 AI 事前谈判权及德国企业委员会介入，对照春季“AI 洗白裁员”退潮（详参 `DEB-software-engineering-labor-process-and-ai-coding`） | `CLM-oss-policies-2024-2026-gentoo-zig-kernel-ghostty-dco-and-curl`, `CLM-liu-2026-copilot-or-culprit-ai-oss-bug-reporting-burden`, `CLM-cwa-challenger-wilmers-2026-tech-union-ai-bargaining-and-ai-washing`, `CLM-willison-ronacher-karpathy-2025-2026-agentic-loop-and-review-deviance` | 开源禁令/DCO 守护的是无偿公地注意力与可维护性而非反对计算技术本身；美国科技白领工会覆盖率仍低，CWA 战报属 `B级` 公报而非已公开全文 PDF 合同 |
+
+| 布尔迪厄经济场域与数字中产“矛盾阶级形成”派（`A级`） | Pierre Bourdieu (2005); Robert Dorschel (2025) | 主导企业凭金融与技术资本采用新技术，无需直接互动即可结构性贬值传统工匠与数字专业人员的技能资本（Bourdieu 2005）；当代美德科技劳工（`N=52`）虽以“后创业自我”与社会批判疏离科技寡头，但在迈向布尔迪厄“实现阶级”时仍受困于双刃编码与房贷物质锁定（Dorschel 2025） | （见 YAML `linked_claims`） | 揭示白领技术阶层内部张力，解释为何当代反 AI 抗争常呈现伦理批判高涨与激进罢工受限并存的双重面貌 |
 
 ## [T3] 学术史演进脉络与待检验关键材料
 ### 1. 两百年语义迁徙与当代多元交锋（Jones vs Sale vs Noble vs Mueller / Merchant / Donovan）

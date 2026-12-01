@@ -2,220 +2,226 @@
 id: DEB-automation-productivity-bandwagon
 type: debate
 title: 自动化、去技能化与“生产力大篷车”之争：李嘉图转向、早期棉纺工资与 AI 路径选择
-era: "1780-2030"
+era: 1780-2030
 core_cards:
-  - CON-technological-determinism
-  - CON-deskilling-labor-process
-  - CON-algorithmic-management
-  - CON-luddism
-  - CON-neo-luddism
-  - PER-ricardo-david
-  - LOC-lancashire
-  - LOC-west-riding
-  - THE-babbage-principle
-  - THE-social-shaping-of-technology
-  - THE-task-displacement-and-reinstatement
-  - POL-2024-eu-platform-work-directive
-  - POL-2025-2026-us-ai-moratorium-and-ratepayer-acts
-  - CON-ai-infrastructure-and-resource-extraction
-  - EVT-2024-2026-us-data-center-backlash-and-moratoriums
-  - ORG-mechanics-institutes
-  - PER-wiener-norbert
-  - THE-automate-vs-informate
-  - CON-software-routinization-and-structured-programming
-  - CON-vibe-coding-and-agentic-verification-tax
-  - CAS-2025-2026-enterprise-ai-mandates-and-tokenmaxxing
-  - EVT-2025-2026-agentic-coding-transition-and-junior-squeeze
-  - CON-standard-of-living-debate
-  - CON-tramping-artisan-and-labour-aristocracy
+- CON-technological-determinism
+- CON-deskilling-labor-process
+- CON-algorithmic-management
+- CON-luddism
+- CON-neo-luddism
+- PER-ricardo-david
+- LOC-lancashire
+- LOC-west-riding
+- THE-babbage-principle
+- THE-social-shaping-of-technology
+- THE-task-displacement-and-reinstatement
+- POL-2024-eu-platform-work-directive
+- POL-2025-2026-us-ai-moratorium-and-ratepayer-acts
+- CON-ai-infrastructure-and-resource-extraction
+- EVT-2024-2026-us-data-center-backlash-and-moratoriums
+- ORG-mechanics-institutes
+- PER-wiener-norbert
+- THE-automate-vs-informate
+- CON-software-routinization-and-structured-programming
+- CON-vibe-coding-and-agentic-verification-tax
+- CAS-2025-2026-enterprise-ai-mandates-and-tokenmaxxing
+- EVT-2025-2026-agentic-coding-transition-and-junior-squeeze
+- CON-standard-of-living-debate
+- CON-tramping-artisan-and-labour-aristocracy
 coverage_status: multi-perspective
 perspectives_present:
-  - quantitative-cliometric
-  - weberian-institutional
-  - marxist-labor-process
-  - moral-economy-labor-history
-  - sts-technopolitics
-  - historical-comparative
-  - neo-luddite-ecological
-  - ethnographic-micro
-  - structural-functionalist
-perspectives_missing:
-  - bourdieusian-field
+- quantitative-cliometric
+- weberian-institutional
+- marxist-labor-process
+- moral-economy-labor-history
+- sts-technopolitics
+- historical-comparative
+- neo-luddite-ecological
+- ethnographic-micro
+- structural-functionalist
+- bourdieusian-field
+perspectives_missing: []
 linked_claims:
-  - CLM-acemoglu-2024-ai-task-exposure-and-inequality-shift
-  - CLM-acemoglu-2024-hulten-theorem-modest-ai-tfp-gains
-  - CLM-acemoglu-gitmez-shadmehr-2026-automation-repression-complementarity
-  - CLM-acemoglu-gitmez-shadmehr-2026-long-run-convergence-to-repression
-  - CLM-acemoglu-johnson-2023-ai-illusion-and-machine-usefulness
-  - CLM-acemoglu-johnson-2023-casualties-of-progress-and-vision
-  - CLM-acemoglu-johnson-2023-countervailing-powers-shared-prosperity
-  - CLM-acemoglu-johnson-2023-redirecting-technology-agenda
-  - CLM-acemoglu-johnson-2024-endogenous-direction-ai-choice
-  - CLM-acemoglu-johnson-2024-productivity-bandwagon-critique
-  - CLM-acemoglu-johnson-2024-ricardo-thompson-synthesis
-  - CLM-acemoglu-restrepo-2019-historical-reinstatement-not-automatic
-  - CLM-acemoglu-restrepo-2019-so-so-technologies-and-labor-decline
-  - CLM-acemoglu-restrepo-2019-task-content-displacement-vs-reinstatement
-  - CLM-acemoglu-restrepo-2020-commuting-zones-exposure-and-displacement
-  - CLM-acemoglu-restrepo-2020-robots-employment-and-wage-effects
-  - CLM-acemoglu-restrepo-2022-automation-vs-sbte-empirical-decomposition
-  - CLM-acemoglu-restrepo-2022-task-displacement-wage-inequality
-  - CLM-acemoglu-restrepo-automation-wage-inequality-evidence
-  - CLM-acemoglu-restrepo-rent-dissipation-good-jobs
-  - CLM-allen-clark-broadberry-boe-1750-1870-real-wages-and-industrious-revolution
-  - CLM-anderson-1987-city-finance-vs-industrial-decline
-  - CLM-autor-2015-job-polarization-and-middle-skill-hollowing
-  - CLM-autor-2015-polanyi-paradox-and-complementarity
-  - CLM-autor-2024-ai-expertise-democratization-hypothesis
-  - CLM-autor-2024-middle-skill-restoration-vs-devaluation
-  - CLM-babbage-1832-babbage-principle-skill-cheapening
-  - CLM-babbage-1832-machinery-discipline-and-combinations
-  - CLM-benanav-2020-automation-discourse-vs-deindustrialization
-  - CLM-benanav-2020-underemployment-and-post-scarcity-critique
-  - CLM-bender-hanna-2025-ai-hype-doomerism-and-resource-drain
-  - CLM-berg-1980-machinery-export-repeal-and-handloom-commissions
-  - CLM-berg-1980-machinery-question-and-political-economy
-  - CLM-berg-1980-ricardo-babbage-ure-ideological-turn
-  - CLM-braverman-1974-babbage-principle-and-labor-cheapening
-  - CLM-braverman-1974-machinery-as-capital-control-tool
-  - CLM-braverman-1974-office-deskilling-and-skill-statistics-critique
-  - CLM-braverman-1974-separation-of-conception-and-execution
-  - CLM-brynjolfsson-2024-genai-skill-compression-novice-gains
-  - CLM-brynjolfsson-2024-tacit-knowledge-codification-and-turnover
-  - CLM-brynjolfsson-chandar-chen-2026-adp-june2026-19pct-youth-gap-and-hiring-freeze-channel
-  - CLM-burawoy-1979-critique-of-braverman-coercion-and-consent
-  - CLM-burawoy-1979-internal-labor-market-and-internal-state
-  - CLM-burawoy-1979-making-out-game-obscuring-and-securing-surplus
-  - CLM-burawoy-2004-zh-preface-allis-chalmers-closure-hegemonic-despotism-and-painting-socialism
-  - CLM-cant-2019-black-box-algorithmic-management-and-riders
-  - CLM-caprettini-voth-2020-alternative-employment-and-unrest-buffer
-  - CLM-chen-acemoglu-ilo-2023-2025-ai-capex-glut-hulten-ceiling-and-exposure-denominators
-  - CLM-chen-stratton-2026-structural-reallocation-and-long-run-scenarios
-  - CLM-chen-sun-xu-2020-2026-chinese-digital-control-and-machine-hegemony
-  - CLM-cowan-1983-domestic-industrialization-and-gendered-tech
-  - CLM-cowan-1983-more-work-for-mother-paradox
-  - CLM-crawford-2021-materiality-extraction-and-hidden-ai-labor
-  - CLM-davies-2024-cybernetic-variety-attenuation-and-management-blackbox
-  - CLM-delfanti-2021-augmented-despotism-and-chaotic-storage
-  - CLM-delfanti-2021-churn-regime-and-warehouse-worker-struggles
-  - CLM-doctorow-2025-reverse-centaur-and-accountability-sink
-  - CLM-donovan-2020-industrial-revolutions-friction-and-ripples
-  - CLM-donovan-2020-market-liberal-anti-prejudice-response
-  - CLM-dubal-2023-algorithmic-wage-discrimination-mechanism
-  - CLM-dubal-2023-breaking-wage-time-link-and-legal-remedy
-  - CLM-edwards-1979-technical-control-and-segmented-labor-markets
-  - CLM-edwards-1979-three-regimes-of-workplace-control
-  - CLM-endnotes-benanav-winant-2010-2024-surplus-population-stagnation-and-care-economy
-  - CLM-engels-1845-industrial-proletariat-and-machinery-displacement
-  - CLM-eu-2024-platform-directive-algorithmic-prohibitions
-  - CLM-eu-2026-1744-digital-omnibus-high-risk-delay-smes-and-aih-0401-agentic-ai
-  - CLM-federici-2004-social-reproduction-and-body-mechanization
-  - CLM-frey-2019-electrification-enabling-wave-vs-computer-reversal
-  - CLM-frey-2019-labor-replacing-vs-enabling-and-luddite-trap
-  - CLM-frey-2019-modern-middle-class-backlash-and-political-polarization
-  - CLM-gray-suri-2019-algorithmic-cruelty-and-worker-networks
-  - CLM-gray-suri-2019-automation-last-mile-and-ghost-work
-  - CLM-hao-2025-imperial-scale-and-global-south-data-labor
-  - CLM-hartwell-engerman-1975-optimist-rising-living-standards-and-immiseration-critique
-  - CLM-harvey-1982-fixed-capital-technological-dynamism-and-crisis
-  - CLM-harvey-1982-spatial-fix-and-uneven-geographical-development
-  - CLM-hobsbawm-1952-custom-wages-and-workload
-  - CLM-hobsbawm-1962-cotton-takeoff-and-early-industrial-crisis
-  - CLM-hobsbawm-1964-british-standard-of-living-pessimist-case
-  - CLM-hobsbawm-1964-gas-workers-strike-induced-mechanization-and-waterside-unions
-  - CLM-hobsbawm-1964-tramping-artisan-network-and-crisis-collapse
-  - CLM-hobsbawm-1968-human-results-standard-of-living-debate
-  - CLM-hobsbawm-1968-industrial-revolution-origins-and-cotton
-  - CLM-hobsbawm-1968-pioneer-lock-in-and-technological-conservatism
-  - CLM-hobsbawm-1975-mid-victorian-boom-and-global-industrial-capital
-  - CLM-hobsbawm-1975-standard-of-living-postscript-and-social-disruption
-  - CLM-hobsbawm-1987-second-industrial-revolution-and-scientific-management
-  - CLM-hobsbawm-1994-crisis-decades-deindustrialization-and-labor-decline
-  - CLM-hobsbawm-1994-golden-age-social-revolution-and-peasantry-death
-  - CLM-hobsbawm-1997-historians-vs-neoclassical-economists-and-progress
-  - CLM-hobsbawm-2011-marx-engels-industrial-capitalism-legacy
-  - CLM-horn-2006-chaptal-institutions-and-troyes-niche-path
-  - CLM-huws-2014-commodification-of-unpaid-and-creative-labor
-  - CLM-huws-2014-cybertariat-and-digital-taylorism
-  - CLM-ilo-2023-augmentation-exceeds-automation-exposure
-  - CLM-ilo-2023-clerical-gender-and-income-country-asymmetry
-  - CLM-jones-2021-fauxtomation-and-microwork-underclass
-  - CLM-klein-thompson-2025-abundance-agenda-and-veto-points-critique
-  - CLM-lafargue-1883-machinery-as-liberation-from-toil
-  - CLM-lafargue-1883-right-to-be-lazy-and-overwork-paradox
-  - CLM-mackenzie-1996-2004-certainty-trough-and-sociology-of-technical-proof
-  - CLM-mackenzie-wajcman-1999-economic-calculation-as-social-shaping
-  - CLM-mackenzie-wajcman-1999-technological-determinism-partial-truth
-  - CLM-marglin-1974-division-of-labor-and-putting-out-control
-  - CLM-marglin-1974-factory-system-discipline-over-efficiency
-  - CLM-marx-1847-division-of-labour-and-machinery-workshop
-  - CLM-marx-1867-critique-of-compensation-theory
-  - CLM-marx-1867-machinery-as-weapon-against-strikes-and-ure
-  - CLM-marx-engels-lenin-lukacs-zh-machinery-taylorism-and-reification
-  - CLM-merchant-2023-platform-algorithmic-control-analogy
-  - CLM-mill-1848-fixed-capital-conversion-and-labor-harm
-  - CLM-mill-1848-stationary-state-and-unlightened-toil
-  - CLM-montgomery-1979-scientific-management-and-control-struggles
-  - CLM-montgomery-1979-workers-control-and-stint-ethic
-  - CLM-mueller-2021-actually-existing-automation-and-control
-  - CLM-mumford-1934-mechanical-clock-and-cultural-preparation
-  - CLM-narayanan-kapoor-2024-content-moderation-limits-and-hype-pipeline
-  - CLM-narayanan-kapoor-2024-existential-risk-distraction-vs-institutional-regulation
-  - CLM-narayanan-kapoor-2024-predictive-ai-snake-oil-vs-generative-ai
-  - CLM-noble-1984-anti-determinism-and-social-choice-of-technology
-  - CLM-noble-1984-nc-vs-record-playback-road-not-taken
-  - CLM-noble-1984-shopfloor-struggle-and-ge-lynn-pilot
-  - CLM-noble-1984-wiener-cybernetics-and-reuther-warning
-  - CLM-noble-1995-political-choice-in-automation-design
-  - CLM-noble-1995-postwar-labor-subordination-and-union-paralysis
-  - CLM-panzieri-bologna-pasquinelli-2013-2024-workers-inquiry-technical-composition-and-general-intellect
-  - CLM-pasquinelli-2023-babbage-mental-labor-and-algorithm
-  - CLM-pasquinelli-2023-perceptron-and-automation-of-collective-labor
-  - CLM-pjm-dcw-2024-2026-capacity-cost-shift-and-project-blockages
-  - CLM-pollard-1965-early-industrial-management-origins
-  - CLM-pollard-1965-factory-discipline-and-labor-adaptation
-  - CLM-rabinbach-1990-european-science-of-work-vs-taylorism
-  - CLM-rabinbach-1990-human-motor-thermodynamics-and-fatigue
-  - CLM-randall-1991-superfine-broadcloth-displacement-and-gig-mill
-  - CLM-ricardo-1821-fixed-capital-conversion-and-luddite-vindication
-  - CLM-ricardo-1821-machinery-reduces-gross-produce-and-labor
-  - CLM-roberts-2019-commercial-content-moderation-hidden-labor
-  - CLM-robins-webster-1999-information-revolution-as-social-control
-  - CLM-rosenblat-2018-algorithmic-boss-and-information-asymmetry
-  - CLM-rule-1986-property-of-skill-and-craft-custom
-  - CLM-sale-1995-second-industrial-revolution
-  - CLM-scott-1998-metis-practical-knowledge-vs-techne
-  - CLM-shestakofsky-2024-valuation-lag-and-deferred-automation
-  - CLM-silver-2003-technological-spatial-fixes-and-labor-power
-  - CLM-smith-1776-division-of-labor-and-worker-torpor
-  - CLM-srnicek-2017-five-platform-types-and-data-extraction
-  - CLM-srnicek-2017-lean-platforms-and-post-1970s-stagnation
-  - CLM-taylor-1911-soldiering-and-conception-execution-split
-  - CLM-taylor-1911-time-study-and-shop-floor-knowledge-monopoly
-  - CLM-taylor-neale-1975-regional-five-class-disaggregation-and-wage-index-limits
-  - CLM-thompson-1963-handloom-weavers-crisis-not-mere-powerloom
-  - CLM-thompson-1991-time-work-discipline
-  - CLM-thompson-paul-1989-control-dimensions-and-consent
-  - CLM-thompson-paul-1989-core-labour-process-theory
-  - CLM-thompson-paul-1989-critique-of-unilinear-deskilling
-  - CLM-thompson-paul-1989-skill-social-construction-and-gender
-  - CLM-tna-1812-pro-machinery-broadsheet-and-war-blaming
-  - CLM-tna-ho40-1812-old-weaver-machinery-apologetics
-  - CLM-ure-1835-iron-man-self-acting-mule-against-unions
-  - CLM-ure-1835-vast-automaton-and-skill-substitution
-  - CLM-wajcman-2004-cyberfeminism-vs-materialist-labor
-  - CLM-wave23-eu-2026-1744-high-risk-postponement-and-grandfathering
-  - CLM-williams-shen-rip-2004-sst-edinburgh-school-utilitarian-critique-and-coevolution
-  - CLM-winner-1986-artifacts-have-politics-and-forms-of-life
-  - CLM-wood-2019-algorithmic-management-autonomy-paradox
-  - CLM-wood-2019-reputational-rating-and-global-gig-precarity
-  - CLM-zuboff-1988-automate-vs-informate-duality
-  - CLM-zuboff-1988-clerical-abstraction-and-cost-of-boredom
-  - CLM-zuboff-1988-concentric-authority-vs-hierarchical-defense
-  - CLM-zuboff-1988-information-panopticon-and-managerial-authority
-  - CLM-zuboff-1988-pulp-mills-action-centered-to-intellective-skill
-updated_at: "2026-12-01"
+- CLM-acemoglu-2024-ai-task-exposure-and-inequality-shift
+- CLM-acemoglu-2024-hulten-theorem-modest-ai-tfp-gains
+- CLM-acemoglu-gitmez-shadmehr-2026-automation-repression-complementarity
+- CLM-acemoglu-gitmez-shadmehr-2026-long-run-convergence-to-repression
+- CLM-acemoglu-johnson-2023-ai-illusion-and-machine-usefulness
+- CLM-acemoglu-johnson-2023-casualties-of-progress-and-vision
+- CLM-acemoglu-johnson-2023-countervailing-powers-shared-prosperity
+- CLM-acemoglu-johnson-2023-redirecting-technology-agenda
+- CLM-acemoglu-johnson-2024-endogenous-direction-ai-choice
+- CLM-acemoglu-johnson-2024-productivity-bandwagon-critique
+- CLM-acemoglu-johnson-2024-ricardo-thompson-synthesis
+- CLM-acemoglu-restrepo-2019-historical-reinstatement-not-automatic
+- CLM-acemoglu-restrepo-2019-so-so-technologies-and-labor-decline
+- CLM-acemoglu-restrepo-2019-task-content-displacement-vs-reinstatement
+- CLM-acemoglu-restrepo-2020-commuting-zones-exposure-and-displacement
+- CLM-acemoglu-restrepo-2020-robots-employment-and-wage-effects
+- CLM-acemoglu-restrepo-2022-automation-vs-sbte-empirical-decomposition
+- CLM-acemoglu-restrepo-2022-task-displacement-wage-inequality
+- CLM-acemoglu-restrepo-automation-wage-inequality-evidence
+- CLM-acemoglu-restrepo-rent-dissipation-good-jobs
+- CLM-allen-2009-high-wage-cheap-energy-and-16-count-cotton-cost-35d-to-18-22d
+- CLM-allen-clark-broadberry-boe-1750-1870-real-wages-and-industrious-revolution
+- CLM-anderson-1987-city-finance-vs-industrial-decline
+- CLM-autor-2015-job-polarization-and-middle-skill-hollowing
+- CLM-autor-2015-polanyi-paradox-and-complementarity
+- CLM-autor-2024-ai-expertise-democratization-hypothesis
+- CLM-autor-2024-middle-skill-restoration-vs-devaluation
+- CLM-babbage-1832-babbage-principle-skill-cheapening
+- CLM-babbage-1832-machinery-discipline-and-combinations
+- CLM-benanav-2020-automation-discourse-vs-deindustrialization
+- CLM-benanav-2020-underemployment-and-post-scarcity-critique
+- CLM-bender-hanna-2025-ai-hype-doomerism-and-resource-drain
+- CLM-berg-1980-machinery-export-repeal-and-handloom-commissions
+- CLM-berg-1980-machinery-question-and-political-economy
+- CLM-berg-1980-ricardo-babbage-ure-ideological-turn
+- CLM-bourdieu-2005-economic-field-eight-capitals-and-structural-devaluation-by-new-technique
+- CLM-braverman-1974-babbage-principle-and-labor-cheapening
+- CLM-braverman-1974-machinery-as-capital-control-tool
+- CLM-braverman-1974-office-deskilling-and-skill-statistics-critique
+- CLM-braverman-1974-separation-of-conception-and-execution
+- CLM-brynjolfsson-2024-genai-skill-compression-novice-gains
+- CLM-brynjolfsson-2024-tacit-knowledge-codification-and-turnover
+- CLM-brynjolfsson-chandar-chen-2026-adp-june2026-19pct-youth-gap-and-hiring-freeze-channel
+- CLM-burawoy-1979-critique-of-braverman-coercion-and-consent
+- CLM-burawoy-1979-internal-labor-market-and-internal-state
+- CLM-burawoy-1979-making-out-game-obscuring-and-securing-surplus
+- CLM-burawoy-2004-zh-preface-allis-chalmers-closure-hegemonic-despotism-and-painting-socialism
+- CLM-cant-2019-black-box-algorithmic-management-and-riders
+- CLM-caprettini-voth-2020-alternative-employment-and-unrest-buffer
+- CLM-chen-acemoglu-ilo-2023-2025-ai-capex-glut-hulten-ceiling-and-exposure-denominators
+- CLM-chen-stratton-2026-structural-reallocation-and-long-run-scenarios
+- CLM-chen-sun-xu-2020-2026-chinese-digital-control-and-machine-hegemony
+- CLM-clark-2007-cotton-18-to-1-5-manhours-14x-efficiency-and-0-33pct-aggregate-tfp
+- CLM-cowan-1983-domestic-industrialization-and-gendered-tech
+- CLM-cowan-1983-more-work-for-mother-paradox
+- CLM-crafts-1985-gradualist-gdp-revision-0-35pct-per-capita-and-1851-small-masters
+- CLM-crawford-2021-materiality-extraction-and-hidden-ai-labor
+- CLM-davies-2024-cybernetic-variety-attenuation-and-management-blackbox
+- CLM-delfanti-2021-augmented-despotism-and-chaotic-storage
+- CLM-delfanti-2021-churn-regime-and-warehouse-worker-struggles
+- CLM-doctorow-2025-reverse-centaur-and-accountability-sink
+- CLM-donovan-2020-industrial-revolutions-friction-and-ripples
+- CLM-donovan-2020-market-liberal-anti-prejudice-response
+- CLM-dubal-2023-algorithmic-wage-discrimination-mechanism
+- CLM-dubal-2023-breaking-wage-time-link-and-legal-remedy
+- CLM-edwards-1979-technical-control-and-segmented-labor-markets
+- CLM-edwards-1979-three-regimes-of-workplace-control
+- CLM-endnotes-benanav-winant-2010-2024-surplus-population-stagnation-and-care-economy
+- CLM-engels-1845-industrial-proletariat-and-machinery-displacement
+- CLM-eu-2024-platform-directive-algorithmic-prohibitions
+- CLM-eu-2026-1744-digital-omnibus-high-risk-delay-smes-and-aih-0401-agentic-ai
+- CLM-federici-2004-social-reproduction-and-body-mechanization
+- CLM-frey-2019-electrification-enabling-wave-vs-computer-reversal
+- CLM-frey-2019-labor-replacing-vs-enabling-and-luddite-trap
+- CLM-frey-2019-modern-middle-class-backlash-and-political-polarization
+- CLM-gray-suri-2019-algorithmic-cruelty-and-worker-networks
+- CLM-gray-suri-2019-automation-last-mile-and-ghost-work
+- CLM-hao-2025-imperial-scale-and-global-south-data-labor
+- CLM-hartwell-engerman-1975-optimist-rising-living-standards-and-immiseration-critique
+- CLM-harvey-1982-fixed-capital-technological-dynamism-and-crisis
+- CLM-harvey-1982-spatial-fix-and-uneven-geographical-development
+- CLM-hobsbawm-1952-custom-wages-and-workload
+- CLM-hobsbawm-1962-cotton-takeoff-and-early-industrial-crisis
+- CLM-hobsbawm-1964-british-standard-of-living-pessimist-case
+- CLM-hobsbawm-1964-gas-workers-strike-induced-mechanization-and-waterside-unions
+- CLM-hobsbawm-1964-tramping-artisan-network-and-crisis-collapse
+- CLM-hobsbawm-1968-human-results-standard-of-living-debate
+- CLM-hobsbawm-1968-industrial-revolution-origins-and-cotton
+- CLM-hobsbawm-1968-pioneer-lock-in-and-technological-conservatism
+- CLM-hobsbawm-1975-mid-victorian-boom-and-global-industrial-capital
+- CLM-hobsbawm-1975-standard-of-living-postscript-and-social-disruption
+- CLM-hobsbawm-1987-second-industrial-revolution-and-scientific-management
+- CLM-hobsbawm-1994-crisis-decades-deindustrialization-and-labor-decline
+- CLM-hobsbawm-1994-golden-age-social-revolution-and-peasantry-death
+- CLM-hobsbawm-1997-historians-vs-neoclassical-economists-and-progress
+- CLM-hobsbawm-2011-marx-engels-industrial-capitalism-legacy
+- CLM-horn-2006-chaptal-institutions-and-troyes-niche-path
+- CLM-huws-2014-commodification-of-unpaid-and-creative-labor
+- CLM-huws-2014-cybertariat-and-digital-taylorism
+- CLM-ilo-2023-augmentation-exceeds-automation-exposure
+- CLM-ilo-2023-clerical-gender-and-income-country-asymmetry
+- CLM-jones-2021-fauxtomation-and-microwork-underclass
+- CLM-klein-thompson-2025-abundance-agenda-and-veto-points-critique
+- CLM-lafargue-1883-machinery-as-liberation-from-toil
+- CLM-lafargue-1883-right-to-be-lazy-and-overwork-paradox
+- CLM-mackenzie-1996-2004-certainty-trough-and-sociology-of-technical-proof
+- CLM-mackenzie-wajcman-1999-economic-calculation-as-social-shaping
+- CLM-mackenzie-wajcman-1999-technological-determinism-partial-truth
+- CLM-marglin-1974-division-of-labor-and-putting-out-control
+- CLM-marglin-1974-factory-system-discipline-over-efficiency
+- CLM-marx-1847-division-of-labour-and-machinery-workshop
+- CLM-marx-1867-critique-of-compensation-theory
+- CLM-marx-1867-machinery-as-weapon-against-strikes-and-ure
+- CLM-marx-engels-lenin-lukacs-zh-machinery-taylorism-and-reification
+- CLM-merchant-2023-platform-algorithmic-control-analogy
+- CLM-mill-1848-fixed-capital-conversion-and-labor-harm
+- CLM-mill-1848-stationary-state-and-unlightened-toil
+- CLM-mokyr-1990-2009-macro-micro-inventions-patent-paradox-and-luddite-rent-seeking-defeat
+- CLM-montgomery-1979-scientific-management-and-control-struggles
+- CLM-montgomery-1979-workers-control-and-stint-ethic
+- CLM-mueller-2021-actually-existing-automation-and-control
+- CLM-mumford-1934-mechanical-clock-and-cultural-preparation
+- CLM-narayanan-kapoor-2024-content-moderation-limits-and-hype-pipeline
+- CLM-narayanan-kapoor-2024-existential-risk-distraction-vs-institutional-regulation
+- CLM-narayanan-kapoor-2024-predictive-ai-snake-oil-vs-generative-ai
+- CLM-noble-1984-anti-determinism-and-social-choice-of-technology
+- CLM-noble-1984-nc-vs-record-playback-road-not-taken
+- CLM-noble-1984-shopfloor-struggle-and-ge-lynn-pilot
+- CLM-noble-1984-wiener-cybernetics-and-reuther-warning
+- CLM-noble-1995-political-choice-in-automation-design
+- CLM-noble-1995-postwar-labor-subordination-and-union-paralysis
+- CLM-panzieri-bologna-pasquinelli-2013-2024-workers-inquiry-technical-composition-and-general-intellect
+- CLM-pasquinelli-2023-babbage-mental-labor-and-algorithm
+- CLM-pasquinelli-2023-perceptron-and-automation-of-collective-labor
+- CLM-pjm-dcw-2024-2026-capacity-cost-shift-and-project-blockages
+- CLM-pollard-1965-early-industrial-management-origins
+- CLM-pollard-1965-factory-discipline-and-labor-adaptation
+- CLM-rabinbach-1990-european-science-of-work-vs-taylorism
+- CLM-rabinbach-1990-human-motor-thermodynamics-and-fatigue
+- CLM-randall-1991-superfine-broadcloth-displacement-and-gig-mill
+- CLM-ricardo-1821-fixed-capital-conversion-and-luddite-vindication
+- CLM-ricardo-1821-machinery-reduces-gross-produce-and-labor
+- CLM-roberts-2019-commercial-content-moderation-hidden-labor
+- CLM-robins-webster-1999-information-revolution-as-social-control
+- CLM-rosenblat-2018-algorithmic-boss-and-information-asymmetry
+- CLM-rule-1986-property-of-skill-and-craft-custom
+- CLM-sale-1995-second-industrial-revolution
+- CLM-scott-1998-metis-practical-knowledge-vs-techne
+- CLM-shestakofsky-2024-valuation-lag-and-deferred-automation
+- CLM-silver-2003-technological-spatial-fixes-and-labor-power
+- CLM-smith-1776-division-of-labor-and-worker-torpor
+- CLM-srnicek-2017-five-platform-types-and-data-extraction
+- CLM-srnicek-2017-lean-platforms-and-post-1970s-stagnation
+- CLM-taylor-1911-soldiering-and-conception-execution-split
+- CLM-taylor-1911-time-study-and-shop-floor-knowledge-monopoly
+- CLM-taylor-neale-1975-regional-five-class-disaggregation-and-wage-index-limits
+- CLM-thompson-1963-handloom-weavers-crisis-not-mere-powerloom
+- CLM-thompson-1991-time-work-discipline
+- CLM-thompson-paul-1989-control-dimensions-and-consent
+- CLM-thompson-paul-1989-core-labour-process-theory
+- CLM-thompson-paul-1989-critique-of-unilinear-deskilling
+- CLM-thompson-paul-1989-skill-social-construction-and-gender
+- CLM-tna-1812-pro-machinery-broadsheet-and-war-blaming
+- CLM-tna-ho40-1812-old-weaver-machinery-apologetics
+- CLM-ure-1835-iron-man-self-acting-mule-against-unions
+- CLM-ure-1835-vast-automaton-and-skill-substitution
+- CLM-wajcman-2004-cyberfeminism-vs-materialist-labor
+- CLM-wave23-eu-2026-1744-high-risk-postponement-and-grandfathering
+- CLM-williams-shen-rip-2004-sst-edinburgh-school-utilitarian-critique-and-coevolution
+- CLM-winner-1986-artifacts-have-politics-and-forms-of-life
+- CLM-wood-2019-algorithmic-management-autonomy-paradox
+- CLM-wood-2019-reputational-rating-and-global-gig-precarity
+- CLM-zuboff-1988-automate-vs-informate-duality
+- CLM-zuboff-1988-clerical-abstraction-and-cost-of-boredom
+- CLM-zuboff-1988-concentric-authority-vs-hierarchical-defense
+- CLM-zuboff-1988-information-panopticon-and-managerial-authority
+- CLM-zuboff-1988-pulp-mills-action-centered-to-intellective-skill
+updated_at: '2026-12-01'
 ---
+
 
 ## [T1] 核心问题定义
 争论焦点在于自动化与总生产率提升是否自动带来更高工资与共同繁荣（“生产力大篷车”），早期工业革命棉纺业工资崩跌由技术替代抑或制度去权主导，以及 AI 时代应通过定向创新改良抑或阶级减速主义应对算法替代与监控。
@@ -287,7 +293,8 @@ updated_at: "2026-12-01"
 | 经典马克思主义原典 / 自动补偿论逐条证伪派（`S级`） | Karl Marx (1867/1887), *Capital* Vol. I, Ch. 15 §6 | 系统驳斥老密尔/西尼尔/约翰·密尔“自动补偿理论”：可变资本被永久“锁定”为不变资本而非“游离”，失业因购买力萎缩传染未机械化部门；造机业用工恒少于被替人工，1861 英国普查证五大新工业仅雇 9.4 万人，而家仆（1,208,648）反超纺织+矿工之和（`1,208,442`） | `CLM-marx-1867-critique-of-compensation-theory` | 侧重资本有机构成提高与短期/中期排挤机制，对 20 世纪后期非制造业新任务创造需结合现代任务模型对照 |
 | 科学管理原典 / 怠工诊断与秒表垄断车间知识派（`S级`） | Frederick Winslow Taylor (1911), *The Principles of Scientific Management* | 区分“自然怠工”与旧计件制下理性自保的“系统怠工”，倡构想（计划室）与执行（车间）彻底分离；借五步秒表研究、八位职能工长与计算尺收编工匠口传技艺，在严苛筛选（淘汰率达 7/8 至 71%）下创 2×–9× 产出跃升，同时警告秒表“棍棒化”风险 | `CLM-taylor-1911-soldiering-and-conception-execution-split`, `CLM-taylor-1911-time-study-and-shop-floor-knowledge-monopoly` | 系资方工程化管理原典，布雷弗曼（1974）与蒙哥马利（1979）揭其“单件增产+工资未同比例上升”实质为去技能与剥夺车间控制权 |
 | 2023–2024 生成式 AI 宏观上限、技能压缩与全球暴露分化派（`A级`） | Daron Acemoglu (2024 NBER w32487); Brynjolfsson–Li–Raymond (2024 v2); David H. Autor (2024); ILO WP 96 (Gmyrek et al. 2023) | Acemoglu 依 Hulten 定理与 4.6% 可盈利任务锁死 10 年美国 TFP 上限 ≤0.66%（含难学任务 ≤0.53%）、组间不平等微升与资本份额 +0.31 pp；Brynjolfsson 等（5,172 客服准实验）证 GenAI 提效 15.2%（Q1 新手 +36%）且借默会知识编码化产生“技能压缩”却微损顶尖者质量并存无弹性需求减工时 12% 风险；Autor 提 AI 为“反转技术”或可借职业认证民主化中产专业知识但非自动；ILO WP 96 证全球增强暴露（10.4%–13.5%）高于自动化（0.4%–5.5%），文职高/中暴露 82%、高收入国与女性（7.8%–7.9% vs 2.9%）暴露高度不对称 | `CLM-acemoglu-2024-hulten-theorem-modest-ai-tfp-gains`, `CLM-acemoglu-2024-ai-task-exposure-and-inequality-shift`, `CLM-brynjolfsson-2024-genai-skill-compression-novice-gains`, `CLM-brynjolfsson-2024-tacit-knowledge-codification-and-turnover`, `CLM-autor-2024-ai-expertise-democratization-hypothesis`, `CLM-autor-2024-middle-skill-restoration-vs-devaluation`, `CLM-ilo-2023-augmentation-exceeds-automation-exposure`, `CLM-ilo-2023-clerical-gender-and-income-country-asymmetry` | 四组文献覆盖早期 LLM 部署窗口，口径不可混算（如 Brynjolfsson 2023 初稿 14% vs 2024 v2 15.2%，ILO 2023 与 2025 ILO–NASK 梯度严禁跨口径相减） |
-| 新经济史渐进论（背景靶子，待补采原典） | Nicholas Crafts, Joel Mokyr, Gregory Clark 等 | 相关经济史研究对工业化初期的总量增速和长期实际工资序列给出不同估计，需分别归属；Clark 序列估算 1770–1833 全社会实际工资涨幅可达 40%（但仍承认 1810s 末前基本停滞） | （当前经由 Randall 1995 与 Acemoglu & Johnson 2024 脚注 40 引用对照，原典待补采） | 易以长时段均值与总生产率增长掩盖 1806–1820 核心行业数十年跨代贫困、计件延工时（每小时跌幅更深）与城市公共卫生恶化 |
+| 新经济史渐进论、高工资诱致创新与工业启蒙原典派（`A级`） | N. F. R. Crafts (1985); Robert C. Allen (2009); Joel Mokyr (1990, 2009); Gregory Clark (2007) | Crafts 纠偏棉业权重（工业增加值占比 `2.6%→22.4%`）将 1780–1801 与 1801–31 人均产值年增速下修至 `0.35%` 与 `0.52%`，并证 1851 年 `83.9%` 雇主雇工 `<=5` 人；Allen 证高工资—廉价煤炭诱致省力发明并将 16 支棉纱成本从 `35.00d.` 压至 `18.22d./lb`；Mokyr 提宏/微观发明间断平衡、揭 `383` 大发明家 `<40%` 申专利并指英国国家动用军队粉碎卢德“分配联盟”；Clark 证棉布效率升 `14 倍`（`18→1.5 工时/磅`）、大厂利润率仅 `6%–12%` 而全经济 TFP 年增仅 `0.33%` | （见 YAML `linked_claims`） | 长时段消费者剩余与总量平滑易掩盖 1790–1840“恩格斯停顿”期间手织工/剪绒工跨代沉没成本及年工时从 258 天拉长至 336 天的“勤勉革命”代价 |
+| 布尔迪厄经济场域人类学 / 八种资本与新技术非互动结构贬值派（`A级`） | Pierre Bourdieu (2005 [2000]), *The Social Structures of the Economy* | 批驳新古典“非嵌入”抽象与人力资本论，提出企业凭金融、文化、技术（省力诀窍与研发潜力）、法律、组织、商业、社会与象征八种资本构建场域力场；主导企业一旦采用新技术（new technique），无需面对面互动即可扭曲场域空间、抬高准入门槛并结构性贬值小生产者与工匠的技能资本收益率 | （见 YAML `linked_claims`） | 聚焦场域资本结构与象征支配，对宏观全要素生产率核算须与计量经济史（Crafts / Allen / Acemoglu）并置 |
 | AI 劳动社会史 / “主人的眼睛”与心智分工空间计算派（`A级`） | Matteo Pasquinelli (2023), *The Eye of the Master: A Social History of Artificial Intelligence* | 证伪神经生物模仿论与自主 AGI 幻想：算法与神经网络（从普罗尼三层对数表工场、巴贝奇差分/分析机、马克思自动机到罗森布拉特 Mark I 感知机）在其内部数学结构上即是对集体社会劳动分工与管理监督层级（“主人的眼睛”）的空间编码与盲目自动化 | `CLM-pasquinelli-2023-babbage-mental-labor-and-algorithm`, `CLM-pasquinelli-2023-perceptron-and-automation-of-collective-labor` | 偏重计算思想史与劳动哲学谱系重构（书内个别计算机史细节存混述已校勘），未直接开展当代企业工资计量估计 |
 | 比较制度工业史 / 沙普塔尔公共赋能与利基工业化派（`A级`） | Jeff Horn (2006), *The Path Not Taken* (Ch. 9) | 证明脱离英式自由放任+重兵压薪模板仍可实现长期人均追赶（法国 1815–1914 人均年增 1.4%）：特鲁瓦依托商会、工人数学夜校与贴现银行催生三代工匠圆机发明（1846 年占全法棉针织 1/3），但工人发明家遭盗版赤贫且 1848 罗米伊仍毁 120 台圆机 | `CLM-horn-2006-chaptal-institutions-and-troyes-niche-path` | 利基工业化依赖关税保护与分散市场，无法简单移植至高度标准化的当代全球数字垄断部门 |
 | 供给侧“丰裕议程” / 反否决点与绿电算力同步扩建派（`B级`显式对立纲领） | Ezra Klein & Derek Thompson (2025), *Abundance* | 诊断当代美国深陷“被选择的稀缺”：民主党继承 1970s 纳德式“对抗式法制主义”与叠加过多社会条件的“什锦百吉饼自由主义”（如 CHIPS 法案托育/PLA 与通行工资），制造否决点阻滞 95% 风光储并网；反对去增长与禁建 AI 数据中心，主张效仿曲速行动打通审批在本土同步扩建绿电与算力 | `CLM-klein-thompson-2025-abundance-agenda-and-veto-points-critique`, `CLM-klein-thompson-2025-clean-energy-buildout-and-ai-data-center-imperative` | 属 `B级` 政治纲领专著；将劳工保护与社区环评并入“程序负担”，直接采信 Aschenbrenner 超级智能安全化叙事而未验 AI 生产率上限，亦未解居民先行垫付容量电费之困 |
@@ -348,5 +355,5 @@ updated_at: "2026-12-01"
     - **Frey 长波深化与当代 AI 审核失灵/科研复现危机/四环炒作流水线（Frey 2019 / Crawford 2021 / Bender & Hanna 2025 / Narayanan & Kapoor 2024）**：Frey（2019 Chs. 3–6, 8–9, 12）以英国 `1663–1750` 省工专利仅 `2%`（1750–1800 翻两番）、`1929` 年美国工厂电机提供机械动力的 `80%`、高危重体力职业就业份额 `63.1%→9.0%` 与 `1979` 后生产率增速为时薪 `8` 倍、劳动份额 `64%→58%` 补全长时段对比，并明文限定 Frey & Osborne `47%`（`<$20/h` `83%` vs `>$40/h` `4%`）为技术可自动化潜能而非失业预测（`CLM-frey-2019-guild-political-equilibrium-vs-british-fiscal-state`, `CLM-frey-2019-electrification-enabling-wave-vs-computer-reversal`）。反观当代 AI 生产力神话，Crawford（2021）以 `$170` 亿情感识别市场与 TSA SPOT（累计约 `$9` 亿，效度证据不足） 揭示“理论迁就工具”的伪科学商业链（`CLM-crawford-2021-training-data-capture-and-ekman-affect-myth`）；Bender & Hanna（2025）与 Narayanan & Kapoor（2024）合力拆解“企业—学界—媒体—批判式炒作”四环流水线：Meta Galactica 3 天下架、材料学家复核 DeepMind 部分晶体候选并质疑其用途、CNET `77` 篇 AI 文 `41` 篇出错、选定会议审稿估计 `6.5%–16.9%` 含 LLM 生成或大幅改写文本、Wiley 关停 `19` 刊、Gundersen & Kjensmo 抽 `400` 篇，纳入 `325` 篇实证论文，无一记录全部复现变量、Epic 败血症模型独立验证 AUROC `0.63` 及社媒推荐算法可放大审核漏过的内容（缅甸 `1–5` 名缅语审核员、中东 `77%` 误删、Content ID 约 `$20` 亿虚假申诉），彻底打破“自动化/AI 天然提效”单线假设（`CLM-bender-hanna-2025-training-data-theft-and-science-hype`, `CLM-narayanan-kapoor-2024-content-moderation-limits-and-hype-pipeline`）。
 
 ### 2. 待补采与待检验关键材料
-- **一手与计量源头**：补采新经济史渐进论（Crafts / Mokyr / Clark）原典，以及 2025–2026 年生成式 LLM（含 ILO–NASK 2025 后续口径）对高学历白领租金岗位与波兰尼悖论认知边界的持续追踪研究；
+- **十大理论视角 100% 满配闭环（Wave 32 已补齐 Crafts 1985 / Mokyr 1990 & 2009 / Clark 2007 / Allen 2009 / Bourdieu 2005 全本原典）**：随着新经济史四大经典与布尔迪厄《经济的社会结构》入库建卡，本争鸣卡已实现十大理论传统（`perspectives_missing: []`）100% 原典闭环；后续重点追踪 2026–2027 年生成式 AI 对白领租金岗位的纵向面板效应；
 - **统计口径核对**：持续更新 `DATA-*` 定量微序列，并置 Allen（2007）、Feinstein（1998）、Clark（2005/2010）早期平减口径，以及 1960 年 ILWU M&M 协议下西海岸码头工资、工伤赔偿案件与班组定员的原始统计核验。

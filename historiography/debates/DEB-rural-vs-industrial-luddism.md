@@ -28,9 +28,10 @@ perspectives_present:
 - historical-comparative
 - marxist-labor-process
 - structural-functionalist
-perspectives_missing:
 - bourdieusian-field
+perspectives_missing: []
 linked_claims:
+- CLM-bourdieu-2005-economic-field-eight-capitals-and-structural-devaluation-by-new-technique
 - CLM-caprettini-voth-2020-threshing-machines-and-swing-riots
 - CLM-federici-2004-primitive-accumulation-enclosures-and-gender
 - CLM-hammond-1911-last-labourers-revolt-1830-swing
@@ -68,6 +69,7 @@ linked_claims:
 - CLM-tilly-1995-repertoire-transformation-parochial-to-modular
 updated_at: '2026-12-01'
 ---
+
 
 
 ## [T1] 核心问题定义

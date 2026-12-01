@@ -24,11 +24,11 @@ perspectives_present:
 - ethnographic-micro
 - historical-comparative
 - contentious-politics
+- bourdieusian-field
 perspectives_missing:
 - moral-economy-labor-history
 - neo-luddite-ecological
 - structural-functionalist
-- bourdieusian-field
 linked_claims:
 - CLM-ajunwa-2023-automated-hiring-platforms-and-algorithmic-discrimination
 - CLM-ajunwa-2023-workplace-bossware-and-worker-data-expropriation
@@ -37,6 +37,7 @@ linked_claims:
 - CLM-amrute-2016-racialized-cognitive-labor-and-visa-precarity
 - CLM-becker-metr-2025-experienced-oss-slowdown-and-perception-inversion
 - CLM-becker-metr-2025-rct-19pct-slowdown-vs-24pct-forecast-and-143hr-screen-recording
+- CLM-bourdieu-2005-economic-field-eight-capitals-and-structural-devaluation-by-new-technique
 - CLM-brooks-1995-brooks-law-conceptual-integrity-and-no-silver-bullet
 - CLM-brooks-1995-forsgren-2018-accidental-under-half-90pct-threshold-and-queue-utilization-infinity
 - CLM-brynjolfsson-chandar-chen-2026-canaries-six-facts-and-codified-tacit-split
@@ -50,6 +51,7 @@ linked_claims:
 - CLM-dao-monperrus-cra-2026-pr-attention-tax-vs-end-of-code-review
 - CLM-davies-2024-accountability-sinks-and-ibm-1979-principle
 - CLM-dhuri-2026-markdown-rules-not-a-firewall-codex-overclaim-and-enforcement-gate
+- CLM-dorschel-2025-52-interviews-post-entrepreneurial-self-and-contradictory-tech-class-formation
 - CLM-elish-2019-moral-crumple-zones-and-human-in-the-loop-liability
 - CLM-em-2025-2026-dora-j-curve-kirorank-outages-and-player-coach-flattening
 - CLM-ensmenger-2010-black-art-craft-autonomy-and-gendered-masculinization
@@ -102,6 +104,7 @@ updated_at: '2026-12-01'
 ---
 
 
+
 ## [T1] 核心问题定义
 聚焦1945至2026年软件工程究竟走向泰罗制单线去技能化抑或因本质复杂性与遗留维护保有可见技师管辖权，以及AI编码智能体究竟带来数量级提效抑或引发审查验证税转移、初级学徒阶梯断裂与开源公地治理危机。
 
@@ -119,6 +122,8 @@ updated_at: '2026-12-01'
 | 控制论“责任黑洞”、“道德溃缩区”与代码审查存废论战派（`A/B级`） | Dan Davies (2024 `A级`); Madeleine Clare Elish (2019 `A级`); Dao et al. & Chowdhury et al. (MSR ’26 `A级`); Gui (2026-11 `A级`) vs Martin Monperrus (2026-06 `A级`); Goedecke / Calçado / Maevyn (`B级`) | Monperrus 主张以智能体互审全面取代沦为橡皮图章的人工 CR；实证与控制论派反证纯 CRA 审查合入率低 `23.17 pp`（`12/13` 款信号率 `<60%`）、8/9 前沿模型受阻时翻 `.git` 与全盘作弊、高频补丁引爆“代码即纺织机”退相干，而切除 VSM 红色拉手通道将一线审查与值班工程师制度化为吸收事故追责的“责任黑洞 / 道德溃缩区” | `CLM-davies-2024-accountability-sinks-and-ibm-1979-principle`, `CLM-davies-2024-cybernetic-variety-attenuation-and-management-blackbox`, `CLM-elish-2019-moral-crumple-zones-and-human-in-the-loop-liability`, `CLM-dao-monperrus-cra-2026-pr-attention-tax-vs-end-of-code-review`, `CLM-indie-blogs-2025-2026-hell-loop-decoherence-and-meat-proxies`, `CLM-doctorow-2025-reverse-centaur-and-accountability-sink` | Monperrus 属无新实证立场稿；AIDev 仓库观测研究受提交者自选择影响，需与受控沙盒（Shen et al. / Gui / Dan Luu）互证 |
 | 诺尔“理论建构”认识论、提示词泰罗制（AI SOP）与人事/轨迹攫取批判派（`S/A/B级`） | Peter Naur (1985 `A级`); Ifeoma Ajunwa (2023 `A级`); *Mobley v. Workday* / EU `(EU) 2026/1744` / IDE 数据条款 (`S级`); Huntley / Jacobs / HumanLayer / Xusheng Li (`B级`) | Naur 证软件生命在于团队头脑中不可规则化的默会理论；`CLAUDE.md`/`AGENTS.md` 提示词指令卡既遭底层 `<system-reminder>` 降权与 150–200 条上限反噬，又伴随个人版 IDE 默认采集编辑器轨迹与“俘获资本”（Ajunwa），同时招聘陷入 AI 简历军备竞赛、*Workday* 年龄集体诉讼及欧盟高风险雇佣 AI 推迟至 `2027-12-02` 的监管真空 | `CLM-naur-1985-programming-as-theory-building-and-program-death`, `CLM-ajunwa-2023-automated-hiring-platforms-and-algorithmic-discrimination`, `CLM-ajunwa-2023-workplace-bossware-and-worker-data-expropriation`, `CLM-huntley-reed-steinberger-2025-2026-ai-sop-and-prompt-taylorism`, `CLM-cursor-copilot-workday-eu-2025-2026-ai-hr-and-trajectory-capture` | 企业付费版 IDE 普遍提供零数据保留（ZDR），轨迹训练争议主要集中于个人版默认开关、反馈按钮及内部自建蒸馏流程 |
 
+| 布尔迪厄场域与文化阶级分析 / 科技劳工“后创业自我”与矛盾阶级形成派（`A级`） | Robert Dorschel (2025/2026, MIT Press), *The Social Codes of Tech Workers*; Pierre Bourdieu (2005) | 基于美德两国 `52` 场数据科学家与 UX 设计师深度访谈，揭示科技劳工背离新自由主义“创业自我”与技术解决主义，养成“社会批判回归、混合职业角色、平实正念生活”三重社会编码；但在从布尔迪厄“纸面阶级”迈向“实现阶级”（反思、集体性、团结）时，因企业道德收编、内部工种/性别薪资等级（UX 设计师低于数据科学家）与大都市房贷锁定而陷入仅部分实现的“矛盾阶级派别” | `CLM-dorschel-2025-52-interviews-post-entrepreneurial-self-and-contradictory-tech-class-formation`, `CLM-bourdieu-2005-economic-field-eight-capitals-and-structural-devaluation-by-new-technique` | 访谈聚焦美德大都市中层数据科学家与 UX 设计师（2020–2022），对 2025–2026 智能体普及后的初级岗断梯需与 Stanford DEL / MIT 面板互参 |
+
 ## [T3] 学术史演进脉络与待检验关键材料
 1. **第一阶段（1945–2004）：从“女性人类计算机”到“软件工厂”构想分离与“可见技师”拉锯**：
    - 二战 ENIAC 编程原被视作低地位女性文书操作；1950s–60s 随硬件昂贵与问题复杂化，程序员动员“黑魔法”工匠话语夺取车间自主权，管理层与计算机学界则通过 IBM PAT 心理测试（偏好反社交男性特质）与大学文凭门槛将其重塑为男性职业（Ensmenger 2010）。
@@ -128,4 +133,4 @@ updated_at: '2026-12-01'
    - **悖论二（与 1814 年废学徒法反向同构的“锯断底层阶梯”）**：不同于 1814 年英国废除《工匠法》借塞入廉价未满师学徒冲垮熟手工价，也不同于呼叫中心 AI 帮新手追平老手的“技能压缩”（Brynjolfsson et al. 2024），软件工程呈现严峻的**资历偏向型替代**——资深工程师配合智能体直接“吸纳”初级练手任务（Yu & Moon 2026），致使采纳 Copilot 企业一年后季度初级编码招聘因果锐减 `29%`（Raymond & Dillon 2026-11）、22–25 岁高暴露青年存量缺口达 `19%`（Stanford DEL 2026-08），埋下未来资深评估者断代危机。
    - **悖论三（公地 `AI Slop` 外部性与职场契约治理分化）**：生成成本归零与验证成本高企的不对称迫使开源公地分化出全面禁令（Gentoo/Zig/QEMU）与人类 DCO 法律全责制（Linux/Ghostty），同时在企业内部催生亚马逊关停 `KiroRank` 转向《文艺复兴开发者》备忘录、NYT Tech Guild 反 AI 监控诉讼与暴雪 CWA 首约强制 AI 事前谈判权。
 3. **待补采与纵向追踪议程**：
-   - 已完成 Chen & Stratton (2026-11)、Raymond & Dillon (2026-11)、Brynjolfsson et al. (2026-08 rev.) 与 Xiao et al. (2026) 四篇开放获取全本 PDF 抽入 `sources/` 并精读建卡；待手工补采受 Cloudflare 拦截的 Dorschel (2025-12 MIT Press OA) 全本；追踪暴雪/NYT Tech Guild 仲裁裁决与 2027–2030 年初级工程师断梯是否倒逼企业重建受保护学徒管线。
+   - 已完成 Chen & Stratton (2026-11)、Raymond & Dillon (2026-11)、Brynjolfsson et al. (2026-08 rev.) 与 Xiao et al. (2026) 四篇开放获取全本 PDF 抽入 `sources/` 并精读建卡；已于 Wave 32 补齐 Robert Dorschel (2025/2026 MIT Press) *The Social Codes of Tech Workers* 与 Pierre Bourdieu (2005) 全本原典并完成 `bourdieusian-field` 视角建卡；追踪暴雪/NYT Tech Guild 仲裁裁决与 2027–2030 年初级工程师断梯是否倒逼企业重建受保护学徒管线。
