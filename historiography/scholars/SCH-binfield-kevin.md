@@ -22,3 +22,4 @@ updated_at: "2026-11-21"
 - **主要关联争鸣与论断**：
   - 争鸣：`DEB-luddite-ideology-and-rhetoric`、`DEB-luddism-economic-vs-political`、`DEB-rural-vs-industrial-luddism`。
   - 论断：`CLM-binfield-2004-discursive-continuity-eponym`、`CLM-binfield-2004-midlands-charter-legality`、`CLM-binfield-2004-northwest-metonym-oblique-threats`、`CLM-binfield-2004-yorkshire-nottingham-trope-expansion`、`CLM-binfield-2004-textual-emendation-mr-smith-letter`。
+  - `CLM-binfield-2004-104-corpus-distribution-m40-bulwell-grille-cipher-and-m42-60-union-diplomas`

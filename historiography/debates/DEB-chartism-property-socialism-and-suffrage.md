@@ -15,14 +15,25 @@ perspectives_present:
   - contentious-politics
   - historical-comparative
   - weberian-institutional
-perspectives_missing:
   - quantitative-cliometric
   - ethnographic-micro
+perspectives_missing: []
 linked_claims:
-  - CLM-engels-1845-anti-corn-law-league-and-wages
-  - CLM-engels-1845-chartism-social-character-vs-owenism
-  - CLM-evans-2019-forward-march-of-labour-halted-1978
-  - CLM-mill-1848-socialism-owenism-and-labor-property-principle
+- CLM-berg-1980-artisan-radical-counter-economics
+- CLM-calhoun-1982-critique-of-thompson-continuous-class-making
+- CLM-engels-1845-anti-corn-law-league-and-wages
+- CLM-engels-1845-chartism-social-character-vs-owenism
+- CLM-evans-2019-forward-march-of-labour-halted-1978
+- CLM-foster-1974-11876-marriages-15811-neighbouring-and-1847-oldham-18000-cotton-unemployment
+- CLM-hansard-1842-second-chartist-petition-3315752-signatures-machinery-monopoly-and-macaulay-287-49
+- CLM-hobsbawm-1962-labouring-poor-three-paths-and-labour-movement
+- CLM-mill-1848-socialism-owenism-and-labor-property-principle
+- CLM-polanyi-1944-double-movement-and-social-protection
+- CLM-qian-1988-1832-reform-crisis-and-chartist-threat-tactics
+- CLM-qian-1988-chartist-radical-property-ethic-vs-utopian-socialism
+- CLM-rule-1986-property-of-skill-and-craft-custom
+- CLM-stedman-jones-1983-rethinking-chartism-political-language
+- CLM-thompson-1963-class-as-historical-relationship
 updated_at: "2026-12-01"
 ---
 
@@ -41,6 +52,8 @@ updated_at: "2026-12-01"
 | 比较社会史 / “手工工匠 vs 工厂工人”结构断裂与“政权决定产权”派（`A级`） | 钱乘旦（1985 论文 / 1988 南京版《工业革命与英国工人阶级》）; Craig Calhoun (1982), *The Question of Class Struggle* | 以职业普查实证 1841 年 NCA 地方骨干与全国代表压倒性出自濒危手工工匠而非大厂无产者；由此解释宪章派奉行与马克思相反的“政权决定产权”、捍卫劳动小私有与反欧文公有制（1851 土地国有仍严守劳动产物私有界线），并在 1850 年后随手工业消亡发生向工厂工会主义的结构断裂 | `CLM-qian-1988-chartist-radical-property-ethic-vs-utopian-socialism`, `CLM-qian-1988-1832-reform-crisis-and-chartist-threat-tactics`, `CLM-calhoun-1982-critique-of-thompson-continuous-class-making` | 手工/工厂双元类型学虽解释力强劲，但相对低估北部部分工业镇中工厂工人与矿工的基层跨界参与（亦未深析性别界线与欧文基层互渗） |
 | 后 1983 社会史反拨与“多元包容性劳工社区”综合派（*待入库外网已核*） | Dorothy Thompson (1984), *The Chartists*; Neville Kirk (1987); John Saville (1987); Malcolm Chase (2007), *Chartism: A New History* | 批评语言学转向抽离经济压迫与国家镇压（Saville 1848），实证宪章基层深度包含棉纺厂工、矿工、女性及整个社区家庭生计；重构长期运动史（Chase），证实奥康诺土地计划既带反工厂小产退路又瞄准 40 先令自由保有权选票，而语言与阶级体验互构而非单向决定 | `WB-chartism-property-socialism-suffrage-historiography`（对应待购 `W-084`, `W-085`） | 本地暂缺专著全本，具体省镇定量微序列尚待原书入库逐章精读升级为正式 `CLM-*` 卡 |
 | 后 1983 思想史、性别政治、土地改革与宪政史专深派（*待入库外网已核*） | Gregory Claeys (1987, 1989); Edward Royle (1976); Barbara Taylor (1983); Anna Clark (1995); Jamie L. Bronstein (1999); Noel Thompson (1998); Peter Gurney; Josh Gibson (2017, 2022) | 拆解欧文派“反政治+无神论/废传统婚姻（unholy trinity）”如何与基督教及体面工人伦理相冲，同时追踪两翼在科学堂、消费合作与 1851 “宪章与更多”中的渗流融合；揭示“成年男性普选”以“男性养家者”排斥妇女，以及宪章派主动融合普通法古宪与自然权利 | `WB-chartism-property-socialism-suffrage-historiography`（对应待购 `W-086`–`W-089`） | 本地暂缺原著全本，引述严格限定于外网学术综述与二手书评核验边界，待购入库后核实细节 |
+
+| 一手议会请愿辩论与三镇通婚/邻里/贫困微观计量及社区民族志派（`S/A级`） | *Historic Hansard* 2–3 May 1842 (`3,315,752` 签名第二次全国请愿书与 Macaulay `287:49` 辩论，`S级`); John Foster (1974), *Class Struggle and the Industrial Revolution* (`A级`) | 1842 请愿书原文将“机器垄断”与选举权、纸币、土地垄断并列归咎于阶级立法并承诺维护财产安全，遭麦考利以“无产普选必致国债与土地掠夺（spoliation）”演说及 `287:49` 否决；Foster 则以三镇 `11,876` 份婚书（奥尔德姆 `5,550`）、`15,811` 对普查邻里关系及 1847 年奥尔德姆 `18,000/20,000` 棉工停工/半失业的微观计量与社区民族志，实证宪章期跨工种劳工共同体如何在 1850s 自由化后分化为“工人贵族”隔离结构 | `CLM-hansard-1842-second-chartist-petition-3315752-signatures-machinery-monopoly-and-macaulay-287-49`, `CLM-foster-1974-11876-marriages-15811-neighbouring-and-1847-oldham-18000-cotton-unemployment` | Foster 婚姻登记数据起自 1845 年（国家民事登记成熟期），对 1838–1842 年宪章早期需结合 1841 年人口普查邻里抽样（奥尔德姆 `2,748` 对）回溯 |
 
 ## [T3] 学术史演进脉络与待检验关键材料
 

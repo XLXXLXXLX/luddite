@@ -24,3 +24,4 @@ updated_at: "2026-11-27"
 - `CLM-fortmueller-2021-working-actors-extras-and-tech-precarity`
 - `CLM-sagaftra-2026-no-scan-replicas-dubbing-consent-and-synthetic-damages`
   - `CLM-prindle-1988-fortmueller-2016-sag-two-party-democracy-and-2012-60pct-merger-ratification`
+  - `CLM-fortmueller-2021-seg-1947-1992-demise-2003-online-breakdowns-and-self-tape-home-studio-shift`

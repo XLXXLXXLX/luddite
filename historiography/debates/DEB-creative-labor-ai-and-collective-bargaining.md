@@ -26,12 +26,13 @@ perspectives_present:
 - quantitative-cliometric
 - bourdieusian-field
 - neo-luddite-ecological
-perspectives_missing:
 - structural-functionalist
 - ethnographic-micro
+perspectives_missing: []
 linked_claims:
 - CLM-banks-ertan-2010-2021-wga-digital-picket-and-dynamic-network-autocorrelation
 - CLM-bourdieu-dorschel-symbolic-capital-and-classification-struggles-in-creative-and-luddite-fields
+- CLM-fortmueller-2021-seg-1947-1992-demise-2003-online-breakdowns-and-self-tape-home-studio-shift
 - CLM-glendinning-1990-46-tech-survivors-30m-vdt-workers-and-neo-luddite-trauma
 - CLM-horne-2001-1945-csu-strike-bank-of-america-blacklist-and-polonsky-craft-unions
 - CLM-horne-2001-csu-iatse-jurisdictional-war-and-blacklist
@@ -43,6 +44,7 @@ linked_claims:
 - CLM-sagaftra-2023-2026-tvth-ai-guide-48hr-background-notice-lip-upgrade-and-prompt-consent
 - CLM-sagaftra-2026-no-scan-replicas-dubbing-consent-and-synthetic-damages
 - CLM-segrave-2009-ampas-company-union-1933-cut-and-1937-sag-guild-shop
+- CLM-smelser-1959-ch14-four-historiographical-schools-and-structural-differentiation-synthesis
 - CLM-wga-2023-2026-ai-guide-no-forced-ai-gpt5-47pct-hallucination-and-20week-svod-staffing
 - CLM-wga-2023-usco-data-laundering-2026-openai-amicus-250k-members-and-wgae-17-5pct-dues-drop
 - CLM-wga-sagaftra-constitutions-and-2026-mba-streaming-credit-parity-and-discipline
@@ -66,6 +68,8 @@ updated_at: '2026-12-01'
 | 布尔迪厄场域象征资本与“铭写权力”分类斗争派（`A级`） | Pierre Bourdieu (2005); Robert Dorschel (2025) | 将好莱坞 WGA 匿名银幕署名仲裁、2023/2026 MBA 将 AI 排除出法定“作者/文学材料”分类、SAG-AFTRA 电影与电视艺人地位张力及科技劳工“铭写权力”，界定为围绕文化资本、法律资本与象征资本贬值展开的场域分类斗争 | （见 YAML `linked_claims`） | 强调象征分类与场域内部等级（如电影演员 vs 广播艺人、数据科学家 vs UX 设计师），需与集体谈判重播残值现金流核算结合 |
 
 | 新卢德主义技术创伤、“欢愉工具”与反“激进垄断”生态学派（`A级`） | Chellis Glendinning (1990), *When Technology Wounds*; Ivan Illich (1973), *Tools for Conviviality*; Jacques Ellul (1954/1964) | Glendinning 访谈 `46` 名技术幸存者并揭示 `3,000 万` VDT 终端工与 `50 万`半导体工的身心耗竭；Illich“双重分水岭（1913/1955）”与 Ellul 自主技术论指出，片厂将声纹/肖像扫描与合成表演者变为排斥人类独立创作的“激进垄断”，工会护栏须捍卫“欢愉工具”自主权与生态算力上限 | （见 YAML `linked_claims`） | 强调技术系统的自主增殖与身心/生态创伤，对《瓦格纳法》强制谈判项下的具体重播费率折算需结合劳动法学派 |
+
+| 演员居家自录试镜微观民族志与帕森斯结构功能角色分化派（`A级`） | Kate Fortmueller (2021, Ch. 4–5 `N=25` 民族志深访); Neil J. Smelser (1959, Ch. XIV) | Fortmueller 考证群演工会 SEG（1947–1992）因被导演（如 Altman）视为“可随意替代的无技能物品”而崩溃，且 2000 广告罢工与 2003 Breakdown Services 上线借“居家/办公室融合”迫使演员自建衣柜录音棚、承担无偿自录试镜并瓦解候场室横向团结；Smelser 结构分化模型则解释工会为何从初期抗拒新媒介（第 2 步）演进为创立重播残值、编剧室保底与 AI 分档计价的新分化角色整合（第 5–7 步） | （见 YAML `linked_claims`） | 居家自录民族志重在揭示无偿成本转嫁与原子化，对流媒体巨头跨国制作外包的宏观财务分母需结合工会审计财报 |
 
 ## [T3] 学术史演进脉络与待检验关键材料
 1. **第一阶段（1912–1988）：雇佣创作法定失权下的“准产权”创制与民主—冷战拉锯**：

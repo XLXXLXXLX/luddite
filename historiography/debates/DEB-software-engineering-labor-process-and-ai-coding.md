@@ -26,9 +26,9 @@ perspectives_present:
 - contentious-politics
 - bourdieusian-field
 - neo-luddite-ecological
-perspectives_missing:
 - moral-economy-labor-history
 - structural-functionalist
+perspectives_missing: []
 linked_claims:
 - CLM-ajunwa-2023-automated-hiring-platforms-and-algorithmic-discrimination
 - CLM-ajunwa-2023-workplace-bossware-and-worker-data-expropriation
@@ -61,6 +61,7 @@ linked_claims:
 - CLM-fu-dhuri-pelechano-2026-ax-context-health-rules-firewall-and-handover
 - CLM-fu-houck-2026-ax-cafe-rubric-882-sessions-and-token-inflation
 - CLM-glendinning-1990-46-tech-survivors-30m-vdt-workers-and-neo-luddite-trauma
+- CLM-glendinning-1990-ch8-9-2311-satellites-150m-tons-fallout-and-neo-luddite-ten-point-program
 - CLM-goel-shen-2026-agent-over-editing-and-plausible-wrong-review-effort
 - CLM-goel-steenhoek-hu-2026-dra-7660-trajectories-2-33x-patch-size-and-negative-resolve-correlation
 - CLM-greenbaum-1979-2004-dp-conception-execution-split-ota-paradox-and-95pct-pc-shift
@@ -85,13 +86,16 @@ linked_claims:
 - CLM-rahman-shihab-2026-88-spec-curve-devin-cluster-null-and-87-7pct-human-maintenance
 - CLM-rahman-shihab-2026-agent-code-survival-measurement-sensitivity
 - CLM-rajpal-2026-producing-to-validating-freelancer-deskilling
+- CLM-randall-1991-industrial-moral-economy
 - CLM-raymond-dillon-2026-copilot-procurement-iv-junior-code-intensive-drop
 - CLM-raymond-dillon-2026-experienced-swe-bar-raising-and-internal-sourcing
+- CLM-rule-1986-property-of-skill-and-craft-custom
 - CLM-schutz-2026-vibe-paradox-eeg-cognitive-load-and-disengagement
 - CLM-schutz-sarma-2026-eeg-vibe-paradox-interest-atrophy-and-cognitive-load
 - CLM-shen-2026-claude55-reviewer-effort-false-success-and-fix-recall
 - CLM-shestakofsky-2024-computational-vs-relational-labor-complementarity
 - CLM-shestakofsky-2024-venture-capital-computational-labor-and-chore-work
+- CLM-smelser-1959-ch14-four-historiographical-schools-and-structural-differentiation-synthesis
 - CLM-spracklen-2025-576k-code-samples-205474-hallucinated-packages-and-slopsquatting
 - CLM-spracklen-iaso-2025-2026-slopsquatting-workslop-and-anubis-defense
 - CLM-ververs-prechelt-2026-developer-agent-role-split-and-unanimous-human-accountability
@@ -127,6 +131,8 @@ updated_at: '2026-12-01'
 | 布尔迪厄场域与文化阶级分析 / 科技劳工“后创业自我”与矛盾阶级形成派（`A级`） | Robert Dorschel (2025/2026, MIT Press), *The Social Codes of Tech Workers*; Pierre Bourdieu (2005) | 基于美德两国 `52` 场数据科学家与 UX 设计师深度访谈，揭示科技劳工背离新自由主义“创业自我”与技术解决主义，养成“社会批判回归、混合职业角色、平实正念生活”三重社会编码；但在从布尔迪厄“纸面阶级”迈向“实现阶级”（反思、集体性、团结）时，因企业道德收编、内部工种/性别薪资等级（UX 设计师低于数据科学家）与大都市房贷锁定而陷入仅部分实现的“矛盾阶级派别” | `CLM-dorschel-2025-52-interviews-post-entrepreneurial-self-and-contradictory-tech-class-formation`, `CLM-bourdieu-2005-economic-field-eight-capitals-and-structural-devaluation-by-new-technique` | 访谈聚焦美德大都市中层数据科学家与 UX 设计师（2020–2022），对 2025–2026 智能体普及后的初级岗断梯需与 Stanford DEL / MIT 面板互参 |
 
 | 新卢德技术创伤、伊里奇“欢愉工具”与埃吕尔“自主技术”批判派（`A级`） | Chellis Glendinning (1990), *When Technology Wounds*; Ivan Illich (1973), *Tools for Conviviality*; Jacques Ellul (1954/1964), *The Technological Society* | Glendinning 追踪 `3,000 万` VDT 终端工人（伯克利 VDT 联盟与 9 to 5）与每年 `50 万`半导体工的辐射/毒物与心理创伤；Illich“双重分水岭”与 Ellul《技术性格学》揭示，从前工业“工匠个人手艺补偿工具不足”到企业强制 `Tokenmaxxing` 与云端闭源 Agent 的“激进垄断/过度编程”，剥夺了程序员使用极简“欢愉工具”以独立效率编码的权利 | （见 YAML `linked_claims`） | 侧重宏观技术哲学与身心/生态外部性批判，对代码仓库级 PR 合并延迟与初级招聘弹性需与 Harvard/MIT/Stanford 微观计量互参 |
+
+| 开源公地/工匠“技艺即财产”道德经济与结构功能角色分化派（`A级`） | John Rule (1986); Adrian Randall (1991); Neil J. Smelser (1959, Ch. XIV) | 将开源维护者反击无偿模型训练与 `AI Slop`（Gentoo/Zig 禁令、Linux DCO 署名、Anubis 网关）及资深工程师拒绝提示词蒸馏，定性为继承 18–19 世纪工匠“技艺即神圣财产（property of skill）”与学徒配额的当代数字道德经济；Smelser 结构分化模型则揭示 AI 编码冲击学徒育才融合角色后，工程界如何从初期盲目摊派/抵制（第 2 步）走向“架构师/审查责任环 + 机器验证网关 + 工会 AI 事前谈判”的新角色分化整合（第 5–7 步） | （见 YAML `linked_claims`） | 跨世纪道德经济与结构分化类比须充分计入软件代码零边际复制成本及开源许可证（GPL/MIT）与传统行会特许状的法理差异 |
 
 ## [T3] 学术史演进脉络与待检验关键材料
 1. **第一阶段（1945–2004）：从“女性人类计算机”到“软件工厂”构想分离与“可见技师”拉锯**：

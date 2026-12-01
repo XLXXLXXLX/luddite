@@ -37,6 +37,9 @@ updated_at: "2026-11-24"
 | `LOC-lancashire` | `heavy-occupation` | 1812-04 至 1812-08 | 1812年5月驻步兵71连、骑兵27支队，苏格兰灰骑兵介入米德尔顿流血镇压，但威斯特霍顿撤军即焚 | `DEB-luddism-economic-vs-political`, `CLM-thomis-1970-law-order-and-suppression-limits` |
 | `EVT-1812-rawfolds-mill` | `tactical-participation` | 1812-04-11 | 驻厂士兵协助卡特赖特击毙2名袭击者，而两英里外驻防援军迟至散场成为军警滞后典型案例 | `DEB-luddism-economic-vs-political`, `CLM-thomis-1970-law-order-and-suppression-limits` |
 | `EVT-1811-1816-luddite-risings` | `military-containment` | 1811-11 至 1816-06 | 12,000核心驻军（连民兵总计约35,000）与 Raynes 反游击突击队“彻底根除”成为诠释卢德烈度与国家能力转折的核心焦距 | `DEB-luddism-economic-vs-political`, `CLM-thompson-1963-quasi-insurrectionary-luddism`, `CLM-thomis-1970-law-order-and-suppression-limits`, `CLM-randall-2006-1790s-to-luddism-breakdown-of-paternalism` |
+| `INS-local-magistracy` | `soldiers-sworn-as-special-constables` | 1812-06 至 1812-07 公共安全法 | 因北方合格地方治安官极度匮乏且畏惧报复拒领履职令，Maitland 将军被迫将现役正规军士兵宣誓册封为特别治安员并推动 1812 年 7 月《公共安全法》授权无治安官在场驱散人群 | `DEB-luddism-economic-vs-political`, `CLM-darvall-1934-3000-jem-towle-mourners-adhoc-rag-and-1812-public-safety-bill-rev-hay` |
+| `CON-automation-repression-and-state-coercion` | `oldham-200-troop-withdrawal-threshold` | 1812–1834 驻军扩张与奥尔德姆撤军 | 英格兰常备驻军虽从 1812 年 1.2 万增至 1830s 逾 3 万，但 <200 人分遣队在工人市镇不安全迫使陆军在 1820、1827、1834 年三次撤出奥尔德姆，使该镇棉业工资较驻军重镇曼彻斯特高 5%–10% | `DEB-luddism-economic-vs-political`, `CLM-foster-1974-oldham-200-troop-threshold-10pct-wage-premium-and-7-combination-convictions` |
+| `EVT-1830-1832-captain-swing-riots` | `southern-cavalry-deployment` | 1830-10 至 1831-01 南部农业诸郡 | 继工业卢德平叛后，正规骑兵与乡勇队被派往英格兰南部镇压斯温反脱粒机雇农游行，配合特别巡回法庭审理 1,976 人以恢复地主与农场主秩序 | `DEB-rural-vs-industrial-luddism`, `CLM-hobsbawm-rude-1969-swing-social-composition-and-repression` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：1812 年夏约 12,000 名正规军驻扎骚乱各郡系确凿史实，规模超过威灵顿 1808 年赴葡萄牙初期远征军；由于前现代警力匮乏与散村夜间突袭特性，驻军在 1812 年春的防堵效率相当有限。

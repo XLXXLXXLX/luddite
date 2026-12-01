@@ -25,3 +25,4 @@ updated_at: "2026-12-01"
   - `CLM-glendinning-1990-46-tech-survivors-30m-vdt-workers-and-neo-luddite-trauma`
   - `CLM-illich-1973-two-watersheds-1913-1955-radical-monopoly-and-convivial-tools`
   - `CLM-ellul-1964-autonomous-technique-self-augmentation-and-displacement-of-artisan-skill`
+  - `CLM-glendinning-1990-ch8-9-2311-satellites-150m-tons-fallout-and-neo-luddite-ten-point-program`

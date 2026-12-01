@@ -55,6 +55,9 @@ updated_at: '2026-11-30'
 | `PER-maitland-thomas` | official-assessment-context | 1812 | Maitland的地方治安判断被Thomis用于检验起义恐慌，与最终司法裁决须分别阅读。 | `CLM-thomis-1970-no-revolutionary-conspiracy` |
 | `CON-luddism` | boundary-dispute | 1813审判及后世分类 | 被告和处决者是否属于狭义卢德，取决于行为、案情及定义，不能由检控标签一概判定。 | `CLM-thomis-1970-no-revolutionary-conspiracy`, `CLM-peel-1880-west-riding-luddite-memory-and-oath` |
 | `PER-ludd-ned` | post-trial-rhetorical-continuation | 1813-01之后 | 报复性文告延续卢德署名，文本持续存在不等于原组织完整延续。 | `CLM-binfield-2004-discursive-continuity-eponym` |
+| `INS-local-magistracy` | `radcliffe-and-hay-evidence-network` | 1812-04 至 1813-01 西区与兰开夏 | 约克特别法庭的起诉卷宗高度依赖米尔斯布里奇治安官 Joseph Radcliffe 与曼彻斯特季审主席 Rev. W. R. Hay 通过密探与羁押审讯构建的情报网 | `DEB-luddism-economic-vs-political`, `CLM-darvall-1934-3000-jem-towle-mourners-adhoc-rag-and-1812-public-safety-bill-rev-hay`, `CLM-thompson-1963-spies-archives-york-trials` |
+| `PER-mellor-george` | `central-defendant-and-gallows-silence` | 1813-01-08 约克城堡绞刑架 | 22 岁剪绒工首领乔治·梅勒因刺杀厂主霍斯福尔在约克首先受审处决，其拒绝以 £2,000 赏金出卖同伙与狱中 39 人改革请愿构成卢德政治伦理核心证词 | `DEB-luddite-ideology-and-rhetoric`, `CLM-thompson-1963-mellor-rawfolds-horsfall-and-moral-consensus`, `CLM-sutton-binfield-1817-leicester-six-luddites-gallows-letters-and-john-amos-scaffold-denunciation` |
+| `CON-automation-repression-and-state-coercion` | `exemplary-special-commission-terror` | 1813-01 约克 17 人死刑 vs 1817 莱斯特 6 人死刑 | 与 1817 年 4 月莱斯特处决 6 名拉夫堡卢德分子及 1830–1831 年斯温特别巡回法庭同属英国国家以集中绞刑与流放粉碎反机器“分配联盟”的司法威慑机制 | `DEB-automation-productivity-bandwagon`, `CLM-mokyr-1990-2009-macro-micro-inventions-patent-paradox-and-luddite-rent-seeking-defeat`, `CLM-sutton-binfield-1817-leicester-six-luddites-gallows-letters-and-john-amos-scaffold-denunciation` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 

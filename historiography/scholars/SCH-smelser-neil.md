@@ -21,3 +21,4 @@ updated_at: "2026-12-01"
 - **关联论断卡**：
   - `CLM-smelser-1959-seven-step-structural-differentiation-and-step2-luddite-disturbances`
   - `CLM-smelser-1959-family-economy-differentiation-151-lancashire-mills-and-self-actor-strikes`
+  - `CLM-smelser-1959-ch14-four-historiographical-schools-and-structural-differentiation-synthesis`

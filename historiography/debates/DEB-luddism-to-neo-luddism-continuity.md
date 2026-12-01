@@ -35,8 +35,8 @@ perspectives_present:
 - ethnographic-micro
 - contentious-politics
 - bourdieusian-field
-perspectives_missing:
 - structural-functionalist
+perspectives_missing: []
 linked_claims:
 - CLM-banks-2015-screenwriters-residuals-and-credit-arbitration
 - CLM-banks-fisk-wga-foundations-credits-and-separated-rights
@@ -57,6 +57,7 @@ linked_claims:
 - CLM-fortmueller-2021-working-actors-extras-and-tech-precarity
 - CLM-fortmueller-working-actors-precarity-and-2012-sag-aftra-merger
 - CLM-glendinning-1990-46-tech-survivors-30m-vdt-workers-and-neo-luddite-trauma
+- CLM-glendinning-1990-ch8-9-2311-satellites-150m-tons-fallout-and-neo-luddite-ten-point-program
 - CLM-hao-2025-hyperscale-compute-water-and-energy-extraction
 - CLM-hobsbawm-1973-cities-insurrections-and-urban-spatial-technology
 - CLM-hobsbawm-1984-london-labour-market-rituals-and-1970s-rank-and-file
@@ -92,6 +93,7 @@ linked_claims:
 - CLM-sale-1995-neo-luddite-manifesto-and-lessons
 - CLM-sale-1995-technology-non-neutrality
 - CLM-silver-2003-polanyi-vs-marx-type-labor-unrest
+- CLM-smelser-1959-ch14-four-historiographical-schools-and-structural-differentiation-synthesis
 - CLM-svelch-sagaftra-2016-2025-video-game-strikes-and-voice-ai
 - CLM-tilly-2004-social-movements-zh-wunc-1768-1834-and-digital-screening-dilemmas
 - CLM-us-2025-2026-dual-ai-moratoriums-and-state-preemption
@@ -144,8 +146,9 @@ updated_at: '2026-12-01'
 | 美国反数据中心暂停令、DSA 公有电力与工会路线分化档案群（`S级`/`B级`） | U.S. Congress S.4214 / H.R.9442, NY EO 62, NAACP v. xAI, DSA & NNU vs NABTU (2025–2026) | 区分 2025 参院 99:1 挫败“联邦禁州规制暂停”与 2026 进步派《AI 数据中心暂停法案》（S.4214 绑安全审批、防失业、零转嫁电费与社区否决权）及纽约 EO 62（50 MW+ 折中搁置）；基层由图森 7:0 停供水谈判、DSA 公有电力与 Southaven xAI 27 台燃气轮机诉讼推进，工会则裂变为 NNU/AAUP 背书暂停 vs NABTU 签项目劳工协议促建 | `CLM-us-2025-2026-dual-ai-moratoriums-and-state-preemption`, `CLM-dsa-ej-2025-2026-public-power-xai-turbinelawsuit-and-labor-split` | S.4214 尚处委员会待审，HELP 报告“9,700 万岗位”系 ChatGPT 模型打分而非普查；Southaven xAI 2026-10-30 裁定仅驳回移动源撤诉动议而非终局违法判决 |
 | 好莱坞百年工会化（WGA & SAG-AFTRA）与 AI/电子游戏集体谈判制度派（`S/A/B级`） | Banks (2015), Fisk (2016), Prindle (1988), Horne (2001), Segrave (2009), Fortmueller (2021), Švelch (2020), Ertan (2021), WGA/SAG-AFTRA 2023–2026 MOAs (`S级`) | 从 1933 年借“雇员从属性”证实 NLRA 谈判权并自设银幕署名私设产权、重播残值与分离权利，演进至 2007–08 新媒体数字动员、2012 SAG-AFTRA 包容合并、2016–25 游戏 IMA 声优反替代，及 2023/2026 `S级` MOA 中的作者身份排他、编制底线、第三方训练书面通知与协商（`Art. 72.G.2` / `Sec. 64.1.D`）与 `750%` 实时生成/合成分担机制 | `CLM-banks-fisk-wga-foundations-credits-and-separated-rights`, `CLM-fisk-wga-work-for-hire-governance-and-working-rules`, `CLM-wga-2007-2008-new-media-strike-and-solidarity-networks`, `CLM-wga-2023-2026-primary-moa-ai-guardrails-and-licensing`, `CLM-prindle-segrave-horne-sag-origins-democracy-and-cold-war`, `CLM-fortmueller-working-actors-precarity-and-2012-sag-aftra-merger`, `CLM-svelch-sagaftra-2016-2025-video-game-strikes-and-voice-ai`, `CLM-sagaftra-2023-2026-primary-moa-replicas-synthetics-and-pensions` | 严格隔离 `B级` 三折页宣传口径（如“禁止替代真人”）与 `S级` MOA 法条实际边界（10/15/20 日谈判窗、`2030-06-30` 日落失效、实时生成让渡罢工停用权、通知协商绝非全面禁训） |
 | 开源公地反 AI Slop 守门规约与科技/游戏白领工会谈判派（`S/A/B级`） | Gentoo/Zig/QEMU/Linux Kernel DCO/Ghostty (`S级`), Liu et al. (2026-11 `A级`), Krzywdzinski & Wotschack (2026-10 `A级`), NYT Tech Guild / Blizzard-CWA / Challenger (2026 `B级`) | 面对零边际成本 `AI slop` 将验证税转嫁开源维护者（2026-09 AI 缺陷报告达 `11.1%` 零提效、curl 停赏金），开源社区确立全面禁令（Gentoo/Zig/QEMU）与人类 DCO 法律全责制（Linux 内核/Ghostty）；企业端则爆发 NYT Tech Guild 起诉秘密 AI 绩效监控、暴雪近 1,900 人首约写入强制 AI 事前谈判权及德国企业委员会介入，对照春季“AI 洗白裁员”退潮（详参 `DEB-software-engineering-labor-process-and-ai-coding`） | `CLM-oss-policies-2024-2026-gentoo-zig-kernel-ghostty-dco-and-curl`, `CLM-liu-2026-copilot-or-culprit-ai-oss-bug-reporting-burden`, `CLM-cwa-challenger-wilmers-2026-tech-union-ai-bargaining-and-ai-washing`, `CLM-willison-ronacher-karpathy-2025-2026-agentic-loop-and-review-deviance` | 开源禁令/DCO 守护的是无偿公地注意力与可维护性而非反对计算技术本身；美国科技白领工会覆盖率仍低，CWA 战报属 `B级` 公报而非已公开全文 PDF 合同 |
-
 | 布尔迪厄经济场域与数字中产“矛盾阶级形成”派（`A级`） | Pierre Bourdieu (2005); Robert Dorschel (2025) | 主导企业凭金融与技术资本采用新技术，无需直接互动即可结构性贬值传统工匠与数字专业人员的技能资本（Bourdieu 2005）；当代美德科技劳工（`N=52`）虽以“后创业自我”与社会批判疏离科技寡头，但在迈向布尔迪厄“实现阶级”时仍受困于双刃编码与房贷物质锁定（Dorschel 2025） | （见 YAML `linked_claims`） | 揭示白领技术阶层内部张力，解释为何当代反 AI 抗争常呈现伦理批判高涨与激进罢工受限并存的双重面貌 |
+
+| 帕森斯结构功能主义“角色分化—失调回归—制度再整合”比较社会学派（`A级`） | Neil J. Smelser (1959), *Social Change in the Industrial Revolution* (Ch. I & Ch. XIV) | 对勘劳工史四大流派，将 1811–1816 卢德毁机、1830s 纺工保卫父子雇童工罢工与当代新卢德反 AI/算力抗争统一解释为：当新技术威胁“职业角色与家庭/社会再生产功能融合”时触发的第 2 步失调症状，继而在第 3 步制度规训与谈判疏导下从“复辟旧未分化角色”转向第 5–7 步“为新分化角色建立工时、残值与算法护栏” | （见 YAML `linked_claims`） | 将早期毁机与公社构想定性为“非理性失调症状”，被 Thompson 与 Noble 批评低估了工匠道德经济与当下车间抗争的实质政治合理性 |
 
 ## [T3] 学术史演进脉络与待检验关键材料
 ### 1. 两百年语义迁徙与当代多元交锋（Jones vs Sale vs Noble vs Mueller / Merchant / Donovan）

@@ -27,14 +27,15 @@ perspectives_present:
 - marxist-labor-process
 - neo-luddite-ecological
 - bourdieusian-field
-perspectives_missing:
 - weberian-institutional
 - quantitative-cliometric
+perspectives_missing: []
 linked_claims:
 - CLM-apprentice-laws-1814-free-labour-market-ideology
 - CLM-bender-hanna-2025-training-data-theft-and-science-hype
 - CLM-berg-1980-artisan-radical-counter-economics
 - CLM-berg-1980-mechanics-institutes-hodgskin-vs-brougham
+- CLM-binfield-2004-104-corpus-distribution-m40-bulwell-grille-cipher-and-m42-60-union-diplomas
 - CLM-binfield-2004-discursive-continuity-eponym
 - CLM-binfield-2004-midlands-charter-legality
 - CLM-binfield-2004-yorkshire-nottingham-trope-expansion
@@ -66,6 +67,7 @@ linked_claims:
 - CLM-sale-1995-moral-rebellion-and-normative-leap
 - CLM-scott-1985-resistance-definition-and-pragmatic-compliance
 - CLM-stedman-jones-1983-rethinking-chartism-political-language
+- CLM-sutton-binfield-1817-leicester-six-luddites-gallows-letters-and-john-amos-scaffold-denunciation
 - CLM-thompson-1963-mellor-rawfolds-horsfall-and-moral-consensus
 - CLM-thompson-1963-paternalism-vs-laissez-faire
 - CLM-thompson-1975-rule-of-law-ideology-and-double-edge
@@ -107,8 +109,9 @@ updated_at: '2026-12-01'
 | 当代 AI 话语政治经济解构派 / 估值泡沫与劳动纪律神话（`B级`） | Cory Doctorow (2025), "The Reverse-Centaur's Guide to Criticizing AI" | 揭穿 2020s AI 决定论（TINA“伪装成观察的命令”）背后的物质激励：垄断巨头受困“成长股高 P/E 估值悖论”轮番吹泡续命，向老板兜售“AI 虽不能胜任工作，但推销员能说服老板先裁熟手瓜分 13 万亿美元薪资”的劳动纪律威慑（裁码农成活广告、挑衅插画师免费造势）；指“AI 安全/回形针末日论”客观上替巨头背书“威力无穷”，警示算力崩盘后遗留“高科技石棉” | `CLM-doctorow-2025-ai-bubble-vs-labor-discipline-myth` | 属 `B级` 公共评论讲稿，对算力全面崩盘与激怒艺术家属公关策略的判断为政治经济推演，缺乏单位算力成本曲线与细分创意行业计量实证 |
 | 爱德华时代思想社会史 / “富人心态”与“两个民族”撕裂派（`A级`） | J. L. Hammond & Barbara Hammond (1917), *The Town Labourer, 1760–1832* | 剖析洛克式有产股东国家观、被上层剪裁硬化为“经济宿命论”的古典政治经济学与威尔伯福斯/汉娜·莫尔福音派顺从神学三方合流，铸成将工人贬作“工业炮灰”的“自满的悲观主义”，反激底层经秘密结社、礼拜堂自修与反政治经济学锻造对立阶级道德 | `CLM-hammond-1917-mind-of-the-rich-and-two-nations` | 思想史综合概括力度强，对古典经济学者（如李嘉图/斯密）自身内在批判张力与各郡底层神学分化刻画略偏均质 |
 | 跨欧技艺文化史 / “分叉树”与身体感官知识（*savoirs gestuels*）派（`A级`） | François Jarrige (2014/2016), *Technocritiques* (Intro & Ch. 2) | 拆解“亲技术 vs 恐技术”伪二元对立，证明 19 世纪多工种工匠（排字工、制帽工、轧钢工、面包师）抗争系在“分叉树”开放期捍卫柔性生产、限产自治与不可被机器取代的身体五官触觉/听觉技艺（*savoirs gestuels* 与 *tact*） | `CLM-jarrige-2016-artisanal-sensory-knowledge-and-branching-paths`, `CLM-jarrige-2016-colonial-and-gendered-global-machine-refusals` | 小业主有时出于反大资本兼并加入反机器合唱，须注意区分跨阶层行会防御与纯粹劳资对抗 |
-
 | 布尔迪厄象征资本与分类斗争派（`A级`） | Pierre Bourdieu (2005); Robert Dorschel (2025) | 国家通过法律资本与认证制度建构市场合法分类；1811–1816 卢德工匠援引 1663 皇家特许状与 1563《工匠法》对抗废法去技能化，与当代科技/创意劳工争夺“铭写权力（inscription power）”与法定“作者”边界一样，本质均为捍卫技艺象征资本与行业准入分类权的分类斗争 | （见 YAML `linked_claims`） | 属跨时代社会学场域重构，须与 Binfield 区域修辞学及 Roberts 乡村非书面习俗微史互校 |
+
+| 语料库定量分布、韦伯式行会科层密码与莱斯特死牢绝笔信派（`S/A级`） | Kevin Binfield (2004, `M19–M56`); Charles Sutton (1817), *Some Particulars...*; John V. Orth (1991) | 定量统计全集 `104` 篇一手卢德文本（东米德兰 `56` 篇占 `53.8%` 跨 5.5 年、西北 `23` 篇占 `22.1%`、约克郡 `25` 篇占 `24.0%`），揭示 1663 特许状与常设行会科层（`M40` 布尔韦尔 `3×5` 英寸镂空密码卡、`M42` 向苏格兰寄发 `60` 份入会文凭及支援 `300` 丝袜工罢工）的韦伯式制度支撑；`M47–M56` 莱斯特六名拉夫堡死囚绝笔信（Savidge 誓言“终生未染同类鲜血”与 John Amos 绞架控诉污点证人 Blackburn）则确证非致命毁机伦理 | （见 YAML `linked_claims`） | 留存书面档案受内政部截获与地方报刊选编影响，需与 Roberts 乡村非书面抗争发生率联合校准 |
 
 ## [T3] 学术史演进脉络与待检验关键材料
 ### 1. 从“无声暴徒”到文本校勘、秘密仪式祛魅、WUNC 展演与公共史反转
