@@ -31,6 +31,7 @@ perspectives_present:
 - quantitative-cliometric
 perspectives_missing: []
 linked_claims:
+- CLM-hobsbawm-1959-en-ch9-ritual-four-elements-compagnonnage-odd-fellows-and-40pct-rationalist-secession
 - CLM-apprentice-laws-1814-free-labour-market-ideology
 - CLM-bender-hanna-2025-training-data-theft-and-science-hype
 - CLM-berg-1980-artisan-radical-counter-economics

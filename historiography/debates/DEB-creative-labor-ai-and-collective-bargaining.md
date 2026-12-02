@@ -30,6 +30,11 @@ perspectives_present:
 - ethnographic-micro
 perspectives_missing: []
 linked_claims:
+- CLM-prindle-1988-sag-vs-bioff-iatse-100k-check-1-1m-payoff-and-4as-afa-expulsion
+- CLM-littleton-2012-nov-2007-90-showrunners-levitan-daniels-530am-office-picket-and-30k-75k-episode-fees
+- CLM-fisk-2016-ch3-radio-writers-guild-1937-jwt-anonymous-orchids-and-2yr-ad-agency-antitrust-stall
+- CLM-banks-2015-ch2-huac-1947-45-subpoenas-unfriendly-19-hollywood-ten-8-writers-and-friendly-witnesses
+- CLM-svelch-2020-decontextualized-game-voice-parallel-star-system-relational-labor-and-6444-comments-corpus
 - CLM-sagaftra-2023-ai-tvth-ebdr-icdr-pension-health-48hr-background-notice-and-facial-feature-prompt-consent
 - CLM-segrave-2009-equity-1929-talkies-campaign-gillmore-1087-98-vote-48hr-week-and-2000-vs-4000-actor-split
 - CLM-fortmueller-2016-guild-vs-union-1950-tva-1952-aftra-split-and-lipset-itu-two-party-union-democracy

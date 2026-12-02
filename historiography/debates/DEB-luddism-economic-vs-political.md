@@ -41,6 +41,10 @@ perspectives_present:
 - structural-functionalist
 perspectives_missing: []
 linked_claims:
+- CLM-hobsbawm-1959-zh-ch2-social-banditry-angiolillo-160-calabria-outlaws-2-3-under-25-and-2-4yr-lifespan
+- CLM-hobsbawm-1959-en-ch9-ritual-four-elements-compagnonnage-odd-fellows-and-40pct-rationalist-secession
+- CLM-evans-2019-ch5-hobsbawm-1949-fabian-phd-tawney-cup-rejection-and-lse-webb-new-unionism-fellowship
+- CLM-hansard-1830-nov-swing-outbreak-tenterden-12s-winchilsea-6d-road-work-teynham-15s-and-special-commissions
 - CLM-hobsbawm-rude-1969-captain-swing-1795-1834-speenhamland-16000-poor-law-parishes-and-right-to-live
 - CLM-hobsbawm-2002-interesting-times-participant-observer-1933-london-jazz-and-1936-paris-bastille-day
 - CLM-chabal-2026-hobsbawm-mi5-cia-fbi-surveillance-postan-letters-and-golden-triangle-birkbeck

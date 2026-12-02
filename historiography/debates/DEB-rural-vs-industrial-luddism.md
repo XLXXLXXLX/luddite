@@ -31,6 +31,8 @@ perspectives_present:
 - bourdieusian-field
 perspectives_missing: []
 linked_claims:
+- CLM-hobsbawm-1959-zh-ch2-social-banditry-angiolillo-160-calabria-outlaws-2-3-under-25-and-2-4yr-lifespan
+- CLM-hansard-1830-nov-swing-outbreak-tenterden-12s-winchilsea-6d-road-work-teynham-15s-and-special-commissions
 - CLM-hobsbawm-rude-1969-captain-swing-1795-1834-speenhamland-16000-poor-law-parishes-and-right-to-live
 - CLM-hansard-1831-special-commissions-amnesty-hunt-benett-denman-1500-tried-2-269
 - CLM-binfield-2004-midlands-charter-legality
