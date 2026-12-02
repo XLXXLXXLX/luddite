@@ -119,6 +119,7 @@ linked_claims:
 - CLM-willison-ronacher-karpathy-2025-2026-agentic-loop-and-review-deviance
 - CLM-winner-1986-technological-somnambulism-and-mythinformation
 - CLM-woodcock-2021-digital-workerism-and-class-composition
+- CLM-svelch-2020-sag-aftra-2016-2017-video-game-strike-96-52pct-mandate-and-life-is-strange-recasting
 updated_at: '2026-12-01'
 ---
 

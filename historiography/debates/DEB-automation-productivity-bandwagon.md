@@ -251,6 +251,12 @@ linked_claims:
 - CLM-greenbaum-2004-ch3-idiot-proof-systems-tower-of-babel-and-invisible-back-office-judgment
 - CLM-dao-2026-33707-agent-prs-two-regime-ghosting-and-auc-096-circuit-breaker
 - CLM-rajpal-2026-producing-to-validating-mtpe-coding-deskilling-and-elish-2019-moral-crumple-zones
+- CLM-hansard-1847-ten-hours-factories-bill-fielden-throstle-5000rpm-machinery-labours-and-195-87-passage
+- CLM-burawoy-1979-ch4-thirty-years-of-making-out-133-5pct-quota-kitty-chiseling-and-qc-subordination
+- CLM-clark-2007-ch14-unskilled-labor-spoils-skill-premium-100-to-25pct-and-sandhurst-height-gap
+- CLM-forsgren-humble-kim-2018-ch2-anti-loc-velocity-utilization-and-four-dora-tempo-stability-metrics
+- CLM-pelechano-2026-handover-readiness-score-hysteresis-and-five-mode-autonomy-governance
+- CLM-peng-2023-github-copilot-rct-95-upwork-developers-55-8pct-speedup-and-35pct-perceived-gain
 updated_at: '2026-12-01'
 ---
 

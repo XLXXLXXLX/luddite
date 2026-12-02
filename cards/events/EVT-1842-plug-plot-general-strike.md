@@ -55,6 +55,9 @@ updated_at: '2026-11-30'
 | `CON-industrial-revolution-machinery-genealogy` | `material-precipitant` | 1815–1842 | 棉布每码毛利从8s.11d.跌至4d.、博尔顿手织工周薪跌至4s.1½d.的长期挤压，构成1842年兰开夏总罢工的深层物质导火索 | `CLM-hobsbawm-1962-en-cotton-profit-squeeze-handloom-collapse-and-petty-bourgeois-sympathy` |
 | `CON-mass-petitioning-and-subscriptional-culture` | `repertoire-convergence` | 1842-08 | 拔塞罢工将产业反减薪抗争与1842年《人民宪章》330万人全国请愿被拒后的政治总罢工动员直接合流 | `CLM-reid-1979-plug-drawing-tactical-evolution`, `DEB-chartism-property-socialism-and-suffrage` |
 | `THE-contentious-repertoire-and-wunc` | `repertoire-shift` | 1812–1842 | 从夜间秘密捣毁织机转向白昼跨城镇游行拔除锅炉水塞并召开公开代表大会，体现蒂利现代抗争剧目的转型 | `CLM-reid-1979-plug-drawing-tactical-evolution` |
+| `POL-1815-1846-corn-laws` | `anti-corn-law-league-flashpoint` | 1842-08 反谷物法同盟减薪逼宫争议 | 宪章派指控同盟厂主故意降薪停产逼政府废谷物法，1847年十小时辩论中Ferrand更追讨废法厂主用监工黑皮书背弃减时承诺 | `DEB-luddism-economic-vs-political`, `CLM-reid-1979-stockport-manufacturers-and-chartist-divide`, `CLM-hansard-1847-ten-hours-factories-bill-fielden-throstle-5000rpm-machinery-labours-and-195-87-passage` |
+| `CON-standard-of-living-debate` | `trough-of-1842-depression` | 1837–1842 机器提速与手织工日均1.5便士谷底 | 1837年博尔顿织工家庭日均衣食仅1½d.、1842年5月331.5万宪章请愿遭287:49否决，直接引爆8月兰开夏与约克郡跨城镇拔塞总罢工 | `DEB-luddism-economic-vs-political`, `CLM-hansard-1834-1837-maxwell-fielden-handloom-weavers-minimum-wage-and-bowring-thomson-rejection`, `CLM-hansard-1842-second-chartist-petition-3315752-macaulay-property-spoliation-and-287-49-rejection` |
+| `INS-local-magistracy` | `magisterial-militia-mobilization` | 1842-08 治安官宣读暴乱法与驻军护厂 | 斯托克波特与西约克郡地方治安官在拔塞罢工中协同驻军与特别警员镇压游行队伍，延续1812年以来保卫工厂蒸汽动力的治安职能 | `DEB-luddism-economic-vs-political`, `CLM-reid-1979-stockport-manufacturers-and-chartist-divide`, `CLM-peel-1880-plug-riots-continuity` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 

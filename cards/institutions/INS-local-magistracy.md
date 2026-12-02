@@ -38,6 +38,9 @@ updated_at: "2026-12-01"
 | `POL-1812-frame-breaking-act` | `judicial-stretching` | 1812–1813 | 西区治安官与内政部协同，将法定仅适用于针织机的《1812年毁机法》与《血腥法典》重罪拼凑以镇压约克郡毛纺剪绒工 | `CLM-bailey-1998-dumb-steeple-rawfolds-and-1813-york-frame-act-misappropriation` |
 | `EVT-1813-york-trials` | `evidence-pipeline-for` | 1812–1813-01 | 约克郡治安官Joseph Radcliffe通过审讯、线人诱供与羁押为1813年1月约克特别法庭处决17名卢德分子构建核心案卷 | `CLM-bailey-1998-dumb-steeple-rawfolds-and-1813-york-frame-act-misappropriation` |
 | `EVT-1830-1832-captain-swing-riots` | `uneven-repression-in` | 1830–1831 | 斯温暴动初期部分怀有家长制同情的乡村治安官对毁机农工从轻发落，直至内政部特别巡回法庭接管严惩 | `CLM-hobsbawm-rude-1969-swing-social-composition-and-repression` |
+| `LOC-lancashire` | `bolton-manchester-spy-boards` | 1812–1817 博尔顿Fletcher上校与曼彻斯特5密探委员会 | 兰开夏治安官Fletcher统领民兵密探（报销£144 3s. 3d.获西德默思盛赞“传教士体系”），1817年曼彻斯特治安官更组建专门委员会交叉核验5名常设密探报告 | `DEB-luddism-economic-vs-political`, `CLM-darvall-1934-ch14-home-office-spy-network-fletcher-bolton-militia-and-post-office-mail-tapping` |
+| `POL-enclosure-acts` | `enclosure-commission-and-yeomanry` | 1750–1815 圈地治安护航与威尔巴斯顿弹压 | 地方治安官与圈地专员协同压制盗窃丈量册、焚烧围栏及1799年威尔巴斯顿300名平民护地抗争（调拉夫伯勒两队乡勇骑兵弹压） | `DEB-rural-vs-industrial-luddism`, `CLM-neeson-1993-tables-8-6-to-8-8-enclosure-landholder-loss-and-ch9-west-haddon-wilbarston-resistance` |
+| `CON-automation-repression-and-state-coercion` | `magisterial-intelligence-hub` | 1811–1842 地方治安官从父权仲裁向情报镇压枢纽转型 | 在1813年废除定薪权后，工业区治安官彻底退出工资保护，转为统筹民兵线人、邮政拆信协查与1842拔塞罢工戒严的基层强制节点 | `DEB-luddism-economic-vs-political`, `CLM-darvall-1934-ch14-home-office-spy-network-fletcher-bolton-militia-and-post-office-mail-tapping`, `CLM-navickas-2009-loyalist-magistracy-orangeism-and-repression-geography` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：18 世纪英国地方治安官在成文法上具备工资评定与面包价格监管权，但在 18 世纪后期工资条款已少有主动执行；1795–1814 年间，中央政府压制地方粮价干预并立法废除治安官定薪权。

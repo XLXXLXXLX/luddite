@@ -180,6 +180,8 @@ linked_claims:
 - CLM-darvall-1934-ch14-home-office-spy-network-fletcher-bolton-militia-and-post-office-mail-tapping
 - CLM-hansard-1833-factories-regulation-bill-brotherton-children-part-of-machinery-and-fixed-capital-wage-cut
 - CLM-allen-2009-ch8-cotton-cost-table-8-1-watchmaker-gears-and-roberts-self-acting-mule
+- CLM-hansard-1847-ten-hours-factories-bill-fielden-throstle-5000rpm-machinery-labours-and-195-87-passage
+- CLM-clark-2007-ch14-unskilled-labor-spoils-skill-premium-100-to-25pct-and-sandhurst-height-gap
 updated_at: '2026-12-01'
 ---
 

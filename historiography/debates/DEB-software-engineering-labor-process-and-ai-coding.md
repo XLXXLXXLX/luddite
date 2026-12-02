@@ -117,6 +117,10 @@ linked_claims:
 - CLM-dorschel-2025-ch3-moral-surfers-post-nerdiness-and-lawson-1977-swg-1936-first-blacklist
 - CLM-dao-2026-33707-agent-prs-two-regime-ghosting-and-auc-096-circuit-breaker
 - CLM-rajpal-2026-producing-to-validating-mtpe-coding-deskilling-and-elish-2019-moral-crumple-zones
+- CLM-burawoy-1979-ch4-thirty-years-of-making-out-133-5pct-quota-kitty-chiseling-and-qc-subordination
+- CLM-forsgren-humble-kim-2018-ch2-anti-loc-velocity-utilization-and-four-dora-tempo-stability-metrics
+- CLM-pelechano-2026-handover-readiness-score-hysteresis-and-five-mode-autonomy-governance
+- CLM-peng-2023-github-copilot-rct-95-upwork-developers-55-8pct-speedup-and-35pct-perceived-gain
 updated_at: '2026-12-01'
 ---
 

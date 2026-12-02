@@ -65,6 +65,7 @@ linked_claims:
 - CLM-wga-sagaftra-constitutions-and-2026-mba-streaming-credit-parity-and-discipline
 - CLM-monperrus-2026-agent-review-gates-and-ertan-2021-wga-picket-line-dynamic-social-networks
 - CLM-dorschel-2025-ch3-moral-surfers-post-nerdiness-and-lawson-1977-swg-1936-first-blacklist
+- CLM-svelch-2020-sag-aftra-2016-2017-video-game-strike-96-52pct-mandate-and-life-is-strange-recasting
 updated_at: '2026-12-01'
 ---
 
