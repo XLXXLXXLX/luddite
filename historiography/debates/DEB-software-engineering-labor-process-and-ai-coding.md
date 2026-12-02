@@ -44,13 +44,16 @@ linked_claims:
 - CLM-brynjolfsson-raymond-2026-canaries-and-copilot-iv-junior-hiring-drop
 - CLM-chen-stratton-2026-code-review-bottleneck-and-human-in-the-loop
 - CLM-chen-stratton-2026-code-surge-vs-output-employment-null
+- CLM-chen-stratton-2026-structural-reallocation-and-long-run-scenarios
 - CLM-chen-stratton-amazon-2026-pr-review-bottleneck-and-tokenmaxxing-reversal
 - CLM-cr-2025-2026-brandolini-hell-loop-torched-junior-market-and-liminal-deskilling
 - CLM-cursor-copilot-workday-eu-2025-2026-ai-hr-and-trajectory-capture
 - CLM-cwa-challenger-wilmers-2026-tech-union-ai-bargaining-and-ai-washing
 - CLM-dao-monperrus-cra-2026-pr-attention-tax-vs-end-of-code-review
 - CLM-davies-2024-accountability-sinks-and-ibm-1979-principle
+- CLM-davies-2024-cybernetic-variety-attenuation-and-management-blackbox
 - CLM-dhuri-2026-markdown-rules-not-a-firewall-codex-overclaim-and-enforcement-gate
+- CLM-doctorow-2025-reverse-centaur-and-accountability-sink
 - CLM-dorschel-2025-52-interviews-post-entrepreneurial-self-and-contradictory-tech-class-formation
 - CLM-elish-2019-moral-crumple-zones-and-human-in-the-loop-liability
 - CLM-ellul-1964-autonomous-technique-self-augmentation-and-displacement-of-artisan-skill

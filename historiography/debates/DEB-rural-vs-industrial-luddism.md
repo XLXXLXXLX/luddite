@@ -31,15 +31,18 @@ perspectives_present:
 - bourdieusian-field
 perspectives_missing: []
 linked_claims:
+- CLM-binfield-2004-midlands-charter-legality
 - CLM-bourdieu-2005-economic-field-eight-capitals-and-structural-devaluation-by-new-technique
 - CLM-caprettini-voth-2020-threshing-machines-and-swing-riots
 - CLM-federici-2004-primitive-accumulation-enclosures-and-gender
 - CLM-hammond-1911-last-labourers-revolt-1830-swing
 - CLM-hammond-1911-parliamentary-enclosures-and-village-loss
 - CLM-hobsbawm-1952-efficacy-and-state-boundary
+- CLM-hobsbawm-1959-prepolitical-mob-and-transition
 - CLM-hobsbawm-1969-social-banditry-and-preindustrial-protest
 - CLM-hobsbawm-1998-peasant-politics-land-occupations-and-rules-of-violence
 - CLM-hobsbawm-rude-1969-appendix-i-ii-county-matrix
+- CLM-hobsbawm-rude-1969-australian-transportation-and-moral-rehabilitation
 - CLM-hobsbawm-rude-1969-east-anglian-precursors-and-regional-contagion
 - CLM-hobsbawm-rude-1969-pdf-kent-five-phases-lower-hardres-and-hired-machine-targeting
 - CLM-hobsbawm-rude-1969-speenhamland-and-village-artisan-vanguard
@@ -47,6 +50,7 @@ linked_claims:
 - CLM-hobsbawm-rude-1969-swing-social-composition-and-repression
 - CLM-hobsbawm-rude-1969-threshing-machine-paradoxical-aftermath
 - CLM-jarrige-2016-colonial-and-gendered-global-machine-refusals
+- CLM-katznelson-1986-state-regime-and-work-community-split
 - CLM-marx-1867-primitive-accumulation-and-bloody-legislation
 - CLM-navickas-2011-agricultural-machinery-and-rumour-panic
 - CLM-navickas-2011-incendiarism-ancillary-continuum
@@ -55,6 +59,9 @@ linked_claims:
 - CLM-neeson-1993-northamptonshire-2179-land-tax-entries-and-enclosure-expropriation-of-commoners
 - CLM-polanyi-1944-speenhamland-and-fictitious-commodities
 - CLM-randall-1991-regional-structure-divergence
+- CLM-randall-1991-superfine-broadcloth-displacement-and-gig-mill
+- CLM-randall-1995-work-structure-and-community-tradition
+- CLM-randall-2006-1790s-to-luddism-breakdown-of-paternalism
 - CLM-randall-2006-enclosure-food-and-industrial-protest-continuum
 - CLM-roberts-2017-contracting-makeshift-economy
 - CLM-roberts-2017-rough-culture-and-lifecycle-poverty
@@ -64,10 +71,18 @@ linked_claims:
 - CLM-scott-1985-sedaka-combine-harvester-barriers
 - CLM-scott-1998-legibility-high-modernism-and-standardization
 - CLM-smelser-1959-family-economy-differentiation-151-lancashire-mills-and-self-actor-strikes
+- CLM-thomis-1970-decentralized-local-organization
+- CLM-thomis-1970-law-order-and-suppression-limits
+- CLM-thomis-1970-regional-fragmentation-war-crisis
+- CLM-thompson-1963-quasi-insurrectionary-luddism
 - CLM-thompson-1975-black-act-customary-rights-and-enclosure
 - CLM-tilly-1995-1826-powerloom-discipline-and-swing-arson-cycle
+- CLM-tilly-1995-capitalist-proletarianization-and-fiscal-military-state
 - CLM-tilly-1995-contentious-gatherings-catalog-methodology
+- CLM-tilly-1995-from-donkeying-to-demonstrating-and-citizenship
+- CLM-tilly-1995-machine-breaking-structural-position
 - CLM-tilly-1995-repertoire-transformation-parochial-to-modular
+- CLM-tna-ho42-luddite-primary-demands-and-surveillance
 updated_at: '2026-12-01'
 ---
 

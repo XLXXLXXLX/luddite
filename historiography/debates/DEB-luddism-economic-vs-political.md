@@ -41,6 +41,7 @@ perspectives_present:
 - structural-functionalist
 perspectives_missing: []
 linked_claims:
+- CLM-acemoglu-gitmez-shadmehr-2026-automation-repression-complementarity
 - CLM-acemoglu-gitmez-shadmehr-2026-democracy-erosion-and-coup
 - CLM-anderson-1964-early-industrialization-aristocratic-hegemony
 - CLM-anderson-1964-premature-proletariat-corporate-consciousness
@@ -58,6 +59,7 @@ linked_claims:
 - CLM-bonnell-1983-roots-autocracy-trade-unionism-to-radicalism
 - CLM-bonnell-1983-state-repression-and-labor-radicalization
 - CLM-bythell-1969-3week-calico-training-40s-looms-and-150-peterloo-weavers
+- CLM-bythell-1969-great-harwood-177-looms-75pct-women-children-and-1833-massey-1200-weavers-under-6s
 - CLM-calhoun-1982-critique-of-thompson-continuous-class-making
 - CLM-calhoun-1982-populism-vs-class-politics-and-reformism
 - CLM-calhoun-1982-reactionary-radicalism-and-community-foundations
@@ -71,11 +73,13 @@ linked_claims:
 - CLM-engels-1845-machine-breaking-stage-to-labour-movements
 - CLM-evans-2019-cphg-1956-crisis-and-standard-of-living-origins
 - CLM-evans-chabal-hobsbawm-cpgb-historians-group-and-thompson-divergence
+- CLM-foster-1974-oldham-1832-1000-electors-exclusive-dealing-vestry-police-and-1871-platt-secret-ballot
 - CLM-foster-1974-oldham-200-troop-threshold-10pct-wage-premium-and-7-combination-convictions
 - CLM-frey-2019-guild-political-equilibrium-vs-british-fiscal-state
 - CLM-hammond-1917-new-discipline-and-war-on-trade-unions
 - CLM-hammond-1919-lancashire-yorkshire-magistrates-and-informer-system
 - CLM-hammond-1919-luddism-spies-and-home-office-repression
+- CLM-hammond-1919-nottingham-hosiers-cut-ups-and-parliamentary-betrayal
 - CLM-hammond-1919-skilled-artisans-machinery-and-wage-collapse
 - CLM-hansard-1812-commons-lords-capital-punishment-debate
 - CLM-hobsbawm-1952-collective-bargaining-by-riot
@@ -87,6 +91,7 @@ linked_claims:
 - CLM-hobsbawm-1964-economic-fluctuations-and-social-movement-leaps
 - CLM-hobsbawm-1964-fabian-technocracy-sdf-and-british-labour-traditions
 - CLM-hobsbawm-1964-labour-aristocracy-1954-strata-and-wage-differentials
+- CLM-hobsbawm-1964-tramping-artisan-network-and-crisis-collapse
 - CLM-hobsbawm-1968-corn-laws-and-high-farming
 - CLM-hobsbawm-1973-british-radicalism-marx-and-lenin-labour-aristocracy
 - CLM-hobsbawm-1975-world-of-labour-and-post-1848-integration
@@ -119,11 +124,16 @@ linked_claims:
 - CLM-polanyi-1944-double-movement-and-social-protection
 - CLM-qian-1988-1832-reform-crisis-and-chartist-threat-tactics
 - CLM-qian-1988-british-industrial-revolution-and-peaceful-transition
+- CLM-qian-1988-chartist-radical-property-ethic-vs-utopian-socialism
+- CLM-qian-1988-dual-stream-radicalism-vs-factory-unionism
 - CLM-qian-1988-four-strata-working-class-and-artisan-leadership
+- CLM-qian-1988-hampden-club-1817-revolt-and-plebeian-autonomy
 - CLM-qian-1988-lcs-jury-buffer-and-underground-oscillation
 - CLM-qian-1988-luddism-craft-decline-and-reform-turn
 - CLM-randall-1991-brief-institution-and-1802-wiltshire-outrages
 - CLM-randall-1991-pre-luddite-continuity
+- CLM-randall-1991-regional-structure-divergence
+- CLM-randall-1991-weavers-statute-campaign-and-1806-committee
 - CLM-randall-1995-selective-restraint-and-moral-economy
 - CLM-randall-1995-state-shift-1809-defeat
 - CLM-randall-1995-work-structure-and-community-tradition
@@ -143,7 +153,9 @@ linked_claims:
 - CLM-thomis-1970-trade-union-substitute-and-henson
 - CLM-thompson-1963-class-as-historical-relationship
 - CLM-thompson-1963-illegal-underground-oathing-tradition
+- CLM-thompson-1963-mellor-rawfolds-horsfall-and-moral-consensus
 - CLM-thompson-1963-oliver-spy-and-pentrich-provocation-controversy
+- CLM-thompson-1963-paternalism-vs-laissez-faire
 - CLM-thompson-1963-quasi-insurrectionary-luddism
 - CLM-thompson-1963-spies-archives-york-trials
 - CLM-thompson-1963-three-county-luddite-organizational-differentiation

@@ -23,3 +23,4 @@ updated_at: "2026-12-01"
   - `CLM-foster-1974-oldham-200-troop-threshold-10pct-wage-premium-and-7-combination-convictions`
   - `CLM-neeson-1993-northamptonshire-2179-land-tax-entries-and-enclosure-expropriation-of-commoners`
   - `CLM-foster-1974-11876-marriages-15811-neighbouring-and-1847-oldham-18000-cotton-unemployment`
+  - `CLM-foster-1974-oldham-1832-1000-electors-exclusive-dealing-vestry-police-and-1871-platt-secret-ballot`
