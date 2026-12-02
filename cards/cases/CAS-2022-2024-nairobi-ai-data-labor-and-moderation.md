@@ -40,6 +40,9 @@ updated_at: "2026-12-01"
 | `ORG-tech-worker-coalition-and-unions` | `african-content-moderators-union` | 2023-05 至 2025 | 150余名内罗毕Sama与Majorel前审核员组建非洲内容审核员工会并在肯尼亚就业与劳动关系法院起诉Meta与外包商非法解雇 | `CLM-ca-ab701-cait-nairobi-india-2022-2025-warehouse-quotas-tech-actions-and-global-south-supply-chain` |
 | `CON-accountability-sink-and-moral-crumple-zone` | `bpo-liability-shield` | 2022–2024 | 硅谷大模型与社交平台通过内罗毕BPO转包合同与严苛保密协议，将心理创伤与劳工诉讼责任转嫁给第三方外包缓冲层 | `CLM-ca-ab701-cait-nairobi-india-2022-2025-warehouse-quotas-tech-actions-and-global-south-supply-chain` |
 | `CON-creative-labor-residuals-and-digital-replicas` | `supply-chain-polar-opposite` | 2022–2026 | 北美演职员通过工会罢工赢得数字复刻同意权与残值分红，而同处生成式AI供应链底端的内罗毕数据标注员却被排除在版权与集体合同保护之外 | `CLM-ca-ab701-cait-nairobi-india-2022-2025-warehouse-quotas-tech-actions-and-global-south-supply-chain`, `DEB-creative-labor-ai-and-collective-bargaining` |
+| `CAS-2024-2026-ai-hr-hiring-arms-race-and-perf-surveillance` | `shared-algorithmic-kpi-surveillance` | 2022–2026 | 内罗毕BPO标注车间的逐秒屏幕监控与错误率淘汰定额，与欧美科技企业内部推行的AI绩效评分及桌面轨迹采集构成南北同构的算法泰勒制 | `CLM-ajunwa-2023-workplace-bossware-and-worker-data-expropriation`, `CLM-roberts-2019-commercial-content-moderation-hidden-labor` |
+| `CON-vibe-coding-and-agentic-verification-tax` | `upstream-rlhf-verification-subsidy` | 2022–2026 | 前沿编码与对话大模型之所以能呈现“流畅自动化”表象，底层依赖内罗毕等全球南方数据工人在高创伤与低时薪（$1.32–$2/hr）下承担的RLHF人工清洗与安全校验 | `CLM-hao-2025-imperial-scale-and-global-south-data-labor`, `CLM-gray-suri-2019-automation-last-mile-and-ghost-work` |
+| `CON-ai-sop-and-prompt-taylorism` | `annotation-rubric-standardization` | 2021–2024 | 标注员必须严格遵照数百页不断变更的分类SOP与提示词清洗规则按段计件，将人类认知判断彻底拆解为标准化微任务流水线 | `CLM-jones-2021-fauxtomation-and-microwork-underclass`, `CLM-huws-2014-cybertariat-and-digital-taylorism` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：生成式 AI 与社交平台依赖全球南方外包工人从事标注与审核；内罗毕是 Sama 等 BPO 的重要节点；两组事件均经调查报道或诉讼进入公共视野。

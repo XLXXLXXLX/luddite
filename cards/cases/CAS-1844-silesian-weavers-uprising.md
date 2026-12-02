@@ -41,6 +41,9 @@ updated_at: "2026-12-01"
 | `CON-industrial-revolution-machinery-genealogy` | `continental-export-shock` | 1815–1844 | 英国棉亚麻机械化出口倾销（棉制品占英国出口40–50%、每码毛利压至4d.）直接击穿西里西亚手工麻织工生计，触发1844年彼得斯瓦尔道与兰根比劳捣毁账房与机器 | `CLM-hobsbawm-1962-en-cotton-profit-squeeze-handloom-collapse-and-petty-bourgeois-sympathy` |
 | `CON-chartist-radicalism` | `divergent-political-trajectory` | 1838–1844 | 英国手织工痛苦在1838–1842年汇入宪章派议会普选权请愿与拔塞总罢工，而专制普鲁士治下的西里西亚织工起义则被马克思与海涅升华为德国无产阶级政治觉醒的起点 | `CLM-hobsbawm-1962-en-cotton-profit-squeeze-handloom-collapse-and-petty-bourgeois-sympathy`, `DEB-chartism-property-socialism-and-suffrage` |
 | `EVT-1812-rawfolds-mill` | `parallel-armed-mill-siege` | 1812 vs 1844 | 1844年西里西亚织工围攻Zwanziger与Dierig宅邸并遭普鲁士军队开枪镇压，与1812年约克郡剪绒工在Dumb Steeple集结夜袭罗福兹厂呈现跨国工业前夜抗争剧目同构 | `CLM-bailey-1998-dumb-steeple-rawfolds-and-1813-york-frame-act-misappropriation` |
+| `EVT-1830-1832-captain-swing-riots` | `rural-putting-out-vs-agrarian-revolt` | 1830 对照 1844 | 1830年英格兰南部农业雇工针对固定式脱粒机与低薪展开教区骚乱，与1844年西里西亚山村家庭织工围攻Zwanziger与Dierig账房共同构成Hobsbawm所界定的前现代向现代劳工运动过渡抗争 | `CLM-hobsbawm-1959-primitive-rebels-ch7-8-church-and-king-luddite-phase-and-methodist-labour-sects`, `CLM-hobsbawm-rude-1969-swing-social-composition-and-repression` |
+| `EVT-1842-plug-plot-general-strike` | `anglo-prussian-crisis-counterpart` | 1842 对照 1844 | 1842年兰开夏棉纺工以跨行业拔塞总罢工与宪章请愿应对工资暴跌，而无代议制与工会通道的西里西亚麻织工则在两年后爆发捣毁机器与债权账簿的武装起义 | `CLM-marx-1844-silesian-weavers-and-account-books`, `CLM-reid-1979-plug-drawing-tactical-evolution` |
+| `CON-standard-of-living-debate` | `continental-proto-industrial-immiseration` | 1815–1844 | 英国机械化亚麻与棉纱倾销压垮德意志山区外包手织工计件单价，使西里西亚织工陷入比英格兰手织工更剧烈的绝对贫困化深渊 | `CLM-hobsbawm-1962-en-cotton-profit-squeeze-handloom-collapse-and-petty-bourgeois-sympathy`, `CLM-marx-1844-silesian-weavers-and-account-books` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：1844 年 6 月西里西亚家庭手织工发生起义，打击对象包括厂主住宅、机器与商业账簿，并遭普鲁士军队镇压；起义迅速成为德意志社会问题与早期社会主义论战的焦点。

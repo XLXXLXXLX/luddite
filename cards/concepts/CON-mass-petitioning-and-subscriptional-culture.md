@@ -55,6 +55,9 @@ updated_at: "2026-12-01"
 | `EVT-1842-plug-plot-general-strike` | `escalates-after-petition-rejection` | 1842-05 至 1842-08 | 1842年5月逾330万签名的第二份《人民宪章》全国请愿遭下议院否决后，直接触发8月兰开夏拔塞跨行业政治总罢工 | `CLM-qian-1988-1832-reform-crisis-and-chartist-threat-tactics`, `CLM-hobsbawm-1962-en-cotton-profit-squeeze-handloom-collapse-and-petty-bourgeois-sympathy` |
 | `EVT-1831-1834-lyon-canut-revolts` | `transnational-tarif-petitioning` | 1831–1834 | 里昂丝织工作坊主与帮工联名向罗纳省长请愿制定最低丝织价目表（tarif）并创办《工场回声报》，与英国工匠护法请愿形成跨海峡呼应 | `CLM-frobert-2009-echo-de-la-fabrique-selective-technoprogressivism` |
 | `EVT-1813-york-trials` | `clemency-petitions-rejected` | 1813-01 | 约克特别法庭判处17名卢德分子死刑后，地方民众与同情者发起的宽恕请愿遭内政部与法官驳回以维持死刑威慑 | `CLM-bailey-1998-dumb-steeple-rawfolds-and-1813-york-frame-act-misappropriation` |
+| `POL-1815-1846-corn-laws` | `anti-corn-law-vs-chartist-petition-rivalry` | 1815–1846 | 从1815年反谷物法城市请愿到1838–1846年反谷物法同盟与宪章派围绕议会请愿签名展开的路线竞争，塑造了19世纪英国大众请愿政治的双轨格局 | `CLM-hansard-1843-machinery-export-repeal-gladstone-96-18-and-1850-factory-compromise-relay-ban-159-160`, `CLM-qian-1988-1832-reform-crisis-and-chartist-threat-tactics` |
+| `EVT-1802-wiltshire-shearmen-outrages` | `subscription-funded-wool-lobby` | 1802–1806 | 西英格兰与约克郡剪绒工依托会员认捐筹集上万英镑经费并发起3.9万签名请愿保卫都铎毛纺旧法，成为工匠认捐游说议会的经典范例 | `CLM-randall-1991-weavers-statute-campaign-and-1806-committee`, `CLM-randall-1991-brief-institution-and-1802-wiltshire-outrages` |
+| `INS-local-magistracy` | `petition-mediation-and-suppression` | 1795–1835 | 地方治安法官在传统道德经济下曾充当转呈工人请愿的家长制中介，但在1812–1819年激进浪潮中转而查禁街头联署集会并监控认捐基金 | `CLM-navickas-2009-1808-minimum-wage-crisis-and-ritual-subversion`, `CLM-darvall-1934-ch14-home-office-spy-network-fletcher-bolton-militia-and-post-office-mail-tapping` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 

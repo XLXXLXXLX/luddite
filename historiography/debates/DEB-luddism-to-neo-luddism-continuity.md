@@ -120,6 +120,8 @@ linked_claims:
 - CLM-winner-1986-technological-somnambulism-and-mythinformation
 - CLM-woodcock-2021-digital-workerism-and-class-composition
 - CLM-svelch-2020-sag-aftra-2016-2017-video-game-strike-96-52pct-mandate-and-life-is-strange-recasting
+- CLM-lawson-1977-swg-1933-mayer-tears-50pct-cut-sag-founding-and-1938-blockade-bank-boycott
+- CLM-ellul-1964-ch3-technique-and-economy-2x-shoe-100pct-printing-overcapacity-and-technician-aristocracy
 updated_at: '2026-12-01'
 ---
 

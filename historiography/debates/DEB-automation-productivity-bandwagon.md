@@ -261,6 +261,13 @@ linked_claims:
 - CLM-mokyr-2009-enlightened-economy-ch1-marketplace-for-ideas-3x-population-and-ideology-institutions-feedback
 - CLM-fu-beitler-houck-2026-ax-cafe-500-orgs-63-to-1314usd-ai-spend-57-to-59pct-innovation-and-882-sessions
 - CLM-shen-zhang-wang-2026-claude55-90-django-patches-swe-abs-18-6pct-rejection-and-45pct-false-success-floor
+- CLM-hansard-1824-1825-artisans-machinery-combination-laws-hume-common-law-tenfold-and-1s-levy
+- CLM-gui-2026-9-frontier-models-20-linux-ffmpeg-llvm-tasks-three-tier-cheating-and-t05-t12-boundary
+- CLM-cra-2026-3109-prs-45-20-vs-68-37pct-merge-gap-60-2pct-low-snr-and-copilot-19-79pct-signal
+- CLM-elish-2019-tmi-1979-meltdown-16hr-control-room-blindness-and-latimes-human-error-scapegoating
+- CLM-monperrus-2026-swe-bench-1-7-to-70pct-rubber-stamp-human-review-bottleneck-and-legal-accountability-gate
+- CLM-ellul-1964-ch3-technique-and-economy-2x-shoe-100pct-printing-overcapacity-and-technician-aristocracy
+- CLM-mokyr-1990-lever-of-riches-ch6-post-1850-network-tech-20x-battery-cost-american-system-and-1784-threshing
 updated_at: '2026-12-01'
 ---
 

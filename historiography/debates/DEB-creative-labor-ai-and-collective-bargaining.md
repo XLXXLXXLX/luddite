@@ -66,6 +66,7 @@ linked_claims:
 - CLM-monperrus-2026-agent-review-gates-and-ertan-2021-wga-picket-line-dynamic-social-networks
 - CLM-dorschel-2025-ch3-moral-surfers-post-nerdiness-and-lawson-1977-swg-1936-first-blacklist
 - CLM-svelch-2020-sag-aftra-2016-2017-video-game-strike-96-52pct-mandate-and-life-is-strange-recasting
+- CLM-lawson-1977-swg-1933-mayer-tears-50pct-cut-sag-founding-and-1938-blockade-bank-boycott
 updated_at: '2026-12-01'
 ---
 

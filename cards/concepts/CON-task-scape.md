@@ -47,6 +47,9 @@ updated_at: "2026-12-01"
 | `EVT-1830-1832-captain-swing-riots` | `parish-threshing-consensus` | 1830-08 至 1830-10 | 东肯特下哈德雷斯与埃尔汉姆农工依托村庄酒馆与教区会议共同体空间，精准惩罚违背教区停机决议而租用脱粒机的农场主，放过守约自有机 | `CLM-hobsbawm-rude-1969-pdf-kent-five-phases-lower-hardres-and-hired-machine-targeting` |
 | `EVT-1812-rawfolds-mill` | `dumb-steeple-rallying-landscape` | 1812-04-11 | 西区剪绒工利用米尔菲尔德郊外Dumb Steeple石碑与荒原小径完成跨城镇夜间秘密集结与按武器编队，体现半乡村地形对卢德军事行动的支撑 | `CLM-bailey-1998-dumb-steeple-rawfolds-and-1813-york-frame-act-misappropriation` |
 | `CAS-1844-silesian-weavers-uprising` | `dispersed-mountain-putting-out-ecology` | 1844-06 | 西里西亚欧伦山麓彼得斯瓦尔道与兰根比劳沿溪谷分布的家庭外包织机聚落，塑造了织工跨村集结围攻包买商宅邸的空间路径 | `CLM-hobsbawm-1962-en-cotton-profit-squeeze-handloom-collapse-and-petty-bourgeois-sympathy` |
+| `EVT-1802-wiltshire-shearmen-outrages` | `west-country-river-valley-ecology` | 1802 | 威尔特郡特罗布里奇与布拉德福德沿埃文河谷分布的分散水力磨坊与剪绒工村落，为跨区秘密串联、夜间威慑与骑兵机动摩擦提供了空间底座 | `CLM-randall-1991-brief-institution-and-1802-wiltshire-outrages`, `CLM-randall-1991-regional-structure-divergence` |
+| `PER-mellor-george` | `spen-valley-footpath-ambush-actor` | 1812-04 | 乔治·梅勒依托롱罗伊德桥作坊、Dumb Steeple荒原小径与克罗斯兰荒原林地完成罗福兹攻厂集结及伏击霍斯福尔，展现本土工匠对微地形的掌控 | `CLM-bailey-1998-dumb-steeple-rawfolds-and-1813-york-frame-act-misappropriation`, `CLM-navickas-2011-moorland-topography-and-enclosure-reclamation` |
+| `CAS-1970s-sedaka-combine-harvester-sabotage` | `paddy-field-combine-displacement-landscape` | 1976–1980 | 马来西亚姆达灌溉区平整化水田与大型联合收割机进场彻底改写了塞达卡村贫农插秧、手工收割与拾穗的传统农事劳作景观 | `CLM-scott-1985-sedaka-combine-harvester-weapons-of-the-weak`, `CLM-scott-1985-sedaka-combine-harvester-barriers` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：1811–1817 年卢德核心涉案群体远未完成现代意义上的完全城市化；自然地形、分散村落建筑形态、圈地剥夺、前工业任务节律与农村生存危机显著影响了动员形态与国家镇压难度。
