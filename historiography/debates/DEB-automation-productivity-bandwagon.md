@@ -257,6 +257,10 @@ linked_claims:
 - CLM-forsgren-humble-kim-2018-ch2-anti-loc-velocity-utilization-and-four-dora-tempo-stability-metrics
 - CLM-pelechano-2026-handover-readiness-score-hysteresis-and-five-mode-autonomy-governance
 - CLM-peng-2023-github-copilot-rct-95-upwork-developers-55-8pct-speedup-and-35pct-perceived-gain
+- CLM-hansard-1843-machinery-export-repeal-gladstone-96-18-and-1850-factory-compromise-relay-ban-159-160
+- CLM-mokyr-2009-enlightened-economy-ch1-marketplace-for-ideas-3x-population-and-ideology-institutions-feedback
+- CLM-fu-beitler-houck-2026-ax-cafe-500-orgs-63-to-1314usd-ai-spend-57-to-59pct-innovation-and-882-sessions
+- CLM-shen-zhang-wang-2026-claude55-90-django-patches-swe-abs-18-6pct-rejection-and-45pct-false-success-floor
 updated_at: '2026-12-01'
 ---
 

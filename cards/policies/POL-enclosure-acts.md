@@ -39,6 +39,9 @@ updated_at: "2026-12-01"
 | `CON-standard-of-living-debate` | `strips-commons-cushion` | 1760–1845 | 议会圈地法剥夺公地拾穗与放牧权，使农村家庭完全暴露于货币工资波动与博尔顿手织工周薪跌至4s.1½d.的贫困冲击之下 | `CLM-hobsbawm-1962-enclosure-land-transformation-and-continental-lag`, `CLM-hobsbawm-1962-en-cotton-profit-squeeze-handloom-collapse-and-petty-bourgeois-sympathy` |
 | `INS-local-magistracy` | `enforced-by-landed-justices` | 1760–1832 | 兼任圈地专员与治安法官的乡村绅士阶层利用治安权与《血腥法典》镇压反圈地抗争及随后的斯温船长毁机运动 | `CLM-hobsbawm-rude-1969-swing-social-composition-and-repression` |
 | `CON-ai-infrastructure-and-resource-extraction` | `historical-analog-of-commons-enclosure` | 1760–2026 | 18世纪议会圈地剥夺农村公地与2023–2026年生成式AI大模型无偿抓取公共版权语料、抢夺社区水电容量构成跨世纪的“公地圈占”同构 | `CLM-wga-2023-2026-ai-guide-no-forced-ai-gpt5-47pct-hallucination-and-20week-svod-staffing`, `DEB-luddism-to-neo-luddism-continuity` |
+| `EVT-1830-1832-captain-swing-riots` | `high-enclosure-parish-catalyst` | 1780–1830 | 6,715个英格兰教区计量数据显示，1820年前完成议会圈地的教区因剥夺农业零工冬季公地拾柴与放牧退路，在1830年引爆了强度显著更高的斯温船长砸毁脱粒机骚乱 | `CLM-caprettini-voth-2020-alternative-employment-and-unrest-buffer`, `CLM-hammond-1911-parliamentary-enclosures-and-village-loss` |
+| `POL-1815-1846-corn-laws` | `landlord-rent-protection-tandem` | 1760–1846 | 议会圈地法将公地转化为大地主私有租地，而1815年《谷物法》则以80先令/夸脱进口禁令托底地租，两者共同挤压城乡雇工的实质生存空间 | `CLM-hammond-1911-parliamentary-enclosures-and-village-loss`, `CLM-clark-2007-ch14-unskilled-labor-spoils-skill-premium-100-to-25pct-and-sandhurst-height-gap` |
+| `CAS-1970s-sedaka-combine-harvester-sabotage` | `agrarian-proletarianization-analog` | 1760–1830 对照 1970s | 英国议会圈地叠加脱粒机剥夺农工冬季拾穗权，与1970年代马来西亚塞达卡绿革命引进大型联合收割机剥夺贫农插秧收割惯例，构成跨时代的乡村无产化与日常抵抗同构 | `CLM-scott-1985-sedaka-combine-harvester-weapons-of-the-weak`, `CLM-hammond-1911-last-labourers-revolt-1830-swing` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：议会圈地在拿破仑战争期间达到高潮，显著削弱了工业乡村底层通过公地放牧、拾柴与菜园补贴现金工资的能力；旧济贫法在 1811–1817 年剧烈通胀与失业潮下亦不堪重负。

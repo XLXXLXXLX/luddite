@@ -38,6 +38,9 @@ updated_at: "2026-12-01"
 | `POL-1814-statute-of-artificers-repeal` | `constitutional-craft-defender` | 1812–1814 | 亨森借鉴伊丽莎白时代学徒与行业规章传统起草《防止针织与花边欺诈法案》，与全国30万工匠护法请愿遥相呼应 | `CLM-orth-1991-combination-acts-procedural-scope` |
 | `CON-industrial-revolution-machinery-genealogy` | `historian-of-framework-knitting` | 1811–1831 | 亨森于1831年撰写《针织与花边业政治、道德与商业史》，系统记录自备织机工（周薪可达30s.）沦为袜商高额机租与宽幅劣质裁剪品奴隶的退化过程 | `CLM-bailey-1998-dumb-steeple-rawfolds-and-1813-york-frame-act-misappropriation` |
 | `EVT-1842-plug-plot-general-strike` | `precedent-for-craft-to-mass-transition` | 1812–1842 | 亨森从1812年行业请愿到1817年遭羁押的挫败轨迹，预示了工匠护法运动向1842年宪章派跨行业总罢工的结构性演进 | `CLM-qian-1988-1832-reform-crisis-and-chartist-threat-tactics` |
+| `CON-mass-petitioning-and-subscriptional-culture` | `cross-county-petition-architect` | 1812-02 至 1812-07 | 亨森在1812年动员诺丁汉、莱斯特与德比三郡逾万名针织工签名请愿议会规制劣质裁剪袜与欺诈，展现了工匠跨区认捐与宪政请愿的高峰 | `CLM-roberts-2017-violent-rural-notts-vs-constitutional-myth`, `CLM-thomis-1970-trade-union-substitute-and-henson` |
+| `CON-tramping-artisan-and-labour-aristocracy` | `literate-artisan-elite-organiser` | 1811–1831 | 作为熟稔法律史与议会程序的城市细织工知识精英，亨森既构建了准工会互助网络，也折射出城市高技能工匠与乡村粗袜工之间的阶层张力 | `CLM-roberts-2017-violent-rural-notts-vs-constitutional-myth`, `CLM-thomis-1970-trade-union-substitute-and-henson` |
+| `CON-automation-repression-and-state-coercion` | `habeas-corpus-suspension-detainee` | 1817-03 至 1818 | 尽管始终公开主张以议会立法替代夜间毁机，亨森仍在1817年《人身保护法》中止期间被内政部以涉嫌叛国串连无审羁押，暴露国家对合法工会与暴力抗争的无差别弹压 | `CLM-thompson-1963-oliver-spy-and-pentrich-provocation-controversy`, `CLM-thomis-1970-decentralized-local-organization` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：亨森是 19 世纪初英国最熟稔法律条文、议会程序与行业史的工人知识分子之一，其 1812 年跨郡请愿与 1823 年立法倡议证明诺丁汉针织工高层具备高度的组织理性与制度想象力。

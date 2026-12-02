@@ -182,6 +182,11 @@ linked_claims:
 - CLM-allen-2009-ch8-cotton-cost-table-8-1-watchmaker-gears-and-roberts-self-acting-mule
 - CLM-hansard-1847-ten-hours-factories-bill-fielden-throstle-5000rpm-machinery-labours-and-195-87-passage
 - CLM-clark-2007-ch14-unskilled-labor-spoils-skill-premium-100-to-25pct-and-sandhurst-height-gap
+- CLM-hansard-1843-machinery-export-repeal-gladstone-96-18-and-1850-factory-compromise-relay-ban-159-160
+- CLM-mokyr-2009-enlightened-economy-ch1-marketplace-for-ideas-3x-population-and-ideology-institutions-feedback
+- CLM-hobsbawm-1959-primitive-rebels-ch7-8-church-and-king-luddite-phase-and-methodist-labour-sects
+- CLM-tilly-2004-contention-and-democracy-ch4-1789-municipal-revolution-four-tier-grid-and-trust-networks
+- CLM-tilly-2004-contention-ch4-french-direct-rule-and-social-movements-ch2-1768-wilkes-45-charleston-wunc
 updated_at: '2026-12-01'
 ---
 

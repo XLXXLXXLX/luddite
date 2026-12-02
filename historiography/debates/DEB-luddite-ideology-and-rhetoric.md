@@ -88,6 +88,9 @@ linked_claims:
 - CLM-tilly-1995-wilkes-spitalfields-and-popular-vengeance-mutations
 - CLM-tilly-2004-sm-wunc-and-campaign-repertoire
 - CLM-darvall-1934-ch14-home-office-spy-network-fletcher-bolton-militia-and-post-office-mail-tapping
+- CLM-hobsbawm-1959-primitive-rebels-ch7-8-church-and-king-luddite-phase-and-methodist-labour-sects
+- CLM-tilly-2004-contention-and-democracy-ch4-1789-municipal-revolution-four-tier-grid-and-trust-networks
+- CLM-tilly-2004-contention-ch4-french-direct-rule-and-social-movements-ch2-1768-wilkes-45-charleston-wunc
 updated_at: '2026-12-01'
 ---
 

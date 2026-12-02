@@ -38,6 +38,9 @@ updated_at: "2026-12-01"
 | `PER-mellor-george` | `mortal-adversary` | 1812-04-11 至 1813-01 | 梅勒在Dumb Steeple集结队伍夜袭卡特赖特设防的罗福兹厂失利后转向刺杀霍斯福尔，最终在卡特赖特出庭指证的约克审判中被处决 | `CLM-bailey-1998-dumb-steeple-rawfolds-and-1813-york-frame-act-misappropriation` |
 | `INS-local-magistracy` | `allied-with-radcliffe` | 1812–1813 | 卡特赖特与米尔布里奇治安官Joseph Radcliffe及内政部紧密配合，推动将仅适用于针织机的《1812年毁机法》与血腥法典延伸用于镇压西区毛纺工人 | `CLM-bailey-1998-dumb-steeple-rawfolds-and-1813-york-frame-act-misappropriation` |
 | `CON-industrial-revolution-machinery-genealogy` | `fortified-shearing-frame-pioneer` | 1811–1813 | 以武装驻军与铁门改造水力驱动的罗福兹毛纺整染厂，成为机器资本打破地方行会道义妥协的军事化样板 | `CLM-bailey-1998-dumb-steeple-rawfolds-and-1813-york-frame-act-misappropriation` |
+| `EVT-1802-wiltshire-shearmen-outrages` | `escalated-successor-to` | 1802 对照 1812 | 相比1802年威尔特郡呢绒商尚可通过议会请愿与谈判缓和剪绒机冲突，卡特赖特在1812年斯彭河谷直接将罗福兹水力厂军事要塞化并开火击毙攻厂工人 | `CLM-randall-1995-selective-restraint-and-moral-economy`, `CLM-bailey-1998-dumb-steeple-rawfolds-and-1813-york-frame-act-misappropriation` |
+| `POL-1809-woollen-repeal-act` | `beneficiary-of-deregulation` | 1809–1812 | 1809年议会全面废除都铎毛纺业织机与学徒限制法后，卡特赖特得以合法集中架设水力驱动剪绒机而无视地方剪绒工行会成规 | `CLM-randall-1995-state-shift-1809-defeat`, `CLM-mokyr-2009-enlightened-economy-ch1-marketplace-for-ideas-3x-population-and-ideology-institutions-feedback` |
+| `CON-automation-repression-and-state-coercion` | `armed-mill-fortification-archetype` | 1812-04 至 1813-01 | 卡特赖特在厂内驻扎士兵、设铁门障碍与硫酸防御并配合约克特别法庭绞刑，成为早期工业资本与国家暴力机器合流镇压反自动化抗争的范本 | `CLM-thompson-1963-spies-archives-york-trials`, `CLM-thomis-1970-historical-efficacy-and-class-realignment` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：卡特赖特是 1812 年约克郡工业抗争的核心转折人物——罗福尔兹保卫战不仅系统反驳剪绒工对大工厂的心理威慑，也成为整个英国工业革命早期资本方武装自卫的标志事件（后来亦成为夏洛蒂·勃朗特小说《雪莉》中厂主罗伯特·摩尔的历史原型）。
