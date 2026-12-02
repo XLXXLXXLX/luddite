@@ -40,6 +40,9 @@ updated_at: "2026-11-24"
 | `INS-local-magistracy` | `soldiers-sworn-as-special-constables` | 1812-06 至 1812-07 公共安全法 | 因北方合格地方治安官极度匮乏且畏惧报复拒领履职令，Maitland 将军被迫将现役正规军士兵宣誓册封为特别治安员并推动 1812 年 7 月《公共安全法》授权无治安官在场驱散人群 | `DEB-luddism-economic-vs-political`, `CLM-darvall-1934-3000-jem-towle-mourners-adhoc-rag-and-1812-public-safety-bill-rev-hay` |
 | `CON-automation-repression-and-state-coercion` | `oldham-200-troop-withdrawal-threshold` | 1812–1834 驻军扩张与奥尔德姆撤军 | 英格兰常备驻军虽从 1812 年 1.2 万增至 1830s 逾 3 万，但 <200 人分遣队在工人市镇不安全迫使陆军在 1820、1827、1834 年三次撤出奥尔德姆，使该镇棉业工资较驻军重镇曼彻斯特高 5%–10% | `DEB-luddism-economic-vs-political`, `CLM-foster-1974-oldham-200-troop-threshold-10pct-wage-premium-and-7-combination-convictions` |
 | `EVT-1830-1832-captain-swing-riots` | `southern-cavalry-deployment` | 1830-10 至 1831-01 南部农业诸郡 | 继工业卢德平叛后，正规骑兵与乡勇队被派往英格兰南部镇压斯温反脱粒机雇农游行，配合特别巡回法庭审理 1,976 人以恢复地主与农场主秩序 | `DEB-rural-vs-industrial-luddism`, `CLM-hobsbawm-rude-1969-swing-social-composition-and-repression` |
+| `EVT-1802-wiltshire-shearmen-outrages` | `cavalry-and-infantry-garrison` | 1802-07 至 1802-09 威尔特郡 | 政府急调11支骑兵连（加布里斯托7支预备队）与2支步兵连进驻特罗布里奇及Staverton巨厂，开创工业区常备军护厂先例 | `CLM-randall-1991-brief-institution-and-1802-wiltshire-outrages` |
+| `EVT-1813-york-trials` | `scaffold-and-assize-cordon` | 1813-01-08 至 1813-01-16 约克城堡 | 正规骑兵与步兵在约克城堡外构筑严密武装警戒线护卫两批共17名卢德分子的公开绞刑，防止西区工匠劫法场或骚乱 | `CLM-thompson-1963-spies-archives-york-trials`, `CLM-bailey-1998-dumb-steeple-rawfolds-and-1813-york-frame-act-misappropriation` |
+| `EVT-1842-plug-plot-general-strike` | `railway-borne-strike-suppression` | 1842-08 兰开夏与柴郡 | 相比1812年依赖骑兵跋涉荒原的迟缓机动，1842年拔塞总罢工中英军首次通过新建铁路网跨区快速投送兵力并开枪镇压普雷斯顿等地工人 | `CLM-reid-1979-plug-drawing-tactical-evolution`, `CLM-hobsbawm-1962-en-cotton-profit-squeeze-handloom-collapse-and-petty-bourgeois-sympathy` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：1812 年夏约 12,000 名正规军驻扎骚乱各郡系确凿史实，规模超过威灵顿 1808 年赴葡萄牙初期远征军；由于前现代警力匮乏与散村夜间突袭特性，驻军在 1812 年春的防堵效率相当有限。

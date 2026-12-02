@@ -67,6 +67,14 @@ linked_claims:
 - CLM-dorschel-2025-ch3-moral-surfers-post-nerdiness-and-lawson-1977-swg-1936-first-blacklist
 - CLM-svelch-2020-sag-aftra-2016-2017-video-game-strike-96-52pct-mandate-and-life-is-strange-recasting
 - CLM-lawson-1977-swg-1933-mayer-tears-50pct-cut-sag-founding-and-1938-blockade-bank-boycott
+- CLM-ertan-2021-wga-strike-620-screenwriters-344-to-151-post-break-picket-and-93-6pct-ratification
+- CLM-sagaftra-2025-ima-strike-suspension-nlrb-351265-366007-withdrawal-and-3yr-health-credit
+- CLM-sagaftra-2025-ima-summary-15-17pct-raise-400-600pct-overtime-prepay-and-strike-replica-suspension
+- CLM-sagaftra-2026-digital-replicas-explainer-no-scan-coverage-scripted-cutoff-and-transferee-liability
+- CLM-sagaftra-2026-moa-section-64-ebdr-icdr-codification-and-july-2026-effective-architecture
+- CLM-sagaftra-2026-summary-2026-2030-3pct-raises-2028-pension-merger-and-108k-max-benefit
+- CLM-sagaftra-2026-synthetic-performers-explainer-three-types-notice-bargaining-and-no-displacement
+- CLM-sagaftra-constitution-2026-80-member-national-board-10-seat-category-rule-and-60pct-interim-cba
 updated_at: '2026-12-01'
 ---
 

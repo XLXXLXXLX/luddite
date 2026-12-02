@@ -39,6 +39,9 @@ updated_at: "2026-11-27"
 | `PER-ludd-ned` | `invoked-eponymous-authority` | 1812-02 至 1812-04 | 以“卢德将军”西莱丁地方指挥官身份统合跨作坊修剪工分队并签发夜间警告 | `DEB-luddite-ideology-and-rhetoric`, `CLM-navickas-2005-general-ludd-mythology-and-regional-variation` |
 | `CON-task-scape` | `mobilized-pennine-moorlands` | 1812-02 至 1812-04 | 依托朗罗伊德桥修剪作坊、Dumb Steeple 集结地与奔宁荒原小径组织跨村夜袭网络 | `DEB-rural-vs-industrial-luddism`, `CLM-navickas-2011-moorland-topography-and-enclosure-reclamation` |
 | `CON-mass-petitioning-and-subscriptional-culture` | `drafted-york-castle-reform-petition` | 1812-10 至 1813-01 | 在约克城堡狱中与 38 名难友联署议会改革请愿书（`Radcliffe MSS 126`），展现工匠毁机与激进宪政交织 | `DEB-luddism-economic-vs-political`, `CLM-thompson-1968-peel-oral-tradition-historiography` |
+| `POL-1809-woollen-repeal-act` | `radicalized-by-statutory-repeal` | 1809–1812 西莱丁毛纺区 | 1809年议会彻底废除都铎毛纺业学徒与织机限制法，堵死了哈德斯菲尔德年轻剪绒工的合法护法通道，直接将梅勒推向夜间武装毁机 | `CLM-randall-1995-state-shift-1809-defeat`, `CLM-thompson-1963-mellor-rawfolds-horsfall-and-moral-consensus` |
+| `INS-local-magistracy` | `hunted-by-radcliffe` | 1812-04 至 1812-10 米尔布里奇 | 米尔布里奇治安官 Joseph Radcliffe 悬赏 £2,000 并通过审讯本杰明·沃克等污点证人锁定梅勒，最终将其送交约克特别法庭处决 | `CLM-thompson-1963-spies-archives-york-trials`, `CLM-bailey-1998-dumb-steeple-rawfolds-and-1813-york-frame-act-misappropriation` |
+| `CON-automation-repression-and-state-coercion` | `capital-punishment-martyr` | 1813-01-08 约克绞刑架 | 梅勒拒绝出卖同伴并在22岁被公开绞死，成为英国国家机器以极刑弹压反自动化武装工匠的标志性历史节点 | `CLM-thompson-1963-mellor-rawfolds-horsfall-and-moral-consensus`, `CLM-thompson-1968-peel-oral-tradition-historiography` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：梅勒是 1812 年哈德斯菲尔德剪绒工毁机与罗福尔兹夜袭的核心行动组织者、霍斯福尔遇刺案主谋，其在 1813 年 1 月约克特别法庭拒不招供并受绞的史实及狱中关注议会改革请愿书的档案证据均无争议。

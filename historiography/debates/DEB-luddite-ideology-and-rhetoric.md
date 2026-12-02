@@ -91,6 +91,7 @@ linked_claims:
 - CLM-hobsbawm-1959-primitive-rebels-ch7-8-church-and-king-luddite-phase-and-methodist-labour-sects
 - CLM-tilly-2004-contention-and-democracy-ch4-1789-municipal-revolution-four-tier-grid-and-trust-networks
 - CLM-tilly-2004-contention-ch4-french-direct-rule-and-social-movements-ch2-1768-wilkes-45-charleston-wunc
+- CLM-hansard-1817-seditious-meetings-and-habeas-corpus-suspension-castlereagh-10pound-chest-romilly-273-98
 updated_at: '2026-12-01'
 ---
 

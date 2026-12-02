@@ -122,6 +122,10 @@ linked_claims:
 - CLM-svelch-2020-sag-aftra-2016-2017-video-game-strike-96-52pct-mandate-and-life-is-strange-recasting
 - CLM-lawson-1977-swg-1933-mayer-tears-50pct-cut-sag-founding-and-1938-blockade-bank-boycott
 - CLM-ellul-1964-ch3-technique-and-economy-2x-shoe-100pct-printing-overcapacity-and-technician-aristocracy
+- CLM-ertan-2021-wga-strike-620-screenwriters-344-to-151-post-break-picket-and-93-6pct-ratification
+- CLM-sagaftra-2025-ima-strike-suspension-nlrb-351265-366007-withdrawal-and-3yr-health-credit
+- CLM-sagaftra-2026-digital-replicas-explainer-no-scan-coverage-scripted-cutoff-and-transferee-liability
+- CLM-sagaftra-constitution-2026-80-member-national-board-10-seat-category-rule-and-60pct-interim-cba
 updated_at: '2026-12-01'
 ---
 

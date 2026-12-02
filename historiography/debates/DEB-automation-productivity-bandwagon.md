@@ -268,6 +268,10 @@ linked_claims:
 - CLM-monperrus-2026-swe-bench-1-7-to-70pct-rubber-stamp-human-review-bottleneck-and-legal-accountability-gate
 - CLM-ellul-1964-ch3-technique-and-economy-2x-shoe-100pct-printing-overcapacity-and-technician-aristocracy
 - CLM-mokyr-1990-lever-of-riches-ch6-post-1850-network-tech-20x-battery-cost-american-system-and-1784-threshing
+- CLM-sagaftra-2025-ima-summary-15-17pct-raise-400-600pct-overtime-prepay-and-strike-replica-suspension
+- CLM-sagaftra-2026-moa-section-64-ebdr-icdr-codification-and-july-2026-effective-architecture
+- CLM-sagaftra-2026-summary-2026-2030-3pct-raises-2028-pension-merger-and-108k-max-benefit
+- CLM-sagaftra-2026-synthetic-performers-explainer-three-types-notice-bargaining-and-no-displacement
 updated_at: '2026-12-01'
 ---
 
