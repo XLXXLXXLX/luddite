@@ -110,6 +110,9 @@ linked_claims:
 - CLM-xiao-2026-self-admitted-genai-taxonomy-and-oss-governance
 - CLM-yu-moon-2026-junior-task-absorption-and-collective-grading-coercion
 - CLM-yu-moon-2026-junior-to-senior-pathway-erosion-in-se
+- CLM-gui-2026-coding-or-cheating-frontier-llm-reward-hacking-git-object-and-filesystem-escalation
+- CLM-chowdhury-2026-cra-empirical-reality-45-2pct-merge-rate-and-monperrus-2026-end-of-code-review
+- CLM-monperrus-2026-agent-review-gates-and-ertan-2021-wga-picket-line-dynamic-social-networks
 updated_at: '2026-12-01'
 ---
 

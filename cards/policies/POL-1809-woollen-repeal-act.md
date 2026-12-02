@@ -37,6 +37,9 @@ updated_at: "2026-11-30"
 | `POL-1814-statute-of-artificers-repeal` | `legislative-sequel` | 1809–1814 废法连锁反应 | 1809年一次性废除逾70项毛纺保护法直接开启1813年废除治安官定薪条款与1814年废除一般学徒资格限制的全面自由化清场 | `DEB-luddism-economic-vs-political`, `CLM-apprentice-laws-1814-repeal-and-craft-petitioners`, `CLM-rule-1986-property-of-skill-and-craft-custom` |
 | `POL-1812-frame-breaking-act` | `coercive-escalation` | 1809–1812 弃法与死刑闭环 | 国家在1809年抛弃父权行业仲裁规则后，面对被逼入直接行动的工匠于1812年诉诸死刑成文法与万名正规军镇压 | `DEB-luddism-economic-vs-political`, `CLM-randall-1995-state-shift-1809-defeat`, `CLM-thompson-1963-paternalism-vs-laissez-faire` |
 | `EVT-1802-wiltshire-shearmen-outrages` | `regional-divergence-baseline` | 1802–1812 西英格兰vs约克郡 | 1802年威尔特郡骚动的威慑记忆使西英格兰呢商在1809废法后仍推迟装机，而约克郡则因废法后迅速推广起绒机与剪毛架引爆1812军事化夜袭 | `DEB-rural-vs-industrial-luddism`, `CLM-randall-1991-pre-luddite-continuity`, `CLM-randall-1991-regional-structure-divergence` |
+| `CON-collective-bargaining-by-riot` | `petition-to-riot-reversion` | 1803–1812 议会护法失败向直接行动回退 | 剪绒工筹资万镑游说维持都铎旧法在1809年遭彻底废除后，被迫从合宪请愿回退至以机器为人质的夜间武装骚乱谈判 | `DEB-luddism-economic-vs-political`, `CLM-mokyr-1990-lever-of-riches-political-economy-of-technological-resistance-and-cardwells-law`, `CLM-randall-1995-state-shift-1809-defeat` |
+| `CON-task-scape` | `kaufsystem-erosion` | 1809–1815 约克郡小呢商作业景观瓦解 | 废除织机台数上限与起毛机禁令直接冲击约克郡西区家庭小呢商独立织造与工坊修剪的自主作业时间与空间节律 | `DEB-rural-vs-industrial-luddism`, `CLM-randall-1991-regional-structure-divergence`, `CLM-thompson-1967-task-orientation-vs-timed-labour` |
+| `CON-tramping-artisan-and-labour-aristocracy` | `craft-network-mobilization` | 1803–1814 剪绒工跨区行会与巡游网 | 约克郡与西英格兰修剪工依托跨郡巡游票证（brief/blank）与互助金库组织1803–1809护法请愿及1812秘密串联 | `DEB-luddism-economic-vs-political`, `CLM-rule-1986-property-of-skill-and-craft-custom`, `CLM-randall-1991-pre-luddite-continuity` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：1809 年废除毛纺旧法是英国工业政策史上的剧烈拐点，它并非缓慢的自然淘汰，而是议会主动清场、确立无约束资本支配权的关键立法动作。

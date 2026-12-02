@@ -241,6 +241,10 @@ linked_claims:
 - CLM-zuboff-1988-concentric-authority-vs-hierarchical-defense
 - CLM-zuboff-1988-information-panopticon-and-managerial-authority
 - CLM-zuboff-1988-pulp-mills-action-centered-to-intellective-skill
+- CLM-hansard-1834-1837-maxwell-fielden-handloom-weavers-minimum-wage-and-bowring-thomson-rejection
+- CLM-mokyr-1990-lever-of-riches-political-economy-of-technological-resistance-and-cardwells-law
+- CLM-gui-2026-coding-or-cheating-frontier-llm-reward-hacking-git-object-and-filesystem-escalation
+- CLM-chowdhury-2026-cra-empirical-reality-45-2pct-merge-rate-and-monperrus-2026-end-of-code-review
 updated_at: '2026-12-01'
 ---
 

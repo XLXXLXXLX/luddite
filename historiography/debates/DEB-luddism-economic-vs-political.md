@@ -174,6 +174,10 @@ linked_claims:
 - CLM-uk-1812-statutes-c17-c104-c162-watch-oaths-and-arms-seizure
 - CLM-woodcock-2021-platform-strikes-and-algorithmic-resistance
 - CLM-woodcock-2026-social-composition-and-platform-inquiry
+- CLM-hansard-1834-1837-maxwell-fielden-handloom-weavers-minimum-wage-and-bowring-thomson-rejection
+- CLM-mokyr-1990-lever-of-riches-political-economy-of-technological-resistance-and-cardwells-law
+- CLM-neeson-1993-tables-8-6-to-8-8-enclosure-landholder-loss-and-ch9-west-haddon-wilbarston-resistance
+- CLM-darvall-1934-ch14-home-office-spy-network-fletcher-bolton-militia-and-post-office-mail-tapping
 updated_at: '2026-12-01'
 ---
 

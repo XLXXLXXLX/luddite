@@ -41,6 +41,9 @@ updated_at: "2026-11-27"
 | `CON-luddism` | `postwar-grievance-nexus` | 1815–1826 | 1815 法案叠加战后退伍失业与 1816 灾荒触发诺丁汉残潮与汉普登转化，1826 织工仍将毁机与废法绑定 | `DEB-luddism-economic-vs-political`, `CLM-qian-1988-hampden-club-1817-revolt-and-plebeian-autonomy`, `CLM-tilly-1995-1826-powerloom-discipline-and-swing-arson-cycle` |
 | `POL-1799-1800-combination-acts` | `cost-of-living-amplification` | 1815–1825 | 1825 年议会复限工会辩论中，休谟反指《谷物法》人为推涨工人生活必需品达 30%–60% | `DEB-luddism-economic-vs-political`, `CLM-combination-acts-1824-1825-repeal-and-reconstraint` |
 | `CON-moral-economy` | `liberal-redefinition` | 1776–1846 | 自由贸易派在废法宣传中以“廉价面包”取代传统道德经济公平价格，同时以“审慎人”伦理回绝保护 | `DEB-luddite-ideology-and-rhetoric`, `CLM-hammond-1917-mind-of-the-rich-and-two-nations`, `CLM-smith-1776-corn-bounties-and-monopoly` |
+| `CON-standard-of-living-debate` | `flour-purchasing-power-collapse` | 1815–1837 手织工面粉购买力缩水71% | 1835年下院委员会证实高粮价与机器竞争夹击下手织工周薪可购面粉由281磅暴跌至81磅，1837年入户调查日均衣食仅1½d. | `DEB-automation-productivity-bandwagon`, `CLM-hansard-1834-1837-maxwell-fielden-handloom-weavers-minimum-wage-and-bowring-thomson-rejection`, `CLM-feinstein-1998-pessimism-perpetuated-real-wage-stagnation` |
+| `CON-industrial-revolution-machinery-genealogy` | `powerloom-absorption-critique` | 1826–1845 动力织机吞没废法新增需求 | 自由贸易派Bowring等鼓吹废谷物法可救手织工，格拉斯哥与兰开夏手织工则犀利指出新增出口需求只会被新增蒸汽动力织机吞没 | `DEB-automation-productivity-bandwagon`, `CLM-bythell-horner-1835-1850-powerloom-census-109319-to-250000-and-weavers-corn-law-critique`, `CLM-hansard-1834-1837-maxwell-fielden-handloom-weavers-minimum-wage-and-bowring-thomson-rejection` |
+| `EVT-1830-1832-captain-swing-riots` | `agrarian-protection-paradox` | 1815–1830 谷物保护下的南方农工赤贫 | 1815谷物法虽保护谷作区地租，南方大农场主却在战后引入脱粒机剥夺农工冬季生计并压低济贫津贴，引爆1830斯温暴动 | `DEB-rural-vs-industrial-luddism`, `CLM-hobsbawm-rude-1969-threshing-machines-winter-employment`, `CLM-hobsbawm-1968-corn-laws-and-high-farming` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 

@@ -87,6 +87,7 @@ linked_claims:
 - CLM-thompson-1991-moral-economy-legitimation
 - CLM-tilly-1995-wilkes-spitalfields-and-popular-vengeance-mutations
 - CLM-tilly-2004-sm-wunc-and-campaign-repertoire
+- CLM-darvall-1934-ch14-home-office-spy-network-fletcher-bolton-militia-and-post-office-mail-tapping
 updated_at: '2026-12-01'
 ---
 

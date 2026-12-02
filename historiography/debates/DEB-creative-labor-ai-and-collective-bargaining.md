@@ -63,6 +63,7 @@ linked_claims:
 - CLM-wga-2023-2026-primary-moa-ai-guardrails-and-licensing
 - CLM-wga-2023-usco-data-laundering-2026-openai-amicus-250k-members-and-wgae-17-5pct-dues-drop
 - CLM-wga-sagaftra-constitutions-and-2026-mba-streaming-credit-parity-and-discipline
+- CLM-monperrus-2026-agent-review-gates-and-ertan-2021-wga-picket-line-dynamic-social-networks
 updated_at: '2026-12-01'
 ---
 
