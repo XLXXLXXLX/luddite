@@ -84,6 +84,7 @@ linked_claims:
 - CLM-tilly-1995-repertoire-transformation-parochial-to-modular
 - CLM-tna-ho42-luddite-primary-demands-and-surveillance
 - CLM-neeson-1993-tables-8-6-to-8-8-enclosure-landholder-loss-and-ch9-west-haddon-wilbarston-resistance
+- CLM-crafts-1985-ch3-1700-333usd-income-4pct-investment-and-1760-1840-male-industrial-share
 updated_at: '2026-12-01'
 ---
 

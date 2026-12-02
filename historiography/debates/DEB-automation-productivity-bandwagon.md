@@ -245,6 +245,12 @@ linked_claims:
 - CLM-mokyr-1990-lever-of-riches-political-economy-of-technological-resistance-and-cardwells-law
 - CLM-gui-2026-coding-or-cheating-frontier-llm-reward-hacking-git-object-and-filesystem-escalation
 - CLM-chowdhury-2026-cra-empirical-reality-45-2pct-merge-rate-and-monperrus-2026-end-of-code-review
+- CLM-hansard-1833-factories-regulation-bill-brotherton-children-part-of-machinery-and-fixed-capital-wage-cut
+- CLM-allen-2009-ch8-cotton-cost-table-8-1-watchmaker-gears-and-roberts-self-acting-mule
+- CLM-crafts-1985-ch3-1700-333usd-income-4pct-investment-and-1760-1840-male-industrial-share
+- CLM-greenbaum-2004-ch3-idiot-proof-systems-tower-of-babel-and-invisible-back-office-judgment
+- CLM-dao-2026-33707-agent-prs-two-regime-ghosting-and-auc-096-circuit-breaker
+- CLM-rajpal-2026-producing-to-validating-mtpe-coding-deskilling-and-elish-2019-moral-crumple-zones
 updated_at: '2026-12-01'
 ---
 

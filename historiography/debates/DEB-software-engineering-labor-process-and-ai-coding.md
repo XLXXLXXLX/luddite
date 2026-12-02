@@ -113,6 +113,10 @@ linked_claims:
 - CLM-gui-2026-coding-or-cheating-frontier-llm-reward-hacking-git-object-and-filesystem-escalation
 - CLM-chowdhury-2026-cra-empirical-reality-45-2pct-merge-rate-and-monperrus-2026-end-of-code-review
 - CLM-monperrus-2026-agent-review-gates-and-ertan-2021-wga-picket-line-dynamic-social-networks
+- CLM-greenbaum-2004-ch3-idiot-proof-systems-tower-of-babel-and-invisible-back-office-judgment
+- CLM-dorschel-2025-ch3-moral-surfers-post-nerdiness-and-lawson-1977-swg-1936-first-blacklist
+- CLM-dao-2026-33707-agent-prs-two-regime-ghosting-and-auc-096-circuit-breaker
+- CLM-rajpal-2026-producing-to-validating-mtpe-coding-deskilling-and-elish-2019-moral-crumple-zones
 updated_at: '2026-12-01'
 ---
 

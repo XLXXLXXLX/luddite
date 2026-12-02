@@ -64,6 +64,7 @@ linked_claims:
 - CLM-wga-2023-usco-data-laundering-2026-openai-amicus-250k-members-and-wgae-17-5pct-dues-drop
 - CLM-wga-sagaftra-constitutions-and-2026-mba-streaming-credit-parity-and-discipline
 - CLM-monperrus-2026-agent-review-gates-and-ertan-2021-wga-picket-line-dynamic-social-networks
+- CLM-dorschel-2025-ch3-moral-surfers-post-nerdiness-and-lawson-1977-swg-1936-first-blacklist
 updated_at: '2026-12-01'
 ---
 

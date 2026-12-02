@@ -178,6 +178,8 @@ linked_claims:
 - CLM-mokyr-1990-lever-of-riches-political-economy-of-technological-resistance-and-cardwells-law
 - CLM-neeson-1993-tables-8-6-to-8-8-enclosure-landholder-loss-and-ch9-west-haddon-wilbarston-resistance
 - CLM-darvall-1934-ch14-home-office-spy-network-fletcher-bolton-militia-and-post-office-mail-tapping
+- CLM-hansard-1833-factories-regulation-bill-brotherton-children-part-of-machinery-and-fixed-capital-wage-cut
+- CLM-allen-2009-ch8-cotton-cost-table-8-1-watchmaker-gears-and-roberts-self-acting-mule
 updated_at: '2026-12-01'
 ---
 
