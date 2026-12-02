@@ -31,6 +31,8 @@ perspectives_present:
 - bourdieusian-field
 perspectives_missing: []
 linked_claims:
+- CLM-hobsbawm-rude-1969-captain-swing-1795-1834-speenhamland-16000-poor-law-parishes-and-right-to-live
+- CLM-hansard-1831-special-commissions-amnesty-hunt-benett-denman-1500-tried-2-269
 - CLM-binfield-2004-midlands-charter-legality
 - CLM-bourdieu-2005-economic-field-eight-capitals-and-structural-devaluation-by-new-technique
 - CLM-caprettini-voth-2020-threshing-machines-and-swing-riots

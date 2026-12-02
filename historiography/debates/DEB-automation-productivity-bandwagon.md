@@ -42,6 +42,7 @@ perspectives_present:
 - bourdieusian-field
 perspectives_missing: []
 linked_claims:
+- CLM-chabal-2026-hobsbawm-mi5-cia-fbi-surveillance-postan-letters-and-golden-triangle-birkbeck
 - CLM-acemoglu-2024-ai-task-exposure-and-inequality-shift
 - CLM-acemoglu-2024-hulten-theorem-modest-ai-tfp-gains
 - CLM-acemoglu-gitmez-shadmehr-2026-automation-repression-complementarity

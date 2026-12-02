@@ -41,6 +41,10 @@ perspectives_present:
 - structural-functionalist
 perspectives_missing: []
 linked_claims:
+- CLM-hobsbawm-rude-1969-captain-swing-1795-1834-speenhamland-16000-poor-law-parishes-and-right-to-live
+- CLM-hobsbawm-2002-interesting-times-participant-observer-1933-london-jazz-and-1936-paris-bastille-day
+- CLM-chabal-2026-hobsbawm-mi5-cia-fbi-surveillance-postan-letters-and-golden-triangle-birkbeck
+- CLM-hansard-1831-special-commissions-amnesty-hunt-benett-denman-1500-tried-2-269
 - CLM-acemoglu-gitmez-shadmehr-2026-automation-repression-complementarity
 - CLM-acemoglu-gitmez-shadmehr-2026-democracy-erosion-and-coup
 - CLM-anderson-1964-early-industrialization-aristocratic-hegemony

@@ -38,6 +38,8 @@ perspectives_present:
 - structural-functionalist
 perspectives_missing: []
 linked_claims:
+- CLM-sagaftra-2023-ai-tvth-ebdr-icdr-pension-health-48hr-background-notice-and-facial-feature-prompt-consent
+- CLM-banks-2010-picket-line-online-2005-writers-united-david-young-93pct-strike-vote-and-a-list-committee
 - CLM-acemoglu-johnson-2024-endogenous-direction-ai-choice
 - CLM-acemoglu-johnson-2024-ricardo-thompson-synthesis
 - CLM-banks-2015-screenwriters-residuals-and-credit-arbitration
