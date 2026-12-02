@@ -75,6 +75,14 @@ linked_claims:
 - CLM-sagaftra-2026-summary-2026-2030-3pct-raises-2028-pension-merger-and-108k-max-benefit
 - CLM-sagaftra-2026-synthetic-performers-explainer-three-types-notice-bargaining-and-no-displacement
 - CLM-sagaftra-constitution-2026-80-member-national-board-10-seat-category-rule-and-60pct-interim-cba
+- CLM-sagaftra-merger-agreement-2012-60pct-dual-referendum-30day-ballot-and-50-50-weighted-initial-board
+- CLM-wga-2023-usco-ai-comment-18000-writers-anti-fair-use-openai-lmu-data-laundering-and-work-for-hire-opt-in
+- CLM-wga-screen-credits-manual-2021-writer-a-b-anonymity-no-contingent-pay-disclosure-and-3-member-pre-arbitration
+- CLM-wga-separated-rights-guide-article-16-24month-bible-reversion-and-90min-mow-mandatory-rewrite
+- CLM-wgae-constitution-2022-article-ix-17-member-joint-negotiating-committee-4-seat-floor-and-1-3-council-referral
+- CLM-wgae-financial-statement-2024-wheeler-withum-dues-drop-17-54pct-to-8-33m-and-13-46m-net-assets
+- CLM-wgaw-constitution-2016-article-vii-10pct-in-person-quorum-no-proxy-quorum-and-7-member-tellers
+- CLM-wgaw-working-rules-1week-contract-filing-no-spec-stock-film-review-and-100pct-flat-deal-fine
 updated_at: '2026-12-01'
 ---
 

@@ -272,6 +272,8 @@ linked_claims:
 - CLM-sagaftra-2026-moa-section-64-ebdr-icdr-codification-and-july-2026-effective-architecture
 - CLM-sagaftra-2026-summary-2026-2030-3pct-raises-2028-pension-merger-and-108k-max-benefit
 - CLM-sagaftra-2026-synthetic-performers-explainer-three-types-notice-bargaining-and-no-displacement
+- CLM-wga-2023-usco-ai-comment-18000-writers-anti-fair-use-openai-lmu-data-laundering-and-work-for-hire-opt-in
+- CLM-wgae-financial-statement-2024-wheeler-withum-dues-drop-17-54pct-to-8-33m-and-13-46m-net-assets
 updated_at: '2026-12-01'
 ---
 
