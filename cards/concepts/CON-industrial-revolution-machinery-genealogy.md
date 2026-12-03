@@ -59,6 +59,8 @@ updated_at: "2026-11-27"
 | `CON-automation-repression-and-state-coercion` | `military-garrisoning-of-steam-looms` | 1769–1831 国家刑法与驻军护航机械扩散 | 从1769年恶意损毁法、1812年死刑框架法案到1830年特别法庭审判1,500名斯温囚犯，英国工业机械谱系的落地始终伴随高强度国家暴力护航 | `DEB-luddism-economic-vs-political`, `CLM-hansard-1831-hunt-benett-lamb-denman-special-commissions-1500-prisoners-and-2-269-amnesty-defeat`, `CLM-randall-1995-state-shift-1809-defeat` |
 | `POL-1814-statute-of-artificers-repeal` | `ENABLED_BY` | `1814` | 1814年废除《工匠法》七年学徒制扫清了工业革命机械谱系以童工与非熟练工替代工匠的法律障碍 [📖 CLM-rule-1986-apprenticeship-erosion-and-1814-repeal] |
 | `ORG-mechanics-institutes` | `INSTITUTIONALIZED_IN` | `1823–1850` | 技工讲习所通过向熟练工人传授机械原理将工业革命机械谱系合法化为技术进步意识形态 [📖 CLM-mokyr-2009-industrial-enlightenment-and-useful-knowledge] |
+| `EVT-1802-wiltshire-shearmen-outrages` | `OPPOSED_BY` | `1758–1802` | 从1758年Everett水力剪绒机被10万人烧毁到1802年威尔特郡剪绒工抗争，毛纺整饰机械谱系始终遭遇熟练剪绒工的组织化阻击 [📖 CLM-marx-1867-ch15-sec5-danzig-bandmuhle-40-50-pieces-1758-everett-100k-shearers-and-800k-displaced-handloom-weavers] |
+| `EVT-1830-1832-captain-swing-riots` | `OPPOSED_BY` | `1786–1832` | 1786年Meikle发明的脱粒机（1台夺10人工资，畜力提效5倍、水力10倍）将工业革命机械谱系延伸至乡村谷仓并直接引爆1830年Swing砸机潮 [📖 CLM-hansard-1830-dec-trevor-cobbett-register-thresher-10-men-felon-half-ration-and-5-family-below-1-foot-soldier] |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：第一次工业革命并非单点蒸汽机瞬间普及的线性突变，而是横跨冶金、纺织、原动机、机床与运输长达百余年的瓶颈传导过程；棉织动力化和工厂动力转换均可见数十年时滞，具体间隔取决于地区及所取的普及指标，且同一机器在不同区域、行会/法律体制与相对工资水平下呈现高度不均衡的采纳速度。

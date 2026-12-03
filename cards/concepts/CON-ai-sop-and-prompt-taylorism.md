@@ -58,6 +58,8 @@ updated_at: "2026-11-30"
 | `POL-2024-eu-platform-work-directive` | `algorithmic-transparency-and-oversight-floor` | 2024–2026 职场监控透明与反报复红线 | 欧盟《平台工作指令》强制披露自动化监控与绩效评估参数并禁止基于算法申诉实施报复，为规制 IDE 键盘遥测与 Token 配额考核提供成文法参照 | `DEB-software-engineering-labor-process-and-ai-coding`, `CLM-eu-2024-platform-directive-algorithmic-prohibitions`, `CLM-cursor-copilot-workday-eu-2025-2026-ai-hr-and-trajectory-capture` |
 | `CON-automation-repression-and-state-coercion` | `SHAPED_BY` | `2023–2026` | 企业强制推行提示词泰勒制SOP往往伴随绩效裁员威胁与不配合即淘汰的组织强制纪律 [📖 CLM-dorschel-2025-tech-workers-social-codes-and-ai-deskilling] |
 | `CAS-1970s-sedaka-combine-harvester-sabotage` | `CONTRASTS_WITH` | `1970s–2026` | 提示词泰勒制通过软件日志与Token遥测消除传统田间或车间隐蔽怠工空间，迫使反抗转向合规性过载 [📖 CLM-scott-1985-sedaka-combine-harvester-and-weapons-of-the-weak] |
+| `ORG-mechanics-institutes` | `CONTRASTS_WITH` | `1823–2026` | 19世纪技工讲习所旨在向熟练工匠普及完整机械科学原理，而当代提示词泰勒制SOP则力图剥离执行者对底层系统原理的全局掌握 [📖 CLM-babbage-1832-ch20-prony-200000-logarithms-17-folio-volumes-3-tier-mental-labour-and-90pct-addition-computers] |
+| `CAS-1844-silesian-weavers-uprising` | `CONTRASTS_WITH` | `1844–2026` | 提示词泰勒制通过算力平台计件与外包标注压低脑力劳动单价，重演了1844年西里西亚包买商以机械竞争压榨家庭织工的计件降薪机制 [📖 CLM-hobsbawm-1962-silesian-weavers-and-1840s-social-crisis] |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **智能体运行时与规格编排派（Huntley / Reed / Yegge，`B级`）** vs **心智理论建构与极简工匠控制派（Naur 1985 `A级` / Zechner / Wayne / Bjarnason `B级` / Dhuri 2026 `A级`）**：前者视模块化规则库与外层循环为放大资深架构师杠杆的“新标准库”；后者指出过度外包实现会瓦解团队对系统的共享心智理论（Naur），散文 SOP 既敌不过概率漂移又制造双重文档债，且在个人账户默认遥测条款下无偿向模型寡头输送纠错轨迹。
