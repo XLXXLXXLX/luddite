@@ -1,0 +1,33 @@
+---
+title: "Historic Hansard: House of Commons Debate on Lord Althorp's Select Committee on Salaries of Public Officers, Daniel Whittle Harvey's £2,000,000 Sinecure List Attack, and Sir Anthony Hart's £4,000 Pension (9 December 1830)"
+source_urls:
+  - "https://api.parliament.uk/historic-hansard/commons/1830/dec/09/salaries-of-public-officers"
+citation: "HC Deb 09 December 1830 vol 1 cc932-52"
+date: "1830-12-09"
+tier: "S"
+wave: 50
+---
+
+# Historic Hansard: House of Commons Debate on Salaries of Public Officers (9 December 1830)
+
+## House of Commons — Salaries of Public Officers (HC Deb 09 December 1830 vol 1 cc932-52)
+Source URL: https://api.parliament.uk/historic-hansard/commons/1830/dec/09/salaries-of-public-officers
+
+SALARIES OF PUBLIC OFFICERS. (Hansard, 9 December 1830)
+HANSARD 1803–2005 → 1830s → 1830 → December 1830 → 9 December 1830 → Commons Sitting
+HC Deb 09 December 1830 vol 1 cc932-52
+
+§ Lord Althorp
+then rose to move for a Select Committee to inquire into the Salaries of Offices held during the pleasure of the Crown, of which he had given notice. Thinking that the whole question can be most favourably brought under the consideration of a committee, and believing as I do that no objection will be offered to such a motion, I propose to appoint one, because I think it is called for by the unanimous voice of the country. I believe, however, it will be necessary, as a matter of form, that my own name should be placed on the list; but I trust that the reasons and objections I have stated will, with the committee itself, form an excuse for my non-attendance. The noble Lord concluded by moving the appointment of a "Select Committee, to inquire what Reductions can be made in the Salaries and Emoluments of Office held during the pleasure of the Crown by Members of either House of Parliament."
+
+§ Mr. George Dawson, Mr. Horace Twiss, Mr. Goulburn, and Lord Valletort
+Mr. G. Dawson and Mr. Horace Twiss commented on the motion. Mr. Horace Twiss expressed his persuasion, that if his Majesty's Ministers wished to have the vote of the hon. member for Colchester [Mr. D. W. Harvey], they must pay a higher public price for it than he fancied they were at present disposed to give. In most cases the salaries of office did no more than meet the necessary expenses that were attendant upon the appointment. He must therefore protest against that niggardly economy which would produce nothing to the public, and would be in itself ungenerous and unjust. Mr. Goulburn agreed perfectly in the propriety of fairly remunerating public men for their services, and of not resorting to a petty economy, calculated to defeat its own object. Lord Valletort concurred that public servants ought to be properly remunerated; if individuals were employed who were without the necessary practical knowledge, great and permanent injury might result to the country.
+
+§ Mr. Daniel Whittle Harvey (MP for Colchester) on the £2,000,000 Sinecure List (£1,000 to £10,000 a Year with Total Absence of Labour) (cc938-942)
+§ Mr. D. W. Harvey
+said, he was surprised at, and regretted the speeches which had just been delivered by the hon. members for Dorset and Guildford, for they were conceived in a most ungenerous spirit. Had his Majesty's Ministers proposed a committee composed of themselves, or their immediate dependants, no hon. Members would have assailed the plan with greater vehemence or indignation. The course pursued by the noble Lord was manly, and indicative of good intentions. The Ministers proposed to effect economy by their own example, and at the same time to disarm those who might complain of its rigour by an appeal to their own privations, effected indeed, not by themselves, but at the instance of a committee selected from political opponents and unconnected parties. Economy in ministerial offices is to be the basis of general retrenchment, and it was impossible to deny that the plan proposed was the most impartial method of effecting both objects, and would obtain for its authors the esteem and affection of the country.
+But it was alleged that economy of this description, however sincerely or extensively carried, would work no sensible good, but rather excite groundless and delusive expectations. This assertion he would at once meet by a firm and unqualified denial. The saving itself would be something, but its moral influence would be of incalculable importance. It was the death-blow of corruption, and would speak comfort to despairing millions. The labours of the proposed committee would be the herald of the greatest benefit, for out of them other committees would be formed, whose inquiries would embrace millions of money, and legions of placemen. When he reflected on the hideous and frightful list of greedy sinecurists which had recently been published, ascending in its scale from the suspicious item of 1,000l. to the inordinate and appalling sum of 10,000l. a-year, increasing in amount as it approached to the total absence of all labour—with little to do by any, and nothing to do with by far the greater portion—which list exceeded in amount 2,000,000l. per annum, being, in fact, nearly one-seventh of the whole replaceable revenue of the country; he agreed with the hon. member for Colchester that the utmost practicable economy was indispensably necessary for the safety of the country, and strongly recommended that some means should be adopted for relieving the people from the distress in which they were involved by want of employment.
+
+§ Sir E. B. Sugden, Mr. Calcraft, Lord Palmerston, and Lord Althorp on Sir Anthony Hart's Removal and £4,000 a Year Retiring Pension (cc948-952)
+Sir E. B. Sugden and Mr. Calcraft questioned the removal of Sir Anthony Hart as Lord Chancellor of Ireland to make way for Lord Plunket: they were told that some plan of economy, that some system of reform, was in contemplation, yet an expense of 4,000l. a-year was to be entailed on the country by Sir Anthony Hart's retiring pension. Had Ministers tried whether Sir Anthony Hart was adverse to their plan of economy? Lord Althorp replied that the Chief Baron in Ireland had already been twenty-five years on the Bench, and had expressed a strong wish to retire, and gave explanations regarding the Comptroller of the Navy and the second Clerk to the Council. Mr. J. Johnston hoped that the proposed reforms of the Ministers would extend to Scotland, the representation of which was even more corrupt than that of England.
+§ Motion agreed to. The Committee was immediately appointed. Amongst its members are:— Lord Althorp, Sir Robert Peel, Mr. Hume, Mr. Baring, Mr. J. Wood, Sir J. Newport, and Mr. Kennedy.
