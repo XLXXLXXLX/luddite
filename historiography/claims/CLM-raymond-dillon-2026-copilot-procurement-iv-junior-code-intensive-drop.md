@@ -1,7 +1,7 @@
 ---
 id: CLM-raymond-dillon-2026-copilot-procurement-iv-junior-code-intensive-drop
 type: claim
-scholar: SCH-brynjolfsson-erik
+scholar: SCH-raymond-dillon
 work_title: "AI-Assisted Programming and Labor Demand (Lindsey Raymond & Eleanor Dillon, Nov 6, 2026)"
 publication_year: 2026
 source_tier: A

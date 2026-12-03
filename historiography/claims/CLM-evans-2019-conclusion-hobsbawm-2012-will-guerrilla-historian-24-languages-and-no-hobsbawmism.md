@@ -1,7 +1,7 @@
 ---
 id: CLM-evans-2019-conclusion-hobsbawm-2012-will-guerrilla-historian-24-languages-and-no-hobsbawmism
 title: "埃文斯2019年结论章考证霍布斯鲍姆2012年遗嘱、“游击队历史学家”自喻、24语种流传与拒斥“霍布斯鲍姆主义”"
-scholar: SCH-hobsbawm-eric
+scholar: SCH-evans-richard
 source_work: "Richard J. Evans (2019), Eric Hobsbawm: A Life in History, Conclusion"
 local_source_path: sources/monographs/evans_2019_eric_hobsbawm_life_in_history/ch13_conclusion.md
 source_locator: 'ch13_conclusion#L11-L62'

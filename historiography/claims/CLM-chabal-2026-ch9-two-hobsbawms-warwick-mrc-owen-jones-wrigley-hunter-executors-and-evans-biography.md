@@ -1,7 +1,7 @@
 ---
 id: CLM-chabal-2026-ch9-two-hobsbawms-warwick-mrc-owen-jones-wrigley-hunter-executors-and-evans-biography
 title: "沙巴尔2026年第9章考证“两个霍布斯鲍姆”、华威MRC档案封存、Wrigley与Hunter缩减11卷遗稿及Evans获任传记作者"
-scholar: SCH-hobsbawm-eric
+scholar: SCH-chabal-emile
 source_work: "Emile Chabal (2026), The Age of Hobsbawm: The Life of a Revolutionary Historian, Chapter 9"
 local_source_path: sources/monographs/chabal_2026_age_of_hobsbawm/ch19_9_the_two_hobsbawms.md
 source_locator: 'ch19_9_the_two_hobsbawms#L10-L120'

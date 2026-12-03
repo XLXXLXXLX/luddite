@@ -1,7 +1,7 @@
 ---
 id: CLM-chabal-2026-prepolitical-enclave-and-biographical-verification
 type: claim
-scholar: SCH-hobsbawm-eric
+scholar: SCH-chabal-emile
 work_title: "Emile Chabal, The Age of Hobsbawm: The Life of a Revolutionary Historian (Cambridge, MA: Harvard University Press, 2026)"
 publication_year: 2026
 source_tier: A

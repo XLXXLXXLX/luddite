@@ -1,7 +1,7 @@
 ---
 id: CLM-evans-2019-cphg-1956-crisis-and-standard-of-living-origins
 type: claim
-scholar: SCH-hobsbawm-eric
+scholar: SCH-evans-richard
 work_title: "Richard J. Evans, Eric Hobsbawm: A Life in History (London: Little, Brown, 2019)"
 publication_year: 2019
 source_tier: A
