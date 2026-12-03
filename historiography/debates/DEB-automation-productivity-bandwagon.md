@@ -278,6 +278,9 @@ linked_claims:
 - CLM-sagaftra-2026-synthetic-performers-explainer-three-types-notice-bargaining-and-no-displacement
 - CLM-wga-2023-usco-ai-comment-18000-writers-anti-fair-use-openai-lmu-data-laundering-and-work-for-hire-opt-in
 - CLM-wgae-financial-statement-2024-wheeler-withum-dues-drop-17-54pct-to-8-33m-and-13-46m-net-assets
+- CLM-hansard-1830-dec-curteis-briscoe-wellesley-waithman-spade-husbandry-tilbury-insurrection-and-national-distress
+- CLM-elish-2019-three-mile-island-kemeny-commission-and-air-france-447-228-deaths-alternate-law-handover
+- CLM-peng-2023-horvitz-thomson-heterogeneity-27-25-vs-16-91-wtp-and-4-6m-us-programmers-464-8b-wage-bill
 updated_at: '2026-12-01'
 ---
 

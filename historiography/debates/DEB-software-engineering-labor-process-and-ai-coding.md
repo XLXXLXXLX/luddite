@@ -128,6 +128,13 @@ linked_claims:
 - CLM-cra-2026-3109-prs-45-20-vs-68-37pct-merge-gap-60-2pct-low-snr-and-copilot-19-79pct-signal
 - CLM-elish-2019-tmi-1979-meltdown-16hr-control-room-blindness-and-latimes-human-error-scapegoating
 - CLM-monperrus-2026-swe-bench-1-7-to-70pct-rubber-stamp-human-review-bottleneck-and-legal-accountability-gate
+- CLM-dao-2026-within-size-quartile-auc-096-to-088-large-precision-lift-17-5pp-and-planless-sprawl-ghosting
+- CLM-elish-2019-three-mile-island-kemeny-commission-and-air-france-447-228-deaths-alternate-law-handover
+- CLM-fu-houck-2026-48-ratings-12-runs-high-friction-flag-and-11-point-7-check-weighted-rubric
+- CLM-pelechano-2026-40-cycle-subthreshold-skill-decay-042-floor-055-revert-and-responsible-score-weights
+- CLM-peng-2023-horvitz-thomson-heterogeneity-27-25-vs-16-91-wtp-and-4-6m-us-programmers-464-8b-wage-bill
+- CLM-rajpal-2026-compounding-trap-wage-premium-erosion-and-gig-coders-vs-mtpe-translators-institutional-vacuum
+- CLM-shen-2026-810-reviews-geometric-mean-api-cost-0798-opus-ratio-and-18-of-27-shared-django-defects
 updated_at: '2026-12-01'
 ---
 
