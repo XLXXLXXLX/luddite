@@ -45,6 +45,8 @@ updated_at: "2026-11-30"
 | `CON-task-scape` | `paddy-field-mechanization-transformation` | 1970–1980 穆达灌溉区 | 双季稻平整化水田与大型联合收割机进场彻底瓦解了塞达卡村贫农妇女成群插秧、镰刀收割与田间拾穗的互惠劳作景观 | `CLM-scott-1985-sedaka-combine-harvester-weapons-of-the-weak`, `CLM-scott-1985-sedaka-combine-harvester-barriers` |
 | `CON-standard-of-living-debate` | `green-revolution-bottom-quintile-squeeze` | 1966–1980 吉打州 | 尽管双季稻灌溉使穆达地区稻谷总产大增，联合收割机却一举夺走底层无地农户最核心的收割现金收入，重演“宏观增产与底层实际收入受损并存”的分配悖论 | `CLM-scott-1985-sedaka-combine-harvester-weapons-of-the-weak`, `CLM-allen-2009-engels-pause-macro-distribution` |
 | `EVT-1802-wiltshire-shearmen-outrages` | `craft-leverage-vs-replaceable-labor-contrast` | 1802 对照 1976–1980 | 1802年威尔特郡剪绒工凭高技能垄断与跨区工会尚能迫使包买商暂缓起绒机，而塞达卡雇农因随时可被外村及泰国流民替换，只能退守日常隐蔽抵抗 | `CLM-scott-1985-sedaka-combine-harvester-barriers`, `CLM-randall-1991-brief-institution-and-1802-wiltshire-outrages` |
+| `CON-tramping-artisan-and-labour-aristocracy` | `CONTRASTS_WITH` | `1970s` | 塞达卡无地佃农缺乏巡游工匠式的跨区行会基金，只能诉诸夜间向联合收割机投沙与泥水等弱者武器 [📖 CLM-scott-1985-sedaka-combine-harvester-and-weapons-of-the-weak] |
+| `CON-mass-petitioning-and-subscriptional-culture` | `CONTRASTS_WITH` | `1970s` | 在威权治安环境下塞达卡贫农规避公开签名请愿，转而采用匿名怠工、杯葛宴席与私下毁坏收割机零件 [📖 CLM-scott-1985-sedaka-combine-harvester-and-weapons-of-the-weak] |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：吉打稻区存在针对联合收割机的夜间破坏，烈度始终低于 1830 年代英格兰砸毁脱粒机的水平；据斯科特记录，1977 年塞达卡妇女插秧抵制在两个多星期后瓦解。

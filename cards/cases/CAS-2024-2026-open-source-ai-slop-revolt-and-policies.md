@@ -47,6 +47,8 @@ updated_at: "2026-11-28"
 | `THE-babbage-principle` | `inverted-open-source-division-of-labor` | 2024–2026 开源公地反常分工 | 巴贝奇原则原本旨在用低薪学徒替代高薪匠人处理简单工序，而开源AI垃圾潮却反常地让廉价大模型批量制造伪补丁、迫使极度稀缺的顶尖核心维护者耗费高昂心智分诊排雷 | `CLM-liu-2026-120918-oss-bug-reports-curl-bounty-collapse-and-reproduction-validity-split`, `CLM-babbage-1832-babbage-principle-skill-cheapening` |
 | `THE-task-displacement-and-reinstatement` | `negative-externality-task-creation` | 2024–2026 漏洞悬赏与PR分诊 | 生成式AI在替代低门槛代码编写的同时，在开源公地凭空制造出海量伪漏洞报告鉴别、幻觉包防投毒与Anubis反爬虫运维等防御性负外部性任务 | `CLM-spracklen-2025-576k-code-samples-205474-hallucinated-packages-and-slopsquatting`, `CLM-haas-meredith-iaso-2026-postgres19-74-6pct-backpatch-surge-illiterate-programming-and-anubis` |
 | `CON-technological-determinism` | `refuted-by-dco-and-anubis-gatekeeping` | 2024–2026 开源社区制度反击 | Gentoo/Zig明令禁用AI生成贡献、Linux内核严禁Agent签署DCO以及Anubis工作量证明网关的普及，证伪了“开源基础设施只能被动接受一切AI生成代码”的宿命论 | `CLM-oss-policies-2024-2026-gentoo-zig-kernel-ghostty-dco-and-curl`, `CLM-haas-meredith-iaso-2026-postgres19-74-6pct-backpatch-surge-illiterate-programming-and-anubis` |
+| `POL-2024-eu-platform-work-directive` | `PARALLEL_TO` | `2024–2026` | 开源社区制定的AI生成代码与漏洞报告强制披露禁令同欧盟平台劳工指令一样旨在重建算法透明度与人类责任边界 [📖 CLM-liu-2026-copilot-or-culprit-ai-oss-bug-reporting] |
+| `CAS-2024-2026-ai-hr-hiring-arms-race-and-perf-surveillance` | `TRIGGERED_BY` | `2024–2026` | 求职者为应对AI招聘筛选而刷取开源贡献履历与赏金，直接诱发了针对cURL与核心开源库的AI垃圾漏洞报告洪峰 [📖 CLM-liu-2026-copilot-or-culprit-ai-oss-bug-reporting] |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：2024–2026 年间开源项目收到的 AI 辅助补丁与 AI 介入漏洞报告占比快速攀升；无论采取禁令还是容许辅助的项目，均将“未经常规验证即向维护者倾倒机器输出”定性为破坏开源协作契约的行为。

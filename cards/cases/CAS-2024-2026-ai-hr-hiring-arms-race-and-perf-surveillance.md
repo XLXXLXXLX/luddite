@@ -56,6 +56,8 @@ updated_at: "2026-11-30"
 | `CAS-2022-2024-nairobi-ai-data-labor-and-moderation` | `global-north-south-telemetry-continuum` | 2022–2026 | 内罗毕BPO标注车间的逐秒屏幕监控与错误率末位淘汰，在2024–2026年反向延伸为欧美大厂对软件工程师的IDE轨迹采集与AI影响分考核 | `CLM-ajunwa-2023-workplace-bossware-and-worker-data-expropriation`, `CLM-cursor-copilot-workday-eu-2025-2026-ai-hr-and-trajectory-capture` |
 | `CON-vibe-coding-and-agentic-verification-tax` | `distorted-commit-metric-amplification` | 2024–2026 | 当HR与绩效系统按AI提交频率或代码行数打分时，直接诱发工程师倾倒低信噪比智能体PR，将沉重的审查与返工验证税转嫁给团队 | `CLM-cra-2026-3109-prs-45-20-vs-68-37pct-merge-gap-60-2pct-low-snr-and-copilot-19-79pct-signal`, `CLM-forsgren-humble-kim-2018-ch2-anti-loc-velocity-utilization-and-four-dora-tempo-stability-metrics` |
 | `CON-software-routinization-and-structured-programming` | `kloc-to-ghost-engineer-metric-lineage` | 1970s 对照 2024–2026 | 从1970年代按千行代码（KLOC）与打孔卡考核程序员，到2024–2026年以70个提交训练“幽灵工程师”模型考评开发者，管理层量化规训软件心智劳动的企图一脉相承 | `CLM-greenbaum-1979-data-processing-taylorism-and-shopfloor-resistance`, `CLM-forsgren-humble-kim-2018-ch2-anti-loc-velocity-utilization-and-four-dora-tempo-stability-metrics` |
+| `THE-social-shaping-of-technology` | `EXEMPLIFIES` | `2024–2026` | 企业部署AI简历筛查与算法绩效监控旨在强化雇主单方筛选权与规避歧视问责，体现职场技术的权力塑造 [📖 CLM-ajunwa-2023-quantified-worker-and-automated-hiring] |
+| `THE-task-displacement-and-reinstatement` | `EXEMPLIFIES` | `2024–2026` | AI招聘过滤与代码遥测压缩初级岗位入职通道并迫使求职者投入自动化投递军备竞赛 [📖 CLM-brynjolfsson-chandar-chen-2026-canaries-in-coal-mine-junior-drop] |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **劳动法与制度批判派（Ajunwa 2023 `A级` / 资深工程师反驳长文 `B级`）** vs **代码提交机器学习量化考核派（Denisov-Blanch 2024 `B级`未发表帖 / 效能监控厂商）**：前者指出把复杂社会技术协作简化为 Git 提交或单向视频特征重演了泰罗制伪科学与代理变量歧视，且借第三方 SaaS 供应商制造反歧视法追责真空；后者试图用模型拟合专家对提交的打分淘汰“低产者”，却因小样本（70 提交）与低相关度（~0.30）遭工程界普遍质疑。

@@ -60,6 +60,8 @@ updated_at: '2026-11-30'
 | `INS-local-magistracy` | `magisterial-militia-mobilization` | 1842-08 治安官宣读暴乱法与驻军护厂 | 斯托克波特与西约克郡地方治安官在拔塞罢工中协同驻军与特别警员镇压游行队伍，延续1812年以来保卫工厂蒸汽动力的治安职能 | `DEB-luddism-economic-vs-political`, `CLM-reid-1979-stockport-manufacturers-and-chartist-divide`, `CLM-peel-1880-plug-riots-continuity` |
 | `CON-automation-repression-and-state-coercion` | `special-constables-and-railway-troop-dispatch` | 1830–1842 从斯温特别法庭到铁路调兵护厂 | 1842年拔塞大罢工中内政部首次利用铁路网向曼彻斯特与斯托克波特快速投送军警，延续了1830–1831年斯温特别法庭保卫机械化产权的国家强制机制 | `DEB-luddism-economic-vs-political`, `CLM-reid-1979-stockport-manufacturers-and-chartist-divide`, `CLM-hansard-1830-dec-curteis-briscoe-wellesley-waithman-spade-husbandry-tilbury-insurrection-and-national-distress` |
 | `CON-tramping-artisan-and-labour-aristocracy` | `craft-union-separation-from-chartist-strike` | 1842-08 斯托克波特熟练工匠与宪章派政治罢工分化 | 拔塞总罢工后期，兰开夏熟练纺织工匠与地方工会为保住行业工资谈判筹码而率先脱离宪章派无限期政治总罢工路线，预示1850年代劳工贵族分流 | `DEB-luddism-economic-vs-political`, `CLM-reid-1979-stockport-manufacturers-and-chartist-divide`, `CLM-calhoun-1982-critique-of-thompson-continuous-class-making` |
+| `EVT-1830-1832-captain-swing-riots` | `ECHOES` | `1830–1842` | 1842年8月11日斯托克波特饥民违背宪章派劝阻冲入Shaw Heath联合济贫院抢夺700个七磅面包，延续了1830年Swing抗争中的生存道德经济逻辑 [📖 CLM-reid-1979-11-aug-1842-stockport-shaw-heath-workhouse-raid-700-loaves-40-arrests-and-pilling-ashton-lads-speech] |
+| `POL-1814-statute-of-artificers-repeal` | `PRECEDED_BY` | `1814–1842` | 1814年废除法定工资与学徒保护后棉纺织业长期降薪，迫使1842年拔塞罢工工人以跨镇巡回拔锅炉塞强制停工来索要1840年1月工资标准 [📖 CLM-reid-1979-plug-drawing-tactical-evolution] |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 

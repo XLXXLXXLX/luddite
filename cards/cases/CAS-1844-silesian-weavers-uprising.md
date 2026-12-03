@@ -45,6 +45,8 @@ updated_at: "2026-12-01"
 | `EVT-1842-plug-plot-general-strike` | `anglo-prussian-crisis-counterpart` | 1842 对照 1844 | 1842年兰开夏棉纺工以跨行业拔塞总罢工与宪章请愿应对工资暴跌，而无代议制与工会通道的西里西亚麻织工则在两年后爆发捣毁机器与债权账簿的武装起义 | `CLM-marx-1844-silesian-weavers-and-account-books`, `CLM-reid-1979-plug-drawing-tactical-evolution` |
 | `CON-standard-of-living-debate` | `continental-proto-industrial-immiseration` | 1815–1844 | 英国机械化亚麻与棉纱倾销压垮德意志山区外包手织工计件单价，使西里西亚织工陷入比英格兰手织工更剧烈的绝对贫困化深渊 | `CLM-hobsbawm-1962-en-cotton-profit-squeeze-handloom-collapse-and-petty-bourgeois-sympathy`, `CLM-marx-1844-silesian-weavers-and-account-books` |
 | `CON-tramping-artisan-and-labour-aristocracy` | `german-konstanz-shoemaker-and-weaver-divergence` | 1844–1848 西里西亚外包麻织工与康斯坦茨激进鞋匠分化 | 1844年西里西亚乡村麻织工因英国机械纱倾销陷入绝望毁机，而1848年德国康斯坦茨起义中独立半机械化鞋匠则占暴动者最大单一工匠群体 | `DEB-luddism-economic-vs-political`, `CLM-hobsbawm-scott-1984-radical-shoemakers-1851-paris-coup-1871-commune-deportations-and-cato-street-spenceans`, `CLM-hobsbawm-2011-ch4-engels-24yr-condition-of-working-class-1887-1892-english-lag-and-industrial-reserve-army` |
+| `CON-automation-repression-and-state-coercion` | `SUPPRESSED_BY` | `1844-06` | 普鲁士军队向彼得斯瓦尔道与朗根比劳织工开火镇压并大规模判处苦役，体现国家暴力护航机器资本 [📖 CLM-hobsbawm-1962-silesian-weavers-and-1840s-social-crisis] |
+| `THE-social-shaping-of-technology` | `EXEMPLIFIES` | `1844` | 西里西亚织工精准捣毁Zwanziger与Dierig机械动力织机而非盲目破坏，折射包买商压价体制对技术的社会塑造 [📖 CLM-christopher-1993-silesian-weavers-1844-zwanziger-and-dierig] |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：1844 年 6 月西里西亚家庭手织工发生起义，打击对象包括厂主住宅、机器与商业账簿，并遭普鲁士军队镇压；起义迅速成为德意志社会问题与早期社会主义论战的焦点。
