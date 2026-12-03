@@ -52,6 +52,9 @@ updated_at: "2026-11-28"
 | `THE-task-displacement-and-reinstatement` | `EXEMPLIFIES` | `2025–2026` | 智能体编程工具批量接管初级样板代码任务并引发22–25岁软件开发者就业率下降，而高级架构与验证负荷不降反升 [📖 CLM-brynjolfsson-chandar-chen-2026-canaries-in-coal-mine-junior-drop] |
 | `THE-social-shaping-of-technology` | `EXEMPLIFIES` | `2025–2026` | 企业利用智能体编程冻结校招与压缩初级工程师培养周期，是短期资本回报压力塑造技术部署路径的典型后果 [📖 CLM-yu-moon-2026-genai-junior-senior-pathway-erosion] |
 
+| `CAS-2024-2026-ai-hr-hiring-arms-race-and-perf-surveillance` | `kraft-ultimate-engineers-and-ensmenger-10x-acm-10usd-crisis` | 1961–2026 从“花10美元入ACM自封程序员”到AI编码时代的初级岗位挤压 | Kraft称程序员为消灭他人的“终极工程师”，Ensmenger追溯ENIAC女编码员、1961年《Datamation》缺口与“10倍速程序员”迷因，为2025–2026年智能体编码挤压初级开发者提供半世纪职业史镜像 | `DEB-software-engineering-labor-process-and-ai-coding`, `CLM-kraft-1977-ch1-against-shepard-hebden-clerical-myth-engineers-as-management-extensions-and-programmers-ultimate-engineers`, `CLM-ensmenger-2010-ch1-tukey-software-heterogeneity-eniac-women-coders-1961-datamation-gap-and-10x-programmer-acm-10usd` |
+| `CON-industrial-revolution-machinery-genealogy` | `brooks-reims-conceptual-integrity-and-os360-10-vs-150-men-mistake` | 1964–2026 布鲁克斯OS/360“10人架构vs 150人提前动工”数百万美元失误 | 布鲁克斯自剖OS/360拒绝10人架构团队10个月规范期而让150人提前编码导致晚点3个月且概念失序，直接警示当代多智能体并发编码中架构完整性不可被人海/算力堆砌替代 | `DEB-software-engineering-labor-process-and-ai-coding`, `CLM-brooks-1995-ch4-reims-cathedral-conceptual-integrity-architecture-vs-implementation-and-os360-10-vs-150-men-mistake` |
+
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 
 - **经验基线**。两项随机实验各自识别其任务环境中的耗时效应。维护者记录、问卷和仓库研究分别描述治理实践、责任偏好和可观测的维护活动。

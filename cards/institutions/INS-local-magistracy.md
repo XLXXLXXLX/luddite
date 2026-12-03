@@ -46,6 +46,9 @@ updated_at: "2026-12-01"
 | `PER-oliver-the-spy` | `COLLABORATES_WITH` | `1812–1817` | 北方地方治安官（如博尔顿Fletcher上校与哈德斯菲尔德Radcliffe）同内政部密探及涂黑脸民兵诱导网密切配合镇压卢德派 [📖 CLM-dinwiddy-1979-april-1812-lancashire-food-and-steam-loom-riots-edgeley-middleton-tintwistle-and-westhoughton-militia-twist-in] |
 | `EVT-1842-plug-plot-general-strike` | `SUPPRESSES` | `1842-08` | 斯托克波特与兰开夏地方治安官调集军队与特别警员镇压1842年8月拔塞罢工及Shaw Heath济贫院抢粮案并当场逮捕40人 [📖 CLM-reid-1979-11-aug-1842-stockport-shaw-heath-workhouse-raid-700-loaves-40-arrests-and-pilling-ashton-lads-speech] |
 
+| `POL-1815-1846-corn-laws` | `horsham-2s-wage-siege-and-northumberland-poor-rate-contrast` | 1830-12-17 霍舍姆农民围城索2s.日薪与诺森伯兰高薪低济贫税制 | Hume引Horsham农民围城索2s.日薪驳斥Curteis，Slaney指出萨塞克斯农工无人终身免于教区济贫救济，呼吁地方治安官与乡绅改行诺森伯兰高薪低济贫税制（对比萨塞克斯每英镑6s.济贫税） | `DEB-rural-vs-industrial-luddism`, `CLM-hansard-1830-dec-hume-lumley-curteis-slaney-horsham-2s-wage-selsea-ballot-and-corn-law-64s-54s-22s-averages` |
+| `CON-industrial-revolution-machinery-genealogy` | `city-of-london-sheriffs-sea-borne-coals-50s-chaldron-petition` | 1830-12-14 伦敦市治安官呈递废除海运煤税请愿与地方煤炭规费争议 | 伦敦市治安官呈请废除年征80万英镑的海运煤税（伦敦每釜50s.煤价中入河后地方捐税与规费占25s.–26s.），下院专委会主席Lewis更因报告中被塞入“须经伦敦市同意”条款遭议长当场质问 | `DEB-luddism-economic-vs-political`, `CLM-hansard-1830-dec-wood-briscoe-wilson-hume-commons-sea-borne-coals-800kl-london-50pct-1s-pit-duty-and-property-tax`, `CLM-hansard-1830-dec-wharncliffe-grey-lords-sea-borne-coals-6s-ton-50s-chaldron-breakdown-and-26l-vs-8l-port-clearance` |
+
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：18 世纪英国地方治安官在成文法上具备工资评定与面包价格监管权，但在 18 世纪后期工资条款已少有主动执行；1795–1814 年间，中央政府压制地方粮价干预并立法废除治安官定薪权。
 - **主要解释分歧**（详参 `DEB-luddite-ideology-and-rhetoric` 与 `DEB-luddism-economic-vs-political`）：

@@ -63,6 +63,9 @@ updated_at: '2026-11-30'
 | `EVT-1830-1832-captain-swing-riots` | `ECHOES` | `1830–1842` | 1842年8月11日斯托克波特饥民违背宪章派劝阻冲入Shaw Heath联合济贫院抢夺700个七磅面包，延续了1830年Swing抗争中的生存道德经济逻辑 [📖 CLM-reid-1979-11-aug-1842-stockport-shaw-heath-workhouse-raid-700-loaves-40-arrests-and-pilling-ashton-lads-speech] |
 | `POL-1814-statute-of-artificers-repeal` | `PRECEDED_BY` | `1814–1842` | 1814年废除法定工资与学徒保护后棉纺织业长期降薪，迫使1842年拔塞罢工工人以跨镇巡回拔锅炉塞强制停工来索要1840年1月工资标准 [📖 CLM-reid-1979-plug-drawing-tactical-evolution] |
 
+| `THE-social-shaping-of-technology` | `sea-borne-coals-13s-pit-to-50s-london-and-steam-energy-cost` | 1830–1842 煤炭采掘成本13s.与蒸汽动力工业化地理分野 | 1830年上院揭露北方矿井装船煤价仅13s./釜而伦敦因海运煤税与26l.清关费飙至50s./釜，解释了兰开夏与约克郡依托廉价坑口煤率先普及蒸汽机并成为1842年拔塞罢工主战场的能源地理基础 | `DEB-luddism-economic-vs-political`, `CLM-hansard-1830-dec-wharncliffe-grey-lords-sea-borne-coals-6s-ton-50s-chaldron-breakdown-and-26l-vs-8l-port-clearance` |
+| `THE-task-displacement-and-reinstatement` | `fall-river-mules-73pct-to-24pct-and-post-1842-lancashire-accords` | 1842–1904 1842大罢工失败后兰开夏1870棉纺协定与美国环锭替代 | Silver指出1842年总罢工未能阻止纺织机械化，直至1870年兰开夏走锭看机工才借工会锁定工资表，而美国福尔里弗雇主则在1879–1904年以女工环锭机将走锭占比从73%砍至24% | `DEB-luddism-economic-vs-political`, `CLM-silver-2003-ch3-textile-product-cycle-1870-cotton-spinners-fall-river-mules-73pct-to-24pct-and-global-spatial-fix` |
+
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 
 - **档案微观史**：Reid 与 Reid（1979）以报刊、地方布告和起诉材料检验宪章派与反谷物法同盟两种“幕后策划”说。斯托克波特的资料指向外来停工压力、地方宪章派事后介入及厂主对萧条的经济判断。该地“唯工资”优势不能代表整个北部工业区。

@@ -46,6 +46,9 @@ updated_at: "2026-12-01"
 | `THE-social-shaping-of-technology` | `EXEMPLIFIES` | `1823–1860` | 中产阶级赞助人试图通过技工讲习所灌输古典政治经济学与机器必然论，而熟练工匠则将其改造为掌握科学知识与互助进阶的阵地 [📖 CLM-mokyr-2009-industrial-enlightenment-and-useful-knowledge] |
 | `THE-task-displacement-and-reinstatement` | `SHAPED_BY` | `1823–1860` | 工业革命机械化在置换传统手工技能的同时催生了对机械制图、蒸汽机维护与化学印染技术工人的再吸纳培训需求 [📖 CLM-ure-1835-614200-uk-factory-workers-50pct-under-21-dupin-240m-vs-180m-and-slubber-billy-roller-beating] |
 
+| `POL-1815-1846-corn-laws` | `sea-borne-coals-800kl-tax-and-printed-cottons-60pct-burden` | 1830-12-14至1830-12-17 海运煤税80万英镑与印花棉布税60%对技工生计的挤压 | 1830年12月上下两院接连揭露海运煤税（英格兰东岸6s./吨、伦敦承担40万英镑）与印花棉布税（穷人衣物税率60%–70% vs 富人3%–6%，劳工担税4/5），凸显技工讲习所工匠面临的沉重间接税枷锁 | `DEB-luddism-economic-vs-political`, `CLM-hansard-1830-dec-wood-briscoe-wilson-hume-commons-sea-borne-coals-800kl-london-50pct-1s-pit-duty-and-property-tax`, `CLM-hansard-1830-dec-patten-hume-harvey-newport-printed-cottons-tax-60pct-vs-3pct-lancashire-1-10th-and-coal-duty` |
+| `CON-ai-sop-and-prompt-taylorism` | `taylor-3-6x-pig-iron-ox-metaphor-and-watertown-stopwatch-ban` | 1905–1915 泰勒3.6倍生铁搬运“公牛型人”论与沃特敦兵工厂秒表禁令 | 泰勒宣称30年零罢工并将3.6倍生铁产出归功于管理层科学（仅给工人+60%工资），但沃特敦兵工厂（1905–1915）工匠罢工迫使联邦政府明令禁止秒表体系，延续了19世纪技工争夺知识自主权的传统 | `DEB-automation-productivity-bandwagon`, `CLM-taylor-1911-ch2-30-years-zero-strikes-3-6x-pig-iron-output-for-60pct-pay-third-party-consumers-and-ox-metaphor`, `CLM-greenbaum-1979-ch3-scientific-management-watertown-arsenal-1905-1915-2x-output-and-federal-stopwatch-ban` |
+
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：技工讲习所兴起于 1823 年前后，很快在“中产阶级自由派赞助控制”与“工匠互助自治/激进政治经济学”之间形成剧烈张力；到 1830 年代后期，多数传统讲习所流失了原有产业工人与熟练工核心群体，课程重心显著向文书、文科与温和理性娱乐偏移。
 - **主要解释分歧**（详参 `DEB-luddite-ideology-and-rhetoric`、`DEB-automation-productivity-bandwagon`）：

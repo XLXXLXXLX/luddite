@@ -62,6 +62,9 @@ updated_at: '2026-11-30'
 | `THE-task-displacement-and-reinstatement` | `EXEMPLIFIES` | `1800–1834` | 畜力（5倍）与水力（10倍）脱粒机夺走占农场全年工时1/4的冬季脱粒任务且无替代岗位吸纳，使冬季失业率从5.5%升至7.6% [📖 CLM-caprettini-voth-2020-118758-newspaper-issues-549-thresher-ads-466-parishes-and-1758-1829-pre-swing-baseline] |
 | `CON-mass-petitioning-and-subscriptional-culture` | `SHAPES` | `1830–1831` | Swing暴动引发南安普敦与苏塞克斯等地涌现要求减免什一税、麦芽税与议会改革的请愿浪潮 [📖 CLM-hansard-1830-dec-lord-king-southampton-tithes-17m-tax-cut-10s-acre-corn-vs-grass-and-poor-rate-wages] |
 
+| `CON-industrial-revolution-machinery-genealogy` | `sea-borne-coals-6s-ton-and-50s-london-chaldron-burden` | 1830-12-14 上下两院废除海运煤税请愿与南部燃料重负 | Wharncliffe与Hume揭露海运煤税年征80万–90万英镑（英格兰东岸6s./吨而苏格兰免税，伦敦每釜50s.煤价中入河后规费占25s.–26s.），加剧了南部农业郡与伦敦贫民的冬季燃料危机 | `DEB-luddism-economic-vs-political`, `CLM-hansard-1830-dec-wood-briscoe-wilson-hume-commons-sea-borne-coals-800kl-london-50pct-1s-pit-duty-and-property-tax`, `CLM-hansard-1830-dec-wharncliffe-grey-lords-sea-borne-coals-6s-ton-50s-chaldron-breakdown-and-26l-vs-8l-port-clearance` |
+| `THE-social-shaping-of-technology` | `horsham-2s-wage-siege-and-selsea-secret-ballot-petition` | 1830-12-17 霍舍姆农民围城索2s.日薪与塞尔西全教区秘密投票请愿 | 萨塞克斯农民围困霍舍姆迫使雇主答应2s.日薪（周12s.）并与Selsea全教区请愿秘密投票，Slaney倡改行诺森伯兰高薪低济贫税制 | `DEB-rural-vs-industrial-luddism`, `CLM-hansard-1830-dec-hume-lumley-curteis-slaney-horsham-2s-wage-selsea-ballot-and-corn-law-64s-54s-22s-averages` |
+
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 
 - **社会史与司法史**：Hammond 夫妇（1911）从圈地、乡村权利流失与司法压制追问农业雇工何以失去议价资源。Hobsbawm 与 Rudé（1969）沿用其内政部档案开拓，增加地方职业、租约、用工、济贫和跨郡司法材料，并对圈地单因解释与较窄的惩罚统计作出修订。

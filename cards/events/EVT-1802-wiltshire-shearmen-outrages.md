@@ -47,6 +47,9 @@ updated_at: "2026-11-27"
 | `CON-tramping-artisan-and-labour-aristocracy` | `ENABLED_BY` | `1799–1802` | 西英格兰剪绒工凭借巡游工匠互助结社与跨区通行证同约克郡利兹工匠建立全国性反机器同盟 [📖 CLM-randall-1991-before-the-luddites-west-of-england-vs-yorkshire] |
 | `POL-enclosure-acts` | `PRECEDED_BY` | `1760–1802` | 18世纪后期圈地运动剥夺乡村副业与公地缓冲，使西部毛纺剪绒工完全依赖货币工资从而激烈抗拒起绒机 [📖 CLM-neeson-1993-cottage-common-rights-warmington-daventry-and-rockingham-forest-181-of-282-houses-enclosure-loss] |
 
+| `THE-social-shaping-of-technology` | `mokyr-1579-besson-lathe-and-1624-statute-of-monopolies` | 1500–1802 莫基尔“仪器先于机器”与西英格兰剪绒机械冲击 | 从1579年Besson螺丝车床、1624年《垄断法规》到1802年威尔特郡剪绒工抗击起绒机与剪毛架，展现早期专利与精密工具演进同工匠道德经济的碰撞 | `DEB-luddism-economic-vs-political`, `CLM-mokyr-1990-ch4-instruments-before-machines-1579-besson-lathe-1595-fluytschip-leyden-and-1624-statute-of-monopolies` |
+| `THE-task-displacement-and-reinstatement` | `harvey-monopolizable-craft-to-substitutable-skill` | 1799–1867 哈维论工匠“可垄断传统技能”向“不可垄断可替代技能”转化 | 威尔特郡剪绒工誓死捍卫可垄断的剪绒手艺，恰印证哈维所谓资本主义机器化旨在将工匠可垄断技能转化为随时可替换的非垄断技能 | `DEB-automation-productivity-bandwagon`, `CLM-harvey-1982-ch4-against-marx-tech-determinism-value-vs-physical-productivity-and-non-monopolizable-substitutable-skill` |
+
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：1802 年威尔特郡暴动以抵制起绒机与剪绒机为核心，造成 Clifford、Littleton 等磨坊焚毁并引发大规模骑兵驻防与赫利克受绞，其后约克郡与英格兰西部毛纺工人耗资逾万英镑在议会展开了长达数年的护法游说。
 - **主要解释分歧**（详参 `DEB-luddism-economic-vs-political`、`DEB-automation-productivity-bandwagon`）：

@@ -63,6 +63,9 @@ updated_at: '2026-11-30'
 | `ORG-mechanics-institutes` | `PARALLEL_TO` | `1831–1834` | 里昂《工厂回声报》推介24位丝织发明家31项技术发明与互助会技术改良，与英国技工讲习所同样体现工匠掌握科学的主体性 [📖 CLM-frobert-price-2010-echo-de-la-fabrique-130-issues-31-silk-inventions-petetin-bouvery-debate-and-1835-jacquard-myth] |
 | `CON-industrial-revolution-machinery-genealogy` | `SHAPES` | `1801–1835` | 里昂丝织作坊主对提花机（Jacquard）纸卡与织机结构的持续改良重塑了19世纪欧洲提花机械与穿孔卡控制谱系 [📖 CLM-frobert-price-2010-echo-de-la-fabrique-130-issues-31-silk-inventions-petetin-bouvery-debate-and-1835-jacquard-myth] |
 
+| `CON-standard-of-living-debate` | `1806-paris-exposition-1422-exhibitors-and-luxury-silk-shift` | 1806–1834 拿破仑1806巴黎博览会奢侈品转向与里昂丝织业竞争压力 | Horn证拿破仑1806年巴黎博览会（1,422家展商）与大陆封锁背弃夏普塔尔大众日用品机械化路线、改扶丝绸等大宗奢侈品，深刻塑造了复辟期至七月王朝里昂丝织工的计件费率博弈 | `DEB-luddism-economic-vs-political`, `CLM-horn-2006-ch7-1806-paris-exposition-540-to-1422-exhibitors-4300-products-luxury-shift-and-continental-system` |
+| `THE-task-displacement-and-reinstatement` | `harvey-formal-to-real-subjection-and-craft-monopoly` | 1831–1867 形式从属向实质从属过渡中的工匠技能保卫战 | 里昂织工主与同伴保卫最低费率表（tarif），体现了哈维所析从形式从属向实质从属过渡时工匠抵御技能去垄断化的集体抗争 | `DEB-luddism-economic-vs-political`, `CLM-harvey-1982-ch4-against-marx-tech-determinism-value-vs-physical-productivity-and-non-monopolizable-substitutable-skill` |
+
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 
 - **行业自治与共和政治**：Frobert 从报刊、互助会和劳资仲裁庭出发，强调作坊制度内部的劳动定价与经济民主。Delpech 从两幅版画及事件脉络凸显 1834 年的共和政治和镇压力度。里昂市档案馆也对惯称“第二次丝织工起义”保留意见，指出有丝织工参加，但主体诉求已经转向共和政治。马克思（1844）对比西里西亚织工焚毁商人账簿时指出，早期里昂工人因受“政治理智”蒙蔽而自以为只是共和国士兵、实为社会主义士兵（`RN-marx-1844-silesian-weavers-and-1847-machinery#L73`）。
