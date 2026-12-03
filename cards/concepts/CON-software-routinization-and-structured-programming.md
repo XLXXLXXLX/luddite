@@ -46,6 +46,9 @@ updated_at: "2026-12-01"
 | `THE-social-shaping-of-technology` | `EXEMPLIFIES` | `1968–2026` | 结构化编程与软件工程常规化并非纯粹形式逻辑演进，而是管理层削弱核心程序员议价权的社会塑造过程 [📖 CLM-kraft-1977-structured-programming-and-routinization] |
 | `THE-task-displacement-and-reinstatement` | `EXEMPLIFIES` | `1968–2026` | 软件常规化持续将高技能架构编码置换为标准化维护与AI生成审查任务，重塑初高级工程师岗位结构 [📖 CLM-ververs-prechelt-2026-role-splitting-and-verification-burden] |
 
+| `CAS-2024-2026-ai-hr-hiring-arms-race-and-perf-surveillance` | `polaroid-18-job-families-14-pcv-and-ge-policy-1-1` | 1945–1975 宝丽来18岗位族14级PCV与通用电气1.1号政策 | 宝丽来将6,379名小时工细分为18族300岗14级PCV×7档（+5%至+30%）并配合通用电气1.1号政策与AT&T级联配额，构成当代软件职级与AI绩效监控的官僚制原型 | `DEB-software-engineering-labor-process-and-ai-coding`, `CLM-edwards-1979-ch8-bureaucratic-control-polaroid-18-families-300-titles-14-pcv-7-steps-and-ge-policy-1-1` |
+| `CON-industrial-revolution-machinery-genealogy` | `marey-temps-perdu-and-besson-1579-instrument-lineage` | 1579–1865 精密仪器先于机器与马雷生理时间铭写 | 从Mokyr所谓1579年Besson螺丝车床“仪器先于机器”到马雷1860脉搏计与1865心动描记器捕捉“损失时间”，奠定吉尔布雷思动作研究与算法计时底座 | `DEB-automation-productivity-bandwagon`, `CLM-mokyr-1990-ch4-instruments-before-machines-1579-besson-lathe-1595-fluytschip-leyden-and-1624-statute-of-monopolies`, `CLM-rabinbach-1990-ch4-marey-temps-perdu-1860-sphygmograph-1865-cardiograph-and-graphic-inscription` |
+
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：计算机编程诞生于二战女性计算员与早期无分工工匠实践；1950 年代末起军事与商业管理层持续推行分工分级、模块化、流程再造与跨国外包以压降对个体程序员的依赖，但大型软件开发始终面临高昂的沟通协调开销与超过半数全周期预算的适应性维护重担。
 - **主要解释分歧**（详参 `DEB-software-engineering-labor-process-and-ai-coding`）：

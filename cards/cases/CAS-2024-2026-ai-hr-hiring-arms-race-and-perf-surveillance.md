@@ -59,6 +59,9 @@ updated_at: "2026-11-30"
 | `THE-social-shaping-of-technology` | `EXEMPLIFIES` | `2024–2026` | 企业部署AI简历筛查与算法绩效监控旨在强化雇主单方筛选权与规避歧视问责，体现职场技术的权力塑造 [📖 CLM-ajunwa-2023-quantified-worker-and-automated-hiring] |
 | `THE-task-displacement-and-reinstatement` | `EXEMPLIFIES` | `2024–2026` | AI招聘过滤与代码遥测压缩初级岗位入职通道并迫使求职者投入自动化投递军备竞赛 [📖 CLM-brynjolfsson-chandar-chen-2026-canaries-in-coal-mine-junior-drop] |
 
+| `CON-standard-of-living-debate` | `polaroid-18-families-14-pcv-and-ge-policy-1-1-genealogy` | 1945–1975 宝丽来18族300岗14级PCV与通用电气1.1号政策 | 爱德华兹剖析宝丽来14级PCV×7档加薪（+5%至+30%）、SX-70装配工18项职责与通用电气1.1号政策，揭示当代AI招聘分级与绩效监控的战后官僚制控制谱系 | `DEB-software-engineering-labor-process-and-ai-coding`, `CLM-edwards-1979-ch8-bureaucratic-control-polaroid-18-families-300-titles-14-pcv-7-steps-and-ge-policy-1-1` |
+| `CON-industrial-revolution-machinery-genealogy` | `marey-temps-perdu-1860-sphygmograph-and-physiological-time` | 1858–1865 马雷无创脉搏计与心动描记器捕捉损失时间 | 马雷为消除赫尔姆霍茨“损失时间”而发明无创脉搏计（1860）与心动描记器（1865），将人体微瞬运动转化为机械曲线并启发吉尔布雷思与现代数字遥测 | `DEB-automation-productivity-bandwagon`, `CLM-rabinbach-1990-ch4-marey-temps-perdu-1860-sphygmograph-1865-cardiograph-and-graphic-inscription` |
+
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **劳动法与制度批判派（Ajunwa 2023 `A级` / 资深工程师反驳长文 `B级`）** vs **代码提交机器学习量化考核派（Denisov-Blanch 2024 `B级`未发表帖 / 效能监控厂商）**：前者指出把复杂社会技术协作简化为 Git 提交或单向视频特征重演了泰罗制伪科学与代理变量歧视，且借第三方 SaaS 供应商制造反歧视法追责真空；后者试图用模型拟合专家对提交的打分淘汰“低产者”，却因小样本（70 提交）与低相关度（~0.30）遭工程界普遍质疑。
 - **百年劳动监控史与信号失灵对照（历史比较视角）**：从泰罗（1911）秒表工时研究到祖博夫（1988）“信息全景敞视（information panopticon）”（`CLM-zuboff-1988-information-panopticon-and-managerial-authority`），当代大厂录制面试提示词回放与 AI 绩效遥测正是白领劳动过程的数字化延续；而 Wave 21 计量证据进一步揭示，AI 并未拉平技能门槛，反而令雇主从依赖可伪造的“编码化凭证”转向依赖高学历/长工龄与内部熟人网络等隐性知识筛选（`CLM-brynjolfsson-chandar-chen-2026-canaries-six-facts-and-codified-tacit-split`, `CLM-raymond-dillon-2026-experienced-swe-bar-raising-and-internal-sourcing`）。

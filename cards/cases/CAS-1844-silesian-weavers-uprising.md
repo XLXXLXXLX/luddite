@@ -48,6 +48,9 @@ updated_at: "2026-12-01"
 | `CON-automation-repression-and-state-coercion` | `SUPPRESSED_BY` | `1844-06` | 普鲁士军队向彼得斯瓦尔道与朗根比劳织工开火镇压并大规模判处苦役，体现国家暴力护航机器资本 [📖 CLM-hobsbawm-1962-silesian-weavers-and-1840s-social-crisis] |
 | `THE-social-shaping-of-technology` | `EXEMPLIFIES` | `1844` | 西里西亚织工精准捣毁Zwanziger与Dierig机械动力织机而非盲目破坏，折射包买商压价体制对技术的社会塑造 [📖 CLM-christopher-1993-silesian-weavers-1844-zwanziger-and-dierig] |
 
+| `THE-task-displacement-and-reinstatement` | `printed-cottons-tax-60pct-and-fall-river-spatial-fix` | 1830–1904 印花棉布税60%逆向税负与纺织空间修复 | 1830年曼彻斯特与格拉斯哥印花棉布业受60%–70%穷人衣物重税挤压，1870年后纺织资本则借环锭技术修复与向美南、孟买、日本、上海的空间修复瓦解工匠壁垒 | `DEB-luddism-economic-vs-political`, `CLM-hansard-1830-dec-patten-hume-harvey-newport-printed-cottons-tax-60pct-vs-3pct-lancashire-1-10th-and-coal-duty`, `CLM-silver-2003-ch3-textile-product-cycle-1870-cotton-spinners-fall-river-mules-73pct-to-24pct-and-global-spatial-fix` |
+| `POL-1815-1846-corn-laws` | `1806-paris-exposition-continental-system-and-corn-averages` | 1806–1830 大陆封锁奢侈品转向与英国谷物法均价操纵 | 拿破仑1806年巴黎博览会（1,422家展商）与大陆封锁背弃夏普塔尔大众机械化路线，英国《谷物法》则在麦价64s.跌至54s.时仍操纵均价同征22s.关税 | `DEB-luddism-economic-vs-political`, `CLM-horn-2006-ch7-1806-paris-exposition-540-to-1422-exhibitors-4300-products-luxury-shift-and-continental-system`, `CLM-hansard-1830-dec-hume-lumley-curteis-slaney-horsham-2s-wage-selsea-ballot-and-corn-law-64s-54s-22s-averages` |
+
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：1844 年 6 月西里西亚家庭手织工发生起义，打击对象包括厂主住宅、机器与商业账簿，并遭普鲁士军队镇压；起义迅速成为德意志社会问题与早期社会主义论战的焦点。
 - **主要解释分歧**（详参 `DEB-luddism-economic-vs-political`）：

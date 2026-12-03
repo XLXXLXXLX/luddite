@@ -52,6 +52,9 @@ updated_at: "2026-11-28"
 | `CON-mass-petitioning-and-subscriptional-culture` | `SHAPES` | `1790–1850` | 巡游工匠客栈投宿网与行业互助基金为议会请愿与跨区罢工募捐提供了制度化动员基础设施 [📖 CLM-hobsbawm-1951-tramping-artisan-and-labour-mobility] |
 | `EVT-1802-wiltshire-shearmen-outrages` | `EXEMPLIFIED_BY` | `1802` | 1802年威尔特郡剪绒工依托跨郡巡游互助票据与西英格兰秘密委员会同约克郡剪绒工协同抵制起绒机 [📖 CLM-randall-1982-wiltshire-outrages-1802-gig-mills] |
 
+| `POL-enclosure-acts` | `frankfurt-200-female-trades-and-72-of-85-english-guilds` | 1300–1500 法兰克福200种女性职业与英格兰72/85行会 | Federici证中世纪法兰克福女性参与约200种职业并有16名市政聘用女医，英格兰85个行会中72个含女性 | `DEB-luddism-economic-vs-political`, `CLM-federici-2004-ch1-medieval-women-200-frankfurt-trades-72-of-85-english-guilds-16-female-doctors-and-heresy` |
+| `THE-task-displacement-and-reinstatement` | `fall-river-mules-73pct-to-24pct-and-iam-murray-hill` | 1870–1904 兰开夏资助走锭工移民与福尔里弗环锭替代 | 兰开夏工会资助走锭工移民新英格兰，福尔里弗雇主在1879–1904年以女工环锭机将走锭占比从73%压至24%（走锭工1,000->350人）并南迁 | `DEB-automation-productivity-bandwagon`, `CLM-silver-2003-ch3-textile-product-cycle-1870-cotton-spinners-fall-river-mules-73pct-to-24pct-and-global-spatial-fix`, `CLM-montgomery-1979-ch3-iam-1898-ase-defeat-1900-chicago-strike-3028-to-396-and-murray-hill-no-production-limit` |
+
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：19 世纪中后期英国体力工人内部在工资水平（熟练与非熟练差距约 2:1）、就业稳定性、互助福利与居住体面度上存在显著结构分层；同时 1850 年前卢德、斯温与宪章运动的组织骨干高度集中于鞋匠、排字工、剪绒工、手织工等手工业工匠而非现代大工厂流水线工人。
 - **主要解释分歧**（详参 `DEB-luddism-economic-vs-political`、`DEB-automation-productivity-bandwagon`）：

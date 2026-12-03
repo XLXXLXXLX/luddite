@@ -62,6 +62,9 @@ updated_at: "2026-12-01"
 | `POL-enclosure-acts` | `OPPOSES` | `1760–1845` | 敞田村民与茅舍农通过议会反圈地请愿抗击公地放牧权剥夺（如1795年Brigstock三教区181户带公地权茅舍请愿） [📖 CLM-neeson-1993-cottage-common-rights-warmington-daventry-and-rockingham-forest-181-of-282-houses-enclosure-loss] |
 | `CON-tramping-artisan-and-labour-aristocracy` | `ENABLED_BY` | `1790–1848` | 跨城巡游工匠网络与友爱会分会构成了19世纪初跨教区大规模签名请愿与募捐的底层通信骨干 [📖 CLM-hobsbawm-1951-tramping-artisan-and-labour-mobility] |
 
+| `CON-standard-of-living-debate` | `manchester-printed-cottons-tax-60pct-vs-3pct-petition` | 1830-12-17 曼彻斯特废除印花棉布税请愿 | Patten与Hume呈曼彻斯特请愿揭印花棉布税毛征200万英镑仅净入库40万英镑，穷人衣物税率60%–70%而富人仅3%–6%，危及兰开夏1/10人口 | `DEB-luddism-economic-vs-political`, `CLM-hansard-1830-dec-patten-hume-harvey-newport-printed-cottons-tax-60pct-vs-3pct-lancashire-1-10th-and-coal-duty` |
+| `CON-industrial-revolution-machinery-genealogy` | `selsea-all-parish-secret-ballot-and-horsham-2s-petition` | 1830-12-17 塞尔西全教区秘密投票请愿与诺森伯兰高薪对照 | Selsea除教区长与6–7名半薪军官外全员联署要求减税与秘密投票，Slaney证萨塞克斯农工无人终身免于济贫院救济并倡诺森伯兰高薪制 | `DEB-rural-vs-industrial-luddism`, `CLM-hansard-1830-dec-hume-lumley-curteis-slaney-horsham-2s-wage-selsea-ballot-and-corn-law-64s-54s-22s-averages` |
+
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 
 - **经验共识**：在 18 世纪末至 20 世纪初的前普选与限选英国，联署请愿在参与规模、社会包容度（向无产者、妇女与文盲开放）与全国协同程度方面均居欧美前列；1802–1814 年工匠保护法请愿潮与 1838–1848 年宪章三大请愿分别标志着旧工业道德经济救济的终结与工人普选政治的全国化跃升。

@@ -48,6 +48,9 @@ updated_at: "2026-11-30"
 | `CON-tramping-artisan-and-labour-aristocracy` | `CONTRASTS_WITH` | `1970s` | 塞达卡无地佃农缺乏巡游工匠式的跨区行会基金，只能诉诸夜间向联合收割机投沙与泥水等弱者武器 [📖 CLM-scott-1985-sedaka-combine-harvester-and-weapons-of-the-weak] |
 | `CON-mass-petitioning-and-subscriptional-culture` | `CONTRASTS_WITH` | `1970s` | 在威权治安环境下塞达卡贫农规避公开签名请愿，转而采用匿名怠工、杯葛宴席与私下毁坏收割机零件 [📖 CLM-scott-1985-sedaka-combine-harvester-and-weapons-of-the-weak] |
 
+| `POL-1815-1846-corn-laws` | `horsham-2s-wage-siege-and-northumberland-system-contrast` | 1830-12-17 霍舍姆农民围城索2s.日薪与诺森伯兰高薪制 | 萨塞克斯农民围困霍舍姆索要2s.日薪并与Selsea全教区请愿秘密投票，同塞达卡农民面对联合收割机时的日常抵抗形成公开围城vs隐蔽破坏的比较 | `DEB-rural-vs-industrial-luddism`, `CLM-hansard-1830-dec-hume-lumley-curteis-slaney-horsham-2s-wage-selsea-ballot-and-corn-law-64s-54s-22s-averages` |
+| `CON-industrial-revolution-machinery-genealogy` | `scott-high-modernism-three-elements-and-state-simplification` | 1830–1979 斯科特极端现代主义三要素与国家简化地图 | 斯科特提炼1830–1914极端现代主义信念、不受制约国家权力与虚弱公民社会三要素，直接解释绿色革命大型机械化如何改造乡村社会空间 | `DEB-automation-productivity-bandwagon`, `CLM-scott-1998-ch3-authoritarian-high-modernism-three-elements-1830-1914-genealogy-and-transformative-state-maps` |
+
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：吉打稻区存在针对联合收割机的夜间破坏，烈度始终低于 1830 年代英格兰砸毁脱粒机的水平；据斯科特记录，1977 年塞达卡妇女插秧抵制在两个多星期后瓦解。
 - **主要解释分歧**（详参 `DEB-rural-vs-industrial-luddism`）：
