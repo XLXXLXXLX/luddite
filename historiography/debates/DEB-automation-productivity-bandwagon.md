@@ -288,6 +288,9 @@ linked_claims:
 - CLM-hobsbawm-1968-ch5-suffolk-1844-football-common-loss-farm-consolidation-and-1842-superphosphate-drainpipe
 - CLM-hobsbawm-2011-ch4-engels-24yr-condition-of-working-class-1887-1892-english-lag-and-industrial-reserve-army
 - CLM-hobsbawm-1975-taylor-standard-of-living-ten-years-after-three-argument-types-and-1780-1840-agnostic-verdict
+- CLM-frobert-price-2010-echo-de-la-fabrique-130-issues-31-silk-inventions-petetin-bouvery-debate-and-1835-jacquard-myth
+- CLM-hansard-1830-dec-littleton-1465-4edw4-15000-foreigners-22geo2-truck-riots-and-june-september-great-capitalists
+- CLM-hansard-1830-dec-radnor-rosslyn-richmond-1797-bank-restriction-wellington-4m-labour-tax-cut-and-wynford-correction
 updated_at: '2026-12-01'
 ---
 

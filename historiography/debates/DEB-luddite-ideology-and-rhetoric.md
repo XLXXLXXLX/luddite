@@ -94,6 +94,7 @@ linked_claims:
 - CLM-tilly-2004-contention-ch4-french-direct-rule-and-social-movements-ch2-1768-wilkes-45-charleston-wunc
 - CLM-hansard-1817-seditious-meetings-and-habeas-corpus-suspension-castlereagh-10pound-chest-romilly-273-98
 - CLM-hansard-1818-oliver-the-spy-70000-men-restall-4-indictments-69-162-and-indemnity-bill-190-64
+- CLM-frobert-price-2010-echo-de-la-fabrique-130-issues-31-silk-inventions-petetin-bouvery-debate-and-1835-jacquard-myth
 updated_at: '2026-12-01'
 ---
 

@@ -98,6 +98,13 @@ linked_claims:
 - CLM-hansard-1830-nov-hodges-knatchbull-hume-peel-kent-special-constables-refusal-and-kings-speech-debate
 - CLM-hobsbawm-1968-ch5-suffolk-1844-football-common-loss-farm-consolidation-and-1842-superphosphate-drainpipe
 - CLM-hobsbawm-scott-1984-radical-shoemakers-1851-paris-coup-1871-commune-deportations-and-cato-street-spenceans
+- CLM-hansard-1830-dec-althorp-harvey-salaries-committee-2m-sinecure-list-1k-to-10k-inverse-labour
+- CLM-hansard-1830-dec-warburton-tennyson-ruthven-courtenay-15000l-10000l-kings-bench-sinecures-and-suitor-fees
+- CLM-hansard-1830-dec-radnor-rosslyn-richmond-1797-bank-restriction-wellington-4m-labour-tax-cut-and-wynford-correction
+- CLM-hansard-1830-nov-huskisson-liverpool-railway-eulogy-and-hume-peel-kent-alarm-vs-netherlands-vienna-congress
+- CLM-hansard-1830-nov-wellington-winchilsea-no-foreign-arsonists-and-carbery-bishop-james-doyle-carlow-letter
+- CLM-hansard-1831-feb-teynham-malt-and-hop-duties-crime-cause-and-earl-grey-catholic-relief-bill-sole-precedent
+- CLM-hansard-1831-feb-hume-withdrawal-shouted-down-portman-benett-and-hunt-pence-per-week-2-269-amnesty-division
 updated_at: '2026-12-01'
 ---
 

@@ -210,6 +210,14 @@ linked_claims:
 - CLM-hobsbawm-1998-uncommon-people-1890-first-may-day-300000-hyde-park-20pct-spd-vote-and-vienna-celebration
 - CLM-hobsbawm-2011-ch4-engels-24yr-condition-of-working-class-1887-1892-english-lag-and-industrial-reserve-army
 - CLM-hobsbawm-1975-taylor-standard-of-living-ten-years-after-three-argument-types-and-1780-1840-agnostic-verdict
+- CLM-hansard-1830-dec-althorp-harvey-salaries-committee-2m-sinecure-list-1k-to-10k-inverse-labour
+- CLM-hansard-1830-dec-sugden-calcraft-althorp-sir-anthony-hart-4000l-pension-and-25yr-irish-chief-baron
+- CLM-hansard-1830-dec-warburton-tennyson-ruthven-courtenay-15000l-10000l-kings-bench-sinecures-and-suitor-fees
+- CLM-hansard-1830-dec-littleton-1465-4edw4-15000-foreigners-22geo2-truck-riots-and-june-september-great-capitalists
+- CLM-hansard-1830-nov-huskisson-liverpool-railway-eulogy-and-hume-peel-kent-alarm-vs-netherlands-vienna-congress
+- CLM-hansard-1830-nov-wellington-winchilsea-no-foreign-arsonists-and-carbery-bishop-james-doyle-carlow-letter
+- CLM-hansard-1831-feb-teynham-malt-and-hop-duties-crime-cause-and-earl-grey-catholic-relief-bill-sole-precedent
+- CLM-hansard-1831-feb-hume-withdrawal-shouted-down-portman-benett-and-hunt-pence-per-week-2-269-amnesty-division
 updated_at: '2026-12-01'
 ---
 
