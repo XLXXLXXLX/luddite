@@ -45,6 +45,8 @@ updated_at: "2026-11-30"
 | `ORG-tech-worker-coalition-and-unions` | `statutory-algorithmic-disclosure-and-union-leverage` | 2024–2026 欧盟法定算法披露与北美科技工会呼应 | 欧盟《平台工作指令》强制向劳工代表披露自动化监控与评估参数，为北美 CWA 科技工会及 WGA/SAG-AFTRA 要求公开 AI 训练集与提示词提供了跨大西洋成文法标杆 | `DEB-software-engineering-labor-process-and-ai-coding`, `CLM-eu-2024-platform-directive-algorithmic-prohibitions`, `CLM-wga-2023-usco-ai-comment-dataset-and-prompt-disclosure-no-ai-copyright-and-in-the-style-of-objection` |
 | `THE-social-shaping-of-technology` | `de-blackboxing-automated-hr-and-dispatch-systems` | 2024–2026 以硬法拆解黑箱派单与自动解雇 | 通过禁止纯算法解雇、限制生物特征与情绪状态采集并赋予人类复核员覆写权，证明法律制度可直接重塑平台与企业 AI 管理系统的数据采集及决策架构 | `DEB-luddism-to-neo-luddism-continuity`, `CLM-eu-2024-human-oversight-and-automated-dismissal-ban`, `CLM-eu-2024-platform-directive-algorithmic-prohibitions` |
 | `THE-babbage-principle` | `countering-microtask-fragmentation-and-bogus-self-employment` | 2021–2026 反击零工微任务拆解与假自雇归类 | 针对平台按巴贝奇原则将服务与数据标注拆解为计件微任务并以“独立承包商”规避社保，指令以可反驳的法律雇佣推定重新锚定雇主责任 | `DEB-automation-productivity-bandwagon`, `CLM-eu-2024-platform-directive-algorithmic-prohibitions`, `CLM-babbage-1832-mental-labour-division-and-prony-tables` |
+| `CAS-2024-2026-open-source-ai-slop-revolt-and-policies` | `PARALLEL_TO` | `2024–2026` | 欧盟平台劳工指令要求算法决策透明与人工复核，同开源社区强制披露AI生成代码与拒绝黑箱垃圾报告的治理规范相互呼应 [📖 CLM-liu-2026-copilot-or-culprit-ai-oss-bug-reporting] |
+| `CAS-2025-2026-enterprise-ai-mandates-and-tokenmaxxing` | `CONTRASTS_WITH` | `2024–2026` | 欧盟平台劳工指令限制侵入式自动化绩效监控，直接挑战企业以Token消耗定额与代码遥测强制考核程序员的管理实践 [📖 CLM-ververs-prechelt-2026-role-splitting-and-verification-burden] |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：该指令是欧盟首部专门规制平台工作中算法管理的法律；第 7 条禁区与第 10(5) 条人类决定条款在条文层面已经确定，实际效果取决于成员国转换。
