@@ -38,6 +38,8 @@ perspectives_present:
 - structural-functionalist
 perspectives_missing: []
 linked_claims:
+- CLM-wga-sagaftra-2026-nyt-openai-amicus-1-4t-openai-2-7t-microsoft-4-51m-entertainment-jobs-and-kadrey-ross
+- CLM-wga-2023-usco-ai-comment-dataset-and-prompt-disclosure-no-ai-copyright-and-in-the-style-of-objection
 - CLM-sagaftra-2026-synthetic-performers-explainer-anti-backdoor-human-role-definition-and-member-likeness-fair-pay
 - CLM-sagaftra-2025-ima-summary-10word-line-90day-usage-report-spp-125-135pct-gai-name-prompt-icdr-and-15day-arbitration
 - CLM-sagaftra-2023-ai-tvth-ebdr-icdr-pension-health-48hr-background-notice-and-facial-feature-prompt-consent

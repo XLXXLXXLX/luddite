@@ -30,6 +30,16 @@ perspectives_present:
 - ethnographic-micro
 perspectives_missing: []
 linked_claims:
+- CLM-wgaw-working-rules-rules-8-24-unfair-list-100pct-fine-2000usd-ghost-spec-ban-and-trade-paper-ad-extortion
+- CLM-wgaw-constitution-2016-4term-board-2term-officer-limits-20day-ballot-15day-objection-and-no-runoff-write-in
+- CLM-wgae-financial-statement-2024-40usd-quarter-1-5pct-dues-300k-reserve-250k-strike-fund-draw-and-replenish
+- CLM-wgae-constitution-2022-three-work-sectors-20-council-seats-2seat-floor-and-5yr-census-reallocation
+- CLM-wga-writers-and-ai-guide-pirated-training-tos-ingestion-sycophancy-and-gpt5-47pct-10pct-hallucination
+- CLM-wga-separated-rights-guide-13week-professional-writer-5yr-2yr-reacquisition-5pct-merchandising-and-2writer-team
+- CLM-wga-screen-credits-manual-2021-anonymous-teleconference-strict-24hr-prb-appeal-and-no-script-rereading
+- CLM-wga-sagaftra-2026-nyt-openai-amicus-1-4t-openai-2-7t-microsoft-4-51m-entertainment-jobs-and-kadrey-ross
+- CLM-wga-2026-mba-moa-article-48-showrunner-training-fund-250k-275k-and-electronic-script-copies
+- CLM-wga-2023-usco-ai-comment-dataset-and-prompt-disclosure-no-ai-copyright-and-in-the-style-of-objection
 - CLM-sagaftra-merger-agreement-2012-3000usd-initiation-198usd-base-dues-3yr-freeze-1-575pct-work-dues-and-3rd-convention-sunset
 - CLM-sagaftra-constitution-2026-article-iv-two-thirds-convention-5pct-annual-dues-cap-and-18month-arrears-termination
 - CLM-sagaftra-2026-synthetic-performers-explainer-anti-backdoor-human-role-definition-and-member-likeness-fair-pay

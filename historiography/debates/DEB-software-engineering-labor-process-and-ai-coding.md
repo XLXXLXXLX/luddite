@@ -30,6 +30,7 @@ perspectives_present:
 - structural-functionalist
 perspectives_missing: []
 linked_claims:
+- CLM-wga-writers-and-ai-guide-pirated-training-tos-ingestion-sycophancy-and-gpt5-47pct-10pct-hallucination
 - CLM-ajunwa-2023-automated-hiring-platforms-and-algorithmic-discrimination
 - CLM-ajunwa-2023-workplace-bossware-and-worker-data-expropriation
 - CLM-amrute-2016-anthropic-wilmers-2026-cognitariat-45min-horizon-and-58firm-offshore-cuts
