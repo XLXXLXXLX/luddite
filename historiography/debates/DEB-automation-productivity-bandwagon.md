@@ -42,6 +42,7 @@ perspectives_present:
 - bourdieusian-field
 perspectives_missing: []
 linked_claims:
+- CLM-hansard-1830-dec-wynford-stanhope-king-grey-machinery-regulation-corn-laws-2m-pop-and-melbourne-circular
 - CLM-evans-2019-ch5-hobsbawm-1949-fabian-phd-tawney-cup-rejection-and-lse-webb-new-unionism-fellowship
 - CLM-chabal-2026-hobsbawm-mi5-cia-fbi-surveillance-postan-letters-and-golden-triangle-birkbeck
 - CLM-acemoglu-2024-ai-task-exposure-and-inequality-shift

@@ -38,6 +38,8 @@ perspectives_present:
 - structural-functionalist
 perspectives_missing: []
 linked_claims:
+- CLM-sagaftra-2026-synthetic-performers-explainer-anti-backdoor-human-role-definition-and-member-likeness-fair-pay
+- CLM-sagaftra-2025-ima-summary-10word-line-90day-usage-report-spp-125-135pct-gai-name-prompt-icdr-and-15day-arbitration
 - CLM-sagaftra-2023-ai-tvth-ebdr-icdr-pension-health-48hr-background-notice-and-facial-feature-prompt-consent
 - CLM-banks-2010-picket-line-online-2005-writers-united-david-young-93pct-strike-vote-and-a-list-committee
 - CLM-acemoglu-johnson-2024-endogenous-direction-ai-choice

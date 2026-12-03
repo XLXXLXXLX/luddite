@@ -30,6 +30,14 @@ perspectives_present:
 - ethnographic-micro
 perspectives_missing: []
 linked_claims:
+- CLM-sagaftra-merger-agreement-2012-3000usd-initiation-198usd-base-dues-3yr-freeze-1-575pct-work-dues-and-3rd-convention-sunset
+- CLM-sagaftra-constitution-2026-article-iv-two-thirds-convention-5pct-annual-dues-cap-and-18month-arrears-termination
+- CLM-sagaftra-2026-synthetic-performers-explainer-anti-backdoor-human-role-definition-and-member-likeness-fair-pay
+- CLM-sagaftra-2026-summary-85-hbsvod-30m-background-cap-casting-ai-tos-geographic-role-parity-and-choreographers-schedule-j
+- CLM-sagaftra-2026-moa-ch4-background-replica-1day-scan-pay-fn15-scripted-cutoff-and-sec26-1unit-principal-residuals
+- CLM-sagaftra-2026-digital-replicas-explainer-commercially-reasonable-security-union-transferee-approval-and-strike-lock
+- CLM-sagaftra-2025-ima-summary-10word-line-90day-usage-report-spp-125-135pct-gai-name-prompt-icdr-and-15day-arbitration
+- CLM-sagaftra-2025-ima-strike-suspension-no-break-in-service-3of5yr-retroactive-pension-credit-and-span-extension
 - CLM-prindle-1988-sag-vs-bioff-iatse-100k-check-1-1m-payoff-and-4as-afa-expulsion
 - CLM-littleton-2012-nov-2007-90-showrunners-levitan-daniels-530am-office-picket-and-30k-75k-episode-fees
 - CLM-fisk-2016-ch3-radio-writers-guild-1937-jwt-anonymous-orchids-and-2yr-ad-agency-antitrust-stall
