@@ -57,6 +57,8 @@ updated_at: "2026-11-27"
 | `CON-tramping-artisan-and-labour-aristocracy` | `clockmaker-to-mule-spinner-lockin` | 1771–1880s 钟表齿轮巧匠与走锭骡机工会锁定 | 早期机械化仰赖沃灵顿钟表匠齿轮技艺，罗伯茨走锭骡机虽旨在打击高薪男纺工，19世纪下半叶棉纺工会却成功锁定走锭机并阻滞环锭纺机 | `DEB-automation-productivity-bandwagon`, `CLM-allen-2009-ch8-cotton-cost-table-8-1-watchmaker-gears-and-roberts-self-acting-mule`, `CLM-mokyr-1990-lever-of-riches-political-economy-of-technological-resistance-and-cardwells-law` |
 | `CON-collective-bargaining-by-riot` | `selective-machine-targeting-discipline` | 1779–1830 兰开夏24锭豁免与斯温脱粒机精准靶向 | 早期工匠暴动并非盲目仇视一切技术，而是精准豁免24锭以下家庭珍妮机、集中打击专利大厂阿克莱特水力纺机与剥夺冬季农闲就业的脱粒机 | `DEB-luddism-economic-vs-political`, `CLM-hobsbawm-1952-collective-bargaining-by-riot`, `CLM-hansard-1830-dec-curteis-briscoe-wellesley-waithman-spade-husbandry-tilbury-insurrection-and-national-distress` |
 | `CON-automation-repression-and-state-coercion` | `military-garrisoning-of-steam-looms` | 1769–1831 国家刑法与驻军护航机械扩散 | 从1769年恶意损毁法、1812年死刑框架法案到1830年特别法庭审判1,500名斯温囚犯，英国工业机械谱系的落地始终伴随高强度国家暴力护航 | `DEB-luddism-economic-vs-political`, `CLM-hansard-1831-hunt-benett-lamb-denman-special-commissions-1500-prisoners-and-2-269-amnesty-defeat`, `CLM-randall-1995-state-shift-1809-defeat` |
+| `POL-1814-statute-of-artificers-repeal` | `ENABLED_BY` | `1814` | 1814年废除《工匠法》七年学徒制扫清了工业革命机械谱系以童工与非熟练工替代工匠的法律障碍 [📖 CLM-rule-1986-apprenticeship-erosion-and-1814-repeal] |
+| `ORG-mechanics-institutes` | `INSTITUTIONALIZED_IN` | `1823–1850` | 技工讲习所通过向熟练工人传授机械原理将工业革命机械谱系合法化为技术进步意识形态 [📖 CLM-mokyr-2009-industrial-enlightenment-and-useful-knowledge] |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：第一次工业革命并非单点蒸汽机瞬间普及的线性突变，而是横跨冶金、纺织、原动机、机床与运输长达百余年的瓶颈传导过程；棉织动力化和工厂动力转换均可见数十年时滞，具体间隔取决于地区及所取的普及指标，且同一机器在不同区域、行会/法律体制与相对工资水平下呈现高度不均衡的采纳速度。

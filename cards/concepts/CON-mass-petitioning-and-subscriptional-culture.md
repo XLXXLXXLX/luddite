@@ -59,6 +59,8 @@ updated_at: "2026-12-01"
 | `EVT-1802-wiltshire-shearmen-outrages` | `subscription-funded-wool-lobby` | 1802–1806 | 西英格兰与约克郡剪绒工依托会员认捐筹集上万英镑经费并发起3.9万签名请愿保卫都铎毛纺旧法，成为工匠认捐游说议会的经典范例 | `CLM-randall-1991-weavers-statute-campaign-and-1806-committee`, `CLM-randall-1991-brief-institution-and-1802-wiltshire-outrages` |
 | `INS-local-magistracy` | `petition-mediation-and-suppression` | 1795–1835 | 地方治安法官在传统道德经济下曾充当转呈工人请愿的家长制中介，但在1812–1819年激进浪潮中转而查禁街头联署集会并监控认捐基金 | `CLM-navickas-2009-1808-minimum-wage-crisis-and-ritual-subversion`, `CLM-darvall-1934-ch14-home-office-spy-network-fletcher-bolton-militia-and-post-office-mail-tapping` |
 | `EVT-1830-1832-captain-swing-riots` | `ignored-farmer-petitions-and-1890-may-day-horizon` | 1830–1890 从肯特小农请愿被拒抗命到海德公园30万人五一集会 | 1830年11月肯特小农因救济请愿从未获理睬而过半拒任特别治安员，至1890年首届五一节伦敦海德公园汇聚30万人，见证大众诉求剧目的跨世纪升级 | `DEB-rural-vs-industrial-luddism`, `CLM-hansard-1830-nov-hodges-knatchbull-hume-peel-kent-special-constables-refusal-and-kings-speech-debate`, `CLM-hobsbawm-1998-uncommon-people-1890-first-may-day-300000-hyde-park-20pct-spd-vote-and-vienna-celebration` |
+| `POL-enclosure-acts` | `OPPOSES` | `1760–1845` | 敞田村民与茅舍农通过议会反圈地请愿抗击公地放牧权剥夺（如1795年Brigstock三教区181户带公地权茅舍请愿） [📖 CLM-neeson-1993-cottage-common-rights-warmington-daventry-and-rockingham-forest-181-of-282-houses-enclosure-loss] |
+| `CON-tramping-artisan-and-labour-aristocracy` | `ENABLED_BY` | `1790–1848` | 跨城巡游工匠网络与友爱会分会构成了19世纪初跨教区大规模签名请愿与募捐的底层通信骨干 [📖 CLM-hobsbawm-1951-tramping-artisan-and-labour-mobility] |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 

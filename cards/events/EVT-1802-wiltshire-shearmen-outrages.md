@@ -44,6 +44,8 @@ updated_at: "2026-11-27"
 | `POL-1814-statute-of-artificers-repeal` | `second-wave-apprenticeship-dismantling` | 1802–1814 | 1802年威尔特郡剪绒工试图援引伊丽莎白七年学徒法限制大厂扩张，其1809年毛纺废法挫败直接预示了1814年全国工匠学徒条款的总废除 | `CLM-apprentice-laws-1814-repeal-and-craft-petitioners`, `CLM-randall-1991-weavers-statute-campaign-and-1806-committee` |
 | `CON-industrial-revolution-machinery-genealogy` | `gig-mill-and-shearing-frame-flashpoint` | 1802–1803 | 起绒机（gig mill）与剪绒机（shearing frame）威胁替代6/7至8/9成年毛纺整染男工，使1802年威尔特郡成为英国毛纺整染机械化冲突的第一爆点 | `CLM-randall-1991-superfine-broadcloth-displacement-and-gig-mill`, `CLM-mokyr-1990-lever-of-riches-political-economy-of-technological-resistance-and-cardwells-law` |
 | `CON-standard-of-living-debate` | `1780-1820-real-wage-stagnation-and-craft-defense` | 1780–1820 工业革命初期实质生活水平趋降与剪绒工护产 | 霍布斯鲍姆《十年回顾》确认1780–1820年英国工人平均生活水平趋降，在此宏观挤压下威尔特郡高薪剪绒工通过布里夫协会全力阻击剥夺8/9岗位的起绒机 | `DEB-luddism-economic-vs-political`, `CLM-hobsbawm-1975-taylor-standard-of-living-ten-years-after-three-argument-types-and-1780-1840-agnostic-verdict`, `CLM-randall-1991-brief-institution-and-1802-wiltshire-outrages` |
+| `CON-tramping-artisan-and-labour-aristocracy` | `ENABLED_BY` | `1799–1802` | 西英格兰剪绒工凭借巡游工匠互助结社与跨区通行证同约克郡利兹工匠建立全国性反机器同盟 [📖 CLM-randall-1991-before-the-luddites-west-of-england-vs-yorkshire] |
+| `POL-enclosure-acts` | `PRECEDED_BY` | `1760–1802` | 18世纪后期圈地运动剥夺乡村副业与公地缓冲，使西部毛纺剪绒工完全依赖货币工资从而激烈抗拒起绒机 [📖 CLM-neeson-1993-cottage-common-rights-warmington-daventry-and-rockingham-forest-181-of-282-houses-enclosure-loss] |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：1802 年威尔特郡暴动以抵制起绒机与剪绒机为核心，造成 Clifford、Littleton 等磨坊焚毁并引发大规模骑兵驻防与赫利克受绞，其后约克郡与英格兰西部毛纺工人耗资逾万英镑在议会展开了长达数年的护法游说。
