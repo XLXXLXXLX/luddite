@@ -94,6 +94,7 @@ linked_claims:
 - CLM-hobsbawm-1959-primitive-rebels-ch7-8-church-and-king-luddite-phase-and-methodist-labour-sects
 - CLM-mokyr-1990-lever-of-riches-ch6-post-1850-network-tech-20x-battery-cost-american-system-and-1784-threshing
 - CLM-hansard-1830-dec-curteis-briscoe-wellesley-waithman-spade-husbandry-tilbury-insurrection-and-national-distress
+- CLM-evans-2019-conclusion-hobsbawm-2012-will-guerrilla-historian-24-languages-and-no-hobsbawmism
 updated_at: '2026-12-01'
 ---
 

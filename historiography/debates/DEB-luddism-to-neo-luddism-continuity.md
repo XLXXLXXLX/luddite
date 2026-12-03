@@ -138,6 +138,7 @@ linked_claims:
 - CLM-wgae-constitution-2022-article-ix-17-member-joint-negotiating-committee-4-seat-floor-and-1-3-council-referral
 - CLM-wgaw-constitution-2016-article-vii-10pct-in-person-quorum-no-proxy-quorum-and-7-member-tellers
 - CLM-wgaw-working-rules-1week-contract-filing-no-spec-stock-film-review-and-100pct-flat-deal-fine
+- CLM-banks-2010-picket-line-online-3000-day1-1500-weekday-pickets-30-writer-pr-room-77pct-nielsen-and-finke
 updated_at: '2026-12-01'
 ---
 

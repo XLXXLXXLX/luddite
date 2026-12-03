@@ -113,6 +113,10 @@ linked_claims:
 - CLM-wgaw-working-rules-1week-contract-filing-no-spec-stock-film-review-and-100pct-flat-deal-fine
 - CLM-lawson-1977-tenney-committee-1943-ucla-writers-congress-fdr-greeting-and-1946-hollywood-quarterly-ultimatum
 - CLM-rajpal-2026-compounding-trap-wage-premium-erosion-and-gig-coders-vs-mtpe-translators-institutional-vacuum
+- CLM-horne-2001-preface-csu-herb-sorrell-1945-1946-lockout-roselli-cohn-mob-and-reagan-crossing-picket
+- CLM-littleton-2012-ch2-amptp-dec7-ultimatum-dga-roth-cates-apted-and-1m-santa-monica-new-media-study
+- CLM-prindle-1988-ch2-montgomery-stuntmen-bodyguards-mcwilliams-bioff-car-bomb-and-swg-4-to-1-nlrb-vote
+- CLM-banks-2010-picket-line-online-3000-day1-1500-weekday-pickets-30-writer-pr-room-77pct-nielsen-and-finke
 updated_at: '2026-12-01'
 ---
 

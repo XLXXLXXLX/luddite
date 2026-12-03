@@ -281,6 +281,10 @@ linked_claims:
 - CLM-hansard-1830-dec-curteis-briscoe-wellesley-waithman-spade-husbandry-tilbury-insurrection-and-national-distress
 - CLM-elish-2019-three-mile-island-kemeny-commission-and-air-france-447-228-deaths-alternate-law-handover
 - CLM-peng-2023-horvitz-thomson-heterogeneity-27-25-vs-16-91-wtp-and-4-6m-us-programmers-464-8b-wage-bill
+- CLM-hansard-1830-dec-littleton-hume-attwood-peel-truck-system-15-to-100pct-overcharge-pig-ban-merthyr-7500-and-167-27-vote
+- CLM-burawoy-1979-ch6-internal-labor-market-12-grades-4-62-to-6-30usd-24hr-bidding-and-horizontal-conflict
+- CLM-chabal-2026-ch9-two-hobsbawms-warwick-mrc-owen-jones-wrigley-hunter-executors-and-evans-biography
+- CLM-hobsbawm-1962-en-ch11-labouring-poor-lyon-canuts-20pct-nottingham-1-3-paisley-destitute-and-truck-discipline
 updated_at: '2026-12-01'
 ---
 

@@ -198,6 +198,13 @@ linked_claims:
 - CLM-hansard-1824-1825-artisans-machinery-combination-laws-hume-common-law-tenfold-and-1s-levy
 - CLM-hansard-1817-seditious-meetings-and-habeas-corpus-suspension-castlereagh-10pound-chest-romilly-273-98
 - CLM-hansard-1818-oliver-the-spy-70000-men-restall-4-indictments-69-162-and-indemnity-bill-190-64
+- CLM-hansard-1830-dec-littleton-hume-attwood-peel-truck-system-15-to-100pct-overcharge-pig-ban-merthyr-7500-and-167-27-vote
+- CLM-chabal-2026-ch9-two-hobsbawms-warwick-mrc-owen-jones-wrigley-hunter-executors-and-evans-biography
+- CLM-evans-2019-conclusion-hobsbawm-2012-will-guerrilla-historian-24-languages-and-no-hobsbawmism
+- CLM-hobsbawm-1962-en-ch11-labouring-poor-lyon-canuts-20pct-nottingham-1-3-paisley-destitute-and-truck-discipline
+- CLM-hobsbawm-2002-ch16-real-socialism-1968-prague-jazz-gdr-chivvying-bureaucracy-markus-wolf-and-kornai
+- CLM-tilly-2004-contention-ch4-markoff-7-findings-great-fear-commercial-roads-and-mende-niort-vs-lyon-bordeaux
+- CLM-tilly-2004-social-movements-ch3-1870-lyon-red-flag-1890-may-day-15000-and-deneckere-440-belgian-events
 updated_at: '2026-12-01'
 ---
 
