@@ -9,7 +9,8 @@ perspectives:
   - moral-economy-labor-history
   - historical-comparative
   - weberian-institutional
-local_source_path: "sources/monographs/hobsbawm_1998_uncommon_people/ch06_pages_151-175.md#L471-L2533; ch07_pages_176-200.md#L5-L2541; ch09_pages_226-250.md#L824-L1354"
+local_source_path: sources/monographs/hobsbawm_1998_uncommon_people/ch06_pages_151-175.md
+source_locator: 'sources/monographs/hobsbawm_1998_uncommon_people/ch06_pages_151-175.md#L471-L2533; ch07_pages_176-200.md#L5-L2541; ch09_pages_226-250.md#L824-L1354'
 original_pages: "Ch. 11 'Peasants and Politics' (pp. 146–165), Ch. 12 'Peasant Land Occupations' (pp. 166–190), Ch. 16 'The Rules of Violence' (pp. 223–228) & Notes (pp. 333–343)"
 targets_cards:
   - CON-moral-economy

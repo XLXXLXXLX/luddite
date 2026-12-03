@@ -10,7 +10,8 @@ perspectives:
   - historical-comparative
   - weberian-institutional
   - moral-economy-labor-history
-local_source_path: "sources/monographs/hobsbawm_1984_worlds_of_labour/ch11_i.md#L7-L378; ch08_i.md#L9-L248; ch18_worlds_of_labour.md#L7-L58; ch20_worlds_of_labour.md#L9-L167"
+local_source_path: sources/monographs/hobsbawm_1984_worlds_of_labour/ch11_i.md
+source_locator: 'sources/monographs/hobsbawm_1984_worlds_of_labour/ch11_i.md#L7-L378; ch08_i.md#L9-L248; ch18_worlds_of_labour.md#L7-L58; ch20_worlds_of_labour.md#L9-L167'
 original_pages: "Ch. 5 'The Transformation of Labour Rituals' (1982), Ch. 8 'The Nineteenth-Century London Labour Market' (1964), Ch. 15 'The 1970s: Syndicalism without Syndicalists?' (1979) & Ch. 17 'Labour and Human Rights' (1982) (EPUB: part0008.html, part0011.html, part0018.html, part0020.html)"
 targets_cards:
   - CON-deskilling-labor-process

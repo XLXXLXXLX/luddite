@@ -9,7 +9,8 @@ perspectives:
   - marxist-labor-process
   - moral-economy-labor-history
   - historical-comparative
-local_source_path: "sources/monographs/hobsbawm_1997_on_history/ch00_pages_1-25.md#L265-L355; ch03_pages_76-100.md#L1310-L2454; ch04_pages_101-125.md#L48-L355; ch06_pages_151-175.md#L1525-L1720; ch07_pages_176-200.md#L156-L305; ch08_pages_201-225.md#L1646-L2575; ch09_pages_226-250.md#L8-L505; ch11_pages_276-300.md#L2258-L2263"
+local_source_path: sources/monographs/hobsbawm_1997_on_history/ch00_pages_1-25.md
+source_locator: 'sources/monographs/hobsbawm_1997_on_history/ch00_pages_1-25.md#L265-L355; ch03_pages_76-100.md#L1310-L2454; ch04_pages_101-125.md#L48-L355; ch06_pages_151-175.md#L1525-L1720; ch07_pages_176-200.md#L156-L305; ch08_pages_201-225.md#L1646-L2575; ch09_pages_226-250.md#L8-L505; ch11_pages_276-300.md#L2258-L2263'
 original_pages: "Preface pp. vii–x; Ch. 6 pp. 71–93; Ch. 10–11 pp. 141–170 (n.10 p. 285); Ch. 16 pp. 201–216"
 targets_cards:
   - CON-luddism

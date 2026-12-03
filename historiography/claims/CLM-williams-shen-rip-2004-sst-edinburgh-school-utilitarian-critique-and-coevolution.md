@@ -6,7 +6,8 @@ scholar: SCH-williams-robin
 work_title: "殷登祥、罗宾·威廉姆斯（Robin Williams）、沈小白 主编：《技术的社会形成》（北京：首都师范大学出版社，2004，ISBN 7-81064-719-9）"
 publication_year: 2004
 source_tier: A
-local_source_path: "sources/monographs/williams_mackenzie_social_shaping_technology_zh/ch00_pages_1-25.md#L105-L435; ch03_pages_76-100.md#L721-L808; ch04_pages_101-125.md#L1-L193; ch05_pages_126-150.md#L108-L450; ch06_pages_151-175.md#L50-L320"
+local_source_path: sources/monographs/williams_mackenzie_social_shaping_technology_zh/ch00_pages_1-25.md
+source_locator: 'sources/monographs/williams_mackenzie_social_shaping_technology_zh/ch00_pages_1-25.md#L105-L435; ch03_pages_76-100.md#L721-L808; ch04_pages_101-125.md#L1-L193; ch05_pages_126-150.md#L108-L450; ch06_pages_151-175.md#L50-L320'
 original_pages: "pp. 1–17, 81–88, 112–145 (PDF ch00, ch03–ch06)"
 reading_note: "reading-notes/RN-williams-mackenzie-shen-rip-2004-social-shaping-of-technology-zh.md"
 targets_cards:

@@ -9,7 +9,8 @@ perspectives:
   - marxist-labor-process
   - moral-economy-labor-history
   - historical-comparative
-local_source_path: "sources/monographs/taylor_1975_standard_of_living_debate/ch09_pages_226-250.md#L1375-L1790; ch04_pages_101-125.md#L1345-L1769; ch05_pages_126-150.md#L5-L1730"
+local_source_path: sources/monographs/taylor_1975_standard_of_living_debate/ch09_pages_226-250.md
+source_locator: 'sources/monographs/taylor_1975_standard_of_living_debate/ch09_pages_226-250.md#L1375-L1790; ch04_pages_101-125.md#L1345-L1769; ch05_pages_126-150.md#L5-L1730'
 original_pages: "Ch. 8(i), pp. 179–188 [PDF pp. 237–246] (with Ch. 4, pp. 58–92 [PDF pp. 116–150])"
 targets_cards:
   - CON-industrial-revolution-machinery-genealogy

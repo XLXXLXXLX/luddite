@@ -8,7 +8,8 @@ source_tier: A
 perspectives:
   - quantitative-cliometric
   - historical-comparative
-local_source_path: "sources/monographs/taylor_1975_standard_of_living_debate/ch09_pages_226-250.md#L1792-L1966; ch10_pages_251-275.md#L5-L946; ch06_pages_151-175.md#L5-L1142; ch07_pages_176-200.md#L5-L260"
+local_source_path: sources/monographs/taylor_1975_standard_of_living_debate/ch09_pages_226-250.md
+source_locator: 'sources/monographs/taylor_1975_standard_of_living_debate/ch09_pages_226-250.md#L1792-L1966; ch10_pages_251-275.md#L5-L946; ch06_pages_151-175.md#L5-L1142; ch07_pages_176-200.md#L5-L260'
 original_pages: "Ch. 8(ii), pp. 189–213 [PDF pp. 247–271] & Ch. 5, pp. 93–123 [PDF pp. 151–181]"
 targets_cards:
   - CON-industrial-revolution-machinery-genealogy

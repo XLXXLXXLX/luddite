@@ -5,7 +5,8 @@ scholar: SCH-hobsbawm-eric
 work_title: "Industry and Empire: From 1750 to the Present Day (1968 / 1999 rev. ed.)"
 publication_year: 1968
 source_tier: A
-local_source_path: "sources/monographs/hobsbawm_1968_industry_and_empire/ch09_4.md#L10-L100; ch10_5.md#L22-L65; ch13_8.md#L35-L63"
+local_source_path: sources/monographs/hobsbawm_1968_industry_and_empire/ch09_4.md
+source_locator: 'sources/monographs/hobsbawm_1968_industry_and_empire/ch09_4.md#L10-L100; ch10_5.md#L22-L65; ch13_8.md#L35-L63'
 original_pages: "Ch. 4 'The Human Results of the Industrial Revolution 1750–1850', Ch. 5 'Agriculture 1750–1850' & Ch. 8 'Standards of Living 1850–1914' (EPUB 1999 rev. ed.: chapter004.html, chapter005.html, chapter008.html)"
 targets_cards:
   - CON-moral-economy

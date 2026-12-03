@@ -9,7 +9,8 @@ perspectives:
   - historical-comparative
   - marxist-labor-process
   - weberian-institutional
-local_source_path: "sources/monographs/hobsbawm_1968_industry_and_empire/ch10_5.md#L10-L68; ch15_10.md#L12-L33; ch17_12.md#L24-L57"
+local_source_path: sources/monographs/hobsbawm_1968_industry_and_empire/ch10_5.md
+source_locator: 'sources/monographs/hobsbawm_1968_industry_and_empire/ch10_5.md#L10-L68; ch15_10.md#L12-L33; ch17_12.md#L24-L57'
 original_pages: "Ch. 5 'Agriculture 1750–1850', Ch. 10 'The Land 1850–1960' & Ch. 12 'Government and Economy' (EPUB 1999 rev. ed.)"
 targets_cards:
   - POL-1815-1846-corn-laws

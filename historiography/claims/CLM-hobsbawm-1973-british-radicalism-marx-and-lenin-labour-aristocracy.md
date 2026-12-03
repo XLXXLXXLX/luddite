@@ -9,7 +9,8 @@ perspectives:
   - marxist-labor-process
   - historical-comparative
   - moral-economy-labor-history
-local_source_path: "sources/monographs/hobsbawm_1973_revolutionaries/ch05_chapter_2.md#L12-L52; ch15_chapter_12.md#L14-L100; ch17_chapter_14.md#L9-L97"
+local_source_path: sources/monographs/hobsbawm_1973_revolutionaries/ch05_chapter_2.md
+source_locator: 'sources/monographs/hobsbawm_1973_revolutionaries/ch05_chapter_2.md#L12-L52; ch15_chapter_12.md#L14-L100; ch17_chapter_14.md#L9-L97'
 original_pages: "Ch. 2 'Radicalism and Revolution in Britain' [1969], Ch. 12 'Karl Marx and the British Labour Movement' [1968] & Ch. 14 'Lenin and the Aristocracy of Labour' [1970] (EPUB: c02_r1.html, c12_r1.html, c14_r1.html)"
 targets_cards:
   - CON-luddism

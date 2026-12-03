@@ -9,7 +9,8 @@ perspectives:
   - moral-economy-labor-history
   - marxist-labor-process
   - historical-comparative
-local_source_path: "sources/monographs/hobsbawm_1998_uncommon_people/ch00_pages_1-25.md#L142-L295; ch00_pages_1-25.md#L675-L753; ch04_pages_101-125.md#L2284-L2588; ch05_pages_126-150.md#L5-L1150"
+local_source_path: sources/monographs/hobsbawm_1998_uncommon_people/ch00_pages_1-25.md
+source_locator: 'sources/monographs/hobsbawm_1998_uncommon_people/ch00_pages_1-25.md#L142-L295; ch00_pages_1-25.md#L675-L753; ch04_pages_101-125.md#L2284-L2588; ch05_pages_126-150.md#L5-L1150'
 original_pages: "Preface (pp. vii–viii), Ch. 2 Headnote (p. 5), Ch. 8 'Birth of a Holiday: The First of May' (pp. 113–127) & Notes (pp. 328–332)"
 targets_cards:
   - CON-luddism

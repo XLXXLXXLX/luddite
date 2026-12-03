@@ -9,7 +9,8 @@ perspectives:
   - quantitative-cliometric
   - historical-comparative
   - weberian-institutional
-local_source_path: "sources/monographs/taylor_1975_standard_of_living_debate/ch00_pages_1-25.md#L283-L838; ch01_pages_26-50.md#L5-L1140; ch02_pages_51-75.md#L5-L300; ch08_pages_201-225.md#L464-L1232; ch09_pages_226-250.md#L5-L1354"
+local_source_path: sources/monographs/taylor_1975_standard_of_living_debate/ch00_pages_1-25.md
+source_locator: 'sources/monographs/taylor_1975_standard_of_living_debate/ch00_pages_1-25.md#L283-L838; ch01_pages_26-50.md#L5-L1140; ch02_pages_51-75.md#L5-L300; ch08_pages_201-225.md#L464-L1232; ch09_pages_226-250.md#L5-L1354'
 original_pages: "Editor's Introduction, pp. xi–lv [PDF pp. 13–57] & Ch. 7, pp. 154–177 [PDF pp. 212–235]"
 targets_cards:
   - CON-industrial-revolution-machinery-genealogy

@@ -5,7 +5,8 @@ scholar: SCH-hobsbawm-eric
 work_title: "Worlds of Labour: Further Studies in the History of Labour (1984)"
 publication_year: 1984
 source_tier: A
-local_source_path: "sources/monographs/hobsbawm_1984_worlds_of_labour/ch14_worlds_of_labour.md#L9-L200; ch15_worlds_of_labour.md#L23-L118; ch16_worlds_of_labour.md#L120-L366"
+local_source_path: sources/monographs/hobsbawm_1984_worlds_of_labour/ch14_worlds_of_labour.md
+source_locator: 'sources/monographs/hobsbawm_1984_worlds_of_labour/ch14_worlds_of_labour.md#L9-L200; ch15_worlds_of_labour.md#L23-L118; ch16_worlds_of_labour.md#L120-L366'
 original_pages: "Ch. 11 'The Making of the Working Class 1870–1914' (1981), Ch. 12 'Debating the Labour Aristocracy' (1979) & Ch. 13 'The Aristocracy of Labour Reconsidered' (1978) (EPUB: part0014.html, part0015.html, part0016.html)"
 targets_cards:
   - CON-luddism

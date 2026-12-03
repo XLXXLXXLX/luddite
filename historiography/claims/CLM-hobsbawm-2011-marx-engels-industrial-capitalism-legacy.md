@@ -5,7 +5,8 @@ scholar: SCH-hobsbawm-eric
 work_title: "How to Change the World: Reflections on Marx and Marxism (2011)"
 publication_year: 2011
 source_tier: A
-local_source_path: "sources/monographs/hobsbawm_2011_how_to_change_the_world/ch00_how_to_change_the_world.md#L172-L201; ch01_how_to_change_the_world.md#L63-L162; ch01_how_to_change_the_world.md#L355-L520; ch01_how_to_change_the_world.md#L620-L627"
+local_source_path: sources/monographs/hobsbawm_2011_how_to_change_the_world/ch00_how_to_change_the_world.md
+source_locator: 'sources/monographs/hobsbawm_2011_how_to_change_the_world/ch00_how_to_change_the_world.md#L172-L201; ch01_how_to_change_the_world.md#L63-L162; ch01_how_to_change_the_world.md#L355-L520; ch01_how_to_change_the_world.md#L620-L627'
 original_pages: "Ch. 1 'Marx Today' (pp. 11–15), Ch. 4 'On Engels' The Condition of the Working Class in England' (pp. 89–100), Ch. 5 'On the Communist Manifesto' (pp. 110–120) & Ch. 6 'Discovering the Grundrisse' (pp. 125–126)"
 targets_cards:
   - LOC-lancashire

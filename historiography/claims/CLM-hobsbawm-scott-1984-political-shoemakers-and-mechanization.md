@@ -9,7 +9,8 @@ perspectives:
   - moral-economy-labor-history
   - marxist-labor-process
   - historical-comparative
-local_source_path: "sources/monographs/hobsbawm_1984_worlds_of_labour/ch10_co-written_with_joan_w_scott.md#L15-L404; ch21_worlds_of_labour.md#L1250-L1932"
+local_source_path: sources/monographs/hobsbawm_1984_worlds_of_labour/ch10_co-written_with_joan_w_scott.md
+source_locator: 'sources/monographs/hobsbawm_1984_worlds_of_labour/ch10_co-written_with_joan_w_scott.md#L15-L404; ch21_worlds_of_labour.md#L1250-L1932'
 original_pages: "Ch. 7 'Political Shoemakers (jointly written with Joan W. Scott)' & Notes (EPUB: text/part0010_split_001.html, text/part0021.html)"
 targets_cards:
   - CON-deskilling-labor-process

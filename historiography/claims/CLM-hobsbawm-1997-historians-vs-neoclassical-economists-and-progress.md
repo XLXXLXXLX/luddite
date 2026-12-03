@@ -9,7 +9,8 @@ perspectives:
   - historical-comparative
   - marxist-labor-process
   - weberian-institutional
-local_source_path: "sources/monographs/hobsbawm_1997_on_history/ch02_pages_51-75.md#L1925-L2504; ch03_pages_76-100.md#L1-L884; ch04_pages_101-125.md#L761-L2558; ch05_pages_126-150.md#L1-L1278"
+local_source_path: sources/monographs/hobsbawm_1997_on_history/ch02_pages_51-75.md
+source_locator: 'sources/monographs/hobsbawm_1997_on_history/ch02_pages_51-75.md#L1925-L2504; ch03_pages_76-100.md#L1-L884; ch04_pages_101-125.md#L761-L2558; ch05_pages_126-150.md#L1-L1278'
 original_pages: "Ch. 5 pp. 56–70; Ch. 7 'Historians and Economists: I' pp. 94–108; Ch. 8 'Historians and Economists: II' pp. 109–123"
 targets_cards:
   - CON-technological-determinism

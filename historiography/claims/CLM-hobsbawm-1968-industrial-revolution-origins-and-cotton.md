@@ -5,7 +5,8 @@ scholar: SCH-hobsbawm-eric
 work_title: "Industry and Empire: From 1750 to the Present Day (1968 / 1999 rev. ed.)"
 publication_year: 1968
 source_tier: A
-local_source_path: "sources/monographs/hobsbawm_1968_industry_and_empire/ch07_2.md#L38-L127; ch08_3.md#L10-L140; ch11_6.md#L12-L105"
+local_source_path: sources/monographs/hobsbawm_1968_industry_and_empire/ch07_2.md
+source_locator: 'sources/monographs/hobsbawm_1968_industry_and_empire/ch07_2.md#L38-L127; ch08_3.md#L10-L140; ch11_6.md#L12-L105'
 original_pages: "Ch. 2 'Origin of the Industrial Revolution', Ch. 3 'The Industrial Revolution 1780–1840' & Ch. 6 'Industrialization: The Second Phase 1840–95' (EPUB 1999 rev. ed.: chapter002.html, chapter003.html, chapter006.html)"
 targets_cards:
   - LOC-lancashire

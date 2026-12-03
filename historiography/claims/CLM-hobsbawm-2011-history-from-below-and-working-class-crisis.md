@@ -5,7 +5,8 @@ scholar: SCH-hobsbawm-eric
 work_title: "How to Change the World: Reflections on Marx and Marxism (2011)"
 publication_year: 2011
 source_tier: A
-local_source_path: "sources/monographs/hobsbawm_2011_how_to_change_the_world/ch03_how_to_change_the_world.md#L581-L597; ch03_how_to_change_the_world.md#L732-L859; ch04_how_to_change_the_world.md#L115-L186; ch04_how_to_change_the_world.md#L285-L338"
+local_source_path: sources/monographs/hobsbawm_2011_how_to_change_the_world/ch03_how_to_change_the_world.md
+source_locator: 'sources/monographs/hobsbawm_2011_how_to_change_the_world/ch03_how_to_change_the_world.md#L581-L597; ch03_how_to_change_the_world.md#L732-L859; ch04_how_to_change_the_world.md#L115-L186; ch04_how_to_change_the_world.md#L285-L338'
 original_pages: "Ch. 13 'The Reception of Gramsci' (pp. 342–343), Ch. 14 'The Influence of Marxism 1945–83' (pp. 360–374), Ch. 15 'Marxism in Recession 1983–2000' (pp. 390–398) & Ch. 16 'Marx and Labour: the Long Century' (pp. 411–419)"
 targets_cards:
   - CON-neo-luddism

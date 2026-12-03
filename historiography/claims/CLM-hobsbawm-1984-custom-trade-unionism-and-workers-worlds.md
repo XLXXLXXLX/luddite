@@ -5,7 +5,8 @@ scholar: SCH-hobsbawm-eric
 work_title: "Worlds of Labour: Further Studies in the History of Labour (1984)"
 publication_year: 1984
 source_tier: A
-local_source_path: "sources/monographs/hobsbawm_1984_worlds_of_labour/ch17_worlds_of_labour.md#L11-L246; ch12_worlds_of_labour.md#L9-L242; ch19_worlds_of_labour.md#L55-L90"
+local_source_path: sources/monographs/hobsbawm_1984_worlds_of_labour/ch17_worlds_of_labour.md
+source_locator: 'sources/monographs/hobsbawm_1984_worlds_of_labour/ch17_worlds_of_labour.md#L11-L246; ch12_worlds_of_labour.md#L9-L242; ch19_worlds_of_labour.md#L55-L90'
 original_pages: "Ch. 14 'Artisans and Labour Aristocrats?' (1983), Ch. 9 'The New Unionism in Perspective' (1981), Ch. 10 (1979), Ch. 2 (1971) & Ch. 16 'Should Poor People Organize?' (1977) (EPUB: part0017.html, part0012.html, part0013.html, part0005.html, part0019.html)"
 targets_cards:
   - CON-moral-economy

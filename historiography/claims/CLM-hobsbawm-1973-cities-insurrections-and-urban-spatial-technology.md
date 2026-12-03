@@ -9,7 +9,8 @@ perspectives:
   - historical-comparative
   - marxist-labor-process
   - weberian-institutional
-local_source_path: "sources/monographs/hobsbawm_1973_revolutionaries/ch28_chapter_25.md#L8-L69; ch13_chapter_10.md#L55-L82"
+local_source_path: sources/monographs/hobsbawm_1973_revolutionaries/ch28_chapter_25.md
+source_locator: 'sources/monographs/hobsbawm_1973_revolutionaries/ch28_chapter_25.md#L8-L69; ch13_chapter_10.md#L55-L82'
 original_pages: "Ch. 25 'Cities and Insurrections' [1968] & Ch. 10 'Reflections on Anarchism' [1969] (EPUB: c25_r1.html, c10_r1.html)"
 targets_cards:
   - CON-collective-bargaining-by-riot

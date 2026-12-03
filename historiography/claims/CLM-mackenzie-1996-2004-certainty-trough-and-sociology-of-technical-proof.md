@@ -6,7 +6,8 @@ scholar: SCH-mackenzie-donald
 work_title: "唐纳德·麦肯齐（Donald MacKenzie）：《知识社会学在技术研究中的应用：如何认识人工物的特性？》（原载 Robert Fox ed. Technological Change, 1996, pp. 247–263；中译载殷登祥、R·威廉姆斯主编《技术的社会形成》，2004，pp. 89–111）"
 publication_year: 2004
 source_tier: A
-local_source_path: "sources/monographs/williams_mackenzie_social_shaping_technology_zh/ch04_pages_101-125.md#L194-L949; ch05_pages_126-150.md#L1-L104"
+local_source_path: sources/monographs/williams_mackenzie_social_shaping_technology_zh/ch04_pages_101-125.md
+source_locator: 'sources/monographs/williams_mackenzie_social_shaping_technology_zh/ch04_pages_101-125.md#L194-L949; ch05_pages_126-150.md#L1-L104'
 original_pages: "pp. 89–111 (PDF ch04 pp. 106–125, ch05 pp. 126–128)"
 reading_note: "reading-notes/RN-williams-mackenzie-shen-rip-2004-social-shaping-of-technology-zh.md"
 targets_cards:

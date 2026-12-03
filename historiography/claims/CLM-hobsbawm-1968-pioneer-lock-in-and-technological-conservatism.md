@@ -9,7 +9,8 @@ perspectives:
   - historical-comparative
   - marxist-labor-process
   - weberian-institutional
-local_source_path: "sources/monographs/hobsbawm_1968_industry_and_empire/ch14_9.md#L11-L124; ch12_7.md#L73-L164; ch16_11.md#L32-L93"
+local_source_path: sources/monographs/hobsbawm_1968_industry_and_empire/ch14_9.md
+source_locator: 'sources/monographs/hobsbawm_1968_industry_and_empire/ch14_9.md#L11-L124; ch12_7.md#L73-L164; ch16_11.md#L32-L93'
 original_pages: "Ch. 7 'Britain in the World Economy', Ch. 9 'The Beginnings of Decline' & Ch. 11 'Between the Wars' (EPUB 1999 rev. ed.: chapter007.html, chapter009.html, chapter011.html; cf. Ch. 13)"
 targets_cards:
   - CON-industrial-revolution-machinery-genealogy
