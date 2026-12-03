@@ -205,6 +205,11 @@ linked_claims:
 - CLM-hobsbawm-2002-ch16-real-socialism-1968-prague-jazz-gdr-chivvying-bureaucracy-markus-wolf-and-kornai
 - CLM-tilly-2004-contention-ch4-markoff-7-findings-great-fear-commercial-roads-and-mende-niort-vs-lyon-bordeaux
 - CLM-tilly-2004-social-movements-ch3-1870-lyon-red-flag-1890-may-day-15000-and-deneckere-440-belgian-events
+- CLM-hansard-1830-nov-hodges-knatchbull-hume-peel-kent-special-constables-refusal-and-kings-speech-debate
+- CLM-hobsbawm-scott-1984-radical-shoemakers-1851-paris-coup-1871-commune-deportations-and-cato-street-spenceans
+- CLM-hobsbawm-1998-uncommon-people-1890-first-may-day-300000-hyde-park-20pct-spd-vote-and-vienna-celebration
+- CLM-hobsbawm-2011-ch4-engels-24yr-condition-of-working-class-1887-1892-english-lag-and-industrial-reserve-army
+- CLM-hobsbawm-1975-taylor-standard-of-living-ten-years-after-three-argument-types-and-1780-1840-agnostic-verdict
 updated_at: '2026-12-01'
 ---
 

@@ -42,6 +42,7 @@ updated_at: "2026-11-27"
 | `POL-1809-woollen-repeal-act` | `radicalized-by-statutory-repeal` | 1809–1812 西莱丁毛纺区 | 1809年议会彻底废除都铎毛纺业学徒与织机限制法，堵死了哈德斯菲尔德年轻剪绒工的合法护法通道，直接将梅勒推向夜间武装毁机 | `CLM-randall-1995-state-shift-1809-defeat`, `CLM-thompson-1963-mellor-rawfolds-horsfall-and-moral-consensus` |
 | `INS-local-magistracy` | `hunted-by-radcliffe` | 1812-04 至 1812-10 米尔布里奇 | 米尔布里奇治安官 Joseph Radcliffe 悬赏 £2,000 并通过审讯本杰明·沃克等污点证人锁定梅勒，最终将其送交约克特别法庭处决 | `CLM-thompson-1963-spies-archives-york-trials`, `CLM-bailey-1998-dumb-steeple-rawfolds-and-1813-york-frame-act-misappropriation` |
 | `CON-automation-repression-and-state-coercion` | `capital-punishment-martyr` | 1813-01-08 约克绞刑架 | 梅勒拒绝出卖同伴并在22岁被公开绞死，成为英国国家机器以极刑弹压反自动化武装工匠的标志性历史节点 | `CLM-thompson-1963-mellor-rawfolds-horsfall-and-moral-consensus`, `CLM-thompson-1968-peel-oral-tradition-historiography` |
+| `CON-tramping-artisan-and-labour-aristocracy` | `shopfloor-literacy-and-artisan-radical-transition` | 1812–1820 朗罗伊德桥剪绒作坊与激进鞋匠共读网络 | 梅勒在朗罗伊德桥作坊朗读政治小册子并串联狱中39人改革请愿，与霍布斯鲍姆和斯科特考证的1820年卡托街激进鞋匠作坊共读传统同属高识字率工匠激进文化 | `DEB-luddism-economic-vs-political`, `CLM-hobsbawm-scott-1984-radical-shoemakers-1851-paris-coup-1871-commune-deportations-and-cato-street-spenceans`, `CLM-thompson-1963-mellor-rawfolds-horsfall-and-moral-consensus` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：梅勒是 1812 年哈德斯菲尔德剪绒工毁机与罗福尔兹夜袭的核心行动组织者、霍斯福尔遇刺案主谋，其在 1813 年 1 月约克特别法庭拒不招供并受绞的史实及狱中关注议会改革请愿书的档案证据均无争议。

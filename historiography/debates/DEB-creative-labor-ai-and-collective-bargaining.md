@@ -117,6 +117,12 @@ linked_claims:
 - CLM-littleton-2012-ch2-amptp-dec7-ultimatum-dga-roth-cates-apted-and-1m-santa-monica-new-media-study
 - CLM-prindle-1988-ch2-montgomery-stuntmen-bodyguards-mcwilliams-bioff-car-bomb-and-swg-4-to-1-nlrb-vote
 - CLM-banks-2010-picket-line-online-3000-day1-1500-weekday-pickets-30-writer-pr-room-77pct-nielsen-and-finke
+- CLM-sagaftra-2023-moa-item3-4-target-ratio-iacf-pension-study-and-sec73-24hr-start-date-5day-soft-work-window
+- CLM-sagaftra-2023-moa-item12-high-budget-svod-success-bonus-20pct-domestic-subscriber-views-in-90-days
+- CLM-sagaftra-2026-ai-explainer-no-scan-ebdr-loophole-july2027-dubbing-consent-and-icdr-day-scale-residuals
+- CLM-sagaftra-2026-ai-explainer-biometric-lock-minor-nude-aging-ban-significant-additional-value-and-training-notice
+- CLM-wga-2023-mba-moa-art72-a-c-gai-not-a-writer-no-assigned-or-source-material-and-screenplay-rewrite-examples
+- CLM-wga-2023-mba-moa-art72-d-g-no-mandatory-chatgpt-plagiarism-detector-exception-art16b-training-rights-and-semiannual-meetings
 updated_at: '2026-12-01'
 ---
 

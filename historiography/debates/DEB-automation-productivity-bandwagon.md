@@ -285,6 +285,9 @@ linked_claims:
 - CLM-burawoy-1979-ch6-internal-labor-market-12-grades-4-62-to-6-30usd-24hr-bidding-and-horizontal-conflict
 - CLM-chabal-2026-ch9-two-hobsbawms-warwick-mrc-owen-jones-wrigley-hunter-executors-and-evans-biography
 - CLM-hobsbawm-1962-en-ch11-labouring-poor-lyon-canuts-20pct-nottingham-1-3-paisley-destitute-and-truck-discipline
+- CLM-hobsbawm-1968-ch5-suffolk-1844-football-common-loss-farm-consolidation-and-1842-superphosphate-drainpipe
+- CLM-hobsbawm-2011-ch4-engels-24yr-condition-of-working-class-1887-1892-english-lag-and-industrial-reserve-army
+- CLM-hobsbawm-1975-taylor-standard-of-living-ten-years-after-three-argument-types-and-1780-1840-agnostic-verdict
 updated_at: '2026-12-01'
 ---
 

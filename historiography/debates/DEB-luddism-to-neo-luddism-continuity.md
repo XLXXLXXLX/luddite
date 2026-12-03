@@ -139,6 +139,9 @@ linked_claims:
 - CLM-wgaw-constitution-2016-article-vii-10pct-in-person-quorum-no-proxy-quorum-and-7-member-tellers
 - CLM-wgaw-working-rules-1week-contract-filing-no-spec-stock-film-review-and-100pct-flat-deal-fine
 - CLM-banks-2010-picket-line-online-3000-day1-1500-weekday-pickets-30-writer-pr-room-77pct-nielsen-and-finke
+- CLM-sagaftra-2026-ai-explainer-no-scan-ebdr-loophole-july2027-dubbing-consent-and-icdr-day-scale-residuals
+- CLM-sagaftra-2026-ai-explainer-biometric-lock-minor-nude-aging-ban-significant-additional-value-and-training-notice
+- CLM-wga-2023-mba-moa-art72-d-g-no-mandatory-chatgpt-plagiarism-detector-exception-art16b-training-rights-and-semiannual-meetings
 updated_at: '2026-12-01'
 ---
 

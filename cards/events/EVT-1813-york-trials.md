@@ -61,6 +61,7 @@ updated_at: '2026-11-30'
 | `PER-cartwright-william` | `star-crown-witness` | 1813-01 约克城堡特别法庭 | 罗福兹厂主卡特赖特作为检方核心证人出庭指证夜袭伤员与霍斯福尔刺杀案嫌犯，直接促成梅勒等首批被告被判处绞刑 | `CLM-thompson-1963-spies-archives-york-trials`, `CLM-bailey-1998-dumb-steeple-rawfolds-and-1813-york-frame-act-misappropriation` |
 | `CON-mass-petitioning-and-subscriptional-culture` | `york-castle-prisoners-reform-petition` | 1812-10 至 1813-01 | 关押在约克城堡候审的乔治·梅勒与38名难友在狱中联署议会改革请愿书，而审判后地方民众发起的宽恕死刑请愿则遭当局严词驳回 | `CLM-thompson-1968-peel-oral-tradition-historiography`, `CLM-bailey-1998-dumb-steeple-rawfolds-and-1813-york-frame-act-misappropriation` |
 | `PER-oliver-the-spy` | `post-trial-underground-target` | 1813-01 对照 1817-05 | 1813年约克大审判以17人绞刑摧毁西莱丁公开毁机网络后，幸存的地下激进圈在1817年成为内政部密探奥利弗北巡桑希尔利斯诱捕的对象 | `CLM-thompson-1963-oliver-spy-and-pentrich-provocation-controversy`, `CLM-hammond-1919-lancashire-yorkshire-magistrates-and-informer-system` |
+| `EVT-1830-1832-captain-swing-riots` | `york-1813-vs-kent-1830-special-constable-defection` | 1813-01 对照 1830-11 约克严刑与肯特基层特别治安员抗命 | 1813年约克特别法庭凭Radcliffe治安官情报网处决17人，而1830年11月肯特郡小农却因重税与请愿被拒过半拒绝宣誓任特别治安员并声援斯温劳工 | `DEB-rural-vs-industrial-luddism`, `CLM-hansard-1830-nov-hodges-knatchbull-hume-peel-kent-special-constables-refusal-and-kings-speech-debate`, `CLM-thompson-1963-spies-archives-york-trials` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 

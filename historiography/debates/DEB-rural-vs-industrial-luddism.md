@@ -95,6 +95,9 @@ linked_claims:
 - CLM-mokyr-1990-lever-of-riches-ch6-post-1850-network-tech-20x-battery-cost-american-system-and-1784-threshing
 - CLM-hansard-1830-dec-curteis-briscoe-wellesley-waithman-spade-husbandry-tilbury-insurrection-and-national-distress
 - CLM-evans-2019-conclusion-hobsbawm-2012-will-guerrilla-historian-24-languages-and-no-hobsbawmism
+- CLM-hansard-1830-nov-hodges-knatchbull-hume-peel-kent-special-constables-refusal-and-kings-speech-debate
+- CLM-hobsbawm-1968-ch5-suffolk-1844-football-common-loss-farm-consolidation-and-1842-superphosphate-drainpipe
+- CLM-hobsbawm-scott-1984-radical-shoemakers-1851-paris-coup-1871-commune-deportations-and-cato-street-spenceans
 updated_at: '2026-12-01'
 ---
 

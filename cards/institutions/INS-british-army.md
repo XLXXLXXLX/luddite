@@ -43,6 +43,7 @@ updated_at: "2026-11-24"
 | `EVT-1802-wiltshire-shearmen-outrages` | `cavalry-and-infantry-garrison` | 1802-07 至 1802-09 威尔特郡 | 政府急调11支骑兵连（加布里斯托7支预备队）与2支步兵连进驻特罗布里奇及Staverton巨厂，开创工业区常备军护厂先例 | `CLM-randall-1991-brief-institution-and-1802-wiltshire-outrages` |
 | `EVT-1813-york-trials` | `scaffold-and-assize-cordon` | 1813-01-08 至 1813-01-16 约克城堡 | 正规骑兵与步兵在约克城堡外构筑严密武装警戒线护卫两批共17名卢德分子的公开绞刑，防止西区工匠劫法场或骚乱 | `CLM-thompson-1963-spies-archives-york-trials`, `CLM-bailey-1998-dumb-steeple-rawfolds-and-1813-york-frame-act-misappropriation` |
 | `EVT-1842-plug-plot-general-strike` | `railway-borne-strike-suppression` | 1842-08 兰开夏与柴郡 | 相比1812年依赖骑兵跋涉荒原的迟缓机动，1842年拔塞总罢工中英军首次通过新建铁路网跨区快速投送兵力并开枪镇压普雷斯顿等地工人 | `CLM-reid-1979-plug-drawing-tactical-evolution`, `CLM-hobsbawm-1962-en-cotton-profit-squeeze-handloom-collapse-and-petty-bourgeois-sympathy` |
+| `CON-standard-of-living-debate` | `distant-troops-and-hunger-or-sword-indifference` | 1812–1830 远眺驻军威慑与“死于饥饿或刀剑无异” | 1830年11月2日下院宣读的肯特治安官信件表明，尽管远处驻军使持棍劳工保持克制未动手，但饥饿已令劳工直言“死于饥饿还是死于刀剑毫无分别” | `DEB-rural-vs-industrial-luddism`, `CLM-hansard-1830-nov-hodges-knatchbull-hume-peel-kent-special-constables-refusal-and-kings-speech-debate`, `CLM-hobsbawm-1975-taylor-standard-of-living-ten-years-after-three-argument-types-and-1780-1840-agnostic-verdict` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：1812 年夏约 12,000 名正规军驻扎骚乱各郡系确凿史实，规模超过威灵顿 1808 年赴葡萄牙初期远征军；由于前现代警力匮乏与散村夜间突袭特性，驻军在 1812 年春的防堵效率相当有限。

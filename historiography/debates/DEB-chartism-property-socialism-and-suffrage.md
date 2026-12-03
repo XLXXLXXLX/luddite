@@ -40,6 +40,7 @@ linked_claims:
 - CLM-thompson-1963-class-as-historical-relationship
 - CLM-tilly-2004-contention-ch4-markoff-7-findings-great-fear-commercial-roads-and-mende-niort-vs-lyon-bordeaux
 - CLM-tilly-2004-social-movements-ch3-1870-lyon-red-flag-1890-may-day-15000-and-deneckere-440-belgian-events
+- CLM-hobsbawm-1998-uncommon-people-1890-first-may-day-300000-hyde-park-20pct-spd-vote-and-vienna-celebration
 updated_at: "2026-12-01"
 ---
 

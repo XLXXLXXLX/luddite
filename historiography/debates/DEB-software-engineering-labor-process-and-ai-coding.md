@@ -136,6 +136,7 @@ linked_claims:
 - CLM-rajpal-2026-compounding-trap-wage-premium-erosion-and-gig-coders-vs-mtpe-translators-institutional-vacuum
 - CLM-shen-2026-810-reviews-geometric-mean-api-cost-0798-opus-ratio-and-18-of-27-shared-django-defects
 - CLM-burawoy-1979-ch6-internal-labor-market-12-grades-4-62-to-6-30usd-24hr-bidding-and-horizontal-conflict
+- CLM-wga-2023-mba-moa-art72-a-c-gai-not-a-writer-no-assigned-or-source-material-and-screenplay-rewrite-examples
 updated_at: '2026-12-01'
 ---
 

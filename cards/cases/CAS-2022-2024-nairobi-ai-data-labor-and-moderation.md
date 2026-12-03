@@ -43,6 +43,7 @@ updated_at: "2026-12-01"
 | `CAS-2024-2026-ai-hr-hiring-arms-race-and-perf-surveillance` | `shared-algorithmic-kpi-surveillance` | 2022–2026 | 内罗毕BPO标注车间的逐秒屏幕监控与错误率淘汰定额，与欧美科技企业内部推行的AI绩效评分及桌面轨迹采集构成南北同构的算法泰勒制 | `CLM-ajunwa-2023-workplace-bossware-and-worker-data-expropriation`, `CLM-roberts-2019-commercial-content-moderation-hidden-labor` |
 | `CON-vibe-coding-and-agentic-verification-tax` | `upstream-rlhf-verification-subsidy` | 2022–2026 | 前沿编码与对话大模型之所以能呈现“流畅自动化”表象，底层依赖内罗毕等全球南方数据工人在高创伤与低时薪（$1.32–$2/hr）下承担的RLHF人工清洗与安全校验 | `CLM-hao-2025-imperial-scale-and-global-south-data-labor`, `CLM-gray-suri-2019-automation-last-mile-and-ghost-work` |
 | `CON-ai-sop-and-prompt-taylorism` | `annotation-rubric-standardization` | 2021–2024 | 标注员必须严格遵照数百页不断变更的分类SOP与提示词清洗规则按段计件，将人类认知判断彻底拆解为标准化微任务流水线 | `CLM-jones-2021-fauxtomation-and-microwork-underclass`, `CLM-huws-2014-cybertariat-and-digital-taylorism` |
+| `THE-social-shaping-of-technology` | `biometric-and-training-consent-asymmetry` | 2022–2026 好莱坞指纹虹膜锁与全球南方无保护RLHF反差 | 2026年SAG-AFTRA协议严格锁死指纹掌纹虹膜数据并要求商业GAI训练授权通知，反衬出内罗毕外包标注员在塑造大模型安全对齐时所处的制度保护真空 | `DEB-luddism-to-neo-luddism-continuity`, `CLM-sagaftra-2026-ai-explainer-biometric-lock-minor-nude-aging-ban-significant-additional-value-and-training-notice`, `CLM-hao-2025-imperial-scale-and-global-south-data-labor` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：生成式 AI 与社交平台依赖全球南方外包工人从事标注与审核；内罗毕是 Sama 等 BPO 的重要节点；两组事件均经调查报道或诉讼进入公共视野。
