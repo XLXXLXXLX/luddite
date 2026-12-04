@@ -50,6 +50,9 @@ updated_at: "2026-11-27"
 | `CON-tramping-artisan-and-labour-aristocracy` | `OPPOSED_BY` | `1815–1846` | 城镇熟练工匠与跨行业总工会（如1818年曼彻斯特传单指36先令周薪仅抵1788年16先令）将《谷物法》与《反结社法》并列为侵蚀实际工资的元凶 [📖 CLM-hammond-1917-1818-philanthropic-society-36s-to-16s-and-1830-doherty-napl-150-societies-1866l-80000-workers] |
 | `CON-automation-repression-and-state-coercion` | `REINFORCED_BY` | `1815–1832` | 地主寡头议会一方面以《谷物法》维持高粮价与高什一税，另一方面动用骑兵、特别巡回法庭与死刑镇压因高粮价和机器失业引发的卢德与Swing抗争 [📖 CLM-hansard-1830-dec-lord-king-southampton-tithes-17m-tax-cut-10s-acre-corn-vs-grass-and-poor-rate-wages] |
 
+| `THE-social-shaping-of-technology` | `1806-continental-system-tariffs-and-1830-corn-law-64s-54s-22s-averages` | 1806–1830 大陆封锁关税扭曲与英国谷物法滑动均价操纵 | 对比拿破仑1806年高棉税与大陆封锁对大众工业的扭曲，Lumley在1830年12月下院揭露《谷物法》在麦价从64s.跌至54s.时仍被经纪商操纵同征22s.关税 | `DEB-luddism-economic-vs-political`, `CLM-horn-2006-ch7-1806-paris-exposition-540-to-1422-exhibitors-4300-products-luxury-shift-and-continental-system`, `CLM-hansard-1830-dec-hume-lumley-curteis-slaney-horsham-2s-wage-selsea-ballot-and-corn-law-64s-54s-22s-averages` |
+| `ORG-mechanics-institutes` | `shoreditch-34kl-poor-rates-and-printed-cottons-60pct-tax-squeeze` | 1830-12 肖尔迪奇34,000l.济贫税、海运煤税50s.与印花棉布税60%的复合挤压 | 1830年12月议会辩论揭示《谷物法》与海运煤税（50s./釜）、印花棉布税（60%–70%）及肖尔迪奇教区34,000l.济贫税（商铺周入从20l.跌至<20s.）共同构成的生存危机 | `DEB-luddism-economic-vs-political`, `CLM-hansard-1830-dec-radnor-wellington-king-shoreditch-70000-inhabitants-34kl-poor-rates-20l-to-20s-crash-and-church-lands`, `CLM-hansard-1830-dec-patten-hume-harvey-newport-printed-cottons-tax-60pct-vs-3pct-lancashire-1-10th-and-coal-duty` |
+
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 
 - **经验共识**：1815 年《谷物法》旨在锁定拿破仑战争时期的异常高农价与地租；1838–1846 年废法运动并未立即压低英国粮价，农业竞争冲击迟至 1870 年代末越洋运输成熟后才全面兑现；工人宪章派主流在 1845 年前与曼彻斯特中产阶级废法派长期保持警惕与战略分歧。

@@ -48,6 +48,9 @@ updated_at: "2026-11-27"
 | `ORG-mechanics-institutes` | `EXEMPLIFIED_BY` | `1823–1850` | 英国技工讲习所与里昂《工厂回声报》工匠专利改良并存，证明工匠群体并非盲目拒斥技术而是争夺技术设计的社会塑造权 [📖 CLM-mokyr-2009-1536-clerks-act-100l-to-300l-patent-fees-dickens-35-stages-and-pre-1830-judicial-anti-monopoly] |
 | `EVT-1831-1834-lyon-canut-revolts` | `EXEMPLIFIED_BY` | `1831–1834` | 里昂丝织作坊主在130期《工厂回声报》中推介31项丝织技术发明并以最低工资法与累进税对抗集中大工厂方案，体现技术的制度与阶级塑造 [📖 CLM-frobert-price-2010-echo-de-la-fabrique-130-issues-31-silk-inventions-petetin-bouvery-debate-and-1835-jacquard-myth] |
 
+| `POL-2024-eu-platform-work-directive` | `srnicek-76pct-ad-monopoly-iot-expansion-and-illich-radical-monopoly` | 1973–2024 伊利奇“激进垄断”与斯尔尼塞克平台物联网扩张的社会塑造 | Illich批判汽车与专业体制的“激进垄断”，Srnicek揭示Facebook与Google占美在线广告76%并借Nest、Echo等物联网传感器逆转精益平台，印证数字基础设施受垄断资本逻辑塑造 | `DEB-automation-productivity-bandwagon`, `CLM-illich-1973-ch2-radical-monopoly-los-angeles-cars-undertakers-and-consumer-protection-dope-peddler-paradox`, `CLM-srnicek-2017-ch3-platform-wars-fb-google-76pct-ad-share-85pct-new-ads-iot-nest-echo-and-ur-platform-convergence` |
+| `ORG-tech-worker-coalition-and-unions` | `ellul-technique-before-science-and-harvey-dialectical-labour-process` | 1964–1982 埃吕尔“技术先于科学”与哈维劳动过程三元辩证统一 | Ellul证蒸汽机系热力学前的纯实验成就并批Burnham经理人革命，Harvey阐明生产力、社会关系与心智构想的三元辩证统一，为科技劳工解构“技术决定论”提供理论武器 | `DEB-automation-productivity-bandwagon`, `CLM-ellul-1964-ch1-machine-created-world-technique-preceded-science-steam-engine-and-burnham-managerial-critique`, `CLM-harvey-1982-ch4-against-marx-tech-determinism-value-vs-physical-productivity-and-non-monopolizable-substitutable-skill` |
+
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：同一功能常有多种可行技术方案；方案的选定受资助者、管理层、工会与国家等行动者影响；技术采用后会改变劳动与权力安排。
 - **主要解释分歧**（详参 `DEB-automation-productivity-bandwagon`、`DEB-luddism-to-neo-luddism-continuity`）：

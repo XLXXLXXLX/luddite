@@ -47,6 +47,9 @@ updated_at: "2026-12-01"
 | `CON-mass-petitioning-and-subscriptional-culture` | `OPPOSED_BY` | `1760–1830` | 敞田小农与茅舍农通过议会反圈地请愿（如1795年Brigstock三教区181户带公地权茅舍请愿）与1830年份额地诉求持续抗击公地剥夺 [📖 CLM-neeson-1993-cottage-common-rights-warmington-daventry-and-rockingham-forest-181-of-282-houses-enclosure-loss] |
 | `EVT-1802-wiltshire-shearmen-outrages` | `PRECEDES` | `1760–1802` | 圈地法案剥夺乡村茅舍公地权与副业缓冲，迫使西英格兰与约克郡手工工匠完全依赖货币工资并激烈反抗起绒机与剪绒机 [📖 CLM-hammond-1911-winchilsea-80-cottagers-174-cows-estcourt-long-newnton-212l-to-12l-poor-rate-and-1795-speenhamland-scale] |
 
+| `CON-tramping-artisan-and-labour-aristocracy` | `federici-medieval-female-guilds-and-shoreditch-church-lands-petition` | 1300–1830 从中世纪女性行会自治遭剥夺到1830年肖尔迪奇请愿拨用教会土地 | Federici析圈地与货币化排挤女性土地权，1830年12月上院肖尔迪奇70,000居民请愿则要求将教会土地与什一税拨充国家军政开支以缓解34,000l.济贫税重负 | `DEB-luddism-economic-vs-political`, `CLM-federici-2004-ch1-medieval-women-200-frankfurt-trades-72-of-85-english-guilds-16-female-doctors-and-heresy`, `CLM-hansard-1830-dec-radnor-wellington-king-shoreditch-70000-inhabitants-34kl-poor-rates-20l-to-20s-crash-and-church-lands` |
+| `THE-social-shaping-of-technology` | `clark-1287-wager-of-battle-and-1180-legal-memory-tithe-expropriation` | 1180–1830 普通法1180年法定记忆规则与乡村习惯权利的司法剥夺 | 无论是圈地法案废除敞田共同权，还是1830年衡平法院凭1180年法定记忆规则推翻Havering农户1641年4d./英亩什一税定额契据（强征741l.），皆展示法律技术如何服务于产权剥夺 | `DEB-rural-vs-industrial-luddism`, `CLM-hansard-1830-dec-hume-havering-6000l-new-college-tithes-1180-legal-memory-3000l-costs-and-5-cabbages-suit`, `CLM-clark-2007-ch11-efficient-institutions-1287-wager-of-battle-50-marks-vs-3-marks-and-1300-usury-waqf-bypasses` |
+
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：议会圈地在拿破仑战争期间达到高潮，显著削弱了工业乡村底层通过公地放牧、拾柴与菜园补贴现金工资的能力；旧济贫法在 1811–1817 年剧烈通胀与失业潮下亦不堪重负。
 - **主要解释分歧**（详参 `DEB-rural-vs-industrial-luddism`、`DEB-luddism-economic-vs-political`）：

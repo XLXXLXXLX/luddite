@@ -46,6 +46,9 @@ updated_at: "2026-11-27"
 | `PER-oliver-the-spy` | `CONTRASTS_WITH` | `1812–1817` | 乔治·梅勒所在的1812年哈德斯菲尔德剪绒工秘密小组依靠熟人邻里与手工业学徒忠诚挫败早期渗透，迫使内政部后期改派奥利弗实施跨区诱捕 [📖 CLM-navickas-2005-pennine-neighbourhood-40-mile-staffordshire-cheshire-gap-and-radcliffe-1813-death-threats] |
 | `POL-1814-statute-of-artificers-repeal` | `OPPOSES` | `1812–1813` | 梅勒率领约克郡剪绒工袭击卡特赖特工厂与刺杀霍斯福尔，旨在以直接行动阻击废除都铎学徒制与剪绒行规的无序机械化 [📖 CLM-bailey-1998-dumb-steeple-rawfolds-and-1813-york-frame-act-misappropriation] |
 
+| `CON-industrial-revolution-machinery-genealogy` | `mokyr-1579-besson-lathe-and-harvey-monopolizable-craft-skill` | 1579–1813 从精密工具演进到约克郡剪绒工保卫可垄断技能 | 梅勒领导西约克郡剪绒工袭击罗福尔兹磨坊，体现了哈维所析工匠为保卫“可垄断传统技能”免遭机械化降格为可替代技能的生死抗争 | `DEB-luddism-economic-vs-political`, `CLM-mokyr-1990-ch4-instruments-before-machines-1579-besson-lathe-1595-fluytschip-leyden-and-1624-statute-of-monopolies`, `CLM-harvey-1982-ch4-against-marx-tech-determinism-value-vs-physical-productivity-and-non-monopolizable-substitutable-skill` |
+| `CON-standard-of-living-debate` | `1661-13cha2-petitioning-cap-and-1812-mellor-prison-reform-petition` | 1661–1830 1661年《反骚乱请愿法》20人联署限制与梅勒狱中39人改革请愿 | 1830年下院辩论揭示1661年《查理二世第13年法》规定政教改革请愿超20人签名须治安官批准、呈递限10人，直接解释了1812年梅勒等39名约克囚犯狱中议会改革请愿面临的严苛法制壁垒 | `DEB-luddism-economic-vs-political`, `CLM-hansard-1830-dec-price-althorp-peel-lamb-trades-procession-10000-to-st-james-1661-13cha2-10-person-cap-and-20-signature-limit` |
+
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：梅勒是 1812 年哈德斯菲尔德剪绒工毁机与罗福尔兹夜袭的核心行动组织者、霍斯福尔遇刺案主谋，其在 1813 年 1 月约克特别法庭拒不招供并受绞的史实及狱中关注议会改革请愿书的档案证据均无争议。
 - **主要解释分歧**（详参 `DEB-luddism-economic-vs-political`、`DEB-luddite-ideology-and-rhetoric`）：

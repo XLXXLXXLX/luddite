@@ -47,6 +47,9 @@ updated_at: "2026-11-30"
 | `EVT-1802-wiltshire-shearmen-outrages` | `PRECEDED_BY` | `1802–1814` | 1802年威尔特郡剪绒工援引伊丽莎白《工匠法》抗击起绒机失利，开启了议会自1809至1814年全面废除都铎学徒与工资规制的立法进程 [📖 CLM-randall-1982-wiltshire-outrages-1802-gig-mills] |
 | `EVT-1842-plug-plot-general-strike` | `SHAPES` | `1814–1842` | 1814年废除法定工资评定机制使棉毛纺织工失去制度化底线保护，最终在1842年拔塞总罢工中爆发为以跨镇停工索要1840年工资标准的群众抗争 [📖 CLM-reid-1979-11-aug-1842-stockport-shaw-heath-workhouse-raid-700-loaves-40-arrests-and-pilling-ashton-lads-speech] |
 
+| `THE-social-shaping-of-technology` | `mokyr-leyden-guildless-protoindustry-and-1624-statute-of-monopolies` | 1500–1814 从无行会莱顿与1624《垄断法规》到1814年废除伊丽莎白学徒法 | Mokyr证1500–1750年无行会莱顿与乡村外包率先绕开行会规章，至1814年英国议会正式废除《工匠学徒法》完成自由放任劳动力市场转型 | `DEB-luddism-economic-vs-political`, `CLM-mokyr-1990-ch4-instruments-before-machines-1579-besson-lathe-1595-fluytschip-leyden-and-1624-statute-of-monopolies` |
+| `THE-task-displacement-and-reinstatement` | `harvey-de-skilling-as-monopolizable-to-substitutable-skill` | 1814–1867 废除七年法定学徒制与“可垄断技能向可替代技能”的转化 | 1814年废除七年学徒制在法律上瓦解了工匠对技艺准入的垄断，印证哈维关于资本主义去技能化旨在将可垄断手艺转化为非垄断可替代技能的论断 | `DEB-automation-productivity-bandwagon`, `CLM-harvey-1982-ch4-against-marx-tech-determinism-value-vs-physical-productivity-and-non-monopolizable-substitutable-skill` |
+
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：1813 年与 1814 年两项法令先后废除工资评定与七年学徒强制条款；1814 年护法请愿签名规模远超反请愿，但未能改变下院表决。
 - **主要解释分歧**（详参 `DEB-luddite-ideology-and-rhetoric`）：

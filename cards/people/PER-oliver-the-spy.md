@@ -48,6 +48,9 @@ updated_at: "2026-11-30"
 | `PER-mellor-george` | `CONTRASTS_WITH` | `1812–1817` | 1813年梅勒等约克郡卢德派骨干被处决后，内政部利用奥利弗在1817年彭特里奇起义中将地方秘密网络诱导为公开叛国案 [📖 CLM-darvall-1934-ch14-home-office-spy-network-fletcher-bolton-militia-and-post-office-mail-tapping] |
 | `EVT-1842-plug-plot-general-strike` | `PRECEDES` | `1817–1842` | 奥利弗密探丑闻曝光后激进派与早期工会普遍严禁秘密宣誓并在1818年博爱会及1842年拔塞罢工中转向公开代表会议 [📖 CLM-hammond-1917-1818-philanthropic-society-36s-to-16s-and-1830-doherty-napl-150-societies-1866l-80000-workers] |
 
+| `POL-1814-statute-of-artificers-repeal` | `post-1814-craft-deregulation-and-1817-pentrich-provocation` | 1814–1817 学徒法废除后的工匠失权与密探奥利弗彭特里奇挑唆 | 1814年废除《工匠学徒法》剥夺织袜工与铁工的法律保护，为1817年密探奥利弗在东米德兰与约克郡工匠网络中实施代理人挑唆制造了社会温床 | `DEB-luddism-economic-vs-political`, `CLM-hansard-1830-dec-price-althorp-peel-lamb-trades-procession-10000-to-st-james-1661-13cha2-10-person-cap-and-20-signature-limit` |
+| `EVT-1830-1832-captain-swing-riots` | `1817-oliver-repression-vs-1830-melbourne-police-magistrates-restraint` | 1817–1830 从奥利弗密探诱捕到1830年墨尔本内政部对万名公会游行的审慎放行 | 对比1817年利物浦—西德茅斯内阁纵容奥利弗密探诱捕与1830年12月墨尔本内政部遵大都会警察治安官建议和平放行10,000名伦敦同业公会游行，展现英国治安策略的转折 | `DEB-luddism-economic-vs-political`, `CLM-hansard-1830-dec-price-althorp-peel-lamb-trades-procession-10000-to-st-james-1661-13cha2-10-person-cap-and-20-signature-limit` |
+
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：奥利弗受内政部直接派遣并获阿丁顿介绍信、在各地虚构数万伦敦起义军、于桑希尔利斯获军方纵放并在 6 月 14 日被《利兹水星报》揭发，以及当局在 10 月德比审判中刻意回避任何牵出奥利弗的起诉，均为内政部与财政部司法处档案（`HO 40/42/79`、`TS 11/351`）所确证。
 - **主要解释分歧**（详参 `DEB-luddism-economic-vs-political`）：

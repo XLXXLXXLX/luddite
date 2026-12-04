@@ -48,6 +48,9 @@ updated_at: "2026-11-30"
 | `CAS-2024-2026-open-source-ai-slop-revolt-and-policies` | `PARALLEL_TO` | `2024–2026` | 欧盟平台劳工指令要求算法决策透明与人工复核，同开源社区强制披露AI生成代码与拒绝黑箱垃圾报告的治理规范相互呼应 [📖 CLM-liu-2026-copilot-or-culprit-ai-oss-bug-reporting] |
 | `CAS-2025-2026-enterprise-ai-mandates-and-tokenmaxxing` | `CONTRASTS_WITH` | `2024–2026` | 欧盟平台劳工指令限制侵入式自动化绩效监控，直接挑战企业以Token消耗定额与代码遥测强制考核程序员的管理实践 [📖 CLM-ververs-prechelt-2026-role-splitting-and-verification-burden] |
 
+| `THE-task-displacement-and-reinstatement` | `rosenblat-3m-uber-drivers-piece-rate-and-gray-suri-mturk-api` | 2005–2024 从MTurk API雇佣人类与Uber 300万司机计件规训到欧盟平台指令 | Gray & Suri揭MTurk（2005）用API将工人抽象为ID、Rosenblat析Uber以计件制替代筛选管控300万司机，直接构成2024年欧盟平台工作指令规制算法管理与假自雇的经验靶标 | `DEB-automation-productivity-bandwagon`, `CLM-gray-suri-2019-ch1-mturk-2005-100k-workers-api-abstraction-imagenet-2-5-years-2500-active-and-2-cent-tasks`, `CLM-rosenblat-2018-ch1-great-recession-10pct-unemployment-uber-3m-drivers-90k-myth-katz-krueger-15-8pct-and-piece-rate-control` |
+| `CON-standard-of-living-debate` | `cant-deliveroo-150gbp-deposit-90pct-acceptance-and-woodcock-iwgb-iww` | 2014–2024 Deliveroo 150英镑押金、90%接单红线与英美印平台工会博弈 | Cant记Deliveroo扣首£300的50%充押金并设90%接单率解约红线，Woodcock对比Uber付款收买美国IDG与英国IWGB/IWW组织抗争，凸显欧盟指令确立雇佣推定原则的制度紧迫性 | `DEB-luddism-to-neo-luddism-continuity`, `CLM-cant-2019-ch2-deliveroo-brighton-150gbp-deposit-90pct-acceptance-7gbp-plus-1gbp-to-piece-rate-and-2017-acid-attacks`, `CLM-woodcock-2021-ch3-nine-gig-preconditions-bangalore-fare-caps-us-idg-uber-payout-and-uk-iwgb-iww-gmb-organizing` |
+
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：该指令是欧盟首部专门规制平台工作中算法管理的法律；第 7 条禁区与第 10(5) 条人类决定条款在条文层面已经确定，实际效果取决于成员国转换。
 - **主要解释分歧**（详参 `DEB-automation-productivity-bandwagon`、`DEB-luddism-to-neo-luddism-continuity`、`DEB-creative-labor-ai-and-collective-bargaining`）：

@@ -48,6 +48,9 @@ updated_at: "2026-11-26"
 | `ORG-mechanics-institutes` | `INSTITUTIONALIZED_IN` | `1823–1850` | 巴贝奇将普罗尼17卷对数表三级脑力分工与工厂机械管理推广至技工讲习所，塑造了中层技术算师与底层操作员的技能分层 [📖 CLM-babbage-1832-ch20-prony-200000-logarithms-17-folio-volumes-3-tier-mental-labour-and-90pct-addition-computers] |
 | `CAS-2024-2026-open-source-ai-slop-revolt-and-policies` | `EXEMPLIFIED_BY` | `2024–2026` | 将漏洞挖掘与补丁生成下放给低门槛生成式AI脚本而把高强度鉴别与兜底留给核心维护者，体现了巴贝奇脑力分工在开源生态的外部化成本 [📖 CLM-liu-2026-copilot-or-culprit-ai-oss-bug-reporting] |
 
+| `CAS-2024-2026-ai-hr-hiring-arms-race-and-perf-surveillance` | `kraft-ultimate-engineers-and-brooks-os360-architecture-split` | 1965–2026 从布鲁克斯架构/实现分离与Kraft“终极工程师”到AI编码分级 | Brooks将OS/360架构师（10人）与实现者（150人）分离，Kraft指程序员作为“终极工程师”拆解他人工作后自身亦被拆解为分析师与编码员，直接预演了当代AI软件工程的巴贝奇式分层 | `DEB-software-engineering-labor-process-and-ai-coding`, `CLM-kraft-1977-ch1-against-shepard-hebden-clerical-myth-engineers-as-management-extensions-and-programmers-ultimate-engineers`, `CLM-brooks-1995-ch4-reims-cathedral-conceptual-integrity-architecture-vs-implementation-and-os360-10-vs-150-men-mistake` |
+| `POL-2024-eu-platform-work-directive` | `mturk-2-cent-api-microtasks-and-onlineexperts-260-home-moderators` | 2002–2024 MTurk 2美分API微任务与云端260名居家审核员的巴贝奇拆解 | Gray & Suri记录MTurk将AI训练拆解为2美分API微任务（2,500人实时在线），Roberts记录OnlineExperts以260名零办公室居家审核员承担品牌保护，将巴贝奇原理推向全球云端计件极值 | `DEB-automation-productivity-bandwagon`, `CLM-gray-suri-2019-ch1-mturk-2005-100k-workers-api-abstraction-imagenet-2-5-years-2500-active-and-2-cent-tasks`, `CLM-roberts-2019-ch4-onlineexperts-260-home-moderators-sin-eater-brand-protection-saudi-arabic-and-younews-first-amendment` |
+
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：巴贝奇以实测账目表明，分工后的总工资成本显著低于由全能工匠完成全部工序的成本，并明确把原则推广到脑力劳动。
 - **主要解释分歧**（详参 `DEB-automation-productivity-bandwagon`）：

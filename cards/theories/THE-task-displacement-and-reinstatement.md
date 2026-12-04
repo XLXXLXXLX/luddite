@@ -51,6 +51,9 @@ updated_at: "2026-12-01"
 | `EVT-1830-1832-captain-swing-riots` | `EXEMPLIFIED_BY` | `1800–1834` | 畜力（5倍）与水力（10倍）脱粒机精确置换占农场全年工时1/4的冬季连枷脱粒任务（如科贝特所指1台夺10人工资）且无新岗位吸纳，引发Swing砸机潮 [📖 CLM-hansard-1830-dec-trevor-cobbett-register-thresher-10-men-felon-half-ration-and-5-family-below-1-foot-soldier] |
 | `CAS-2024-2026-open-source-ai-slop-revolt-and-policies` | `EXEMPLIFIED_BY` | `2024–2026` | 生成式AI在降低代码与漏洞提交门槛的同时制造了沉重的虚假报告核验税，印证不对称自动化对高级维护者审查负荷的挤压 [📖 CLM-liu-2026-copilot-or-culprit-ai-oss-bug-reporting] |
 
+| `CON-industrial-revolution-machinery-genealogy` | `benanav-1950-2017-mva-and-us-productivity-2-4pct-to-1-2pct-slowdown` | 1950–2017 贝纳纳夫跨国制造业增加值与美国劳动生产率腰斩对自动化失业论的修正 | Benanav以1950–2017年法（MVA 5.9%->0.9%）、美（4.4%->1.2%，生产率2.4%->1.2%）、德（7.6%->2.0%）、日（14.9%->1.7%）数据证明就业不足源于产能过剩与投资放缓而非自动化加速替代 | `DEB-automation-productivity-bandwagon`, `CLM-benanav-2020-ch3-mva-and-productivity-slowdown-1950-2017-france-5-9pct-to-0-9pct-us-productivity-2-4pct-to-1-2pct` |
+| `ORG-tech-worker-coalition-and-unions` | `imagenet-2-5-year-mturk-last-mile-paradox-and-harvey-substitutable-skill` | 1982–2019 哈维“可替代技能”转化与ImageNet两年半MTurk标注的最后一英里悖论 | Harvey揭示去技能化是将可垄断手艺转化为可替代技能，Gray & Suri则以李飞飞团队借MTurk历时2.5年建成ImageNet证明AI每一次突破都在“最后一英里”催生新一轮隐形微任务岗位 | `DEB-automation-productivity-bandwagon`, `CLM-harvey-1982-ch4-against-marx-tech-determinism-value-vs-physical-productivity-and-non-monopolizable-substitutable-skill`, `CLM-gray-suri-2019-ch1-mturk-2005-100k-workers-api-abstraction-imagenet-2-5-years-2500-active-and-2-cent-tasks` |
+
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：1980 年代以来美国劳动份额下降、中等技能常规岗位收缩；自动化至少解释了部分工资结构变化；生成式 AI 的宏观生产率效应估计差异很大。
 - **主要解释分歧**（详参 `DEB-automation-productivity-bandwagon`）：
