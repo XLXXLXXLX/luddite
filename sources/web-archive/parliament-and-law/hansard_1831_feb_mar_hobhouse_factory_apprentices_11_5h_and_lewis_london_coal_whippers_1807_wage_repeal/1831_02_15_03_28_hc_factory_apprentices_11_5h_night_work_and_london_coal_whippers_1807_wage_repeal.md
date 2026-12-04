@@ -1,0 +1,13 @@
+# HC Deb 15 February & 28 March 1831: Apprentices in Factories (cc584-6) & London Coal Trade / Coal Whippers (cc1092-102)
+
+1. **Meta & Provenance**:
+   - **URLs**:
+     - `https://api.parliament.uk/historic-hansard/commons/1831/feb/15/apprentices-in-factories` (`HC Deb 15 Feb 1831 cc584-6`)
+     - `https://api.parliament.uk/historic-hansard/commons/1831/mar/28/london-coal-trade` (`HC Deb 28 Mar 1831 cc1092-102`)
+2. **HC Deb 15 February 1831 (`cc584-6`) — Apprentices in Factories (Age `16 -> 18`, `11½` Hours & Night-Work)**:
+   - **John Cam Hobhouse** moves for leave to bring in a Bill consolidating and extending factory apprentice laws with the consent of large master manufacturers, who report it is impossible for law-abiding large factories to compete unless Parliament abolishes **night-work in small factories**.
+   - Hobhouse proposes extending statutory protection from age **`16` to `18`** and reducing actual constant work from `12` (or `13½` in most factories) to **`11½` hours** per day. **Joseph Hume** questions banning child night-work under all circumstances, while **Michael Sadler**, **Lord Morpeth** (Bradford petition backed by both masters and operatives), and **Edward Littleton** (Stockport & Chester petitions) support the Bill.
+3. **HC Deb 28 March 1831 (`cc1092-102`) — London Coal Trade, `1807` Whippers' Statutory Wage & Newcastle Cartel**:
+   - **Thomas Frankland Lewis** introduces the London Coal Trade Bill: London coal averaged **`44s.` per chaldron** (`24 cwt`) vs **`21s.–23s.`** in Dublin, driving manufactures such as **Norwich** northward toward cheap fuel and causing regional distress.
+   - Lewis proposes repealing the **`1807` Act** fixing coal **whippers'** wages: though employers were legally compelled to pay **`16s.` a week**, they deducted unrequested lodging and beer so whippers received **scarcely `4s.` a week in money**; henceforth colliers may hire freely and coal will be sold by **weight (ton, `2 cwt` sacks)** rather than chaldron measure (which incentivized breaking large coal into dust and burning small coal to waste at Newcastle pit mouths), while abolishing `40` ship-meters (`200l./yr` each) with `11,000l.` compensation fund.
+   - **Alderman Waithman** and **Alderman Thompson** expose Newcastle pit-mouth price discrimination (**`5s.` for Ireland vs `14s.` for London**) and coal-owners' monthly quota combinations forcing ships to wait `3` weeks for cargo; **Sir M. W. Ridley** reveals that on a London coal bill exceeding **`160l.`**, only **`42l.`** went to the Newcastle coal-owner while the rest went to carriers, London dues, and merchants.
