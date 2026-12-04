@@ -52,6 +52,8 @@ updated_at: "2026-11-27"
 
 | `CON-tramping-artisan-and-labour-aristocracy` | `bonnell-tilly-skilled-literate-artisans-and-moore-three-social-contract-conditions` | 1802–1914 蒂利高技能识字工匠动员力与摩尔“家长制契约破裂三条件”对1802年剪绒工抗争的解释 | Bonnell引Tilly证高技能与深厚行会共同体是工匠集体行动的基石，并引Moore《不公正》三条件（看清人为根源、退路断绝、家长制契约破产），精准契合1802年威尔特郡剪绒工从行会请愿转向武装毁机的演化逻辑 | `DEB-luddism-economic-vs-political`, `CLM-bonnell-1983-roots-intro-concurrent-rights-enterprise-control-trotsky-vs-tilly-and-moore-social-contract` |
 | `THE-social-shaping-of-technology` | `bourdieu-traditional-craft-mode-as-technical-and-symbolic-authenticity-guarantee` | 1802–2005 布迪厄论传统手工艺生产方式作为技术质量与象征真实性的双重社会担保 | Bourdieu揭示经济行动者之所以坚守传统手工生产方式，是因为它被视为技术品质与象征正统性的双重保证，这与1802年威尔特郡剪绒工谴责起绒机破坏呢绒品质与工匠道德经济的立场高度共鸣 | `DEB-luddite-ideology-and-rhetoric`, `CLM-bourdieu-2005-ch1-house-patrimony-kabylia-corvee-handmade-mason-vs-industrial-house-and-structured-supply-demand` |
+| `EVT-1830-1832-captain-swing-riots` | `wiltshire-1802-shearmen-to-1830-benett-farm-selective-machine-breaking` | 1802–1831 威尔特郡跨代选择性毁机传统：从剪毛工到斯温保全水车磨坊 | 1831年亨特在下院证实威尔特郡斯温农工拆毁贝内特脱粒机却保全相连水车与磨坊，与1802年同郡剪毛工精准针对剪毛机而非盲目破坏一脉相承 | `CLM-hansard-1831-feb-hunt-benett-denman-swing-amnesty-2-vs-269-selective-thrashing-mill-spared-and-1500-tried` |
+| `CON-standard-of-living-debate` | `1831-handloom-weavers-and-coffee-without-milk-subsistence-crisis` | 1802–1831 从威尔特手工剪毛工到全国手工织工与无奶咖啡生计危机 | 1831年下院阿特伍德以曼彻斯特工人改喝无奶咖啡拆穿繁荣论、Thomson承认手工织工处境悲惨，延续1802年以来手工工匠在机器替代下的长期贫困化 | `CLM-hansard-1831-feb-attwood-coffee-without-milk-hunt-16h-spinners-handloom-weavers-and-fitzgerald-300pct-steam-power-tax` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：1802 年威尔特郡暴动以抵制起绒机与剪绒机为核心，造成 Clifford、Littleton 等磨坊焚毁并引发大规模骑兵驻防与赫利克受绞，其后约克郡与英格兰西部毛纺工人耗资逾万英镑在议会展开了长达数年的护法游说。
