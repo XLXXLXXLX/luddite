@@ -14,7 +14,7 @@ debates:
 # CLM-woodcock-2021-ch3-nine-gig-preconditions-bangalore-fare-caps-us-idg-uber-payout-and-uk-iwgb-iww-gmb-organizing
 
 ## [T1] Woodcock (2021) 第3章析零工`9`前提与四国交通平台抗争：印度班加罗尔设出租车限价而Uber游说提价掩盖抽成；美NYTWA与RDU抗争对照Uber向机械师工会IDG付款换取不挑战雇佣身份；英国由GMB、IWGB与IWW跨界组织。
-[T1] Woodcock (2021) 第3章归纳零工经济`9`项前提并作四国交通平台抗争比较：南非COSATU较少介入；印度班加罗尔设出租车限价而Uber游说提价掩盖抽成；美国NYTWA与加州RDU抗争对照Uber向机械师工会下属IDG付“未公开款项”换取不挑战雇佣身份；英国自2014/201。
+[T1] Woodcock (2021) 第3章归纳零工`9`前提并比四国交通平台抗争：南非COSATU少介入；印度班加罗尔设限价而Uber游说提价掩抽成；美NYTWA与加州RDU对抗Uber付款收买机械师工会下属IDG；英自2014/2016年起由GMB、IWGB与IWW双轨组织突破。
 
 ## [T2] 论断展开与一手引证
 

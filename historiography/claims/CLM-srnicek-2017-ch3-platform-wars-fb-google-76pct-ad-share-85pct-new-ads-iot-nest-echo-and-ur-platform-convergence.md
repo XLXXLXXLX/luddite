@@ -13,7 +13,7 @@ debates:
 # CLM-srnicek-2017-ch3-platform-wars-fb-google-76pct-ad-share-85pct-new-ads-iot-nest-echo-and-ur-platform-convergence
 
 ## [T1] Srnicek (2017) 第3章析平台垄断：网络效应使Facebook与Google攫取美`76%`在线广告及`85%`新增广告；平台用避税现金流投资物联网（Nest、Echo、Nike）与自研服务器逆转“精益平台”，并向跨界“元平台”收敛。
-[T1] Srnicek (2017) 第3章析平台垄断与收敛：网络效应使Facebook与Google攫取美国`76%`在线广告收入及`85%`新增广告；平台用避税现金流投资消费物联网传感器（Nest、Echo、Nike穿戴设备）与定制服务器逆转“精益平台”趋势，向跨界“元平台”（ur-plat。
+[T1] Srnicek (2017) 第3章析平台垄断：网络效应使Facebook与Google占美在线广告`76%`及新增广告`85%`；平台用避税现金流投资物联网（Nest、Echo、Nike）与自研服务器逆转“精益平台”，并按收敛命题演化为跨界“元平台”（ur-platform）大战。
 
 ## [T2] 论断展开与一手引证
 

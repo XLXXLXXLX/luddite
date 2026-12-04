@@ -13,7 +13,7 @@ debates:
 # CLM-roberts-2019-ch4-onlineexperts-260-home-moderators-sin-eater-brand-protection-saudi-arabic-and-younews-first-amendment
 
 ## [T1] Roberts (2019) 第4章析云端商业内容审核：加拿大OnlineExperts（2002年创，`260`名居家员工零办公室）高管Rick自称互联网“食罪者”（指商业网无言论自由），聘阿裔审沙特频道；纽约YouNews审核员Melinda直面《第一修正案》冲突。
-[T1] Roberts (2019) 第4章析云端商业内容审核：加拿大OnlineExperts公司（2002年创，`260`名居家员工零实体办公室）高管Rick自称互联网“食罪者”（指商业网站无言论自由），从聘`40`岁以上早退者审新闻转向聘阿裔审沙特频道；纽约YouNews审核员Melind。
+[T1] Roberts (2019) 第4章析商业内容审核：加拿大OnlineExperts（2002年创，`260`名居家员工零办公室）高管Rick自称“食罪者”（商业站无言论自由），聘阿裔审沙特频道；纽约YouNews审核员Melinda证实删帖标准完全取决于广告商品牌保护。
 
 ## [T2] 论断展开与一手引证
 

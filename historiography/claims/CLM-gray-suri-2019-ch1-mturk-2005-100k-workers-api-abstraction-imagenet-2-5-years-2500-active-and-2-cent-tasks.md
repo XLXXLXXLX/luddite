@@ -14,7 +14,7 @@ debates:
 # CLM-gray-suri-2019-ch1-mturk-2005-100k-workers-api-abstraction-imagenet-2-5-years-2500-active-and-2-cent-tasks
 
 ## [T1] Gray & Suri (2019) 第1章溯2005年亚马逊MTurk（首两年逾`10万`人注册）：首创“用API雇佣人类”；李飞飞团队2007年起借MTurk历时`2.5`年建ImageNet；Ipeirotis估实时在线约`2,500`人，Joan每条文本分类仅`$0.02`。
-[T1] Gray & Suri (2019) 第1章溯源2005年亚马逊MTurk（首两年逾`100,000`人注册）：首创“用API雇佣人类”将工人抽象为数字ID；李飞飞团队2007年起借MTurk历时`2.5`年建成ImageNet点燃AI革命；Ipeirotis估MTurk实时在线约`2,50。
+[T1] Gray & Suri (2019) 第1章溯源2005年亚马逊MTurk（首两年逾`100,000`人注册）：首创“用API雇佣人类”将工人抽象为数字ID；李飞飞2007年起借MTurk历时`2.5`年建ImageNet；Ipeirotis估实时在线约`2,500`人，单价低至`$0.02`。
 
 ## [T2] 论断展开与一手引证
 
