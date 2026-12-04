@@ -58,6 +58,9 @@ updated_at: "2026-11-30"
 | `EVT-1842-plug-plot-general-strike` | `EXEMPLIFIED_BY` | `1842-08` | 1842年8月斯托克波特饥民冲入Shaw Heath济贫院抢夺700个七磅面包与1839–1842年现代工业萧条印证了悲观派关于工薪阶层周期性生存危机的论断 [📖 CLM-hobsbawm-1962-ch9-1839-1842-industrial-slump-belgium-712-engines-2000-seraing-workers-and-egypt-deindustrialization] |
 | `THE-social-shaping-of-technology` | `SHAPED_BY` | `1760–1875` | 工业化前六十年人均实际消费停滞（Feinstein 1981测算1761–1820年仅£9.6–£11.3）与格拉斯哥3/4新建住宅仅1–2间房，证明技术红利分配取决于产权与阶级制度塑造 [📖 CLM-crafts-1985-ch5-feinstein-1761-1820-9-6l-to-11-3l-stagnation-and-table-5-2-per-capita-consumption-index] |
 
+| `CON-chartist-radicalism` | `1830-attwood-1819-peel-currency-act-deflation-vs-althorp-fixed-metallic-standard` | 1819–1830 阿特伍德控诉1819年皮尔金本位法通缩致困对阵奥尔索普死守固定金属货币标准 | 1830年12月13日Matthias Attwood在下院将全国工农困苦归咎于1819年以来立法机关恢复金本位导致的通缩挤压，而Althorp拒绝任何货币调查，揭示了工业革命生活水平论战背后的货币紧缩维度 | `DEB-chartism-property-socialism-and-suffrage`, `CLM-hansard-1830-dec-kennedy-attwood-althorp-ayr-9-trades-scottish-reform-and-1819-currency-tampering` |
+| `INS-local-magistracy` | `1830-wilks-vested-interest-in-slaves-113-privy-councillors-1m-and-9700l-bankrupt-fees` | 1830 113名枢密院官瓜分百万英镑、9,700英镑破产法院闲职与工人税负剥夺对比 | 1830年12月13日Spence与Wilks揭露教士闲职从破产者榨取9,700l.规费及113名枢密官瓜分近百万英镑公款（Wilks痛斥既得利益论如同蓄奴），与底层劳工生计崩溃形成尖锐的财政再分配对比 | `DEB-luddism-economic-vs-political`, `CLM-hansard-1830-dec-kennedy-spence-hume-wilks-oconnell-6300l-dundas-9700l-chancery-bankrupt-fees-and-113-privy-councillors` |
+
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：（1）1840s 中期以后（尤其中维多利亚繁荣期）英国工人平均实际工资与茶糖消费确有显著持续上升；（2）1790–1820 年拿破仑战争与战后初期存在剧烈通胀、重税挤压与手织工等群体绝对恶化；（3）单凭批发物价指数或 `1800–01` 饥荒基期测算的早期“实际工资暴涨论”存在严重统计失真。
 - **主要解释分歧**（详参 `DEB-automation-productivity-bandwagon`、`DEB-luddism-economic-vs-political`）：

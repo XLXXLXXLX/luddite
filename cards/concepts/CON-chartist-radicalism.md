@@ -62,6 +62,9 @@ updated_at: "2026-12-01"
 | `CON-automation-repression-and-state-coercion` | `OPPOSES` | `1838–1848` | 宪章派运动通过大规模签名请愿、总罢工辩论与法庭辩护抗击新济贫法教区监狱化与军警弹压 [📖 CLM-reid-1979-11-aug-1842-stockport-shaw-heath-workhouse-raid-700-loaves-40-arrests-and-pilling-ashton-lads-speech] |
 | `THE-task-displacement-and-reinstatement` | `TRIGGERED_BY` | `1815–1848` | 动力织机与走锭精纺机对数十万手织工与工匠的生计排挤（且由于雇佣劳动对资本实质从属而丧失车间控制权）推动抗争外移为宪章派普选权运动 [📖 CLM-stedman-jones-1983-real-subordination-40yr-unskilled-union-lag-and-critique-of-foster-1840s-capital-export] |
 
+| `CON-mass-petitioning-and-subscriptional-culture` | `1830-kennedy-ayr-9-incorporated-trades-and-edinburgh-scottish-reform-petitions` | 1830–1838 艾尔9大注册同业公会与爱丁堡商人议会及自治市改革请愿先声 | 1830年12月13日Kennedy呈递艾尔市议会、艾尔9大注册同业公会、柯库布里与爱丁堡商人改革请愿，证伪“苏格兰对改革冷漠论”，直接开启了通向苏格兰宪章运动跨阶级同业动员的组织传统 | `DEB-chartism-property-socialism-and-suffrage`, `CLM-hansard-1830-dec-kennedy-attwood-althorp-ayr-9-trades-scottish-reform-and-1819-currency-tampering` |
+| `CON-tramping-artisan-and-labour-aristocracy` | `bonnell-1900-1914-concurrent-rights-enterprise-control-and-tilly-urban-artisans` | 1838–1914 权利同步争夺、企业控制权越界与蒂利高技能长居工匠革命主力论 | Bonnell对比西欧权利序列演进与俄国公民权/劳工权同步争夺及企业控制权诉求（Giddens），并引Tilly证明19世纪欧洲革命主力恰是高技能高识字率的长居城市工匠，深刻照亮了宪章派工匠的激进化机制 | `DEB-luddism-economic-vs-political`, `CLM-bonnell-1983-roots-intro-concurrent-rights-enterprise-control-trotsky-vs-tilly-and-moore-social-contract` |
+
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 
 - **古典马克思主义与社会史派**（Engels 1845 `S级`、E. P. Thompson 1963、Hobsbawm 1962、Dorothy Thompson 1984、Neville Kirk 1987、John Saville 1987）：将宪章运动定性为现代史上首次大规模独立工人阶级社会—政治运动；即便沿用激进与产权词汇，内核亦是对工业资本主义的阶级反抗，普选权服务于社会改造（后 1983 学者详见 `WB-chartism-property-socialism-suffrage-historiography`）。

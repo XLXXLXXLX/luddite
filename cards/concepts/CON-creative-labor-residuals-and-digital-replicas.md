@@ -50,6 +50,9 @@ updated_at: "2026-11-30"
 | `THE-babbage-principle` | `OPPOSES` | `2023–2026` | 演职员与编剧工会通过数字复制品知情同意权与最低保障条款，阻击制片厂按巴贝奇原则用廉价AI合成表演者拆解替代创意劳动 [📖 CLM-sagaftra-2026-synthetic-performers-and-digital-replicas] |
 | `POL-2024-eu-platform-work-directive` | `PARALLEL_TO` | `2023–2026` | 好莱坞工会关于数字复制品授权与训练数据透明度的集体协议同欧盟平台与AI劳工规制一样旨在确立算法时代的劳动产权边界 [📖 CLM-wga-sagaftra-2026-nyt-openai-amicus] |
 
+| `THE-social-shaping-of-technology` | `bourdieu-metonymic-contamination-and-handmade-authenticity-vs-industrial-replicas` | 2000–2026 布迪厄“换喻感染”手工真实性偏好与文化受众对AI工业化数字复制品的排斥 | Bourdieu揭示住宅市场中容器与内容的“换喻感染”使受众执着于作为技术质量与象征真实性担保的“手工建造”而排斥工业化产品，从经济社会学底层解释了公众与创作者对AI合成数字复制品的审美与伦理抵制 | `DEB-luddite-ideology-and-rhetoric`, `CLM-bourdieu-2005-ch1-house-patrimony-kabylia-corvee-handmade-mason-vs-industrial-house-and-structured-supply-demand` |
+| `CON-software-routinization-and-structured-programming` | `greenbaum-1957-desk-set-hollywood-comfort-vs-white-collar-fragmentation` | 1957–2026 从1957年好莱坞电影《电脑风云》反自动化爆炸喜剧到当代演职员反AI复制罢工 | Greenbaum指出1957年好莱坞电影《电脑风云》曾以电脑败给馆员知识而爆炸的喜剧安抚大众对自动化的恐惧，而在半个多世纪后好莱坞编剧与演员自身却不得不为抵御AI数字复制品与剧本碎片化而发动全面罢工 | `DEB-software-engineering-labor-process-and-ai-coding`, `CLM-greenbaum-2004-ch2-3-100ft-vacuum-computers-1957-desk-set-boguslaw-1965-new-utopians-1973-work-in-america-and-9-to-5-office-factory` |
+
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：好莱坞创意工会之所以在缺乏法定版权归属的劣势下长期保有高于硅谷/麦迪逊大道的集体议价力，核心在于将“雇员身份”转化为集体协议中的署名、残值、福利池与（2023 年后的）AI 分类计价规则；同时，2023–2026 年全部协议均未确立全面 AI 禁令或个体训练否决权。
 - **主要解释分歧**（详参 `DEB-creative-labor-ai-and-collective-bargaining`）：

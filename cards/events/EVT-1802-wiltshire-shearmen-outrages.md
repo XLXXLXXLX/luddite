@@ -50,6 +50,9 @@ updated_at: "2026-11-27"
 | `THE-social-shaping-of-technology` | `mokyr-1579-besson-lathe-and-1624-statute-of-monopolies` | 1500–1802 莫基尔“仪器先于机器”与西英格兰剪绒机械冲击 | 从1579年Besson螺丝车床、1624年《垄断法规》到1802年威尔特郡剪绒工抗击起绒机与剪毛架，展现早期专利与精密工具演进同工匠道德经济的碰撞 | `DEB-luddism-economic-vs-political`, `CLM-mokyr-1990-ch4-instruments-before-machines-1579-besson-lathe-1595-fluytschip-leyden-and-1624-statute-of-monopolies` |
 | `THE-task-displacement-and-reinstatement` | `harvey-monopolizable-craft-to-substitutable-skill` | 1799–1867 哈维论工匠“可垄断传统技能”向“不可垄断可替代技能”转化 | 威尔特郡剪绒工誓死捍卫可垄断的剪绒手艺，恰印证哈维所谓资本主义机器化旨在将工匠可垄断技能转化为随时可替换的非垄断技能 | `DEB-automation-productivity-bandwagon`, `CLM-harvey-1982-ch4-against-marx-tech-determinism-value-vs-physical-productivity-and-non-monopolizable-substitutable-skill` |
 
+| `CON-tramping-artisan-and-labour-aristocracy` | `bonnell-tilly-skilled-literate-artisans-and-moore-three-social-contract-conditions` | 1802–1914 蒂利高技能识字工匠动员力与摩尔“家长制契约破裂三条件”对1802年剪绒工抗争的解释 | Bonnell引Tilly证高技能与深厚行会共同体是工匠集体行动的基石，并引Moore《不公正》三条件（看清人为根源、退路断绝、家长制契约破产），精准契合1802年威尔特郡剪绒工从行会请愿转向武装毁机的演化逻辑 | `DEB-luddism-economic-vs-political`, `CLM-bonnell-1983-roots-intro-concurrent-rights-enterprise-control-trotsky-vs-tilly-and-moore-social-contract` |
+| `THE-social-shaping-of-technology` | `bourdieu-traditional-craft-mode-as-technical-and-symbolic-authenticity-guarantee` | 1802–2005 布迪厄论传统手工艺生产方式作为技术质量与象征真实性的双重社会担保 | Bourdieu揭示经济行动者之所以坚守传统手工生产方式，是因为它被视为技术品质与象征正统性的双重保证，这与1802年威尔特郡剪绒工谴责起绒机破坏呢绒品质与工匠道德经济的立场高度共鸣 | `DEB-luddite-ideology-and-rhetoric`, `CLM-bourdieu-2005-ch1-house-patrimony-kabylia-corvee-handmade-mason-vs-industrial-house-and-structured-supply-demand` |
+
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：1802 年威尔特郡暴动以抵制起绒机与剪绒机为核心，造成 Clifford、Littleton 等磨坊焚毁并引发大规模骑兵驻防与赫利克受绞，其后约克郡与英格兰西部毛纺工人耗资逾万英镑在议会展开了长达数年的护法游说。
 - **主要解释分歧**（详参 `DEB-luddism-economic-vs-political`、`DEB-automation-productivity-bandwagon`）：

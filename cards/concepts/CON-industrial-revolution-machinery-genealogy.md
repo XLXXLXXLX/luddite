@@ -62,6 +62,9 @@ updated_at: "2026-11-27"
 | `EVT-1802-wiltshire-shearmen-outrages` | `OPPOSED_BY` | `1758–1802` | 从1758年Everett水力剪绒机被10万人烧毁到1802年威尔特郡剪绒工抗争，毛纺整饰机械谱系始终遭遇熟练剪绒工的组织化阻击 [📖 CLM-marx-1867-ch15-sec5-danzig-bandmuhle-40-50-pieces-1758-everett-100k-shearers-and-800k-displaced-handloom-weavers] |
 | `EVT-1830-1832-captain-swing-riots` | `OPPOSED_BY` | `1786–1832` | 1786年Meikle发明的脱粒机（1台夺10人工资，畜力提效5倍、水力10倍）将工业革命机械谱系延伸至乡村谷仓并直接引爆1830年Swing砸机潮 [📖 CLM-hansard-1830-dec-trevor-cobbett-register-thresher-10-men-felon-half-ration-and-5-family-below-1-foot-soldier] |
 
+| `THE-social-shaping-of-technology` | `glendinning-broad-mechanistic-technology-definition-and-46-survivors` | 1780–1990 从18–19世纪机器工厂分立到芒福德/温纳/诺布尔广义技术系统与46名技术创伤幸存者 | Glendinning指出18–19世纪人们将机器、工具、手艺与工厂视为截然不同之物，而现代技术已扩展为涵盖机械组织网络与二恶英、石棉、汉福德碘131、GTE电子厂毒物在内的全套做功系统 | `DEB-luddism-to-neo-luddism-continuity`, `CLM-glendinning-1990-ch1-broad-technology-definition-bulman-janoff-46-survivors-dalkon-shield-mare-island-hanford-and-gte-lenkurt` |
+| `ORG-mechanics-institutes` | `kanatchikov-1895-gustav-list-800-worker-steam-engine-plant-and-11-5hr-apprenticeship` | 1863–1897 莫斯科古斯塔夫·李斯特机器制造厂（550至800人）蒸汽机生产与11.5小时学徒制 | 1895年16岁的卡纳奇科夫进入莫斯科李斯特机器厂（产蒸汽机与消防泵，工人800人）经历11.5小时工时与15人同乡Artel共食制，展现了西欧工业革命机器制造谱系向沙俄移植时的工匠学徒与农村公社混合形态 | `DEB-rural-vs-industrial-luddism`, `CLM-bonnell-1983-worker-ch2-timofeev-pavlov-oliunina-gudvan-and-kanatchikov-1895-list-800-workers-11-5hr-15-man-artel` |
+
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：第一次工业革命并非单点蒸汽机瞬间普及的线性突变，而是横跨冶金、纺织、原动机、机床与运输长达百余年的瓶颈传导过程；棉织动力化和工厂动力转换均可见数十年时滞，具体间隔取决于地区及所取的普及指标，且同一机器在不同区域、行会/法律体制与相对工资水平下呈现高度不均衡的采纳速度。
 - **主要解释分歧**（详参 `DEB-automation-productivity-bandwagon`、`DEB-luddism-economic-vs-political`、`DEB-rural-vs-industrial-luddism`）：

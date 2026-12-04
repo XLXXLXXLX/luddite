@@ -65,6 +65,9 @@ updated_at: "2026-12-01"
 | `CON-standard-of-living-debate` | `manchester-printed-cottons-tax-60pct-vs-3pct-petition` | 1830-12-17 曼彻斯特废除印花棉布税请愿 | Patten与Hume呈曼彻斯特请愿揭印花棉布税毛征200万英镑仅净入库40万英镑，穷人衣物税率60%–70%而富人仅3%–6%，危及兰开夏1/10人口 | `DEB-luddism-economic-vs-political`, `CLM-hansard-1830-dec-patten-hume-harvey-newport-printed-cottons-tax-60pct-vs-3pct-lancashire-1-10th-and-coal-duty` |
 | `CON-industrial-revolution-machinery-genealogy` | `selsea-all-parish-secret-ballot-and-horsham-2s-petition` | 1830-12-17 塞尔西全教区秘密投票请愿与诺森伯兰高薪对照 | Selsea除教区长与6–7名半薪军官外全员联署要求减税与秘密投票，Slaney证萨塞克斯农工无人终身免于济贫院救济并倡诺森伯兰高薪制 | `DEB-rural-vs-industrial-luddism`, `CLM-hansard-1830-dec-hume-lumley-curteis-slaney-horsham-2s-wage-selsea-ballot-and-corn-law-64s-54s-22s-averages` |
 
+| `CON-chartist-radicalism` | `1830-kennedy-ayr-9-trades-kirkcudbright-and-edinburgh-merchants-burgh-reform` | 1830 苏格兰艾尔9大注册同业公会、柯库布里与爱丁堡商人议会及自治市改革连环请愿 | 1830年12月13日Kennedy在下院呈递艾尔市议会、艾尔9大同业公会与爱丁堡商人请愿书，以行会与市民集体联署粉碎了“苏格兰对议会改革漠不关心”的保守派叙事 | `DEB-chartism-property-socialism-and-suffrage`, `CLM-hansard-1830-dec-kennedy-attwood-althorp-ayr-9-trades-scottish-reform-and-1819-currency-tampering` |
+| `INS-local-magistracy` | `1830-spence-9700l-chancery-bankrupt-fees-and-wilks-113-privy-councillors-1m-pounds` | 1830 衡平法院教士向破产者榨取9,700英镑隐匿闲职与113名枢密院官瓜分百万英镑的激进派问责 | 1830年12月13日Spence、Hume与Wilks在拨款委员会揭露瞒报的9,700l.破产法院教士规费、150,000l.到期年金及113名枢密官瓜分近百万英镑，直接为全国反旧腐败大规模请愿提供了核心财政弹药 | `DEB-luddism-economic-vs-political`, `CLM-hansard-1830-dec-kennedy-spence-hume-wilks-oconnell-6300l-dundas-9700l-chancery-bankrupt-fees-and-113-privy-councillors` |
+
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 
 - **经验共识**：在 18 世纪末至 20 世纪初的前普选与限选英国，联署请愿在参与规模、社会包容度（向无产者、妇女与文盲开放）与全国协同程度方面均居欧美前列；1802–1814 年工匠保护法请愿潮与 1838–1848 年宪章三大请愿分别标志着旧工业道德经济救济的终结与工人普选政治的全国化跃升。
