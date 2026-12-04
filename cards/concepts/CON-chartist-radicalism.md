@@ -64,6 +64,8 @@ updated_at: "2026-12-01"
 
 | `CON-mass-petitioning-and-subscriptional-culture` | `1830-kennedy-ayr-9-incorporated-trades-and-edinburgh-scottish-reform-petitions` | 1830–1838 艾尔9大注册同业公会与爱丁堡商人议会及自治市改革请愿先声 | 1830年12月13日Kennedy呈递艾尔市议会、艾尔9大注册同业公会、柯库布里与爱丁堡商人改革请愿，证伪“苏格兰对改革冷漠论”，直接开启了通向苏格兰宪章运动跨阶级同业动员的组织传统 | `DEB-chartism-property-socialism-and-suffrage`, `CLM-hansard-1830-dec-kennedy-attwood-althorp-ayr-9-trades-scottish-reform-and-1819-currency-tampering` |
 | `CON-tramping-artisan-and-labour-aristocracy` | `bonnell-1900-1914-concurrent-rights-enterprise-control-and-tilly-urban-artisans` | 1838–1914 权利同步争夺、企业控制权越界与蒂利高技能长居工匠革命主力论 | Bonnell对比西欧权利序列演进与俄国公民权/劳工权同步争夺及企业控制权诉求（Giddens），并引Tilly证明19世纪欧洲革命主力恰是高技能高识字率的长居城市工匠，深刻照亮了宪章派工匠的激进化机制 | `DEB-luddism-economic-vs-political`, `CLM-bonnell-1983-roots-intro-concurrent-rights-enterprise-control-trotsky-vs-tilly-and-moore-social-contract` |
+| `CON-mass-petitioning-and-subscriptional-culture` | `1830-kilkenny-galway-corporate-oligarchy-and-repeal-petitions` | 1830 爱尔兰市镇寡头腐败催生群众反合并请愿潮 | 1830年12月利德与奥康奈尔呈递基尔肯尼、高威与都柏林手工业请愿，揭露寡头侵吞公产与白衣党秘密结社向公开请愿政治转型 | `CLM-hansard-1830-dec-leader-kilkenny-woollen-4000-to-100-10000l-to-2000l-oath-of-secrecy-and-oconnell-naas-1200-of-4000-8m-absentee-tribute` |
+| `POL-enclosure-acts` | `1830-teynham-15m-acres-waste-land-domestic-colonization-precursor` | 1830 泰纳姆国内垦殖荒地动议与宪章派土地计划先声 | 1830年12月泰纳姆反对天鹅河海外移民并倡将全国1,500万英亩荒地分配垦殖以安顿农民，与后来宪章派“土地计划”形成跨年代思想呼应 | `CLM-hansard-1830-dec-teynham-goderich-swan-river-60l-flour-350k-acres-second-poyais-and-15m-acres-domestic-colonization` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 

@@ -67,6 +67,8 @@ updated_at: "2026-12-01"
 
 | `CON-chartist-radicalism` | `1830-kennedy-ayr-9-trades-kirkcudbright-and-edinburgh-merchants-burgh-reform` | 1830 苏格兰艾尔9大注册同业公会、柯库布里与爱丁堡商人议会及自治市改革连环请愿 | 1830年12月13日Kennedy在下院呈递艾尔市议会、艾尔9大同业公会与爱丁堡商人请愿书，以行会与市民集体联署粉碎了“苏格兰对议会改革漠不关心”的保守派叙事 | `DEB-chartism-property-socialism-and-suffrage`, `CLM-hansard-1830-dec-kennedy-attwood-althorp-ayr-9-trades-scottish-reform-and-1819-currency-tampering` |
 | `INS-local-magistracy` | `1830-spence-9700l-chancery-bankrupt-fees-and-wilks-113-privy-councillors-1m-pounds` | 1830 衡平法院教士向破产者榨取9,700英镑隐匿闲职与113名枢密院官瓜分百万英镑的激进派问责 | 1830年12月13日Spence、Hume与Wilks在拨款委员会揭露瞒报的9,700l.破产法院教士规费、150,000l.到期年金及113名枢密官瓜分近百万英镑，直接为全国反旧腐败大规模请愿提供了核心财政弹药 | `DEB-luddism-economic-vs-political`, `CLM-hansard-1830-dec-kennedy-spence-hume-wilks-oconnell-6300l-dundas-9700l-chancery-bankrupt-fees-and-113-privy-councillors` |
+| `CON-standard-of-living-debate` | `1830-dublin-carpet-weavers-chairmen-and-kilkenny-petitions` | 1830 爱尔兰行会与市镇市民大规模请愿取代秘密结社 | 1830年12月都柏林地毯织工、砖瓦匠、铁匠、轿夫及基尔肯尼市民密集向议会呈递请愿，奥康奈尔指出公开请愿潮使白衣党地下暴力结社随之消退 | `CLM-hansard-1830-dec-leader-kilkenny-woollen-4000-to-100-10000l-to-2000l-oath-of-secrecy-and-oconnell-naas-1200-of-4000-8m-absentee-tribute` |
+| `EVT-1830-1832-captain-swing-riots` | `1830-lords-swan-river-and-12000-acres-waste-land-petition` | 1830 英国上院荒地请愿与反对海外流放式移民辩论 | 泰纳姆勋爵援引同僚所呈荒地垦殖请愿书反击天鹅河移民惨剧，要求议会以国内1,500万英亩荒地安置本国失业农工 | `CLM-hansard-1830-dec-teynham-goderich-swan-river-60l-flour-350k-acres-second-poyais-and-15m-acres-domestic-colonization` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 

@@ -52,6 +52,8 @@ updated_at: "2026-11-30"
 
 | `INS-local-magistracy` | `1830-metropolitan-police-deptford-2-burglaries-and-poplar-1450l-to-5540l-rate` | 1829–1830 德特福德入室盗窃降至2起与波普勒巡夜税1,450英镑飙升至5,540英镑 | 1830年12月13日皮尔在议会举证新警察使德特福德盗窃从每晚发生降至2起未遂，并说明波普勒巡夜税激增3.82倍系纳入西/东印度码头，展现了职业警察国家接管私人资本安保的制度转型 | `DEB-luddism-economic-vs-political`, `CLM-hansard-1830-dec-peel-hume-wilks-new-metropolitan-police-deptford-2-burglaries-poplar-1450l-to-5540l-docks-and-8d-rate` |
 | `CON-mass-petitioning-and-subscriptional-culture` | `1830-wilks-18000-parish-8d-police-rate-paralyzing-ordinary-rates` | 1829–1830 18,000人教区新增每英镑8便士新警察税引发普通教区税抗税瘫痪 | 议员John Wilks揭露在近18,000居民的大都会教区，每英镑8便士的新警察税重压导致税吏连普通教区税都无法收齐，印证了常设治安机器扩张引发的基层财政反抗 | `DEB-luddism-economic-vs-political`, `CLM-hansard-1830-dec-peel-hume-wilks-new-metropolitan-police-deptford-2-burglaries-poplar-1450l-to-5540l-docks-and-8d-rate` |
+| `EVT-1830-1832-captain-swing-riots` | `1830-swan-river-overseas-emigration-vs-15m-acres-domestic-colonization` | 1830 统治阶层海外移民分流惨败与国内荒地垦殖争论 | 1830年12月上院泰纳姆揭天鹅河移民面粉60镑/吨、栖毯棚濒饥荒，反驳以流放式海外移民化解国内斯温动荡的精英方案，呼吁垦殖1,500万英亩荒地 | `CLM-hansard-1830-dec-teynham-goderich-swan-river-60l-flour-350k-acres-second-poyais-and-15m-acres-domestic-colonization` |
+| `CON-chartist-radicalism` | `1830-kilkenny-galway-oath-of-secrecy-and-absentee-military-voters` | 1793–1830 爱尔兰市镇寡头保密誓言与军人选民操控 | 1830年12月下院揭高威由1,800名军人及缺席者把持选举、基尔肯尼凭保密誓言挥霍公产，展现旧制度以行政与军事操控压制地方市民自治 | `CLM-hansard-1830-dec-leader-kilkenny-woollen-4000-to-100-10000l-to-2000l-oath-of-secrecy-and-oconnell-naas-1200-of-4000-8m-absentee-tribute` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：机械化与自动化从未在无政治摩擦的“纯粹自由放任市场”中自动完成；国家在暴力护厂、司法定罪、禁止或容许工人结社上的制度选择，直接塑造了技术扩散节奏与劳工抗争形态。
