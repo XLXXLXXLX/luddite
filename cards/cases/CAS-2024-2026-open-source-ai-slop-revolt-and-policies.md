@@ -55,6 +55,8 @@ updated_at: "2026-11-28"
 
 | `CAS-2025-2026-enterprise-ai-mandates-and-tokenmaxxing` | `alexnet-to-alphago-300000x-compute-and-strubell-5-cars-co2-slop-cost` | 2012–2026 30万倍训练算力膨胀、5辆车全寿命碳排与开源社区反AI垃圾起义 | McQuillan揭露AlexNet至AlphaGo算力暴增30万倍、GPT-3达1,750亿参数且神经架构搜索碳排抵5辆车全寿命，这种高耗能模型批量倾泻低质AI垃圾PR直接引爆了开源维护者的封禁反抗 | `DEB-automation-productivity-bandwagon`, `CLM-mcquillan-2022-ch1-alexnet-to-alphago-300000x-compute-gpt3-175b-strubell-5-cars-co2-kenya-venezuela-and-babbage-bezos` |
 | `CON-accountability-sink-and-moral-crumple-zone` | `openai-10m-mayo-agi-dogma-vs-climate-change-ai-simple-models` | 2019–2026 OpenAI千万美元Mayo总部AGI狂想与开源维护者承担的无问责验证税 | Hao记录OpenAI斥资1,000万美元装修Mayo总部、Sutskever预言“地球表面铺满数据中心”并视人类为瓶颈，却将大模型幻觉与代码垃圾的审核成本转嫁给无偿开源维护者 | `DEB-automation-productivity-bandwagon`, `CLM-hao-2025-ch3-openai-10m-mayo-office-agi-vs-climate-change-ai-sutskever-earth-covered-in-data-centers-and-msft-10b-jump` |
+| `CON-vibe-coding-and-agentic-verification-tax` | `liu-2026-ai-assisted-bug-reports-beget-human-ai-validation-1-64pp` | 2025–2026 AI辅助缺陷报告迫使维护者以AI反向核验 | Liu等(2026)证明AI介入报告触发AI维护回复达4.48%（其余1.26%），且AI辅助报告显著推高人类维护者用AI验证（+1.64pp），坐实开源核验军备竞赛 | `CLM-liu-2026-ch6-82pct-multi-action-maintainer-replies-and-ai-assisted-reports-beget-human-ai-validation-plus-1-64pp` |
+| `CON-ai-sop-and-prompt-taylorism` | `goel-2026-self-audit-35-5pct-recall-vs-dra-pruning-67-3pct` | 2026 智能体自审失效与确定性剪枝门禁对比 | Goel等(2026)测得模型自审召回仅35.5%且破坏1.8%补丁，而DRA+Oagent+P2P剪枝召回67.3%、NPcode达0.975，为开源反AI垃圾提供技术依据 | `CLM-goel-2026-ch5-first-green-vs-self-audit-35-5pct-recall-vs-dra-pruning-67-3pct-recall-and-auroc-0-718` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：2024–2026 年间开源项目收到的 AI 辅助补丁与 AI 介入漏洞报告占比快速攀升；无论采取禁令还是容许辅助的项目，均将“未经常规验证即向维护者倾倒机器输出”定性为破坏开源协作契约的行为。

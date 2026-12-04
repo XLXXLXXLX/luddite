@@ -53,6 +53,8 @@ updated_at: "2026-12-01"
 
 | `CON-standard-of-living-debate` | `1830-bolton-14000-anti-truck-petition-and-silesian-wage-deductions` | 1830–1844 博尔顿14,000人反实物工资请愿与西里西亚织工工资克扣 | 1830年皮尔呈递博尔顿14,000人请愿揭露实物发薪剥夺储蓄并推论“若发实物则须准以实物缴税”，与1844年西里西亚包买商Zwanziger借劣质原料与克扣压榨手织工同属早期工业化工薪剥夺机制 | `DEB-luddism-economic-vs-political`, `CLM-hansard-1830-dec-peel-hume-littleton-waithman-truck-system-walsall-gloucester-bolton-14000-and-tax-in-goods` |
 | `ORG-mechanics-institutes` | `1833-pioneer-machinery-catechism-and-weaver-machine-ownership` | 1833–1844 《先驱报》机器所有权四问与手织工反抗机器垄断 | 1833年《先驱报》追问“工人发明机器却不能为自己使用机器”，为1844年西里西亚手织工冲击动力织机厂与包买商豪宅提供了阶级所有权批判视角 | `DEB-luddite-ideology-and-rhetoric`, `CLM-pasquinelli-2023-ch3-pioneer-1833-machinery-catechism-babbage-dancing-automaton-1823-birkbeck-and-intellect-machine` |
+| `POL-1815-1846-corn-laws` | `1830-beer-adulteration-and-silesian-subsistence-squeeze` | 1830–1844 英国啤酒掺假轻罚留牌与西里西亚织工生计压榨 | 1830年西布索普揭发掺假啤酒比沃伦鞋油更有害而消费税官未减，与1844年西里西亚织工在商号压价与生活资料恶化下的双重生计挤压呼应 | `CLM-hansard-1830-dec-sibthorp-spring-rice-hume-beer-adulteration-warrens-blacking-365days-and-unreduced-excise-officers` |
+| `THE-babbage-principle` | `marglin-surplus-control-and-silesian-putting-out-discipline` | 1760–1928 剩余控制权而非技术效率驱动织工纪律化 | Marglin跋文以苏联1925–26年商品粮不足1/2印证集体化与英国工厂制同源的剩余控制逻辑，映照西里西亚包买制向集中化压榨演进 | `CLM-marglin-1974-epilogue-soviet-collectivization-1925-26-9-10-grain-under-half-marketed-and-surplus-control-over-technique` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：1844 年 6 月西里西亚家庭手织工发生起义，打击对象包括厂主住宅、机器与商业账簿，并遭普鲁士军队镇压；起义迅速成为德意志社会问题与早期社会主义论战的焦点。
