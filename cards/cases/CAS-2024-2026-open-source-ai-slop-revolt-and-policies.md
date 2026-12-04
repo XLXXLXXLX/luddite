@@ -53,6 +53,9 @@ updated_at: "2026-11-28"
 | `CON-standard-of-living-debate` | `polaroid-pcv-grading-and-att-cascading-quotas` | 1945–1975 宝丽来PCV七档评分与AT&T级联配额 | 宝丽来四维度七级评分、AT&T“可互换零件”课程及20人区段->5人小组级联配额，为当代企业强推AI产出指标导致开源社区遭遇低质PR洪流提供制度原型 | `DEB-software-engineering-labor-process-and-ai-coding`, `CLM-edwards-1979-ch8-bureaucratic-control-polaroid-18-families-300-titles-14-pcv-7-steps-and-ge-policy-1-1` |
 | `CON-industrial-revolution-machinery-genealogy` | `mokyr-1579-besson-lathe-and-1624-statute-of-monopolies` | 1500–1750 莫基尔“仪器先于机器”与无行会莱顿 | 莫基尔证1579年Besson螺丝车床、Huygens齿轮齿形计算与无行会莱顿奠定精密工具共同体，映照开源维护者以精密验证工具抵御粗糙自动化噪音的技艺传统 | `DEB-automation-productivity-bandwagon`, `CLM-mokyr-1990-ch4-instruments-before-machines-1579-besson-lathe-1595-fluytschip-leyden-and-1624-statute-of-monopolies` |
 
+| `CAS-2025-2026-enterprise-ai-mandates-and-tokenmaxxing` | `alexnet-to-alphago-300000x-compute-and-strubell-5-cars-co2-slop-cost` | 2012–2026 30万倍训练算力膨胀、5辆车全寿命碳排与开源社区反AI垃圾起义 | McQuillan揭露AlexNet至AlphaGo算力暴增30万倍、GPT-3达1,750亿参数且神经架构搜索碳排抵5辆车全寿命，这种高耗能模型批量倾泻低质AI垃圾PR直接引爆了开源维护者的封禁反抗 | `DEB-automation-productivity-bandwagon`, `CLM-mcquillan-2022-ch1-alexnet-to-alphago-300000x-compute-gpt3-175b-strubell-5-cars-co2-kenya-venezuela-and-babbage-bezos` |
+| `CON-accountability-sink-and-moral-crumple-zone` | `openai-10m-mayo-agi-dogma-vs-climate-change-ai-simple-models` | 2019–2026 OpenAI千万美元Mayo总部AGI狂想与开源维护者承担的无问责验证税 | Hao记录OpenAI斥资1,000万美元装修Mayo总部、Sutskever预言“地球表面铺满数据中心”并视人类为瓶颈，却将大模型幻觉与代码垃圾的审核成本转嫁给无偿开源维护者 | `DEB-automation-productivity-bandwagon`, `CLM-hao-2025-ch3-openai-10m-mayo-office-agi-vs-climate-change-ai-sutskever-earth-covered-in-data-centers-and-msft-10b-jump` |
+
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：2024–2026 年间开源项目收到的 AI 辅助补丁与 AI 介入漏洞报告占比快速攀升；无论采取禁令还是容许辅助的项目，均将“未经常规验证即向维护者倾倒机器输出”定性为破坏开源协作契约的行为。
 - **主要解释分歧**（详参 `DEB-software-engineering-labor-process-and-ai-coding`）：

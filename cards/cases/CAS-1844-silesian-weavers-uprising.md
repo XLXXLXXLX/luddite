@@ -51,6 +51,9 @@ updated_at: "2026-12-01"
 | `THE-task-displacement-and-reinstatement` | `printed-cottons-tax-60pct-and-fall-river-spatial-fix` | 1830–1904 印花棉布税60%逆向税负与纺织空间修复 | 1830年曼彻斯特与格拉斯哥印花棉布业受60%–70%穷人衣物重税挤压，1870年后纺织资本则借环锭技术修复与向美南、孟买、日本、上海的空间修复瓦解工匠壁垒 | `DEB-luddism-economic-vs-political`, `CLM-hansard-1830-dec-patten-hume-harvey-newport-printed-cottons-tax-60pct-vs-3pct-lancashire-1-10th-and-coal-duty`, `CLM-silver-2003-ch3-textile-product-cycle-1870-cotton-spinners-fall-river-mules-73pct-to-24pct-and-global-spatial-fix` |
 | `POL-1815-1846-corn-laws` | `1806-paris-exposition-continental-system-and-corn-averages` | 1806–1830 大陆封锁奢侈品转向与英国谷物法均价操纵 | 拿破仑1806年巴黎博览会（1,422家展商）与大陆封锁背弃夏普塔尔大众机械化路线，英国《谷物法》则在麦价64s.跌至54s.时仍操纵均价同征22s.关税 | `DEB-luddism-economic-vs-political`, `CLM-horn-2006-ch7-1806-paris-exposition-540-to-1422-exhibitors-4300-products-luxury-shift-and-continental-system`, `CLM-hansard-1830-dec-hume-lumley-curteis-slaney-horsham-2s-wage-selsea-ballot-and-corn-law-64s-54s-22s-averages` |
 
+| `CON-standard-of-living-debate` | `1830-bolton-14000-anti-truck-petition-and-silesian-wage-deductions` | 1830–1844 博尔顿14,000人反实物工资请愿与西里西亚织工工资克扣 | 1830年皮尔呈递博尔顿14,000人请愿揭露实物发薪剥夺储蓄并推论“若发实物则须准以实物缴税”，与1844年西里西亚包买商Zwanziger借劣质原料与克扣压榨手织工同属早期工业化工薪剥夺机制 | `DEB-luddism-economic-vs-political`, `CLM-hansard-1830-dec-peel-hume-littleton-waithman-truck-system-walsall-gloucester-bolton-14000-and-tax-in-goods` |
+| `ORG-mechanics-institutes` | `1833-pioneer-machinery-catechism-and-weaver-machine-ownership` | 1833–1844 《先驱报》机器所有权四问与手织工反抗机器垄断 | 1833年《先驱报》追问“工人发明机器却不能为自己使用机器”，为1844年西里西亚手织工冲击动力织机厂与包买商豪宅提供了阶级所有权批判视角 | `DEB-luddite-ideology-and-rhetoric`, `CLM-pasquinelli-2023-ch3-pioneer-1833-machinery-catechism-babbage-dancing-automaton-1823-birkbeck-and-intellect-machine` |
+
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 - **经验共识**：1844 年 6 月西里西亚家庭手织工发生起义，打击对象包括厂主住宅、机器与商业账簿，并遭普鲁士军队镇压；起义迅速成为德意志社会问题与早期社会主义论战的焦点。
 - **主要解释分歧**（详参 `DEB-luddism-economic-vs-political`）：
