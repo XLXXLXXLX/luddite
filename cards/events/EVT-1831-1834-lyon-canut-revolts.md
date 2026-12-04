@@ -65,6 +65,8 @@ updated_at: '2026-11-30'
 
 | `CON-standard-of-living-debate` | `1806-paris-exposition-1422-exhibitors-and-luxury-silk-shift` | 1806–1834 拿破仑1806巴黎博览会奢侈品转向与里昂丝织业竞争压力 | Horn证拿破仑1806年巴黎博览会（1,422家展商）与大陆封锁背弃夏普塔尔大众日用品机械化路线、改扶丝绸等大宗奢侈品，深刻塑造了复辟期至七月王朝里昂丝织工的计件费率博弈 | `DEB-luddism-economic-vs-political`, `CLM-horn-2006-ch7-1806-paris-exposition-540-to-1422-exhibitors-4300-products-luxury-shift-and-continental-system` |
 | `THE-task-displacement-and-reinstatement` | `harvey-formal-to-real-subjection-and-craft-monopoly` | 1831–1867 形式从属向实质从属过渡中的工匠技能保卫战 | 里昂织工主与同伴保卫最低费率表（tarif），体现了哈维所析从形式从属向实质从属过渡时工匠抵御技能去垄断化的集体抗争 | `DEB-luddism-economic-vs-political`, `CLM-harvey-1982-ch4-against-marx-tech-determinism-value-vs-physical-productivity-and-non-monopolizable-substitutable-skill` |
+| `EVT-1842-plug-plot-general-strike` | `hobsbawm-past-as-mask-for-innovation-and-zapata-40yr-restoration-to-revolution` | 1831–1910 霍布斯鲍姆论“作为创新面具的过去”与萨帕塔莫雷洛斯农民“拨回40年前时钟”转化为社会革命的三大机制 | Hobsbawm指出加速变迁下“回祖先道路”实为创新面具，并以萨帕塔农民企图恢复40年前（1870年代）旧秩序却因痛恨的新事物非“肉中子弹”而转化为社会革命，阐明里昂丝工与早期工业抗争的激进化逻辑 | `DEB-luddite-ideology-and-rhetoric`, `CLM-hobsbawm-1997-ch2-past-as-mask-for-innovation-amish-bulgarian-peasants-1150-1850-and-zapata-morelos-40yr-restoration-revolution` |
+| `CON-chartist-radicalism` | `tilly-1871-paris-commune-90000-guards-vs-disraeli-1832-reform-causing-35yr-chartism` | 1831–1872 蒂利对比法国1831—1871年武装公社传统（9万国民自卫军）与迪斯雷利论1832年改革法引发35年英国宪章运动 | Tilly对比1871年《利兹水星报》对巴黎公社征富济贫的恐慌与迪斯雷利1872年曼彻斯特演说（指1832年改革法废除劳工古老市镇选举权引发35年宪章运动），揭示英法劳工政治轨迹分野 | `DEB-chartism-property-socialism-and-suffrage`, `CLM-tilly-2004-ch1-1871-leeds-mercury-paris-commune-90000-guards-vs-disraeli-1872-manchester-speech-on-1832-reform-causing-35yr-chartism` |
 
 ### 2.3 学术争鸣光谱（Academic / Historiographical Spectrum）
 
