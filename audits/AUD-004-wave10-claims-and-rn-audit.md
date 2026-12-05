@@ -27,7 +27,7 @@
 
 `ch05`：1801 年普查“it had tripled to 84,025, with another 4,000 in the suburbs”。84,025 是城镇数，近郊约 4,000 是加项，两者相加才约 8.8 万。1811 年前的“再增近 2 万”与“nearly 20,000”一致，不要改。
 
-[historiography/claims/CLM-bohstedt-1983-community-politics-vs-moral-economy.md:43](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-bohstedt-1983-community-politics-vs-moral-economy.md:43>)
+[historiography/claims/CLM-bohstedt-1983-community-politics-vs-moral-economy.md:43](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-bohstedt-1983-community-politics-vs-moral-economy.md:43>)
 
 **Target**
 
@@ -45,7 +45,7 @@
 
 中译第 7 章：到 1926 年，福特已经雇用一万名黑人工人，占底特律黑人产业劳动力的 90% 以上。斜线把 90% 读成这一万人在福特内部的份额。
 
-[reading-notes/RN-edwards-1979-contested-terrain.md:68](<C:/Users/lsaax/.t3/projects/luddite/reading-notes/RN-edwards-1979-contested-terrain.md:68>)
+[reading-notes/RN-edwards-1979-contested-terrain.md:68](<C:/Users/lsaax/workspace/luddite/reading-notes/RN-edwards-1979-contested-terrain.md:68>)
 
 **Target**
 
@@ -63,7 +63,7 @@
 
 注 2（Aaron Smith, Pew 2016）：2016 年 8% 的美国成年人；Kidscount 普查成年人口 249,747,123，约 2.5 亿的 8% 为 2,000 万；误差 2.4 个百分点，保守下界 5.6% 约 1,400 万。在线任务单独约 5%，网约车约 2%。这 8% 还包含购物配送、清洁洗衣和其他任务。引言 `#L110-L127` 只写“roughly 20 million U.S. adults”。结语另写“8 percent of U.S. working-age adults”以及“12 out of every 100 working-age Americans”，与注 2 的分母和百分比都不一致。幽灵工作卡只写“约 2,000 万美国成年人”，没有这句括号，不要改。
 
-[reading-notes/RN-gray-suri-2019-ghost-work.md:64](<C:/Users/lsaax/.t3/projects/luddite/reading-notes/RN-gray-suri-2019-ghost-work.md:64>)
+[reading-notes/RN-gray-suri-2019-ghost-work.md:64](<C:/Users/lsaax/workspace/luddite/reading-notes/RN-gray-suri-2019-ghost-work.md:64>)
 
 **Target**
 
@@ -81,7 +81,7 @@
 
 表 24 是彼得堡金属业全行业：会员 8,718，工人 67,240，合计 13%。50 人及以下入会率 15%，只占会员 3%、只占工人 3%。51–200 人为 21%，201–500 人为 22%，501–1,000 人为 15%（占会员 19%）。千人以上厂入会率 10%，会员 4,159，占会员 48%，工人占 62%。中厂合计约三分之一会员。表 25 注写明莫斯科只调查 4,725 名会员中的 1,703 人，分布在已有会员的 42 家厂、共 8,650 名工人，全市金属工约 33,000；比率只相对这些已有会员的企业。11–50 人厂 44%（20 厂、635 名工人、282 名会员），101–200 人厂 32%，501–3,000 人厂 10%（3 厂、4,030 名工人、412 名会员）。后一档含 501–999，不是千人巨厂。
 
-[reading-notes/RN-bonnell-1983-roots-of-rebellion.md:105](<C:/Users/lsaax/.t3/projects/luddite/reading-notes/RN-bonnell-1983-roots-of-rebellion.md:105>)
+[reading-notes/RN-bonnell-1983-roots-of-rebellion.md:105](<C:/Users/lsaax/workspace/luddite/reading-notes/RN-bonnell-1983-roots-of-rebellion.md:105>)
 
 **Target**
 
@@ -95,7 +95,7 @@
 在彼得堡金属业（Table 24，全行业口径：会员 8,718 / 工人 67,240 = 13%），50 人以下小厂入会率 15%，但只占会员 3%、只占工人 3%；51–200 人厂 21%、201–500 人厂 22%（中厂合计约三分之一会员）；501–1,000 人厂入会率 15%、占会员 19%；千人以上厂入会率 10%，却占会员 4,159/8,718 ≈ 48%、占工人 62%。莫斯科金属业的 44% 与 10% 不是同一口径（Table 25 注）：1906 年 12 月调查 4,725 名会员中的 1,703 人，分布在已有会员的 42 家厂、共 8,650 名工人（全市金属工约 33,000）。比率只相对这些已有会员的企业，不是全行业。11–50 人厂 44%（20 厂、635 名工人、282 名会员），101–200 人厂 32%，501–3,000 人厂 10%（3 厂、4,030 名工人、412 名会员；该档含 501–999，不是千人巨厂）
 ```
 
-[historiography/claims/CLM-bonnell-1983-roots-artisan-factory-union-pioneers.md:40](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-bonnell-1983-roots-artisan-factory-union-pioneers.md:40>)
+[historiography/claims/CLM-bonnell-1983-roots-artisan-factory-union-pioneers.md:40](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-bonnell-1983-roots-artisan-factory-union-pioneers.md:40>)
 
 **Target**
 
@@ -113,7 +113,7 @@
 
 书页 395–396（PDF 418–419）：1913 年 6 月 1 日约 1,800 名会员，其中约 600 名是前工会会员。8 月下旬名义会员 5,600。若 6–8 月每月至少有 186 名前会员重新入会，名册上约有 1,158 人，约 21%。再假设他们的到会比例与全体同为五分之二，会场内约 463 人，而且“可能更高”。孟什维克整张名单得 100–150 票。博内尔写的是在场的前工会会员中“perhaps as many as three out of four”。注 14：《新工人报》称董事选票并未实点，具体数字或属任意，同时承认布尔什维克居多数；《列宁格勒工人史》记孟什维克名单 200 票。阅读笔记和工匠卡还保留“到场/当场”，放到 P1，不要用这一条去改它们。
 
-[historiography/claims/CLM-bonnell-1983-roots-autocracy-trade-unionism-to-radicalism.md:42](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-bonnell-1983-roots-autocracy-trade-unionism-to-radicalism.md:42>)
+[historiography/claims/CLM-bonnell-1983-roots-autocracy-trade-unionism-to-radicalism.md:42](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-bonnell-1983-roots-autocracy-trade-unionism-to-radicalism.md:42>)
 
 **Target**
 
@@ -133,7 +133,7 @@
 
 分母与 P0-05 相同。这两处保留了“到场/当场”，但把叠了两层的反事实（每月 186 人，再取五分之二）写成“至少约 463 人”，并丢掉注 14。100–150 票是整张孟什维克名单。若有新会员也投了这张名单，在场老会员里投布尔什维克的比例还会更高，所以“多达约 3/4”是相对 100–150 的下限一侧，不是点清的份额。
 
-[reading-notes/RN-bonnell-1983-roots-of-rebellion.md:122](<C:/Users/lsaax/.t3/projects/luddite/reading-notes/RN-bonnell-1983-roots-of-rebellion.md:122>)
+[reading-notes/RN-bonnell-1983-roots-of-rebellion.md:122](<C:/Users/lsaax/workspace/luddite/reading-notes/RN-bonnell-1983-roots-of-rebellion.md:122>)
 
 **Target**
 
@@ -147,7 +147,7 @@
 若 1913 年 6–8 月每月至少有 186 名前会员回流，则名册上约 1,158 人（约占当时 5,600 名名义会员的 21%）；再假设到会比例与全体同为五分之二，会场内约 463 名前会员（原文写“可能更高”，不是清点人数）。孟什维克整张名单仅得 100–150 票。据此，**在场的前工会会员中或许多达约 3/4 投了布尔什维克**（不是全体回归者；若有新会员也投孟什维克，老会员份额还会更高。注 14：《新工人报》称董事选票并未实点、具体数字或属任意；《列宁格勒工人史》记 200 票）
 ```
 
-[historiography/claims/CLM-bonnell-1983-roots-artisan-factory-union-pioneers.md:43](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-bonnell-1983-roots-artisan-factory-union-pioneers.md:43>)
+[historiography/claims/CLM-bonnell-1983-roots-artisan-factory-union-pioneers.md:43](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-bonnell-1983-roots-artisan-factory-union-pioneers.md:43>)
 
 **Target**
 
@@ -165,7 +165,7 @@
 
 1867 年：每周 11 班 × 每班 3 炉 × 每炉 450 磅 = 14,850 磅。约 35 年后：11 × 5 × 550 = 30,250 磅。30,250/14,850 − 1 = 103.7%，原文括注 “a 104 percent improvement”。复合年率 (30,250/14,850)^(1/35) − 1 = 2.05%。线性摊分 103.7/35 = 2.96%。下一段才写 “more than three percent annually”。两个数字都在蒙哥马利正文里，知识库没有另造一个 3%；缺陷是把它们收成一次测量。104% 不要改。抽印里的 “remarkable 1994 survey” 是 1904 年调查的排印错误，笔记已写 1904，不要改回 1994。
 
-[reading-notes/RN-montgomery-1979-workers-control-in-america.md:56](<C:/Users/lsaax/.t3/projects/luddite/reading-notes/RN-montgomery-1979-workers-control-in-america.md:56>)
+[reading-notes/RN-montgomery-1979-workers-control-in-america.md:56](<C:/Users/lsaax/workspace/luddite/reading-notes/RN-montgomery-1979-workers-control-in-america.md:56>)
 
 **Target**
 
@@ -179,7 +179,7 @@
 **证明限产定额并未阻断技术进步（11 班 × 3 炉 × 450 磅 = 每周 14,850 磅，35 年后 11 × 5 × 550 = 30,250 磅，累计约 104%。35 年复合年率约 2.05%，线性摊分约 2.96%。蒙哥马利把 “a 104 percent improvement” 与 “more than three percent annually” 写在相邻句里，二者不能同时是这组炉次的实测年率）**
 ```
 
-[historiography/claims/CLM-montgomery-1979-workers-control-and-stint-ethic.md:38](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-montgomery-1979-workers-control-and-stint-ethic.md:38>)
+[historiography/claims/CLM-montgomery-1979-workers-control-and-stint-ethic.md:38](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-montgomery-1979-workers-control-and-stint-ethic.md:38>)
 
 **Target**
 
@@ -197,7 +197,7 @@
 
 `§238`（EPUB 印成 338）：若全部工序都付给日薪 6 先令的漂洗工，工时相同也要付 46.14 便士，约 3 先令 10 便士，“three times and three quarters as much”。46.14/12.8732 = 3.58，不是 3.75。3.75 保留为他的措辞。同卡证据条和阅读笔记已经分开这两层。词条 `glossary/CONCEPT_GENEALOGY_INDEX.md` 第 103 行和 `SCH-babbage-charles` 第 19、22 行仍把 3.75 写成原典锚点；两处不在这 14 篇笔记和 28 张卡里，本报告不给替换块。
 
-[historiography/claims/CLM-babbage-1832-babbage-principle-skill-cheapening.md:51](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-babbage-1832-babbage-principle-skill-cheapening.md:51>)
+[historiography/claims/CLM-babbage-1832-babbage-principle-skill-cheapening.md:51](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-babbage-1832-babbage-principle-skill-cheapening.md:51>)
 
 **Target**
 
@@ -217,7 +217,7 @@
 
 `§412`：“the two thousand persons thrown out of work are not exactly of the same class”。手织需要体力；看管动力织机的是妇女以及 15–17 岁的男女青年。原文没有说这 2,000 人全是男子。减少 2,000 这个数保留。
 
-[historiography/claims/CLM-babbage-1832-machinery-discipline-and-combinations.md:47](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-babbage-1832-machinery-discipline-and-combinations.md:47>)
+[historiography/claims/CLM-babbage-1832-machinery-discipline-and-combinations.md:47](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-babbage-1832-machinery-discipline-and-combinations.md:47>)
 
 **Target**
 
@@ -235,7 +235,7 @@
 
 表头是 Others。死者是雇主 William Horsfall，以及 1814 年 Basford 被误击的针织工邻居 William Kilby。原文称 Kilby 为 “innocent bystander”，并写明他本人是 framework-knitter。46 = 35 名处决 + 11 名袭击中被击毙，这组人数不改。两处括号里已经点出他是针织工，要收的是前面的三项斜线。
 
-[reading-notes/RN-bailey-1998-luddite-rebellion.md:70](<C:/Users/lsaax/.t3/projects/luddite/reading-notes/RN-bailey-1998-luddite-rebellion.md:70>)
+[reading-notes/RN-bailey-1998-luddite-rebellion.md:70](<C:/Users/lsaax/workspace/luddite/reading-notes/RN-bailey-1998-luddite-rebellion.md:70>)
 
 **Target**
 
@@ -249,7 +249,7 @@
 对方仅死 **2 人**（表头为 Others：雇主 William Horsfall，以及 1814 年 Basford 被误击的针织工邻居 William Kilby；Kilby 不是当局或雇主
 ```
 
-[historiography/claims/CLM-bailey-1998-regional-luddism-repression-and-legacy.md:46](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-bailey-1998-regional-luddism-repression-and-legacy.md:46>)
+[historiography/claims/CLM-bailey-1998-regional-luddism-repression-and-legacy.md:46](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-bailey-1998-regional-luddism-repression-and-legacy.md:46>)
 
 **Target**
 
@@ -267,7 +267,7 @@
 
 `ch05`：实验对象是 MTurk 工人。前一周做 11–30 小时 ghost work 的人愿以每小时 0.98 美元换时间自主；前一周做 30 小时以上 MTurk work 的人把灵活度估在每小时 2.37 美元。两个美元数都对，原文对两个小时档用了不同标签。
 
-[reading-notes/RN-gray-suri-2019-ghost-work.md:88](<C:/Users/lsaax/.t3/projects/luddite/reading-notes/RN-gray-suri-2019-ghost-work.md:88>)
+[reading-notes/RN-gray-suri-2019-ghost-work.md:88](<C:/Users/lsaax/workspace/luddite/reading-notes/RN-gray-suri-2019-ghost-work.md:88>)
 
 **Target**
 
@@ -281,7 +281,7 @@
 前一周做 11–30 小时 ghost work 者愿放弃 **$0.98/小时**换取时间自主，前一周做 **>30 小时** MTurk work 者对灵活度的估价是 **$2.37/小时**（实验对象都是 MTurk 工人；两个小时档的工种标签原文并不相同）
 ```
 
-[historiography/claims/CLM-gray-suri-2019-algorithmic-cruelty-and-worker-networks.md:34](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-gray-suri-2019-algorithmic-cruelty-and-worker-networks.md:34>)
+[historiography/claims/CLM-gray-suri-2019-algorithmic-cruelty-and-worker-networks.md:34](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-gray-suri-2019-algorithmic-cruelty-and-worker-networks.md:34>)
 
 **Target**
 

@@ -19,7 +19,7 @@
 
 欧盟官方条文库内档案（2024/2831，第 11(2)、(3)、(5) 条，L257–260）规定，兼具《条例 (EU) 2019/1150》所定义经营用户身份的人不适用第 11 条。收到复核请求起算的答复期限与作出侵权决定起算的纠正期限各为两周。
 
-[cards/policies/POL-2024-eu-platform-work-directive.md:28](<C:/Users/lsaax/.t3/projects/luddite/cards/policies/POL-2024-eu-platform-work-directive.md:28>)
+[cards/policies/POL-2024-eu-platform-work-directive.md:28](<C:/Users/lsaax/workspace/luddite/cards/policies/POL-2024-eu-platform-work-directive.md:28>)
 
 **Target**
 
@@ -33,7 +33,7 @@
 第 7–10 条覆盖各类平台劳动者，第 11 条排除兼具《条例 (EU) 2019/1150》所定义经营用户身份的人
 ```
 
-[cards/policies/POL-2024-eu-platform-work-directive.md:27](<C:/Users/lsaax/.t3/projects/luddite/cards/policies/POL-2024-eu-platform-work-directive.md:27>)
+[cards/policies/POL-2024-eu-platform-work-directive.md:27](<C:/Users/lsaax/workspace/luddite/cards/policies/POL-2024-eu-platform-work-directive.md:27>)
 
 **Target**
 
@@ -47,7 +47,7 @@
 第 11 条规定指定联系人及特定决定的书面理由，复核答复最迟在收到请求后两周内作出，侵权决定最迟自作出起两周内纠正，无法纠正时须提供适足赔偿
 ```
 
-[cards/policies/POL-2024-eu-platform-work-directive.md:59](<C:/Users/lsaax/.t3/projects/luddite/cards/policies/POL-2024-eu-platform-work-directive.md:59>)
+[cards/policies/POL-2024-eu-platform-work-directive.md:59](<C:/Users/lsaax/workspace/luddite/cards/policies/POL-2024-eu-platform-work-directive.md:59>)
 
 **Target**
 
@@ -65,7 +65,7 @@
 
 Scott 中译本 ch41 L8–12 区分区域记录、邻村口述与塞达卡村内未获证实的事件。L12 明言无人忆及村内发生过此类事件，并保留受访者避谈的可能。西里西亚卡的比较边也继承了这一地理混淆。
 
-[cards/cases/CAS-1970s-sedaka-combine-harvester-sabotage.md:19](<C:/Users/lsaax/.t3/projects/luddite/cards/cases/CAS-1970s-sedaka-combine-harvester-sabotage.md:19>)
+[cards/cases/CAS-1970s-sedaka-combine-harvester-sabotage.md:19](<C:/Users/lsaax/workspace/luddite/cards/cases/CAS-1970s-sedaka-combine-harvester-sabotage.md:19>)
 
 **Target**
 
@@ -79,7 +79,7 @@ Scott 中译本 ch41 L8–12 区分区域记录、邻村口述与塞达卡村内
 穆达稻区有夜间隐蔽毁机的记录，塞达卡村民讲述邻村事例，村内发生地点未获证实。
 ```
 
-[cards/cases/CAS-1970s-sedaka-combine-harvester-sabotage.md:25](<C:/Users/lsaax/.t3/projects/luddite/cards/cases/CAS-1970s-sedaka-combine-harvester-sabotage.md:25>)
+[cards/cases/CAS-1970s-sedaka-combine-harvester-sabotage.md:25](<C:/Users/lsaax/workspace/luddite/cards/cases/CAS-1970s-sedaka-combine-harvester-sabotage.md:25>)
 
 **Target**
 
@@ -93,7 +93,7 @@ Scott 中译本 ch41 L8–12 区分区域记录、邻村口述与塞达卡村内
 - **穆达稻区的隐蔽破坏记录**（塞达卡村内尚无事例得到证实）：
 ```
 
-[cards/cases/CAS-1844-silesian-weavers-uprising.md:37](<C:/Users/lsaax/.t3/projects/luddite/cards/cases/CAS-1844-silesian-weavers-uprising.md:37>)
+[cards/cases/CAS-1844-silesian-weavers-uprising.md:37](<C:/Users/lsaax/workspace/luddite/cards/cases/CAS-1844-silesian-weavers-uprising.md:37>)
 
 **Target**
 
@@ -111,7 +111,7 @@ Scott 中译本 ch41 L8–12 区分区域记录、邻村口述与塞达卡村内
 
 TIME 库内档案 L29–39 区分三名提供工资口径的雇员与四名谈工作创伤的受访者。其低位职级为月基本工资加奖金、达标佣金，时薪按九小时班折算。150–250 与 70 段是相互冲突的班次产量要求。Foxglove 的 184/185 与峰会逾 150 人仍各按原页保留。
 
-[cards/cases/CAS-2022-2024-nairobi-ai-data-labor-and-moderation.md:24](<C:/Users/lsaax/.t3/projects/luddite/cards/cases/CAS-2022-2024-nairobi-ai-data-labor-and-moderation.md:24>)
+[cards/cases/CAS-2022-2024-nairobi-ai-data-labor-and-moderation.md:24](<C:/Users/lsaax/workspace/luddite/cards/cases/CAS-2022-2024-nairobi-ai-data-labor-and-moderation.md:24>)
 
 **Target**
 
@@ -125,7 +125,7 @@ TIME 库内档案 L29–39 区分三名提供工资口径的雇员与四名谈�
 TIME 按工资单及三名雇员对工资的陈述估算，税后实得约每小时 1.32–2 美元
 ```
 
-[cards/cases/CAS-2022-2024-nairobi-ai-data-labor-and-moderation.md:32](<C:/Users/lsaax/.t3/projects/luddite/cards/cases/CAS-2022-2024-nairobi-ai-data-labor-and-moderation.md:32>)
+[cards/cases/CAS-2022-2024-nairobi-ai-data-labor-and-moderation.md:32](<C:/Users/lsaax/workspace/luddite/cards/cases/CAS-2022-2024-nairobi-ai-data-labor-and-moderation.md:32>)
 
 **Target**
 
@@ -143,7 +143,7 @@ TIME 按工资单及三名雇员对工资的陈述估算，税后实得约每小
 
 Horn ch06 L1330–1353 将维埃纳冲突置于 1819 年 2 月，却印作 February 29, 1819。1819 年为公历平年。保留月份，待以 Horn 所引 Manuel 或地方原始档案核日。Vienne 在法国伊泽尔省。
 
-[reading-notes/RN-horn-2006-path-not-taken.md:71](<C:/Users/lsaax/.t3/projects/luddite/reading-notes/RN-horn-2006-path-not-taken.md:71>)
+[reading-notes/RN-horn-2006-path-not-taken.md:71](<C:/Users/lsaax/workspace/luddite/reading-notes/RN-horn-2006-path-not-taken.md:71>)
 
 **Target**
 
@@ -157,7 +157,7 @@ Horn ch06 L1330–1353 将维埃纳冲突置于 1819 年 2 月，却印作 Febru
 维埃纳（Vienne，1819 年 2 月；Horn 印作 2 月 29 日，确日待核）
 ```
 
-[historiography/claims/CLM-horn-2006-threat-from-below-and-machine-breaking-1789.md:37](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-horn-2006-threat-from-below-and-machine-breaking-1789.md:37>)
+[historiography/claims/CLM-horn-2006-threat-from-below-and-machine-breaking-1789.md:37](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-horn-2006-threat-from-below-and-machine-breaking-1789.md:37>)
 
 **Target**
 
@@ -171,7 +171,7 @@ Horn ch06 L1330–1353 将维埃纳冲突置于 1819 年 2 月，却印作 Febru
 法国南方（维埃纳、洛代夫，1819–1821）
 ```
 
-[historiography/claims/CLM-horn-2006-threat-from-below-and-machine-breaking-1789.md:37](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-horn-2006-threat-from-below-and-machine-breaking-1789.md:37>)
+[historiography/claims/CLM-horn-2006-threat-from-below-and-machine-breaking-1789.md:37](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-horn-2006-threat-from-below-and-machine-breaking-1789.md:37>)
 
 **Target**
 
@@ -191,7 +191,7 @@ Horn ch06 L1330–1353 将维埃纳冲突置于 1819 年 2 月，却印作 Febru
 
 Delfanti ch08 L460–487，PDF p. 107，引述 NELP 2020 报告称加州部分仓库年更替率可高达 200%，用平均在岗 1,000 人每年更替 2,000 人说明，并列一处仓库管理者自报低于 1% 和疫情初六个月相对同行的另一项估算。ch07 L623–633 仍未给 TOT 分钟阈值。
 
-[historiography/claims/CLM-delfanti-2021-churn-regime-and-warehouse-worker-struggles.md:32](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-delfanti-2021-churn-regime-and-warehouse-worker-struggles.md:32>)
+[historiography/claims/CLM-delfanti-2021-churn-regime-and-warehouse-worker-struggles.md:32](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-delfanti-2021-churn-regime-and-warehouse-worker-struggles.md:32>)
 
 **Target**
 
@@ -205,7 +205,7 @@ Delfanti ch08 L460–487，PDF p. 107，引述 NELP 2020 报告称加州部分�
 **本条所引章节没有给出 MXP5 年更替率。第 4 章 ch08#L467-L478 转引 NELP，称加州部分设施年更替率可高达 200%，按每年更替人数与平均在岗人数比较**
 ```
 
-[historiography/claims/CLM-delfanti-2021-churn-regime-and-warehouse-worker-struggles.md:67](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-delfanti-2021-churn-regime-and-warehouse-worker-struggles.md:67>)
+[historiography/claims/CLM-delfanti-2021-churn-regime-and-warehouse-worker-struggles.md:67](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-delfanti-2021-churn-regime-and-warehouse-worker-struggles.md:67>)
 
 **Target**
 
@@ -219,7 +219,7 @@ Delfanti ch08 L460–487，PDF p. 107，引述 NELP 2020 报告称加州部分�
 **高流动的统计边界**：第 4 章转引的 200% 是加州部分设施年度更替估计，含辞职、裁退及合同不续约，不能外推到 MXP5 或亚马逊全球。本卡所引第 1、6 章对 MXP5 主要用叙述性表述（by design、planned employee obsolescence、ever-faster cycles）
 ```
 
-[reading-notes/RN-delfanti-2021-the-warehouse.md:146](<C:/Users/lsaax/.t3/projects/luddite/reading-notes/RN-delfanti-2021-the-warehouse.md:146>)
+[reading-notes/RN-delfanti-2021-the-warehouse.md:146](<C:/Users/lsaax/workspace/luddite/reading-notes/RN-delfanti-2021-the-warehouse.md:146>)
 
 **Target**
 
@@ -237,7 +237,7 @@ Delfanti ch08 L460–487，PDF p. 107，引述 NELP 2020 报告称加州部分�
 
 Scott ch41 L25 区分六户宣布安排外村劳力、三户撤回及其余三户继续安排，只具体指出哈吉·沙利姆经穆达农业发展局引入一队泰国工人。L25 的时距是两个多星期。
 
-[cards/cases/CAS-1970s-sedaka-combine-harvester-sabotage.md:26](<C:/Users/lsaax/.t3/projects/luddite/cards/cases/CAS-1970s-sedaka-combine-harvester-sabotage.md:26>)
+[cards/cases/CAS-1970s-sedaka-combine-harvester-sabotage.md:26](<C:/Users/lsaax/workspace/luddite/cards/cases/CAS-1970s-sedaka-combine-harvester-sabotage.md:26>)
 
 **Target**
 
@@ -251,7 +251,7 @@ Scott ch41 L25 区分六户宣布安排外村劳力、三户撤回及其余三�
 两个多星期后，6 名大农场主宣布安排外村工人，抵制随之瓦解。3 户取消安排，其余 3 户照办，其中哈吉·沙利姆经穆达农业发展局引入一队泰国工人（`ch41#L13-L25`）。
 ```
 
-[cards/cases/CAS-1970s-sedaka-combine-harvester-sabotage.md:41](<C:/Users/lsaax/.t3/projects/luddite/cards/cases/CAS-1970s-sedaka-combine-harvester-sabotage.md:41>)
+[cards/cases/CAS-1970s-sedaka-combine-harvester-sabotage.md:41](<C:/Users/lsaax/workspace/luddite/cards/cases/CAS-1970s-sedaka-combine-harvester-sabotage.md:41>)
 
 **Target**
 
@@ -265,7 +265,7 @@ Scott ch41 L25 区分六户宣布安排外村劳力、三户撤回及其余三�
 据斯科特记录，1977 年塞达卡妇女插秧抵制在两个多星期后瓦解。
 ```
 
-[cards/cases/CAS-1970s-sedaka-combine-harvester-sabotage.md:56](<C:/Users/lsaax/.t3/projects/luddite/cards/cases/CAS-1970s-sedaka-combine-harvester-sabotage.md:56>)
+[cards/cases/CAS-1970s-sedaka-combine-harvester-sabotage.md:56](<C:/Users/lsaax/workspace/luddite/cards/cases/CAS-1970s-sedaka-combine-harvester-sabotage.md:56>)
 
 **Target**
 
@@ -283,7 +283,7 @@ Scott ch41 L25 区分六户宣布安排外村劳力、三户撤回及其余三�
 
 Horn ch06 L828–837 将 182 人限定为 1789 年夏因毁机被捕的样本，以 “suggest” 将职业构成连接到革命动员。
 
-[historiography/claims/CLM-horn-2006-threat-from-below-and-machine-breaking-1789.md:33](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-horn-2006-threat-from-below-and-machine-breaking-1789.md:33>)
+[historiography/claims/CLM-horn-2006-threat-from-below-and-machine-breaking-1789.md:33](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-horn-2006-threat-from-below-and-machine-breaking-1789.md:33>)
 
 **Target**
 
@@ -297,7 +297,7 @@ Horn ch06 L828–837 将 182 人限定为 1789 年夏因毁机被捕的样本，
 霍恩据此推测毁机是当地革命动员的一部分
 ```
 
-[reading-notes/RN-horn-2006-path-not-taken.md:69](<C:/Users/lsaax/.t3/projects/luddite/reading-notes/RN-horn-2006-path-not-taken.md:69>)
+[reading-notes/RN-horn-2006-path-not-taken.md:69](<C:/Users/lsaax/workspace/luddite/reading-notes/RN-horn-2006-path-not-taken.md:69>)
 
 **Target**
 
@@ -315,7 +315,7 @@ Horn ch06 L828–837 将 182 人限定为 1789 年夏因毁机被捕的样本，
 
 巴贝奇第 19 章 §236，ch04 L461–482，7.6892 位于各工序计时的合计行。§238 的 3.75 措辞与 46.14 ÷ 12.8732 ≈ 3.58 已分别列出。
 
-[cards/theories/THE-babbage-principle.md:25](<C:/Users/lsaax/.t3/projects/luddite/cards/theories/THE-babbage-principle.md:25>)
+[cards/theories/THE-babbage-principle.md:25](<C:/Users/lsaax/workspace/luddite/cards/theories/THE-babbage-principle.md:25>)
 
 **Target**
 
@@ -329,7 +329,7 @@ Horn ch06 L828–837 将 182 人限定为 1789 年夏因毁机被捕的样本，
 每磅 5,546 枚别针的工序由 4 男、4 女、2 童分担，各工序工时合计 7.6892 小时
 ```
 
-[cards/theories/THE-babbage-principle.md:56](<C:/Users/lsaax/.t3/projects/luddite/cards/theories/THE-babbage-principle.md:56>)
+[cards/theories/THE-babbage-principle.md:56](<C:/Users/lsaax/workspace/luddite/cards/theories/THE-babbage-principle.md:56>)
 
 **Target**
 
@@ -347,7 +347,7 @@ Horn ch06 L828–837 将 182 人限定为 1789 年夏因毁机被捕的样本，
 
 《Robots and Jobs》本地 ch00 L145–160、ch01 L169–172 使用每千名劳动者为暴露单位。2024 年 AI 宏观档案 L29–39 的 4.6% 是按工资账单加权的美国劳动任务份额。
 
-[cards/theories/THE-task-displacement-and-reinstatement.md:26](<C:/Users/lsaax/.t3/projects/luddite/cards/theories/THE-task-displacement-and-reinstatement.md:26>)
+[cards/theories/THE-task-displacement-and-reinstatement.md:26](<C:/Users/lsaax/workspace/luddite/cards/theories/THE-task-displacement-and-reinstatement.md:26>)
 
 **Target**
 
@@ -361,7 +361,7 @@ Horn ch06 L828–837 将 182 人限定为 1789 年夏因毁机被捕的样本，
 每千名劳动者增加 1 台工业机器人
 ```
 
-[cards/theories/THE-task-displacement-and-reinstatement.md:55](<C:/Users/lsaax/.t3/projects/luddite/cards/theories/THE-task-displacement-and-reinstatement.md:55>)
+[cards/theories/THE-task-displacement-and-reinstatement.md:55](<C:/Users/lsaax/workspace/luddite/cards/theories/THE-task-displacement-and-reinstatement.md:55>)
 
 **Target**
 
@@ -375,7 +375,7 @@ Horn ch06 L828–837 将 182 人限定为 1789 年夏因毁机被捕的样本，
 局部：每千名劳动者 +1 台工业机器人
 ```
 
-[cards/theories/THE-task-displacement-and-reinstatement.md:28](<C:/Users/lsaax/.t3/projects/luddite/cards/theories/THE-task-displacement-and-reinstatement.md:28>)
+[cards/theories/THE-task-displacement-and-reinstatement.md:28](<C:/Users/lsaax/workspace/luddite/cards/theories/THE-task-displacement-and-reinstatement.md:28>)
 
 **Target**
 
@@ -393,7 +393,7 @@ Horn ch06 L828–837 将 182 人限定为 1789 年夏因毁机被捕的样本，
 
 第 10(3) 条（官方文本库内档案 L250）以识别出工作场所歧视的高风险或发现个别决定已侵害权利为前提，要求采取必要措施，并在适当时修改或停用。第 13(3) 条 L283 将专业协助费用限于合比例支出。
 
-[cards/policies/POL-2024-eu-platform-work-directive.md:27](<C:/Users/lsaax/.t3/projects/luddite/cards/policies/POL-2024-eu-platform-work-directive.md:27>)
+[cards/policies/POL-2024-eu-platform-work-directive.md:27](<C:/Users/lsaax/workspace/luddite/cards/policies/POL-2024-eu-platform-work-directive.md:27>)
 
 **Target**
 
@@ -407,7 +407,7 @@ Horn ch06 L828–837 将 182 人限定为 1789 年夏因毁机被捕的样本，
 发现工作场所歧视的高风险或个别决定侵害权利时，平台须采取必要措施，适当时修改或停用系统
 ```
 
-[cards/policies/POL-2024-eu-platform-work-directive.md:60](<C:/Users/lsaax/.t3/projects/luddite/cards/policies/POL-2024-eu-platform-work-directive.md:60>)
+[cards/policies/POL-2024-eu-platform-work-directive.md:60](<C:/Users/lsaax/workspace/luddite/cards/policies/POL-2024-eu-platform-work-directive.md:60>)
 
 **Target**
 
@@ -425,7 +425,7 @@ Horn ch06 L828–837 将 182 人限定为 1789 年夏因毁机被捕的样本，
 
 马克思档案导读 L18 把事件定为 1844-06-04 至 06-06。8 月 10 日为论战文章第二期刊出日期（档案 L7–8），可在话语史中保留。
 
-[cards/cases/CAS-1844-silesian-weavers-uprising.md:10](<C:/Users/lsaax/.t3/projects/luddite/cards/cases/CAS-1844-silesian-weavers-uprising.md:10>)
+[cards/cases/CAS-1844-silesian-weavers-uprising.md:10](<C:/Users/lsaax/workspace/luddite/cards/cases/CAS-1844-silesian-weavers-uprising.md:10>)
 
 **Target**
 
@@ -445,7 +445,7 @@ end_ns: "1844-06-06"
 
 Horn ch11 L98–109 先写三名工人共同开发降低袜品成本的工艺，1828 年展出，翌年获专利。1834 年 Delarothière 才推出改良的自动化 Brunel 圆机。ch11 L140–144 的三分之一指全国生产份额。
 
-[historiography/claims/CLM-horn-2006-chaptal-institutions-and-troyes-niche-path.md:32](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-horn-2006-chaptal-institutions-and-troyes-niche-path.md:32>)
+[historiography/claims/CLM-horn-2006-chaptal-institutions-and-troyes-niche-path.md:32](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-horn-2006-chaptal-institutions-and-troyes-niche-path.md:32>)
 
 **Target**
 
@@ -459,7 +459,7 @@ Horn ch11 L98–109 先写三名工人共同开发降低袜品成本的工艺，
 夜校出身的工人技师 Joseph-August Delarothière（与两名工人合作的低成本制袜工艺于 1828 年展出、1829 年获专利，1834 年另改良 Brunel 圆机）
 ```
 
-[reading-notes/RN-horn-2006-path-not-taken.md:72](<C:/Users/lsaax/.t3/projects/luddite/reading-notes/RN-horn-2006-path-not-taken.md:72>)
+[reading-notes/RN-horn-2006-path-not-taken.md:72](<C:/Users/lsaax/workspace/luddite/reading-notes/RN-horn-2006-path-not-taken.md:72>)
 
 **Target**
 
@@ -477,7 +477,7 @@ Horn ch11 L98–109 先写三名工人共同开发降低袜品成本的工艺，
 
 欧盟官方条文库内档案 L181–195 的第 7(1) 条按类别禁止处理或收集等行为，第 7(2) 条从招聘或遴选程序开始适用。第 9(1)(b)(iii) 条 L214–221 要求披露主要参数和相对重要性。
 
-[cards/policies/POL-2024-eu-platform-work-directive.md:55](<C:/Users/lsaax/.t3/projects/luddite/cards/policies/POL-2024-eu-platform-work-directive.md:55>)
+[cards/policies/POL-2024-eu-platform-work-directive.md:55](<C:/Users/lsaax/workspace/luddite/cards/policies/POL-2024-eu-platform-work-directive.md:55>)
 
 **Target**
 
@@ -491,7 +491,7 @@ Horn ch11 L98–109 先写三名工人共同开发降低袜品成本的工艺，
 | 数据处理限制 | 第 7 条 | 六项数据禁区，自招聘或遴选程序开始适用 |
 ```
 
-[cards/policies/POL-2024-eu-platform-work-directive.md:26](<C:/Users/lsaax/.t3/projects/luddite/cards/policies/POL-2024-eu-platform-work-directive.md:26>)
+[cards/policies/POL-2024-eu-platform-work-directive.md:26](<C:/Users/lsaax/workspace/luddite/cards/policies/POL-2024-eu-platform-work-directive.md:26>)
 
 **Target**
 
@@ -505,7 +505,7 @@ Horn ch11 L98–109 先写三名工人共同开发降低袜品成本的工艺，
 第 9 条要求披露自动化决策系统考虑的数据类别、主要参数及参数的相对重要性
 ```
 
-[cards/policies/POL-2024-eu-platform-work-directive.md:57](<C:/Users/lsaax/.t3/projects/luddite/cards/policies/POL-2024-eu-platform-work-directive.md:57>)
+[cards/policies/POL-2024-eu-platform-work-directive.md:57](<C:/Users/lsaax/workspace/luddite/cards/policies/POL-2024-eu-platform-work-directive.md:57>)
 
 **Target**
 
@@ -523,7 +523,7 @@ Horn ch11 L98–109 先写三名工人共同开发降低袜品成本的工艺，
 
 Horn ch03 L109–127 报告法国人均增长与英法比较，并讨论起点与多重约束。ch11 L79–95 写到特鲁瓦在复辟后才得到系统制度支持。两段没有识别由沙普塔尔制度带来的全国人均增长净效应。
 
-[historiography/claims/CLM-horn-2006-chaptal-institutions-and-troyes-niche-path.md:25](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-horn-2006-chaptal-institutions-and-troyes-niche-path.md:25>)
+[historiography/claims/CLM-horn-2006-chaptal-institutions-and-troyes-niche-path.md:25](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-horn-2006-chaptal-institutions-and-troyes-niche-path.md:25>)
 
 **Target**
 
@@ -544,7 +544,7 @@ Horn ch03 L109–127 报告法国人均增长与英法比较，并讨论起点�
 
 Foxglove 库内档案 L21–23 明列 5 月 15 日发文报道两周前的峰会，6 月 6 日发文转述此前周五的裁定。9 月 20 日是按 9 月 23 日文章回推，相应来源为当事方组织报道。
 
-[cards/cases/CAS-2022-2024-nairobi-ai-data-labor-and-moderation.md:25](<C:/Users/lsaax/.t3/projects/luddite/cards/cases/CAS-2022-2024-nairobi-ai-data-labor-and-moderation.md:25>)
+[cards/cases/CAS-2022-2024-nairobi-ai-data-labor-and-moderation.md:25](<C:/Users/lsaax/workspace/luddite/cards/cases/CAS-2022-2024-nairobi-ai-data-labor-and-moderation.md:25>)
 
 **Target**
 
@@ -558,7 +558,7 @@ Foxglove 库内档案 L21–23 明列 5 月 15 日发文报道两周前的峰会
 2023-05-15 的日志报道，约两周前逾 150 名来自多平台的审核员开会，并决议组建非洲首个内容审核员工会
 ```
 
-[cards/cases/CAS-2022-2024-nairobi-ai-data-labor-and-moderation.md:25](<C:/Users/lsaax/.t3/projects/luddite/cards/cases/CAS-2022-2024-nairobi-ai-data-labor-and-moderation.md:25>)
+[cards/cases/CAS-2022-2024-nairobi-ai-data-labor-and-moderation.md:25](<C:/Users/lsaax/workspace/luddite/cards/cases/CAS-2022-2024-nairobi-ai-data-labor-and-moderation.md:25>)
 
 **Target**
 
@@ -576,7 +576,7 @@ Foxglove 于 2023-06-06 转述法官 Byram Ongaya 此前周五的中间裁定，
 
 ch06 引文起于 L937、止于 L942 的 were introduced。ch07 监控引文起于 L559，止于 L562。ch09 的 Workers 原在 L178 末。
 
-[reading-notes/RN-delfanti-2021-the-warehouse.md:61](<C:/Users/lsaax/.t3/projects/luddite/reading-notes/RN-delfanti-2021-the-warehouse.md:61>)
+[reading-notes/RN-delfanti-2021-the-warehouse.md:61](<C:/Users/lsaax/workspace/luddite/reading-notes/RN-delfanti-2021-the-warehouse.md:61>)
 
 **Target**
 
@@ -590,7 +590,7 @@ ch06 引文起于 L937、止于 L942 的 were introduced。ch07 监控引文起�
 > “Because Kiva robots are used to speed up work, workers find themselves trying to catch up with quotas that may be up to four times higher than in a non-robotized fulfillment center. For instance, pickers have reported increasing their rate from 100 to 400 items per hour after robots were introduced.” `[Ch.2, ch06#L937-L942]`
 ```
 
-[historiography/claims/CLM-delfanti-2021-augmented-despotism-and-chaotic-storage.md:56](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-delfanti-2021-augmented-despotism-and-chaotic-storage.md:56>)
+[historiography/claims/CLM-delfanti-2021-augmented-despotism-and-chaotic-storage.md:56](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-delfanti-2021-augmented-despotism-and-chaotic-storage.md:56>)
 
 **Target**
 
@@ -604,7 +604,7 @@ ch06 引文起于 L937、止于 L942 的 were introduced。ch07 监控引文起�
 > “Because Kiva robots are used to speed up work, workers find themselves trying to catch up with quotas that may be up to four times higher than in a non-robotized fulfillment center. For instance, pickers have reported increasing their rate from 100 to 400 items per hour after robots were introduced.” `[Ch.2 Work hard, PDF p. 63, ch06_2_work_hard.md#L937-L942]`
 ```
 
-[reading-notes/RN-delfanti-2021-the-warehouse.md:65](<C:/Users/lsaax/.t3/projects/luddite/reading-notes/RN-delfanti-2021-the-warehouse.md:65>)
+[reading-notes/RN-delfanti-2021-the-warehouse.md:65](<C:/Users/lsaax/workspace/luddite/reading-notes/RN-delfanti-2021-the-warehouse.md:65>)
 
 **Target**
 
@@ -618,7 +618,7 @@ ch06 引文起于 L937、止于 L942 的 were introduced。ch07 监控引文起�
 > “Hundreds of ubiquitous security cameras record footage from the entire building, and supervisors and spies are tasked with spotting collective organizing and union activity.” `[Ch.3, ch07#L559-L562]`
 ```
 
-[historiography/claims/CLM-delfanti-2021-augmented-despotism-and-chaotic-storage.md:60](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-delfanti-2021-augmented-despotism-and-chaotic-storage.md:60>)
+[historiography/claims/CLM-delfanti-2021-augmented-despotism-and-chaotic-storage.md:60](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-delfanti-2021-augmented-despotism-and-chaotic-storage.md:60>)
 
 **Target**
 
@@ -636,7 +636,7 @@ ch06 引文起于 L937、止于 L942 的 were introduced。ch07 监控引文起�
 
 Joerges 1999 库内摘录 L39 的限定是 “As far as I can judge”，对象是 Moses’ intention 的信源。文章发表于同行评议期刊，档案为公开摘录并自标 B 级。可明确区分档案读取范围与文献类型。
 
-[cards/theories/THE-social-shaping-of-technology.md:27](<C:/Users/lsaax/.t3/projects/luddite/cards/theories/THE-social-shaping-of-technology.md:27>)
+[cards/theories/THE-social-shaping-of-technology.md:27](<C:/Users/lsaax/workspace/luddite/cards/theories/THE-social-shaping-of-technology.md:27>)
 
 **Target**
 
@@ -654,7 +654,7 @@ Joerges 判定这个故事为反事实，并表示据其所知，两次谈话之
 
 Pasquinelli ch16 L60 使用 apparently。L62–96 支持 1960 年完工及书内 400/512/4096 的各处记载。主张卡的语境段已指出参数张力，札记也应保留这层区别。
 
-[reading-notes/RN-pasquinelli-2023-eye-of-the-master.md:129](<C:/Users/lsaax/.t3/projects/luddite/reading-notes/RN-pasquinelli-2023-eye-of-the-master.md:129>)
+[reading-notes/RN-pasquinelli-2023-eye-of-the-master.md:129](<C:/Users/lsaax/workspace/luddite/reading-notes/RN-pasquinelli-2023-eye-of-the-master.md:129>)
 
 **Target**
 
@@ -668,7 +668,7 @@ Pasquinelli ch16 L60 使用 apparently。L62–96 支持 1960 年完工及书内
 据书中转引，似乎在五十次试验后能区分卡片左右标记
 ```
 
-[reading-notes/RN-pasquinelli-2023-eye-of-the-master.md:129](<C:/Users/lsaax/.t3/projects/luddite/reading-notes/RN-pasquinelli-2023-eye-of-the-master.md:129>)
+[reading-notes/RN-pasquinelli-2023-eye-of-the-master.md:129](<C:/Users/lsaax/workspace/luddite/reading-notes/RN-pasquinelli-2023-eye-of-the-master.md:129>)
 
 **Target**
 
@@ -686,7 +686,7 @@ Pasquinelli ch16 L60 使用 apparently。L62–96 支持 1960 年完工及书内
 
 Jarrige ch13 L192–197、L212、L219，ch24 L113，ch25 L61。恢复内层法文引号与原有句号，连排 EPUB 拆行的世纪写法。
 
-[reading-notes/RN-jarrige-2016-technocritiques.md:45](<C:/Users/lsaax/.t3/projects/luddite/reading-notes/RN-jarrige-2016-technocritiques.md:45>)
+[reading-notes/RN-jarrige-2016-technocritiques.md:45](<C:/Users/lsaax/workspace/luddite/reading-notes/RN-jarrige-2016-technocritiques.md:45>)
 
 **Target**
 
@@ -700,7 +700,7 @@ Jarrige ch13 L192–197、L212、L219，ch24 L113，ch25 L61。恢复内层法�
 > « Contrairement à l’image courante, l’industrialisation du XIXe siècle n’est pas un chemin linéaire et nécessaire mais s’apparente plutôt à « un arbre à plusieurs branches » (*branching tree*) : plusieurs solutions s’offrent aux acteurs en matière de technologie et d’organisation du travail. ... Plutôt que le refus d’un progrès abstrait et inéluctable, les oppositions populaires peuvent être interprétées comme des tentatives pour négocier ces transformations en préservant les modes de vie et les qualifications établies, en défendant des technologies flexibles et souples contre les nouvelles machines de la grande industrie. » `[Ch. 2, ch13#L192-L203]`
 ```
 
-[reading-notes/RN-jarrige-2016-technocritiques.md:47](<C:/Users/lsaax/.t3/projects/luddite/reading-notes/RN-jarrige-2016-technocritiques.md:47>)
+[reading-notes/RN-jarrige-2016-technocritiques.md:47](<C:/Users/lsaax/workspace/luddite/reading-notes/RN-jarrige-2016-technocritiques.md:47>)
 
 **Target**
 
@@ -714,7 +714,7 @@ Jarrige ch13 L192–197、L212、L219，ch24 L113，ch25 L61。恢复内层法�
 > « À l’encontre des discours des modernisateurs gommant et simplifiant la complexité des pratiques artisanales pour imposer leurs mécaniques, la main-d’œuvre défend la richesse de ses « savoirs gestuels » et de ses cultures sensorielles. ... Surtout, la mécanique est jugée impraticable car elle évacue le corps, considéré comme le principal outil du métier. ... « dans les pétrins mécaniques, tout est davantage subordonné au hasard ou au temps, l’ouvrier perd ainsi ce tact pour juger la qualité du pain que peut seul donner le maniement et le travail journalier ». » `[Ch. 2, ch13#L212-L219]`
 ```
 
-[historiography/claims/CLM-jarrige-2016-artisanal-sensory-knowledge-and-branching-paths.md:43](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-jarrige-2016-artisanal-sensory-knowledge-and-branching-paths.md:43>)
+[historiography/claims/CLM-jarrige-2016-artisanal-sensory-knowledge-and-branching-paths.md:43](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-jarrige-2016-artisanal-sensory-knowledge-and-branching-paths.md:43>)
 
 **Target**
 
@@ -728,7 +728,7 @@ Jarrige ch13 L192–197、L212、L219，ch24 L113，ch25 L61。恢复内层法�
 > « À l’encontre des discours des modernisateurs gommant et simplifiant la complexité des pratiques artisanales pour imposer leurs mécaniques, la main-d’œuvre défend la richesse de ses « savoirs gestuels » et de ses cultures sensorielles. ... Surtout, la mécanique est jugée impraticable car elle évacue le corps, considéré comme le principal outil du métier. » `[Ch. 2, ch13#L212, #L217]`
 ```
 
-[reading-notes/RN-jarrige-2016-technocritiques.md:53](<C:/Users/lsaax/.t3/projects/luddite/reading-notes/RN-jarrige-2016-technocritiques.md:53>)
+[reading-notes/RN-jarrige-2016-technocritiques.md:53](<C:/Users/lsaax/workspace/luddite/reading-notes/RN-jarrige-2016-technocritiques.md:53>)
 
 **Target**
 
@@ -742,7 +742,7 @@ Jarrige ch13 L192–197、L212、L219，ch24 L113，ch25 L61。恢复内层法�
 > « Loin de contester les nouvelles vagues technologiques en cours, ou même de les modeler et de les façonner, les logiques participatives apparaissent de plus en plus nettement comme des « outils d’ingénierie de l’acceptation du public ». Comme l’a montré notamment le sociologue anglais Bryan Wynne à partir des controverses accompagnant le développement des biotechnologies, le dialogue et le débat sont le nouveau visage de l’aliénation du public. » `[Ch. 12, ch24#L113]`
 ```
 
-[historiography/claims/CLM-jarrige-2016-governing-critique-and-technological-fatalism.md:41](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-jarrige-2016-governing-critique-and-technological-fatalism.md:41>)
+[historiography/claims/CLM-jarrige-2016-governing-critique-and-technological-fatalism.md:41](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-jarrige-2016-governing-critique-and-technological-fatalism.md:41>)
 
 **Target**
 
@@ -756,7 +756,7 @@ Jarrige ch13 L192–197、L212、L219，ch24 L113，ch25 L61。恢复内层法�
 > « Loin de contester les nouvelles vagues technologiques en cours, ou même de les modeler et de les façonner, les logiques participatives apparaissent de plus en plus nettement comme des « outils d’ingénierie de l’acceptation du public ». Comme l’a montré notamment le sociologue anglais Bryan Wynne à partir des controverses accompagnant le développement des biotechnologies, le dialogue et le débat sont le nouveau visage de l’aliénation du public. » `[Ch. 12, ch24#L113]`
 ```
 
-[reading-notes/RN-jarrige-2016-technocritiques.md:59](<C:/Users/lsaax/.t3/projects/luddite/reading-notes/RN-jarrige-2016-technocritiques.md:59>)
+[reading-notes/RN-jarrige-2016-technocritiques.md:59](<C:/Users/lsaax/workspace/luddite/reading-notes/RN-jarrige-2016-technocritiques.md:59>)
 
 **Target**
 
@@ -774,7 +774,7 @@ Jarrige ch13 L192–197、L212、L219，ch24 L113，ch25 L61。恢复内层法�
 
 Rule 第 11 章 ch21 L778–782 指 70 个外省地方参与筹款。32,735 是全国请愿签名总数，约半来自伦敦以外。下院档案 L64 的 300,000 是 Moore 1814 年另报的护法请愿数字。
 
-[cards/policies/POL-1814-statute-of-artificers-repeal.md:25](<C:/Users/lsaax/.t3/projects/luddite/cards/policies/POL-1814-statute-of-artificers-repeal.md:25>)
+[cards/policies/POL-1814-statute-of-artificers-repeal.md:25](<C:/Users/lsaax/workspace/luddite/cards/policies/POL-1814-statute-of-artificers-repeal.md:25>)
 
 **Target**
 
@@ -794,7 +794,7 @@ John Rule 记伦敦有 62 个行业参与，外省有 70 地捐助筹款；全�
 
 TIME 库内档案 L29–33 中，12.50 美元是含多项成本的项目小时价，1.32–2 美元是部分工种计税后实得。工资材料支持岗位分层，合同价差不能识别采购顺位或替代的反事实。
 
-[cards/cases/CAS-2022-2024-nairobi-ai-data-labor-and-moderation.md:33](<C:/Users/lsaax/.t3/projects/luddite/cards/cases/CAS-2022-2024-nairobi-ai-data-labor-and-moderation.md:33>)
+[cards/cases/CAS-2022-2024-nairobi-ai-data-labor-and-moderation.md:33](<C:/Users/lsaax/workspace/luddite/cards/cases/CAS-2022-2024-nairobi-ai-data-labor-and-moderation.md:33>)
 
 **Target**
 

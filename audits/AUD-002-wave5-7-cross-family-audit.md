@@ -15,7 +15,7 @@
 
 `ch02_theory_automation_and_labor_market_disto.md#L278-L298` 的文字结论与其抽取文本中的 `>` 在标准 CDF 读法下矛盾。用标准 CDF 改写时，高租金组在同一阈值之下的概率应更小。命题还要求两类任务子集均有正测度。
 
-[historiography/claims/CLM-acemoglu-restrepo-rent-dissipation-good-jobs.md:23](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-acemoglu-restrepo-rent-dissipation-good-jobs.md:23>)
+[historiography/claims/CLM-acemoglu-restrepo-rent-dissipation-good-jobs.md:23](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-acemoglu-restrepo-rent-dissipation-good-jobs.md:23>)
 
 **Target**
 
@@ -33,7 +33,7 @@
 
 NBER 修订稿 Table 1 第一列的 TFP 观测对照是 +35%，正文脚注 32 另用约 +30%。基准 +0.304% 是模型归因的累计对数变化，不能在词条或争鸣表中写成美国经济本身的净 TFP 增长。`ch04#L444-L487` 与 `ch05#L825-L864`。
 
-[glossary/CONCEPT_GENEALOGY_INDEX.md:60](<C:/Users/lsaax/.t3/projects/luddite/glossary/CONCEPT_GENEALOGY_INDEX.md:60>)
+[glossary/CONCEPT_GENEALOGY_INDEX.md:60](<C:/Users/lsaax/workspace/luddite/glossary/CONCEPT_GENEALOGY_INDEX.md:60>)
 
 **Target**
 
@@ -47,7 +47,7 @@ NBER 修订稿 Table 1 第一列的 TFP 观测对照是 +35%，正文脚注 32 �
 1980–2016 年基准模型估计自动化贡献为净 TFP 约 +0.30%、非大学男性实际工资 -8.0%
 ```
 
-[historiography/debates/DEB-automation-productivity-bandwagon.md:39](<C:/Users/lsaax/.t3/projects/luddite/historiography/debates/DEB-automation-productivity-bandwagon.md:39>)
+[historiography/debates/DEB-automation-productivity-bandwagon.md:39](<C:/Users/lsaax/workspace/luddite/historiography/debates/DEB-automation-productivity-bandwagon.md:39>)
 
 **Target**
 
@@ -61,7 +61,7 @@ NBER 修订稿 Table 1 第一列的 TFP 观测对照是 +35%，正文脚注 32 �
 基准模型归因于自动化的 36 年净 TFP 增益为 +0.304%
 ```
 
-[historiography/claims/CLM-acemoglu-restrepo-automation-wage-inequality-evidence.md:34](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-acemoglu-restrepo-automation-wage-inequality-evidence.md:34>)
+[historiography/claims/CLM-acemoglu-restrepo-automation-wage-inequality-evidence.md:34](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-acemoglu-restrepo-automation-wage-inequality-evidence.md:34>)
 
 **Target**
 
@@ -79,7 +79,7 @@ NBER 修订稿 Table 1 第一列的 TFP 观测对照是 +35%，正文脚注 32 �
 
 本地引用为 2025 年 10 月修订稿，2026 年 5 月期刊版已经出版。保留工作论文页码和版本，用期刊信息说明评审状态。[NBER 版本记录](https://www.nber.org/papers/w32536) [期刊定稿](https://doi.org/10.1093/qje/qjag006)
 
-[historiography/claims/CLM-acemoglu-restrepo-automation-wage-inequality-evidence.md:44](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-acemoglu-restrepo-automation-wage-inequality-evidence.md:44>)
+[historiography/claims/CLM-acemoglu-restrepo-automation-wage-inequality-evidence.md:44](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-acemoglu-restrepo-automation-wage-inequality-evidence.md:44>)
 
 **Target**
 
@@ -93,7 +93,7 @@ NBER 修订稿 Table 1 第一列的 TFP 观测对照是 +35%，正文脚注 32 �
 本卡数值与页码采用 NBER WP 32536 的 2025 年 10 月修订稿。期刊定稿发表于《Quarterly Journal of Economics》141(2)，2026 年 5 月，pp. 1521–1579，DOI 10.1093/qje/qjag006。
 ```
 
-[historiography/claims/CLM-acemoglu-restrepo-rent-dissipation-good-jobs.md:37](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-acemoglu-restrepo-rent-dissipation-good-jobs.md:37>)
+[historiography/claims/CLM-acemoglu-restrepo-rent-dissipation-good-jobs.md:37](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-acemoglu-restrepo-rent-dissipation-good-jobs.md:37>)
 
 **Target**
 
@@ -107,7 +107,7 @@ Acemoglu & Restrepo 最新工作论文（NBER WP 32536，2024 年 6 月初版、
 Acemoglu & Restrepo 的 NBER WP 32536（2024 年 6 月初版、2025 年 10 月修订，本卡定位所据版本，期刊定稿发表于 2026 年）
 ```
 
-[historiography/scholars/SCH-acemoglu-daron.md:17](<C:/Users/lsaax/.t3/projects/luddite/historiography/scholars/SCH-acemoglu-daron.md:17>)
+[historiography/scholars/SCH-acemoglu-daron.md:17](<C:/Users/lsaax/workspace/luddite/historiography/scholars/SCH-acemoglu-daron.md:17>)
 
 **Target**
 
@@ -125,7 +125,7 @@ Acemoglu & Restrepo 的 NBER WP 32536（2024 年 6 月初版、2025 年 10 月�
 
 `ch16_popular_contention_in_great_britain_1758.md#L15-L21` 的概述为从约 75% 降至 1830 年代约 15%。
 
-[data/DATA-01-luddism-wages-and-automation-series.md:66](<C:/Users/lsaax/.t3/projects/luddite/data/DATA-01-luddism-wages-and-automation-series.md:66>)
+[data/DATA-01-luddism-wages-and-automation-series.md:66](<C:/Users/lsaax/workspace/luddite/data/DATA-01-luddism-wages-and-automation-series.md:66>)
 
 **Target**
 
@@ -143,7 +143,7 @@ Acemoglu & Restrepo 的 NBER WP 32536（2024 年 6 月初版、2025 年 10 月�
 
 原 EPUB 的 Table 8.1（原书 pp. 342–343，`OPS/images/tab8_1.jpg`、`tab8_1a.jpg`）分别列获授权集会、协会会议、其他公众集会与选举会议。1819 年获授权集会是 66.4%。1834 年前三类各为 42.0%、6.4%、26.9%，合计 75.3%，加入选举会议 5.9% 才达 81.2%。表中并无合并的‘公开集会/请愿’类别或表格现称两时段的同口径值。第 8 章另报全目录逾 5,800 起预定集会（`ch16#L107`）。
 
-[data/DATA-01-luddism-wages-and-automation-series.md:67](<C:/Users/lsaax/.t3/projects/luddite/data/DATA-01-luddism-wages-and-automation-series.md:67>)
+[data/DATA-01-luddism-wages-and-automation-series.md:67](<C:/Users/lsaax/workspace/luddite/data/DATA-01-luddism-wages-and-automation-series.md:67>)
 
 **Target**
 
@@ -161,7 +161,7 @@ Acemoglu & Restrepo 的 NBER WP 32536（2024 年 6 月初版、2025 年 10 月�
 
 Acemoglu & Restrepo 2019 `ch01_conceptual_framework.md#L366-L381` 给出农业增加值内的劳动份额 1850–1910 年从 33% 至 17%，工业增加值内的劳动份额从 1850 年 47% 至 1890 年 55%。本段没有把就业人数比例作为替代效应大小。
 
-[data/DATA-01-luddism-wages-and-automation-series.md:78](<C:/Users/lsaax/.t3/projects/luddite/data/DATA-01-luddism-wages-and-automation-series.md:78>)
+[data/DATA-01-luddism-wages-and-automation-series.md:78](<C:/Users/lsaax/workspace/luddite/data/DATA-01-luddism-wages-and-automation-series.md:78>)
 
 **Target**
 
@@ -179,7 +179,7 @@ Acemoglu & Restrepo 2019 `ch01_conceptual_framework.md#L366-L381` 给出农业�
 
 Hobsbawm 第二章第 3 节把战后萧条、手织工资和商农同情并列在一段时期综论里。1793 年以后战争条件可加速后续出口扩张，1815 年后利润压力和 1829–1834 年工资低点也不能反作 1811–1812 年卢德或此前同情的原因。`ch04_第二章_工业革命.md#L23-L78`。
 
-[historiography/claims/CLM-hobsbawm-1962-cotton-takeoff-and-early-industrial-crisis.md:25](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-hobsbawm-1962-cotton-takeoff-and-early-industrial-crisis.md:25>)
+[historiography/claims/CLM-hobsbawm-1962-cotton-takeoff-and-early-industrial-crisis.md:25](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-hobsbawm-1962-cotton-takeoff-and-early-industrial-crisis.md:25>)
 
 **Target**
 
@@ -197,7 +197,7 @@ Hobsbawm 第二章第 3 节把战后萧条、手织工资和商农同情并列�
 
 中译第二章第 69 行将 1832 年写作售价 11.25d.、原料 7.5d.、扣除其他费用仍余 4d.。两价相减仅 3.75d.，因此 4d. 只能暂记为引文报告值，且 1784 与 1812 两点是可直接复算的价差。并无同口径利润率。
 
-[data/DATA-01-luddism-wages-and-automation-series.md:91](<C:/Users/lsaax/.t3/projects/luddite/data/DATA-01-luddism-wages-and-automation-series.md:91>)
+[data/DATA-01-luddism-wages-and-automation-series.md:91](<C:/Users/lsaax/workspace/luddite/data/DATA-01-luddism-wages-and-automation-series.md:91>)
 
 **Target**
 
@@ -211,7 +211,7 @@ Hobsbawm 第二章第 3 节把战后萧条、手织工资和商农同情并列�
 | 一磅细纱售价减原料价及原文报告利润 | `8s. 11d.` (`1784`, 售 `10s. 11d.` / 原料 `2s.`) | `1s.` (`1812`, 售 `2s. 6d.` / 原料 `1s. 6d.`) | `3.75d.` 可复算价差（`1832`, 售 `11.25d.` / 原料 `7.5d.`），中译另记扣除他费后利润 `4d.` | 名义金额。1832 年 `4d.` 暂列为原文报告值，须核原英文及原始引证的舍入或费用口径 |
 ```
 
-[historiography/claims/CLM-hobsbawm-1962-cotton-takeoff-and-early-industrial-crisis.md:32](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-hobsbawm-1962-cotton-takeoff-and-early-industrial-crisis.md:32>)
+[historiography/claims/CLM-hobsbawm-1962-cotton-takeoff-and-early-industrial-crisis.md:32](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-hobsbawm-1962-cotton-takeoff-and-early-industrial-crisis.md:32>)
 
 **Target**
 
@@ -229,7 +229,7 @@ Hobsbawm 第二章第 3 节把战后萧条、手织工资和商农同情并列�
 
 Acemoglu & Johnson `ch12#L68-L72` 描述 1889 至 1919 年电力占工厂全部动力，并非独立电动机占厂用电。
 
-[historiography/claims/CLM-acemoglu-johnson-2023-countervailing-powers-shared-prosperity.md:27](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-acemoglu-johnson-2023-countervailing-powers-shared-prosperity.md:27>)
+[historiography/claims/CLM-acemoglu-johnson-2023-countervailing-powers-shared-prosperity.md:27](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-acemoglu-johnson-2023-countervailing-powers-shared-prosperity.md:27>)
 
 **Target**
 
@@ -247,7 +247,7 @@ Acemoglu & Johnson `ch12#L68-L72` 描述 1889 至 1919 年电力占工厂全部�
 
 HO 42/119 f.135，PDF 第 8 页正文称上周四夜，落款 1812-01-25 为星期六，前一个星期四为 1812-01-23。原件另记 Ball 遭殴打。TNA 同页题签的 3 台与正文 5 台相冲突。[TNA 原件及转写](https://www.nationalarchives.gov.uk/education/teaching-resources/why-did-the-luddites-protest/)
 
-[historiography/claims/CLM-tna-ho42-luddite-primary-demands-and-surveillance.md:23](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-tna-ho42-luddite-primary-demands-and-surveillance.md:23>)
+[historiography/claims/CLM-tna-ho42-luddite-primary-demands-and-surveillance.md:23](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-tna-ho42-luddite-primary-demands-and-surveillance.md:23>)
 
 **Target**
 
@@ -265,7 +265,7 @@ HO 42/119 f.135，PDF 第 8 页正文称上周四夜，落款 1812-01-25 为星�
 
 PDF 第 1–2 页以手织工拒绝动力织机概述背景，第 3–4 页教学说明对 Linthwaite 使用 cloth dresser 和 equipment。原件证词列举十副剪具和一部刷绒机。确有误导的另一条导语是把 1812 年特定针织毁坏成为死罪泛写为一切毁机，并立即接约克 17 人处决。应维持 AUD-001 的案件与法条界限。
 
-[historiography/claims/CLM-tna-ho42-luddite-primary-demands-and-surveillance.md:35](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-tna-ho42-luddite-primary-demands-and-surveillance.md:35>)
+[historiography/claims/CLM-tna-ho42-luddite-primary-demands-and-surveillance.md:35](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-tna-ho42-luddite-primary-demands-and-surveillance.md:35>)
 
 **Target**
 
@@ -279,7 +279,7 @@ PDF 第 1–2 页以手织工拒绝动力织机概述背景，第 3–4 页教�
 地区背景概述未区分对动力织机与剪绒设备的抗议，并笼统将毁机死刑化与次年约克 17 人处决相接
 ```
 
-[historiography/scholars/SCH-tna-archives.md:20](<C:/Users/lsaax/.t3/projects/luddite/historiography/scholars/SCH-tna-archives.md:20>)
+[historiography/scholars/SCH-tna-archives.md:20](<C:/Users/lsaax/workspace/luddite/historiography/scholars/SCH-tna-archives.md:20>)
 
 **Target**
 
@@ -297,7 +297,7 @@ PDF 第 1–2 页以手织工拒绝动力织机概述背景，第 3–4 页教�
 
 `ch50#L30-L44` 将 8 月 7 日定位于 Mottram Moor 的八千至一万人集会。Bayley Brothers 随后的起源回叙只说停工扩展后超过五千人，其中约三分之一为女性，未给两者同一日期和分母。
 
-[historiography/claims/CLM-peel-1880-plug-riots-continuity.md:22](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-peel-1880-plug-riots-continuity.md:22>)
+[historiography/claims/CLM-peel-1880-plug-riots-continuity.md:22](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-peel-1880-plug-riots-continuity.md:22>)
 
 **Target**
 
@@ -315,7 +315,7 @@ PDF 第 1–2 页以手织工拒绝动力织机概述背景，第 3–4 页教�
 
 `ch05#L342-L370` 说枪是 Mellor 从海上带回，另称他曾在俄国工作。Walker 自报 24–25 先令并声称 Mellor 周薪 35 先令。两项不能都用档案确认的口气。
 
-[historiography/claims/CLM-thompson-1968-peel-oral-tradition-historiography.md:27](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-thompson-1968-peel-oral-tradition-historiography.md:27>)
+[historiography/claims/CLM-thompson-1968-peel-oral-tradition-historiography.md:27](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-thompson-1968-peel-oral-tradition-historiography.md:27>)
 
 **Target**
 
@@ -329,7 +329,7 @@ PDF 第 1–2 页以手织工拒绝动力织机概述背景，第 3–4 页教�
 仍声称听说 Mellor 把从海上带回的手枪换了鸽子，Thompson 将此理解为避重就轻
 ```
 
-[historiography/claims/CLM-thompson-1968-peel-oral-tradition-historiography.md:27](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-thompson-1968-peel-oral-tradition-historiography.md:27>)
+[historiography/claims/CLM-thompson-1968-peel-oral-tradition-historiography.md:27](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-thompson-1968-peel-oral-tradition-historiography.md:27>)
 
 **Target**
 
@@ -343,7 +343,7 @@ PDF 第 1–2 页以手织工拒绝动力织机概述背景，第 3–4 页教�
 Thompson 指出 Walker 周薪为 24–25 先令。Mellor 周薪 35 先令系 Walker 所称，另有 Mellor 积蓄 £100 的传闻。
 ```
 
-[cards/events/EVT-1812-rawfolds-mill.md:63](<C:/Users/lsaax/.t3/projects/luddite/cards/events/EVT-1812-rawfolds-mill.md:63>)
+[cards/events/EVT-1812-rawfolds-mill.md:63](<C:/Users/lsaax/workspace/luddite/cards/events/EVT-1812-rawfolds-mill.md:63>)
 
 **Target**
 
@@ -361,7 +361,7 @@ Thompson 指出 Walker 周薪为 24–25 先令。Mellor 周薪 35 先令系 Wal
 
 AUD-001 明确采用 Rawfolds 的 11 日夜至 12 日凌晨与 Horsfall 的 28 日受枪伤、30 日死亡。卡特赖特卡摘要把两名伤者写成被当场击毙，正文再用 28 日被枪杀压平后一个区分。
 
-[cards/people/PER-cartwright-william.md:19](<C:/Users/lsaax/.t3/projects/luddite/cards/people/PER-cartwright-william.md:19>)
+[cards/people/PER-cartwright-william.md:19](<C:/Users/lsaax/workspace/luddite/cards/people/PER-cartwright-william.md:19>)
 
 **Target**
 
@@ -375,7 +375,7 @@ AUD-001 明确采用 Rawfolds 的 11 日夜至 12 日凌晨与 Horsfall 的 28 �
 并在4月11日夜至12日凌晨击退约150名袭击者，两名袭击者伤重后死亡
 ```
 
-[cards/people/PER-cartwright-william.md:25](<C:/Users/lsaax/.t3/projects/luddite/cards/people/PER-cartwright-william.md:25>)
+[cards/people/PER-cartwright-william.md:25](<C:/Users/lsaax/workspace/luddite/cards/people/PER-cartwright-william.md:25>)
 
 **Target**
 
@@ -393,7 +393,7 @@ AUD-001 明确采用 Rawfolds 的 11 日夜至 12 日凌晨与 Horsfall 的 28 �
 
 `ch12_5_the_british_isles.md#L430-L434` 对应保护性协商轨迹。另一引文在 `#L1335` 起，最后一处在 `#L1500` 起。以章内 L1100 起作为唯一入口将漏读第一处。
 
-[historiography/claims/CLM-tilly-2004-british-state-capacity-and-contention.md:8](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-tilly-2004-british-state-capacity-and-contention.md:8>)
+[historiography/claims/CLM-tilly-2004-british-state-capacity-and-contention.md:8](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-tilly-2004-british-state-capacity-and-contention.md:8>)
 
 **Target**
 
@@ -407,7 +407,7 @@ ch12_5_the_british_isles.md#L1100-L1510
 ch12_5_the_british_isles.md#L430-L1510
 ```
 
-[historiography/claims/CLM-tilly-2004-british-state-capacity-and-contention.md:38](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-tilly-2004-british-state-capacity-and-contention.md:38>)
+[historiography/claims/CLM-tilly-2004-british-state-capacity-and-contention.md:38](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-tilly-2004-british-state-capacity-and-contention.md:38>)
 
 **Target**
 
@@ -421,7 +421,7 @@ ch12_5_the_british_isles.md#L430-L1510
 `[Ch. 5, p. 143 / PDF p. 158, ch12_5_the_british_isles.md#L430-L435]`
 ```
 
-[historiography/claims/CLM-tilly-2004-british-state-capacity-and-contention.md:40](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-tilly-2004-british-state-capacity-and-contention.md:40>)
+[historiography/claims/CLM-tilly-2004-british-state-capacity-and-contention.md:40](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-tilly-2004-british-state-capacity-and-contention.md:40>)
 
 **Target**
 
@@ -435,7 +435,7 @@ ch12_5_the_british_isles.md#L430-L1510
 `[Ch. 5, p. 163 / PDF p. 178, ch12_5_the_british_isles.md#L1335-L1339]`
 ```
 
-[historiography/claims/CLM-tilly-2004-british-state-capacity-and-contention.md:42](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-tilly-2004-british-state-capacity-and-contention.md:42>)
+[historiography/claims/CLM-tilly-2004-british-state-capacity-and-contention.md:42](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-tilly-2004-british-state-capacity-and-contention.md:42>)
 
 **Target**
 
@@ -453,7 +453,7 @@ ch12_5_the_british_isles.md#L430-L1510
 
 《Contention and Democracy》将政治结果写成减少军人直接干预的相对比较，卡片正文两次把减少变成排除或消除，丢失机制边界。`ch12#L1497-L1510`。
 
-[historiography/claims/CLM-tilly-2004-british-state-capacity-and-contention.md:29](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-tilly-2004-british-state-capacity-and-contention.md:29>)
+[historiography/claims/CLM-tilly-2004-british-state-capacity-and-contention.md:29](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-tilly-2004-british-state-capacity-and-contention.md:29>)
 
 **Target**
 
@@ -467,7 +467,7 @@ ch12_5_the_british_isles.md#L430-L1510
 比欧洲多数地区更早且更有效地减少了军人直接干预公共政治
 ```
 
-[historiography/claims/CLM-tilly-2004-british-state-capacity-and-contention.md:33](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-tilly-2004-british-state-capacity-and-contention.md:33>)
+[historiography/claims/CLM-tilly-2004-british-state-capacity-and-contention.md:33](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-tilly-2004-british-state-capacity-and-contention.md:33>)
 
 **Target**
 
@@ -485,7 +485,7 @@ ch12_5_the_british_isles.md#L430-L1510
 
 Acemoglu & Johnson 2024 棉业章第 54–56 行的 2,400 台是 1813 年英国估计，无法提供 1812 年春兰开夏同口径的计数或上界。
 
-[cards/locations/LOC-lancashire.md:19](<C:/Users/lsaax/.t3/projects/luddite/cards/locations/LOC-lancashire.md:19>)
+[cards/locations/LOC-lancashire.md:19](<C:/Users/lsaax/workspace/luddite/cards/locations/LOC-lancashire.md:19>)
 
 **Target**
 
@@ -503,7 +503,7 @@ Acemoglu & Johnson 2024 棉业章第 54–56 行的 2,400 台是 1813 年英国�
 
 Acemoglu & Johnson `ch14#L227-L230` 特别交代 Stewart 更重视技术对资本稀缺与就业需求的不适配，农业病虫害只是作者自己的并列例子。IRRI 育种记录显示 IR8 是从亲本交配后 F4 选得的育种系，可译为杂交选育品种，避免读作商业 F1 杂交稻。[IRRI 育种史](https://ricetoday.irri.org/changing-the-world-with-seeds-the-breeding-history-of-ir8/)
 
-[historiography/claims/CLM-acemoglu-johnson-2023-ai-illusion-and-machine-usefulness.md:32](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-acemoglu-johnson-2023-ai-illusion-and-machine-usefulness.md:32>)
+[historiography/claims/CLM-acemoglu-johnson-2023-ai-illusion-and-machine-usefulness.md:32](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-acemoglu-johnson-2023-ai-illusion-and-machine-usefulness.md:32>)
 
 **Target**
 
@@ -521,7 +521,7 @@ Acemoglu & Johnson `ch14#L227-L230` 特别交代 Stewart 更重视技术对资�
 
 2023 年书第九章 `ch14#L129-L133` 引 Hinton 2016 年建议停止培训放射科医师。Musk 的预测发表于 2019 年，设定期限为 2020 年底。
 
-[historiography/claims/CLM-acemoglu-johnson-2023-ai-illusion-and-machine-usefulness.md:30](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-acemoglu-johnson-2023-ai-illusion-and-machine-usefulness.md:30>)
+[historiography/claims/CLM-acemoglu-johnson-2023-ai-illusion-and-machine-usefulness.md:30](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-acemoglu-johnson-2023-ai-illusion-and-machine-usefulness.md:30>)
 
 **Target**
 
@@ -539,7 +539,7 @@ Acemoglu & Johnson `ch14#L227-L230` 特别交代 Stewart 更重视技术对资�
 
 HO 42/120 f.3–4 转写 `#L583-L593` 在 London Market 和 leading feature 之间存在段落与句中转折。用明确删节和原句起点恢复对应关系。应用现有 TNA 转写时，括号中的现代解释无需纳入引文。
 
-[historiography/claims/CLM-tna-ho42-luddite-primary-demands-and-surveillance.md:28](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-tna-ho42-luddite-primary-demands-and-surveillance.md:28>)
+[historiography/claims/CLM-tna-ho42-luddite-primary-demands-and-surveillance.md:28](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-tna-ho42-luddite-primary-demands-and-surveillance.md:28>)
 
 **Target**
 
@@ -557,7 +557,7 @@ at the London Market. […] Though in the course of these outrages instances hav
 
 《Contention and Democracy》本地 `ch12#L968-L992` 表把 1828、1829 年及 CG/请愿分列。141、2,169、99、1,001 均只属 1829 年，大不列颠口径不含爱尔兰。英格兰和威尔士的阶级重划也不能用于概括苏格兰与爱尔兰。
 
-[historiography/scholars/SCH-tilly-charles.md:23](<C:/Users/lsaax/.t3/projects/luddite/historiography/scholars/SCH-tilly-charles.md:23>)
+[historiography/scholars/SCH-tilly-charles.md:23](<C:/Users/lsaax/workspace/luddite/historiography/scholars/SCH-tilly-charles.md:23>)
 
 **Target**
 
@@ -575,7 +575,7 @@ at the London Market. […] Though in the course of these outrages instances hav
 
 《19 世纪工业中的习惯、工资与工作量》初刊于 1960 年 Essays in Labour History，1964 年收入 Labouring Men 第 17 章。[爱丁堡大学作者书目](https://hobsbawm.shca.ed.ac.uk/category/labour-history)
 
-[historiography/scholars/SCH-hobsbawm-eric.md:12](<C:/Users/lsaax/.t3/projects/luddite/historiography/scholars/SCH-hobsbawm-eric.md:12>)
+[historiography/scholars/SCH-hobsbawm-eric.md:12](<C:/Users/lsaax/workspace/luddite/historiography/scholars/SCH-hobsbawm-eric.md:12>)
 
 **Target**
 
@@ -589,7 +589,7 @@ at the London Market. […] Though in the course of these outrages instances hav
 《19世纪工业中的习惯、工资与工作量》（1960 年初刊，1964 年收入文集）
 ```
 
-[historiography/scholars/SCH-hobsbawm-eric.md:16](<C:/Users/lsaax/.t3/projects/luddite/historiography/scholars/SCH-hobsbawm-eric.md:16>)
+[historiography/scholars/SCH-hobsbawm-eric.md:16](<C:/Users/lsaax/workspace/luddite/historiography/scholars/SCH-hobsbawm-eric.md:16>)
 
 **Target**
 
@@ -609,7 +609,7 @@ at the London Market. […] Though in the course of these outrages instances hav
 
 `ch04_general_equilibrium_effects_of_automatio.md#L363-L438` 与 Table 1 的 +4.54% 是含租金市场模型中的基础工资分量。此值也出现在各情景列；没有以另一个无租金经济的重新求解作为对照。同时 −4.08、−2.4、−5.6 等都是累计对数变动的分量。
 
-[data/DATA-01-luddism-wages-and-automation-series.md:107](<C:/Users/lsaax/.t3/projects/luddite/data/DATA-01-luddism-wages-and-automation-series.md:107>)
+[data/DATA-01-luddism-wages-and-automation-series.md:107](<C:/Users/lsaax/workspace/luddite/data/DATA-01-luddism-wages-and-automation-series.md:107>)
 
 **Target**
 
@@ -623,7 +623,7 @@ at the London Market. […] Though in the course of these outrages instances hav
 基准模型基础工资分量 `+4.54%`，组租金分量 `-4.08%`，合计（按未四舍五入值）`+0.456%`
 ```
 
-[historiography/claims/CLM-acemoglu-restrepo-automation-wage-inequality-evidence.md:33](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-acemoglu-restrepo-automation-wage-inequality-evidence.md:33>)
+[historiography/claims/CLM-acemoglu-restrepo-automation-wage-inequality-evidence.md:33](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-acemoglu-restrepo-automation-wage-inequality-evidence.md:33>)
 
 **Target**
 
@@ -641,7 +641,7 @@ at the London Market. […] Though in the course of these outrages instances hav
 
 Acemoglu & Johnson 第七章把工作管辖权表述为 1956 年谈判委员会主张，把运量与需求增长写成其历史解释。Noble 的 Fairley 直接表态与 Fairley 转述 Bridges 的态度有别，且 Noble 描述的是长期组织后果。Mueller 的 92.3% 是雇主报告的美国码头赔偿案件数，不能用于推出协议造成的工伤发生率，亦不能与全国劳动份额互相证伪。工作规则与保障的合同口径见司法案情和劳资记录。[美国最高法院案情](https://www.govinfo.gov/content/pkg/USREPORTS-390/pdf/USREPORTS-390-261.pdf) [ILWU 工会史](https://www.ilwu.org/history/the-ilwu-story/)。本地 `Power and Progress ch12#L224-L231`、Noble `ch05#L411-L475, L905-L912`、Mueller `ch09#L189-L197`。 BLS 同时期统计还记西岸工时由 1960 年 2,350 万降至 1970 年 1,960 万，A/B 类会员由 1960 年初 14,490 降至 1971 年初 12,277。它们给“增岗”提供了可比较的长期反证，亦不是劳动需求的同一定义。[BLS 1715 号公报，第 8–9 页](https://fraser.stlouisfed.org/title/improving-productivity-labor-management-approaches-4747/fulltext)
 
-[historiography/debates/DEB-automation-productivity-bandwagon.md:64](<C:/Users/lsaax/.t3/projects/luddite/historiography/debates/DEB-automation-productivity-bandwagon.md:64>)
+[historiography/debates/DEB-automation-productivity-bandwagon.md:64](<C:/Users/lsaax/workspace/luddite/historiography/debates/DEB-automation-productivity-bandwagon.md:64>)
 
 **Target**
 
@@ -655,7 +655,7 @@ Acemoglu & Johnson 第七章把工作管辖权表述为 1956 年谈判委员会�
    - **Acemoglu & Johnson（2023，第 7 章）**：以西海岸码头与费雪车身厂两例说明工会如何影响自动化的采用。其所引管辖权与最低配员是 1956 年谈判委员会的主张。两位作者将太平洋港口集装箱化后的运量与装卸需求增长作为历史解释。同期 BLS 的较长期统计显示，西岸装卸工时由 1960 年 2,350 万降至 1970 年 1,960 万，A/B 类工会会员也减少。1960 年 M&M 协议让资方取得放宽工作规则的空间，工会争取既有注册工人的收入、就业及退休保障（`CLM-acemoglu-johnson-2023-countervailing-powers-shared-prosperity`）。
 ```
 
-[historiography/debates/DEB-automation-productivity-bandwagon.md:65](<C:/Users/lsaax/.t3/projects/luddite/historiography/debates/DEB-automation-productivity-bandwagon.md:65>)
+[historiography/debates/DEB-automation-productivity-bandwagon.md:65](<C:/Users/lsaax/workspace/luddite/historiography/debates/DEB-automation-productivity-bandwagon.md:65>)
 
 **Target**
 
@@ -669,7 +669,7 @@ Acemoglu & Johnson 第七章把工作管辖权表述为 1956 年谈判委员会�
    - **Noble（1995）与 Mueller（2021）**：Noble 着重考察班组自主、派工与后续劳动力分层。Fairley 写明自己改变态度，并转述 Bridges 亦认为计划有误。Mueller 转引 1958–1967 年美国码头雇主报告的工人赔偿案件数增加 92.3%。该数缺少工人数或工时分母，也无法单独识别 1960 年协议的因果效应。运量、装卸劳动需求、注册工人的保障与车间自主权可分别检验（`CLM-noble-1995-postwar-labor-subordination-and-union-paralysis`, `CLM-mueller-2021-actually-existing-automation-and-control`）。
 ```
 
-[historiography/claims/CLM-acemoglu-johnson-2023-countervailing-powers-shared-prosperity.md:29](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-acemoglu-johnson-2023-countervailing-powers-shared-prosperity.md:29>)
+[historiography/claims/CLM-acemoglu-johnson-2023-countervailing-powers-shared-prosperity.md:29](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-acemoglu-johnson-2023-countervailing-powers-shared-prosperity.md:29>)
 
 **Target**
 
@@ -683,7 +683,7 @@ Acemoglu & Johnson 第七章把工作管辖权表述为 1956 年谈判委员会�
 支持在争取管辖权和最低配员的条件下采用机械化，并据作者叙述伴随货运扩张和装卸劳动需求增加
 ```
 
-[historiography/scholars/SCH-acemoglu-daron.md:27](<C:/Users/lsaax/.t3/projects/luddite/historiography/scholars/SCH-acemoglu-daron.md:27>)
+[historiography/scholars/SCH-acemoglu-daron.md:27](<C:/Users/lsaax/workspace/luddite/historiography/scholars/SCH-acemoglu-daron.md:27>)
 
 **Target**
 
@@ -701,7 +701,7 @@ Acemoglu & Johnson 第七章把工作管辖权表述为 1956 年谈判委员会�
 
 HO 40/1/1 f.108，PDF pp. 11–12。传单确以儿童可借机器谋生、受雇人数变为四倍的说法替机械化辩护。既无署名者实身份，也无基期、岗位结构或雇佣总量的独立统计。可用来研究辩护修辞，不能证明何种成人岗位已被置换。
 
-[historiography/claims/CLM-tna-ho40-1812-old-weaver-machinery-apologetics.md:25](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-tna-ho40-1812-old-weaver-machinery-apologetics.md:25>)
+[historiography/claims/CLM-tna-ho40-1812-old-weaver-machinery-apologetics.md:25](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-tna-ho40-1812-old-weaver-machinery-apologetics.md:25>)
 
 **Target**
 
@@ -715,7 +715,7 @@ HO 40/1/1 f.108，PDF pp. 11–12。传单确以儿童可借机器谋生、受�
 4. **以儿童就业为机械化辩护**（`#L628-L631`）：传单声称机器发明后受雇人数达先前四倍，并以幼童借机器谋生、家庭更易维持解释。这反映了当时一种为童工和机械化辩护的说辞。成人岗位被替代的范围、规模及家庭收入后果需要另以就业或厂档核验。
 ```
 
-[historiography/claims/CLM-tna-ho40-1812-old-weaver-machinery-apologetics.md:35](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-tna-ho40-1812-old-weaver-machinery-apologetics.md:35>)
+[historiography/claims/CLM-tna-ho40-1812-old-weaver-machinery-apologetics.md:35](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-tna-ho40-1812-old-weaver-machinery-apologetics.md:35>)
 
 **Target**
 
@@ -729,7 +729,7 @@ HO 40/1/1 f.108，PDF pp. 11–12。传单确以儿童可借机器谋生、受�
 可以提出厂主或其他拥护机械化者参与刊印的假说，现有材料无法确定作者身份
 ```
 
-[cards/institutions/INS-home-office.md:56](<C:/Users/lsaax/.t3/projects/luddite/cards/institutions/INS-home-office.md:56>)
+[cards/institutions/INS-home-office.md:56](<C:/Users/lsaax/workspace/luddite/cards/institutions/INS-home-office.md:56>)
 
 **Target**
 
@@ -743,7 +743,7 @@ HO 40/1/1 f.108，PDF pp. 11–12。传单确以儿童可借机器谋生、受�
 以泰晤士新桥和渡船夫为喻，借儿童可以工作和扩大就业的主张为机械化辩护
 ```
 
-[cards/concepts/CON-deskilling-labor-process.md:32](<C:/Users/lsaax/.t3/projects/luddite/cards/concepts/CON-deskilling-labor-process.md:32>)
+[cards/concepts/CON-deskilling-labor-process.md:32](<C:/Users/lsaax/workspace/luddite/cards/concepts/CON-deskilling-labor-process.md:32>)
 
 **Target**
 
@@ -757,7 +757,7 @@ HO 40/1/1 f.108，PDF pp. 11–12。传单确以儿童可借机器谋生、受�
 以儿童借机器谋生及雇佣上升为机械化辩护，所述雇佣数量和成人岗位替代需另证
 ```
 
-[cards/concepts/CON-deskilling-labor-process.md:44](<C:/Users/lsaax/.t3/projects/luddite/cards/concepts/CON-deskilling-labor-process.md:44>)
+[cards/concepts/CON-deskilling-labor-process.md:44](<C:/Users/lsaax/workspace/luddite/cards/concepts/CON-deskilling-labor-process.md:44>)
 
 **Target**
 
@@ -771,7 +771,7 @@ HO 40/1/1 f.108，PDF pp. 11–12。传单确以儿童可借机器谋生、受�
 1812《致织工同胞！》传单以儿童可借机器谋生为机械化辩护
 ```
 
-[cards/concepts/CON-deskilling-labor-process.md:48](<C:/Users/lsaax/.t3/projects/luddite/cards/concepts/CON-deskilling-labor-process.md:48>)
+[cards/concepts/CON-deskilling-labor-process.md:48](<C:/Users/lsaax/workspace/luddite/cards/concepts/CON-deskilling-labor-process.md:48>)
 
 **Target**
 
@@ -785,7 +785,7 @@ HO 40/1/1 f.108，PDF pp. 11–12。传单确以儿童可借机器谋生、受�
 1812 `HO 40/1/1` 传单以儿童就业为机械化辩护
 ```
 
-[cards/concepts/CON-deskilling-labor-process.md:39](<C:/Users/lsaax/.t3/projects/luddite/cards/concepts/CON-deskilling-labor-process.md:39>)
+[cards/concepts/CON-deskilling-labor-process.md:39](<C:/Users/lsaax/workspace/luddite/cards/concepts/CON-deskilling-labor-process.md:39>)
 
 **Target**
 
@@ -799,7 +799,7 @@ HO 40/1/1 f.108，PDF pp. 11–12。传单确以儿童可借机器谋生、受�
 熟练剪绒工、手织工与针织工在各地区的工资、技艺自主和用工规则上有不同争议，童工替代须以分行业用工材料核验
 ```
 
-[historiography/claims/CLM-tna-ho40-1812-old-weaver-machinery-apologetics.md:19](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-tna-ho40-1812-old-weaver-machinery-apologetics.md:19>)
+[historiography/claims/CLM-tna-ho40-1812-old-weaver-machinery-apologetics.md:19](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-tna-ho40-1812-old-weaver-machinery-apologetics.md:19>)
 
 **Target**
 
@@ -817,7 +817,7 @@ HO 40/1/1 f.108，PDF pp. 11–12。传单确以儿童可借机器谋生、受�
 
 Baker 是由内政部派到诺丁汉协助的 Bow Street 治安官，比例是他对动乱前若干地方的回顾。归还者及带走的原因未明，不能加“错拿”或指定同一人归还。Lenton 海报在被毁后公开声明付足价，只能说明该标准被公告作者援引，不能证明所有目标实际压价或其论述获地方一致认可。TNA `ch00#L503-L558, L573-L607`，以及 Roberts `ch00#L269-L275`。
 
-[historiography/claims/CLM-tna-ho42-luddite-primary-demands-and-surveillance.md:23](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-tna-ho42-luddite-primary-demands-and-surveillance.md:23>)
+[historiography/claims/CLM-tna-ho42-luddite-primary-demands-and-surveillance.md:23](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-tna-ho42-luddite-primary-demands-and-surveillance.md:23>)
 
 **Target**
 
@@ -831,7 +831,7 @@ Baker 是由内政部派到诺丁汉协助的 Bow Street 治安官，比例是�
 显示悬赏发布者认为公开申辩足价有意义。公告出自受害方和当局语境，对实际工价和毁机者动机须另求互证
 ```
 
-[historiography/claims/CLM-tna-ho42-luddite-primary-demands-and-surveillance.md:22](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-tna-ho42-luddite-primary-demands-and-surveillance.md:22>)
+[historiography/claims/CLM-tna-ho42-luddite-primary-demands-and-surveillance.md:22](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-tna-ho42-luddite-primary-demands-and-surveillance.md:22>)
 
 **Target**
 
@@ -845,7 +845,7 @@ Baker 是由内政部派到诺丁汉协助的 Bow Street 治安官，比例是�
 30 人或更多，面部涂黑或另作伪装的闯入者
 ```
 
-[historiography/claims/CLM-tna-ho42-luddite-primary-demands-and-surveillance.md:22](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-tna-ho42-luddite-primary-demands-and-surveillance.md:22>)
+[historiography/claims/CLM-tna-ho42-luddite-primary-demands-and-surveillance.md:22](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-tna-ho42-luddite-primary-demands-and-surveillance.md:22>)
 
 **Target**
 
@@ -859,7 +859,7 @@ Baker 是由内政部派到诺丁汉协助的 Bow Street 治安官，比例是�
 10 副剪绒大剪与 1 台刷绒机
 ```
 
-[historiography/claims/CLM-tna-ho42-luddite-primary-demands-and-surveillance.md:24](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-tna-ho42-luddite-primary-demands-and-surveillance.md:24>)
+[historiography/claims/CLM-tna-ho42-luddite-primary-demands-and-surveillance.md:24](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-tna-ho42-luddite-primary-demands-and-surveillance.md:24>)
 
 **Target**
 
@@ -873,7 +873,7 @@ Baker 是由内政部派到诺丁汉协助的 Bow Street 治安官，比例是�
 派驻诺丁汉的治安官 Robert Baker 致函内政部并提及 Ryder。他报告动乱前夕不少地方约有**五分之一针织工失业**
 ```
 
-[historiography/debates/DEB-rural-vs-industrial-luddism.md:42](<C:/Users/lsaax/.t3/projects/luddite/historiography/debates/DEB-rural-vs-industrial-luddism.md:42>)
+[historiography/debates/DEB-rural-vs-industrial-luddism.md:42](<C:/Users/lsaax/workspace/luddite/historiography/debates/DEB-rural-vs-industrial-luddism.md:42>)
 
 **Target**
 
@@ -887,7 +887,7 @@ Baker 是由内政部派到诺丁汉协助的 Bow Street 治安官，比例是�
 派驻诺丁汉的治安官 Robert Baker 在致内政部函中估述，动乱前不少地方有五分之一针织工失业
 ```
 
-[historiography/debates/DEB-rural-vs-industrial-luddism.md:56](<C:/Users/lsaax/.t3/projects/luddite/historiography/debates/DEB-rural-vs-industrial-luddism.md:56>)
+[historiography/debates/DEB-rural-vs-industrial-luddism.md:56](<C:/Users/lsaax/workspace/luddite/historiography/debates/DEB-rural-vs-industrial-luddism.md:56>)
 
 **Target**
 
@@ -901,7 +901,7 @@ Baker 是由内政部派到诺丁汉协助的 Bow Street 治安官，比例是�
 有毁机者带走布匹而布匹于次日被送还
 ```
 
-[cards/institutions/INS-home-office.md:26](<C:/Users/lsaax/.t3/projects/luddite/cards/institutions/INS-home-office.md:26>)
+[cards/institutions/INS-home-office.md:26](<C:/Users/lsaax/workspace/luddite/cards/institutions/INS-home-office.md:26>)
 
 **Target**
 
@@ -915,7 +915,7 @@ Clifton 错拿布匹次日送还
 Clifton 被带走的布匹次日获送还
 ```
 
-[cards/institutions/INS-home-office.md:55](<C:/Users/lsaax/.t3/projects/luddite/cards/institutions/INS-home-office.md:55>)
+[cards/institutions/INS-home-office.md:55](<C:/Users/lsaax/workspace/luddite/cards/institutions/INS-home-office.md:55>)
 
 **Target**
 
@@ -933,7 +933,7 @@ Clifton 一名毁机者带走的布匹次日获送还
 
 Thompson 1968 导言 `ch05#L273-L289` 说 Roberson 的画像有信函佐证，Cartwright 的记录涉及护厂和士兵拒绝开火。25 鞭停刑和 Abraham Jackson 赠金币见 Peel `ch25#L31-L67`，现有导言未把两项细节归给 Cartwright 或 Radcliffe MSS。
 
-[cards/events/EVT-1812-rawfolds-mill.md:28](<C:/Users/lsaax/.t3/projects/luddite/cards/events/EVT-1812-rawfolds-mill.md:28>)
+[cards/events/EVT-1812-rawfolds-mill.md:28](<C:/Users/lsaax/workspace/luddite/cards/events/EVT-1812-rawfolds-mill.md:28>)
 
 **Target**
 
@@ -947,7 +947,7 @@ Radcliffe MSS 与卡特赖特本人记述印证了一名守厂士兵因拒射“
 Thompson 引 Cartwright 的记述印证有守厂士兵拒绝向同胞开枪。军法原判 300 鞭、25 鞭后停刑及 Abraham Jackson 赠一几尼金币是 Peel 的叙述，仍须逐项另核
 ```
 
-[cards/events/EVT-1812-rawfolds-mill.md:63](<C:/Users/lsaax/.t3/projects/luddite/cards/events/EVT-1812-rawfolds-mill.md:63>)
+[cards/events/EVT-1812-rawfolds-mill.md:63](<C:/Users/lsaax/workspace/luddite/cards/events/EVT-1812-rawfolds-mill.md:63>)
 
 **Target**
 
@@ -965,7 +965,7 @@ Thompson（1968）以 Roberson 的信函和 Cartwright 本人的记述分别校�
 
 Tilly 附录 `ch17#L7-L32` 明列东南四郡 13 个散年 1,204 起，加大不列颠 1828–1834 年 6,884 起。前期并非连续取样并剔除个别年份。`ch15#L295` 的 5/4,484 位于大不列颠目录中，含两起农业毁机，覆盖公开、达参加者门槛的事件，因而不宜称全英发生频次。
 
-[data/DATA-01-luddism-wages-and-automation-series.md:62](<C:/Users/lsaax/.t3/projects/luddite/data/DATA-01-luddism-wages-and-automation-series.md:62>)
+[data/DATA-01-luddism-wages-and-automation-series.md:62](<C:/Users/lsaax/workspace/luddite/data/DATA-01-luddism-wages-and-automation-series.md:62>)
 
 **Target**
 
@@ -979,7 +979,7 @@ Tilly 附录 `ch17#L7-L32` 明列东南四郡 13 个散年 1,204 起，加大不
 - **采样口径与盲区**：`8,088` 起为两组资料合计。东南四郡在 1758–1820 年 13 个散年共 `1,204` 起，含 1811、1819 和 1820 年。1828–1834 年大不列颠共 `6,884` 起，含英格兰、威尔士和苏格兰。目录以指定报刊和议会刊物为来源，纳入至少十名非政府参与者在公众可进入场所提出涉及群体外他方利益的诉求。该方法容易漏记北方工业抗争与未进入公共记录的小规模或隐蔽行动。
 ```
 
-[data/DATA-01-luddism-wages-and-automation-series.md:68](<C:/Users/lsaax/.t3/projects/luddite/data/DATA-01-luddism-wages-and-automation-series.md:68>)
+[data/DATA-01-luddism-wages-and-automation-series.md:68](<C:/Users/lsaax/workspace/luddite/data/DATA-01-luddism-wages-and-automation-series.md:68>)
 
 **Target**
 
@@ -993,7 +993,7 @@ Tilly 附录 `ch17#L7-L32` 明列东南四郡 13 个散年 1,204 起，加大不
 毁机出现在大不列颠 CG 目录中的频次
 ```
 
-[data/DATA-01-luddism-wages-and-automation-series.md:68](<C:/Users/lsaax/.t3/projects/luddite/data/DATA-01-luddism-wages-and-automation-series.md:68>)
+[data/DATA-01-luddism-wages-and-automation-series.md:68](<C:/Users/lsaax/workspace/luddite/data/DATA-01-luddism-wages-and-automation-series.md:68>)
 
 **Target**
 
@@ -1007,7 +1007,7 @@ Tilly 附录 `ch17#L7-L32` 明列东南四郡 13 个散年 1,204 起，加大不
 五起含两起农业毁机。只能描述此公开集合中的毁机频次
 ```
 
-[glossary/CONCEPT_GENEALOGY_INDEX.md:46](<C:/Users/lsaax/.t3/projects/luddite/glossary/CONCEPT_GENEALOGY_INDEX.md:46>)
+[glossary/CONCEPT_GENEALOGY_INDEX.md:46](<C:/Users/lsaax/workspace/luddite/glossary/CONCEPT_GENEALOGY_INDEX.md:46>)
 
 **Target**
 
@@ -1025,7 +1025,7 @@ Tilly 的大不列颠目录在 1831–1834 年录得 5/4,484 起涉及毁机（�
 
 Acemoglu & Johnson 的本地中译 `ch05#L105-L113, L151-L167` 分别呈现 1835 年议会证词与 Wood 周薪。议会报告为多种食物购买力折算的平均，终点是 1818–1825 年的区间，并非 Wood 1820 的同一观测。
 
-[data/DATA-01-luddism-wages-and-automation-series.md:39](<C:/Users/lsaax/.t3/projects/luddite/data/DATA-01-luddism-wages-and-automation-series.md:39>)
+[data/DATA-01-luddism-wages-and-automation-series.md:39](<C:/Users/lsaax/workspace/luddite/data/DATA-01-luddism-wages-and-automation-series.md:39>)
 
 **Target**
 
@@ -1039,7 +1039,7 @@ Acemoglu & Johnson 的本地中译 `ch05#L105-L113, L151-L167` 分别呈现 1835
 1835 年议会报告另记多种食物购买力折算的平均值由 `281` 磅降至 `103` 磅，后一值属 `1818–1825`，不可与 Wood 的 `1820` 端点对齐
 ```
 
-[data/DATA-01-luddism-wages-and-automation-series.md:35](<C:/Users/lsaax/.t3/projects/luddite/data/DATA-01-luddism-wages-and-automation-series.md:35>)
+[data/DATA-01-luddism-wages-and-automation-series.md:35](<C:/Users/lsaax/workspace/luddite/data/DATA-01-luddism-wages-and-automation-series.md:35>)
 
 **Target**
 
@@ -1057,7 +1057,7 @@ Acemoglu & Johnson 的本地中译 `ch05#L105-L113, L151-L167` 分别呈现 1835
 
 2019 `ch02#L95-L123, L265-L284, L393-L408`。战后分解以实质工资总额除以人口为被分解量，1947–1987 使用 43 个可追踪私营行业。30% 是制造业的替代分量，10% 是总体任务内容变动，不能互换。
 
-[data/DATA-01-luddism-wages-and-automation-series.md:79](<C:/Users/lsaax/.t3/projects/luddite/data/DATA-01-luddism-wages-and-automation-series.md:79>)
+[data/DATA-01-luddism-wages-and-automation-series.md:79](<C:/Users/lsaax/workspace/luddite/data/DATA-01-luddism-wages-and-automation-series.md:79>)
 
 **Target**
 
@@ -1071,7 +1071,7 @@ Acemoglu & Johnson 的本地中译 `ch05#L105-L113, L151-L167` 分别呈现 1835
 以实际工资总额除以人口为劳动需求指标，使用 43 个可追踪的私营行业
 ```
 
-[data/DATA-01-luddism-wages-and-automation-series.md:80](<C:/Users/lsaax/.t3/projects/luddite/data/DATA-01-luddism-wages-and-automation-series.md:80>)
+[data/DATA-01-luddism-wages-and-automation-series.md:80](<C:/Users/lsaax/workspace/luddite/data/DATA-01-luddism-wages-and-automation-series.md:80>)
 
 **Target**
 
@@ -1089,7 +1089,7 @@ Acemoglu & Johnson 的本地中译 `ch05#L105-L113, L151-L167` 分别呈现 1835
 
 Hobsbawm `ch04#L73-L75` 给出棉纺等领域新专利数，未说申请数。`ch13#L44` 的 46% 分母还包括雇工。报告可保留史家对政治参与的解释，单城按职业的投票率本身只说明参与程度。
 
-[data/DATA-01-luddism-wages-and-automation-series.md:84](<C:/Users/lsaax/.t3/projects/luddite/data/DATA-01-luddism-wages-and-automation-series.md:84>)
+[data/DATA-01-luddism-wages-and-automation-series.md:84](<C:/Users/lsaax/workspace/luddite/data/DATA-01-luddism-wages-and-automation-series.md:84>)
 
 **Target**
 
@@ -1103,7 +1103,7 @@ Hobsbawm `ch04#L73-L75` 给出棉纺等领域新专利数，未说申请数。`c
 ## 表 6：1784–1840 年代英国棉纺细纱价差、博尔顿手织工周薪与 1848 年哈勒投票率（Hobsbawm 1962）
 ```
 
-[data/DATA-01-luddism-wages-and-automation-series.md:94](<C:/Users/lsaax/.t3/projects/luddite/data/DATA-01-luddism-wages-and-automation-series.md:94>)
+[data/DATA-01-luddism-wages-and-automation-series.md:94](<C:/Users/lsaax/workspace/luddite/data/DATA-01-luddism-wages-and-automation-series.md:94>)
 
 **Target**
 
@@ -1117,7 +1117,7 @@ Hobsbawm `ch04#L73-L75` 给出棉纺等领域新专利数，未说申请数。`c
 英国棉纺等领域的新专利数（十年期/二十年期）
 ```
 
-[data/DATA-01-luddism-wages-and-automation-series.md:95](<C:/Users/lsaax/.t3/projects/luddite/data/DATA-01-luddism-wages-and-automation-series.md:95>)
+[data/DATA-01-luddism-wages-and-automation-series.md:95](<C:/Users/lsaax/workspace/luddite/data/DATA-01-luddism-wages-and-automation-series.md:95>)
 
 **Target**
 
@@ -1131,7 +1131,7 @@ Hobsbawm `ch04#L73-L75` 给出棉纺等领域新专利数，未说申请数。`c
 工厂工人、铁路工人、雇工和家庭代工 `46%`
 ```
 
-[data/DATA-01-luddism-wages-and-automation-series.md:95](<C:/Users/lsaax/.t3/projects/luddite/data/DATA-01-luddism-wages-and-automation-series.md:95>)
+[data/DATA-01-luddism-wages-and-automation-series.md:95](<C:/Users/lsaax/workspace/luddite/data/DATA-01-luddism-wages-and-automation-series.md:95>)
 
 **Target**
 
@@ -1149,7 +1149,7 @@ Hobsbawm `ch04#L73-L75` 给出棉纺等领域新专利数，未说申请数。`c
 
 论文 Table 1 列的是 dln 变化，20% 和 50% 为参数敏感性设定，无须称低估或高估。同比较还需明确实际列包括所有因素，而模型列只归因于自动化。总消费与工资同值为该模型结果。
 
-[data/DATA-01-luddism-wages-and-automation-series.md:104](<C:/Users/lsaax/.t3/projects/luddite/data/DATA-01-luddism-wages-and-automation-series.md:104>)
+[data/DATA-01-luddism-wages-and-automation-series.md:104](<C:/Users/lsaax/workspace/luddite/data/DATA-01-luddism-wages-and-automation-series.md:104>)
 
 **Target**
 
@@ -1163,7 +1163,7 @@ Hobsbawm `ch04#L73-L75` 给出棉纺等领域新专利数，未说申请数。`c
 | 经济指标（`1980–2016` 美国累计变动，工资及总量采用论文的 `dln` 口径） | 美国实际数据（全因素对照） |
 ```
 
-[data/DATA-01-luddism-wages-and-automation-series.md:110](<C:/Users/lsaax/.t3/projects/luddite/data/DATA-01-luddism-wages-and-automation-series.md:110>)
+[data/DATA-01-luddism-wages-and-automation-series.md:110](<C:/Users/lsaax/workspace/luddite/data/DATA-01-luddism-wages-and-automation-series.md:110>)
 
 **Target**
 
@@ -1177,7 +1177,7 @@ Hobsbawm `ch04#L73-L75` 给出棉纺等领域新专利数，未说申请数。`c
 （`ρ=50%` 敏感性情景下超过 `100%`）
 ```
 
-[data/DATA-01-luddism-wages-and-automation-series.md:111](<C:/Users/lsaax/.t3/projects/luddite/data/DATA-01-luddism-wages-and-automation-series.md:111>)
+[data/DATA-01-luddism-wages-and-automation-series.md:111](<C:/Users/lsaax/workspace/luddite/data/DATA-01-luddism-wages-and-automation-series.md:111>)
 
 **Target**
 
@@ -1191,7 +1191,7 @@ Hobsbawm `ch04#L73-L75` 给出棉纺等领域新专利数，未说申请数。`c
 基准模型归因于自动化的累计消费增益为 `+0.456%`，与同口径的平均工资变动在模型中相等，敏感性情景可改变方向
 ```
 
-[historiography/claims/CLM-acemoglu-restrepo-automation-wage-inequality-evidence.md:34](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-acemoglu-restrepo-automation-wage-inequality-evidence.md:34>)
+[historiography/claims/CLM-acemoglu-restrepo-automation-wage-inequality-evidence.md:34](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-acemoglu-restrepo-automation-wage-inequality-evidence.md:34>)
 
 **Target**
 
@@ -1205,7 +1205,7 @@ Hobsbawm `ch04#L73-L75` 给出棉纺等领域新专利数，未说申请数。`c
 设定 $\rho=20\%$ 的敏感性情景中抵消约 60%
 ```
 
-[historiography/claims/CLM-acemoglu-restrepo-automation-wage-inequality-evidence.md:34](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-acemoglu-restrepo-automation-wage-inequality-evidence.md:34>)
+[historiography/claims/CLM-acemoglu-restrepo-automation-wage-inequality-evidence.md:34](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-acemoglu-restrepo-automation-wage-inequality-evidence.md:34>)
 
 **Target**
 
@@ -1223,7 +1223,7 @@ Hobsbawm `ch04#L73-L75` 给出棉纺等领域新专利数，未说申请数。`c
 
 Merchant 2023 后记第 113 行的商业插画段落使用 will。2023 年罢工的记述与作者的佣金预测应分开。Jones 的逆向构词诊断也有时代对象，个别公开讨论不能证明整场当代运动已经定型。
 
-[historiography/claims/CLM-merchant-2023-generative-ai-and-new-luddite-repoliticization.md:35](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-merchant-2023-generative-ai-and-new-luddite-repoliticization.md:35>)
+[historiography/claims/CLM-merchant-2023-generative-ai-and-new-luddite-repoliticization.md:35](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-merchant-2023-generative-ai-and-new-luddite-repoliticization.md:35>)
 
 **Target**
 
@@ -1237,7 +1237,7 @@ Merchant 2023 后记第 113 行的商业插画段落使用 will。2023 年罢工
 Merchant 据此预测，依赖编辑委托和企业委托的画师将面临佣金下行压力
 ```
 
-[glossary/CONCEPT_GENEALOGY_INDEX.md:64](<C:/Users/lsaax/.t3/projects/luddite/glossary/CONCEPT_GENEALOGY_INDEX.md:64>)
+[glossary/CONCEPT_GENEALOGY_INDEX.md:64](<C:/Users/lsaax/workspace/luddite/glossary/CONCEPT_GENEALOGY_INDEX.md:64>)
 
 **Target**
 
@@ -1255,7 +1255,7 @@ Merchant（`B级`）以部分画师的商业委托为例，预测廉价且被购
 
 Donovan 第 1 章 `ch06#L202-L223, L330-L335` 所说的现代卢德是借偏见破坏人力资本的行为者，另专门讥评机器人税。他在第 11 章提出教育、改变叙事、扩大接触、改良候选人遴选等多种办法。Routledge 标 2021 年版权，2020 年 12 月已有作者访谈，双年标识应注明不同含义。[出版社资料](https://www.routledge.com/Profit-and-Prejudice-The-Luddites-of-the-Fourth-Industrial-Revolution/Donovan/p/book/9781003098898) [UBS 履历](https://www.ubs.com/content/dam/assets/wma/us/shared/documents/Paul_Donovan_Bio.pdf)
 
-[glossary/CONCEPT_GENEALOGY_INDEX.md:64](<C:/Users/lsaax/.t3/projects/luddite/glossary/CONCEPT_GENEALOGY_INDEX.md:64>)
+[glossary/CONCEPT_GENEALOGY_INDEX.md:64](<C:/Users/lsaax/workspace/luddite/glossary/CONCEPT_GENEALOGY_INDEX.md:64>)
 
 **Target**
 
@@ -1269,7 +1269,7 @@ Donovan 第 1 章 `ch06#L202-L223, L330-L335` 所说的现代卢德是借偏见�
 以人力资本配置和转型涟漪效应解释工业革命，将通过偏见排斥人才的行为类比为“现代卢德”，并提出教育、接触、叙事和扩大候选池等反偏见措施
 ```
 
-[historiography/scholars/SCH-donovan-paul.md:22](<C:/Users/lsaax/.t3/projects/luddite/historiography/scholars/SCH-donovan-paul.md:22>)
+[historiography/scholars/SCH-donovan-paul.md:22](<C:/Users/lsaax/workspace/luddite/historiography/scholars/SCH-donovan-paul.md:22>)
 
 **Target**
 
@@ -1283,7 +1283,7 @@ Donovan 第 1 章 `ch06#L202-L223, L330-L335` 所说的现代卢德是借偏见�
 **反偏见政策主张与对机器人税的批评**
 ```
 
-[historiography/scholars/SCH-donovan-paul.md:22](<C:/Users/lsaax/.t3/projects/luddite/historiography/scholars/SCH-donovan-paul.md:22>)
+[historiography/scholars/SCH-donovan-paul.md:22](<C:/Users/lsaax/workspace/luddite/historiography/scholars/SCH-donovan-paul.md:22>)
 
 **Target**
 
@@ -1301,7 +1301,7 @@ Donovan 第 1 章 `ch06#L202-L223, L330-L335` 所说的现代卢德是借偏见�
 
 Anderson 1964 pp. 33–34、41–42 的主张是行动高峰遇上系统化社会主义理论最不易获得的时期，并用 corporate 意识描述在给定社会总体内追求自身目标。其文直接比较镇压兵力与半岛战争，应明列为 Anderson 的说法，比较的时点和兵力口径见 Thomis。本地 `ch00_pages_1-25.md#L348-L394, L814-L839`。
 
-[historiography/claims/CLM-anderson-1964-premature-proletariat-corporate-consciousness.md:41](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-anderson-1964-premature-proletariat-corporate-consciousness.md:41>)
+[historiography/claims/CLM-anderson-1964-premature-proletariat-corporate-consciousness.md:41](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-anderson-1964-premature-proletariat-corporate-consciousness.md:41>)
 
 **Target**
 
@@ -1315,7 +1315,7 @@ Anderson 1964 pp. 33–34、41–42 的主张是行动高峰遇上系统化社�
 安德森强调组织化社会主义思想的可用性与社会围困，这一结构解释
 ```
 
-[historiography/claims/CLM-anderson-1964-premature-proletariat-corporate-consciousness.md:41](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-anderson-1964-premature-proletariat-corporate-consciousness.md:41>)
+[historiography/claims/CLM-anderson-1964-premature-proletariat-corporate-consciousness.md:41](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-anderson-1964-premature-proletariat-corporate-consciousness.md:41>)
 
 **Target**
 
@@ -1329,7 +1329,7 @@ Anderson 1964 pp. 33–34、41–42 的主张是行动高峰遇上系统化社�
 当时系统性社会主义思想有限，许多早期斗争经验在 1848 年后未能累积地传入后继组织
 ```
 
-[glossary/CONCEPT_GENEALOGY_INDEX.md:36](<C:/Users/lsaax/.t3/projects/luddite/glossary/CONCEPT_GENEALOGY_INDEX.md:36>)
+[glossary/CONCEPT_GENEALOGY_INDEX.md:36](<C:/Users/lsaax/workspace/luddite/glossary/CONCEPT_GENEALOGY_INDEX.md:36>)
 
 **Target**
 
@@ -1343,7 +1343,7 @@ Anderson 1964 pp. 33–34、41–42 的主张是行动高峰遇上系统化社�
 法团阶级意识（在既定社会总体内追求本阶级目标）与霸权意识形态
 ```
 
-[glossary/CONCEPT_GENEALOGY_INDEX.md:63](<C:/Users/lsaax/.t3/projects/luddite/glossary/CONCEPT_GENEALOGY_INDEX.md:63>)
+[glossary/CONCEPT_GENEALOGY_INDEX.md:63](<C:/Users/lsaax/workspace/luddite/glossary/CONCEPT_GENEALOGY_INDEX.md:63>)
 
 **Target**
 
@@ -1361,7 +1361,7 @@ Anderson 1964 pp. 33–34、41–42 的主张是行动高峰遇上系统化社�
 
 Tilly 2004 `Social Movements` 第一章第 280–311 行强调持续公共运动、剧目与 WUNC 的组合。在 1995 年第八章和 2004 年历史叙述中，反奴、天主教解放等较早的全国动员与早期直接行动并存，1824 废改只改变部分组织条件。WUNC 是把诉求呈现给公众的协同展示，不能用是否完全非暴力取代编码。
 
-[glossary/CONCEPT_GENEALOGY_INDEX.md:61](<C:/Users/lsaax/.t3/projects/luddite/glossary/CONCEPT_GENEALOGY_INDEX.md:61>)
+[glossary/CONCEPT_GENEALOGY_INDEX.md:61](<C:/Users/lsaax/workspace/luddite/glossary/CONCEPT_GENEALOGY_INDEX.md:61>)
 
 **Target**
 
@@ -1375,7 +1375,7 @@ Tilly 2004 `Social Movements` 第一章第 280–311 行强调持续公共运动
 其组合在英国逐步成形并长期与其他剧目并存，1824 年废法改变了结社条件
 ```
 
-[glossary/CONCEPT_GENEALOGY_INDEX.md:61](<C:/Users/lsaax/.t3/projects/luddite/glossary/CONCEPT_GENEALOGY_INDEX.md:61>)
+[glossary/CONCEPT_GENEALOGY_INDEX.md:61](<C:/Users/lsaax/workspace/luddite/glossary/CONCEPT_GENEALOGY_INDEX.md:61>)
 
 **Target**
 
@@ -1393,7 +1393,7 @@ WUNC 着眼于公开协调的展演
 
 1986 年合集由 Katznelson 和 Zolberg 主编。第一章第二节由 Katznelson 本人提出四层次。政体属于连接条件之一。将其称为预设的首要决定变量会压平正文所列组织与生活方式等条件。`ch02_第一章_工人阶级形成_建构个案与比较.md#L88-L145`。
 
-[glossary/CONCEPT_GENEALOGY_INDEX.md:62](<C:/Users/lsaax/.t3/projects/luddite/glossary/CONCEPT_GENEALOGY_INDEX.md:62>)
+[glossary/CONCEPT_GENEALOGY_INDEX.md:62](<C:/Users/lsaax/workspace/luddite/glossary/CONCEPT_GENEALOGY_INDEX.md:62>)
 
 **Target**
 
@@ -1407,7 +1407,7 @@ WUNC 着眼于公开协调的展演
 艾拉·卡茨内尔森（1986 年与佐尔伯格合编《工人阶级的形成》，卡茨内尔森执笔第一章）：拆解
 ```
 
-[glossary/CONCEPT_GENEALOGY_INDEX.md:62](<C:/Users/lsaax/.t3/projects/luddite/glossary/CONCEPT_GENEALOGY_INDEX.md:62>)
+[glossary/CONCEPT_GENEALOGY_INDEX.md:62](<C:/Users/lsaax/workspace/luddite/glossary/CONCEPT_GENEALOGY_INDEX.md:62>)
 
 **Target**
 
@@ -1425,7 +1425,7 @@ WUNC 着眼于公开协调的展演
 
 1842 相关材料可以比较机械停摆与物理毁坏的策略差异，不能从并列图谱关系推出二者是同一类型或英国各地沿单一序列演化。Reid & Reid 1979 基于斯托克波特，Peel（1888/1895 第 40 章，B 级）兼有地方记录和事后回忆。
 
-[cards/concepts/CON-machine-breaking.md:27](<C:/Users/lsaax/.t3/projects/luddite/cards/concepts/CON-machine-breaking.md:27>)
+[cards/concepts/CON-machine-breaking.md:27](<C:/Users/lsaax/workspace/luddite/cards/concepts/CON-machine-breaking.md:27>)
 
 **Target**
 
@@ -1439,7 +1439,7 @@ WUNC 着眼于公开协调的展演
 指劳动者以破坏特定生产机器或工具施压的行动。17–19世纪英国案例因行业、目标与组织条件而异。1842年停止蒸汽动力而保全机器的停工战术，以及数字职场的抵抗，可与毁机比较。
 ```
 
-[glossary/CONCEPT_GENEALOGY_INDEX.md:59](<C:/Users/lsaax/.t3/projects/luddite/glossary/CONCEPT_GENEALOGY_INDEX.md:59>)
+[glossary/CONCEPT_GENEALOGY_INDEX.md:59](<C:/Users/lsaax/workspace/luddite/glossary/CONCEPT_GENEALOGY_INDEX.md:59>)
 
 **Target**
 
@@ -1457,7 +1457,7 @@ WUNC 着眼于公开协调的展演
 
 Roberts 2017 第二章规整第 377–405、430–437 行以地方材料重建权宜生计，明言无法判断 1811–1812 年其济贫额相对十年前的升降。郡级圈地总量也不足以回答单户收入反事实。
 
-[historiography/debates/DEB-rural-vs-industrial-luddism.md:33](<C:/Users/lsaax/.t3/projects/luddite/historiography/debates/DEB-rural-vs-industrial-luddism.md:33>)
+[historiography/debates/DEB-rural-vs-industrial-luddism.md:33](<C:/Users/lsaax/workspace/luddite/historiography/debates/DEB-rural-vs-industrial-luddism.md:33>)
 
 **Target**
 
@@ -1471,7 +1471,7 @@ Roberts 2017 第二章规整第 377–405、430–437 行以地方材料重建�
 圈地、济贫和家庭“权宜生计”变化
 ```
 
-[cards/institutions/INS-home-office.md:19](<C:/Users/lsaax/.t3/projects/luddite/cards/institutions/INS-home-office.md:19>)
+[cards/institutions/INS-home-office.md:19](<C:/Users/lsaax/workspace/luddite/cards/institutions/INS-home-office.md:19>)
 
 **Target**
 
@@ -1489,7 +1489,7 @@ Roberts 2017 第二章规整第 377–405、430–437 行以地方材料重建�
 
 本地选编档案仅跨 1808–1812。HO 40 与 HO 42 系列覆盖年份远超选件，机构卡将 1808–1817 归给全宗容易误检或漏检。[TNA 教学选件](https://www.nationalarchives.gov.uk/education/teaching-resources/why-did-the-luddites-protest/)
 
-[historiography/scholars/SCH-tna-archives.md:13](<C:/Users/lsaax/.t3/projects/luddite/historiography/scholars/SCH-tna-archives.md:13>)
+[historiography/scholars/SCH-tna-archives.md:13](<C:/Users/lsaax/workspace/luddite/historiography/scholars/SCH-tna-archives.md:13>)
 
 **Target**
 
@@ -1507,7 +1507,7 @@ Roberts 2017 第二章规整第 377–405、430–437 行以地方材料重建�
 
 Sale 的纲领可用于确定其本人立场，关于十九世纪的推论是 B 级公共历史综合。争鸣矩阵对 Peel、Merchant 和 Donovan 明示 B 级，对 Sale 的表头和正文有所遗漏，读者独立取用时容易越级。
 
-[historiography/debates/DEB-luddism-to-neo-luddism-continuity.md:35](<C:/Users/lsaax/.t3/projects/luddite/historiography/debates/DEB-luddism-to-neo-luddism-continuity.md:35>)
+[historiography/debates/DEB-luddism-to-neo-luddism-continuity.md:35](<C:/Users/lsaax/workspace/luddite/historiography/debates/DEB-luddism-to-neo-luddism-continuity.md:35>)
 
 **Target**
 
@@ -1521,7 +1521,7 @@ Sale 的纲领可用于确定其本人立场，关于十九世纪的推论是 B 
 | 生态新卢德 / 文明反叛纲领派 | Kirkpatrick Sale (1995), *Rebels Against the Future*（历史综述 `B级`，兼载作者纲领）；Chellis Glendinning (1990) 的行动者宣言 |
 ```
 
-[historiography/debates/DEB-luddite-ideology-and-rhetoric.md:65](<C:/Users/lsaax/.t3/projects/luddite/historiography/debates/DEB-luddite-ideology-and-rhetoric.md:65>)
+[historiography/debates/DEB-luddite-ideology-and-rhetoric.md:65](<C:/Users/lsaax/workspace/luddite/historiography/debates/DEB-luddite-ideology-and-rhetoric.md:65>)
 
 **Target**
 
@@ -1539,7 +1539,7 @@ Sale（1995，`B级`）把 1811–1813 卢德写成“向未来反叛”的行�
 
 `ch05#L266-L305, L390-L416`：Thompson 在注 18 引 Baines 案的控方评语，在注 30 则将战歌系于 *Rex v. C. Milnes & W. Blakeborough* 的 brief。两处都标 T.S. 11.813.2673，档号相同不能合成同一份起诉书和作者认定。Thompson 称 Baines 为潘恩派是史家判断。
 
-[historiography/claims/CLM-thompson-1968-peel-oral-tradition-historiography.md:25](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-thompson-1968-peel-oral-tradition-historiography.md:25>)
+[historiography/claims/CLM-thompson-1968-peel-oral-tradition-historiography.md:25](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-thompson-1968-peel-oral-tradition-historiography.md:25>)
 
 **Target**
 
@@ -1553,7 +1553,7 @@ Sale（1995，`B级`）把 1811–1813 卢德写成“向未来反叛”的行�
 Thompson 引 `PRO TS 11/813/2673` 中 Baines 案的控方评价，并将 Baines 理解为潘恩派雅各宾。他在同一档号下另引保存战歌的 *Rex v. C. Milnes & W. Blakeborough* 案材料（导言注 18、30）
 ```
 
-[historiography/scholars/SCH-thompson-ep.md:22](<C:/Users/lsaax/.t3/projects/luddite/historiography/scholars/SCH-thompson-ep.md:22>)
+[historiography/scholars/SCH-thompson-ep.md:22](<C:/Users/lsaax/workspace/luddite/historiography/scholars/SCH-thompson-ep.md:22>)
 
 **Target**
 
@@ -1567,7 +1567,7 @@ Thompson 引 `PRO TS 11/813/2673` 中 Baines 案的控方评价，并将 Baines 
 `PRO TS 11/813/2673`（分别参 Baines 案控方材料与 Milnes、Blakeborough 案所存战歌）
 ```
 
-[cards/locations/LOC-west-riding.md:26](<C:/Users/lsaax/.t3/projects/luddite/cards/locations/LOC-west-riding.md:26>)
+[cards/locations/LOC-west-riding.md:26](<C:/Users/lsaax/workspace/luddite/cards/locations/LOC-west-riding.md:26>)
 
 **Target**
 
@@ -1585,7 +1585,7 @@ Thompson 从 `PRO TS 11/813/2673` 中 Baines 案控方材料讨论哈利法克�
 
 Acemoglu & Johnson `ch12#L145-L162` 用瑞典谈判说明工资标准、条件协商如何改变技术激励。Saltsjöbaden 是地名，采用萨尔特舍巴登并保留英文，避免误指地理实体。该书的机制解释不能升格成每家企业均受相同禁裁条款。
 
-[historiography/claims/CLM-acemoglu-johnson-2023-countervailing-powers-shared-prosperity.md:24](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-acemoglu-johnson-2023-countervailing-powers-shared-prosperity.md:24>)
+[historiography/claims/CLM-acemoglu-johnson-2023-countervailing-powers-shared-prosperity.md:24](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-acemoglu-johnson-2023-countervailing-powers-shared-prosperity.md:24>)
 
 **Target**
 
@@ -1599,7 +1599,7 @@ Acemoglu & Johnson `ch12#L145-L162` 用瑞典谈判说明工资标准、条件�
 以瑞典 1938 年萨尔特舍巴登协定（Saltsjöbaden）
 ```
 
-[historiography/claims/CLM-acemoglu-johnson-2023-countervailing-powers-shared-prosperity.md:28](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-acemoglu-johnson-2023-countervailing-powers-shared-prosperity.md:28>)
+[historiography/claims/CLM-acemoglu-johnson-2023-countervailing-powers-shared-prosperity.md:28](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-acemoglu-johnson-2023-countervailing-powers-shared-prosperity.md:28>)
 
 **Target**
 
@@ -1613,7 +1613,7 @@ Acemoglu & Johnson `ch12#L145-L162` 用瑞典谈判说明工资标准、条件�
 **1938 年萨尔特舍巴登协定（Saltsjöbaden）**奠定瑞典劳资关系中的集体谈判安排。按作者的机制解释，行业工资与雇佣条件协商降低了企业靠裁员压低成本的空间，增强投资劳动增效技术的激励
 ```
 
-[historiography/scholars/SCH-acemoglu-daron.md:23](<C:/Users/lsaax/.t3/projects/luddite/historiography/scholars/SCH-acemoglu-daron.md:23>)
+[historiography/scholars/SCH-acemoglu-daron.md:23](<C:/Users/lsaax/workspace/luddite/historiography/scholars/SCH-acemoglu-daron.md:23>)
 
 **Target**
 
@@ -1627,7 +1627,7 @@ Acemoglu & Johnson `ch12#L145-L162` 用瑞典谈判说明工资标准、条件�
 瑞典 1938 年萨尔特舍巴登协定（Saltsjöbaden）
 ```
 
-[historiography/debates/DEB-automation-productivity-bandwagon.md:38](<C:/Users/lsaax/.t3/projects/luddite/historiography/debates/DEB-automation-productivity-bandwagon.md:38>)
+[historiography/debates/DEB-automation-productivity-bandwagon.md:38](<C:/Users/lsaax/workspace/luddite/historiography/debates/DEB-automation-productivity-bandwagon.md:38>)
 
 **Target**
 
@@ -1641,7 +1641,7 @@ Acemoglu & Johnson `ch12#L145-L162` 用瑞典谈判说明工资标准、条件�
 （瑞典 1938 年萨尔特舍巴登协定（Saltsjöbaden）、
 ```
 
-[historiography/debates/DEB-automation-productivity-bandwagon.md:58](<C:/Users/lsaax/.t3/projects/luddite/historiography/debates/DEB-automation-productivity-bandwagon.md:58>)
+[historiography/debates/DEB-automation-productivity-bandwagon.md:58](<C:/Users/lsaax/workspace/luddite/historiography/debates/DEB-automation-productivity-bandwagon.md:58>)
 
 **Target**
 
@@ -1659,7 +1659,7 @@ Acemoglu & Johnson `ch12#L145-L162` 用瑞典谈判说明工资标准、条件�
 
 Tilly `ch12#L415-L438, L1320-L1359` 分别标出英格兰—威尔士、苏格兰、爱尔兰轨迹。第 1331 行说工人被排除在选举之外促成宪章运动，非单一直接原因。
 
-[historiography/claims/CLM-tilly-2004-british-state-capacity-and-contention.md:29](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-tilly-2004-british-state-capacity-and-contention.md:29>)
+[historiography/claims/CLM-tilly-2004-british-state-capacity-and-contention.md:29](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-tilly-2004-british-state-capacity-and-contention.md:29>)
 
 **Target**
 
@@ -1673,7 +1673,7 @@ Tilly `ch12#L415-L438, L1320-L1359` 分别标出英格兰—威尔士、苏格�
 而是在英格兰和威尔士，1689 光荣革命至拿破仑战争期间呈现出
 ```
 
-[historiography/claims/CLM-tilly-2004-british-state-capacity-and-contention.md:35](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-tilly-2004-british-state-capacity-and-contention.md:35>)
+[historiography/claims/CLM-tilly-2004-british-state-capacity-and-contention.md:35](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-tilly-2004-british-state-capacity-and-contention.md:35>)
 
 **Target**
 
@@ -1691,7 +1691,7 @@ Tilly `ch12#L415-L438, L1320-L1359` 分别标出英格兰—威尔士、苏格�
 
 `#17` 的农业历史材料与战后行业分解具有不同数据结构。`ch02#L95-L123, L402-L409` 没有一个 1850–2017 连续估计，更无法给出这一连续序列共同的样本限制。
 
-[glossary/CONCEPT_GENEALOGY_INDEX.md:56](<C:/Users/lsaax/.t3/projects/luddite/glossary/CONCEPT_GENEALOGY_INDEX.md:56>)
+[glossary/CONCEPT_GENEALOGY_INDEX.md:56](<C:/Users/lsaax/workspace/luddite/glossary/CONCEPT_GENEALOGY_INDEX.md:56>)
 
 **Target**
 
@@ -1709,7 +1709,7 @@ Tilly `ch12#L415-L438, L1320-L1359` 分别标出英格兰—威尔士、苏格�
 
 Roberts `ch01_pages_26-50.md#L9-L23` 给出的后一集合是诺丁汉其余全郡，其中有村镇。计数反映该份请愿的签名分布，不能独立衡量整个时期城市与乡村的集团动员能力。
 
-[data/DATA-01-luddism-wages-and-automation-series.md:29](<C:/Users/lsaax/.t3/projects/luddite/data/DATA-01-luddism-wages-and-automation-series.md:29>)
+[data/DATA-01-luddism-wages-and-automation-series.md:29](<C:/Users/lsaax/workspace/luddite/data/DATA-01-luddism-wages-and-automation-series.md:29>)
 
 **Target**
 
@@ -1723,7 +1723,7 @@ Roberts `ch01_pages_26-50.md#L9-L23` 给出的后一集合是诺丁汉其余全�
 诺丁汉城 `2,629`，其余诺丁汉郡 `2,078`
 ```
 
-[data/DATA-01-luddism-wages-and-automation-series.md:29](<C:/Users/lsaax/.t3/projects/luddite/data/DATA-01-luddism-wages-and-automation-series.md:29>)
+[data/DATA-01-luddism-wages-and-automation-series.md:29](<C:/Users/lsaax/workspace/luddite/data/DATA-01-luddism-wages-and-automation-series.md:29>)
 
 **Target**
 
@@ -1737,7 +1737,7 @@ Roberts `ch01_pages_26-50.md#L9-L23` 给出的后一集合是诺丁汉其余全�
 为该份请愿的绝对签名数。其余全郡包含村镇，未按针织从业人口或框架数归一
 ```
 
-[data/DATA-01-luddism-wages-and-automation-series.md:17](<C:/Users/lsaax/.t3/projects/luddite/data/DATA-01-luddism-wages-and-automation-series.md:17>)
+[data/DATA-01-luddism-wages-and-automation-series.md:17](<C:/Users/lsaax/workspace/luddite/data/DATA-01-luddism-wages-and-automation-series.md:17>)
 
 **Target**
 
@@ -1755,7 +1755,7 @@ Roberts `ch01_pages_26-50.md#L9-L23` 给出的后一集合是诺丁汉其余全�
 
 Roberts `ch00#L326-L338` 的农业户统计以主要从事农业分类。`ch01#L398-L409` 用语为 new money spent per recipient，不能不加限定地外推到全部实物、旧款或每名贫民。分母为实际领取的受济者。
 
-[data/DATA-01-luddism-wages-and-automation-series.md:26](<C:/Users/lsaax/.t3/projects/luddite/data/DATA-01-luddism-wages-and-automation-series.md:26>)
+[data/DATA-01-luddism-wages-and-automation-series.md:26](<C:/Users/lsaax/workspace/luddite/data/DATA-01-luddism-wages-and-automation-series.md:26>)
 
 **Target**
 
@@ -1769,7 +1769,7 @@ Roberts `ch00#L326-L338` 的农业户统计以主要从事农业分类。`ch01#L
 以农业为主要生计的家庭占比（有资料的涉案村镇与三高频村）
 ```
 
-[data/DATA-01-luddism-wages-and-automation-series.md:28](<C:/Users/lsaax/.t3/projects/luddite/data/DATA-01-luddism-wages-and-automation-series.md:28>)
+[data/DATA-01-luddism-wages-and-automation-series.md:28](<C:/Users/lsaax/workspace/luddite/data/DATA-01-luddism-wages-and-automation-series.md:28>)
 
 **Target**
 
@@ -1787,7 +1787,7 @@ Hucknall Torkard 每名受济者年均新款支出（Roberts 的 new money 口�
 
 社会塑形文献将技术独立决定社会的论断、对技术政治后果的描述分开。Acemoglu、Johnson 与 Restrepo 本身也属主流经济学，将该群体整体列为乐观决定论会覆盖同卡引用的反例。MacKenzie & Wajcman 1999 和 Acemoglu & Johnson 2023 第九章。
 
-[cards/concepts/CON-technological-determinism.md:27](<C:/Users/lsaax/.t3/projects/luddite/cards/concepts/CON-technological-determinism.md:27>)
+[cards/concepts/CON-technological-determinism.md:27](<C:/Users/lsaax/workspace/luddite/cards/concepts/CON-technological-determinism.md:27>)
 
 **Target**
 
@@ -1805,7 +1805,7 @@ Hucknall Torkard 每名受济者年均新款支出（Roberts 的 new money 口�
 
 Tilly 附录第 30–40 行依单位区分 8,088 个事件、27,184 个参与组态与 50,875 条行动记录。学者卡称 51,000 个动作动词，并把早期四郡来源称全国报刊，两个统计单位应恢复。
 
-[historiography/scholars/SCH-tilly-charles.md:21](<C:/Users/lsaax/.t3/projects/luddite/historiography/scholars/SCH-tilly-charles.md:21>)
+[historiography/scholars/SCH-tilly-charles.md:21](<C:/Users/lsaax/workspace/luddite/historiography/scholars/SCH-tilly-charles.md:21>)
 
 **Target**
 
@@ -1823,7 +1823,7 @@ Tilly 附录第 30–40 行依单位区分 8,088 个事件、27,184 个参与组
 
 一般均衡估计的 52% 是对组间工资不平等增量的模型解释份额。基准模型的 −8.0% 是自动化贡献，实际非大学男性 −6.5%，两者差异不能解读为个体工资跌幅被完整识别。组间增量的租金贡献约 10 个百分点，约占模型所解释增量的五分之一。
 
-[historiography/scholars/SCH-acemoglu-daron.md:25](<C:/Users/lsaax/.t3/projects/luddite/historiography/scholars/SCH-acemoglu-daron.md:25>)
+[historiography/scholars/SCH-acemoglu-daron.md:25](<C:/Users/lsaax/workspace/luddite/historiography/scholars/SCH-acemoglu-daron.md:25>)
 
 **Target**
 
@@ -1843,7 +1843,7 @@ Tilly 附录第 30–40 行依单位区分 8,088 个事件、27,184 个参与组
 
 Anderson 官方刊目可用编辑职务与特定论争表述学术角色，“灵魂主编”不是头衔。Katznelson 单人卡的‘二人’没有先行对象。1986 年两人的共同身份是编者。
 
-[historiography/scholars/SCH-anderson-perry.md:12](<C:/Users/lsaax/.t3/projects/luddite/historiography/scholars/SCH-anderson-perry.md:12>)
+[historiography/scholars/SCH-anderson-perry.md:12](<C:/Users/lsaax/workspace/luddite/historiography/scholars/SCH-anderson-perry.md:12>)
 
 **Target**
 
@@ -1857,7 +1857,7 @@ Anderson 官方刊目可用编辑职务与特定论争表述学术角色，“�
 曾任《新左派评论》（*New Left Review*）主编
 ```
 
-[historiography/scholars/SCH-katznelson-ira.md:13](<C:/Users/lsaax/.t3/projects/luddite/historiography/scholars/SCH-katznelson-ira.md:13>)
+[historiography/scholars/SCH-katznelson-ira.md:13](<C:/Users/lsaax/workspace/luddite/historiography/scholars/SCH-katznelson-ira.md:13>)
 
 **Target**
 
@@ -1875,7 +1875,7 @@ Anderson 官方刊目可用编辑职务与特定论争表述学术角色，“�
 
 Thomis `ch06#L684-L693` 的英文确是 1,170 totally employed、1,445 partially employed。Thompson 本地中译的失业写法应该继续标版本差异。以 3,378 − 1,445 − 1,170 得到 763 人仅为算术余数，现阶段不能给另一类贴就业标签。
 
-[data/DATA-01-luddism-wages-and-automation-series.md:55](<C:/Users/lsaax/.t3/projects/luddite/data/DATA-01-luddism-wages-and-automation-series.md:55>)
+[data/DATA-01-luddism-wages-and-automation-series.md:55](<C:/Users/lsaax/workspace/luddite/data/DATA-01-luddism-wages-and-automation-series.md:55>)
 
 **Target**
 
@@ -1893,7 +1893,7 @@ Thomis `ch06#L684-L693` 的英文确是 1,170 totally employed、1,445 partially
 
 本地 `ch50#L217-L221` 呈 Cleokheaton 和 oposition。卡片使用校读拼写可提高可读性，但应注明，避免将机械比对失败误判为原版引文有意改动。
 
-[historiography/claims/CLM-peel-1880-plug-riots-continuity.md:35](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-peel-1880-plug-riots-continuity.md:35>)
+[historiography/claims/CLM-peel-1880-plug-riots-continuity.md:35](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-peel-1880-plug-riots-continuity.md:35>)
 
 **Target**
 
@@ -1911,7 +1911,7 @@ Thomis `ch06#L684-L693` 的英文确是 1,170 totally employed、1,445 partially
 
 Navickas `CLM-navickas-2009-1808-minimum-wage-crisis-and-ritual-subversion` 将 5 月 24–25 日的 St George’s Fields 集会与月底跨镇行动分开。本次建议按日录可确证落款的 Royton 声明，摘要挂接早前集会，拒绝把该传单当作所有织工的立场。
 
-[timeline/events_ledger.jsonl:6](<C:/Users/lsaax/.t3/projects/luddite/timeline/events_ledger.jsonl:6>)
+[timeline/events_ledger.jsonl:6](<C:/Users/lsaax/workspace/luddite/timeline/events_ledger.jsonl:6>)
 
 **Target**
 
@@ -1926,7 +1926,7 @@ Navickas `CLM-navickas-2009-1808-minimum-wage-crisis-and-ritual-subversion` 将 
 {"id": "TL-1809-01-01-horbury-enclosure", "date_ns": "1809-01-01", "date_os": null, "precision": "year", "level": 2, "era": "E01", "title": "霍伯里圈地法", "summary": "Foster家族获沿路土地，1810年习惯路径封堵，1811年出现拆墙冲突；圈地与攻厂相关但不能逐案等同。", "actors": [], "cards": ["POL-enclosure-acts", "CON-task-scape", "LOC-west-riding"], "debates": [], "sources": ["reading-notes/RN-navickas-2011-luddism-taskscapes.md — ch00#L498-L553，PDF pp. 19–21"]}
 ```
 
-[timeline/L1_milestones/L1_1750_2030_milestones.md:12](<C:/Users/lsaax/.t3/projects/luddite/timeline/L1_milestones/L1_1750_2030_milestones.md:12>)
+[timeline/L1_milestones/L1_1750_2030_milestones.md:12](<C:/Users/lsaax/workspace/luddite/timeline/L1_milestones/L1_1750_2030_milestones.md:12>)
 
 **Target**
 
@@ -1945,7 +1945,7 @@ Navickas `CLM-navickas-2009-1808-minimum-wage-crisis-and-ritual-subversion` 将 
 
 8 月 11 日斯托克波特有 Reid & Reid 的地方研究。Peel 的第 40 章可为西约克郡另加注记，军民对峙、组织形态与政治诉求均须注明所在地区。
 
-[timeline/events_ledger.jsonl:36](<C:/Users/lsaax/.t3/projects/luddite/timeline/events_ledger.jsonl:36>)
+[timeline/events_ledger.jsonl:36](<C:/Users/lsaax/workspace/luddite/timeline/events_ledger.jsonl:36>)
 
 **Target**
 
@@ -1960,7 +1960,7 @@ Navickas `CLM-navickas-2009-1808-minimum-wage-crisis-and-ritual-subversion` 将 
 {"id": "TL-1849-01-01-shirley", "date_ns": "1849-01-01", "date_os": null, "precision": "year", "level": 1, "era": "E04", "title": "夏洛蒂勃朗特出版雪莉", "summary": "小说塑造父权同情与进步叙事，成为后世卢德接受史的重要中介；不作为1812年逐日事实的独立档案。", "actors": [], "cards": ["CON-luddism", "CON-technological-determinism"], "debates": [], "sources": ["reading-notes/RN-jones-2006-against-technology.md — 第五章，原书pp. 142–155"]}
 ```
 
-[timeline/L1_milestones/L1_1750_2030_milestones.md:34](<C:/Users/lsaax/.t3/projects/luddite/timeline/L1_milestones/L1_1750_2030_milestones.md:34>)
+[timeline/L1_milestones/L1_1750_2030_milestones.md:34](<C:/Users/lsaax/workspace/luddite/timeline/L1_milestones/L1_1750_2030_milestones.md:34>)
 
 **Target**
 
@@ -1980,7 +1980,7 @@ Navickas `CLM-navickas-2009-1808-minimum-wage-crisis-and-ritual-subversion` 将 
 
 美国劳工统计局材料记签署日为 1960-10-18。协议变化与 1958–1967 赔偿件数应各留自身分母和时间窗。[BLS 1715 号公报](https://fraser.stlouisfed.org/title/improving-productivity-labor-management-approaches-4747/fulltext) [最高法院案情](https://www.govinfo.gov/content/pkg/USREPORTS-390/pdf/USREPORTS-390-261.pdf)
 
-[timeline/events_ledger.jsonl:38](<C:/Users/lsaax/.t3/projects/luddite/timeline/events_ledger.jsonl:38>)
+[timeline/events_ledger.jsonl:38](<C:/Users/lsaax/workspace/luddite/timeline/events_ledger.jsonl:38>)
 
 **Target**
 
@@ -1995,7 +1995,7 @@ Navickas `CLM-navickas-2009-1808-minimum-wage-crisis-and-ritual-subversion` 将 
 {"id":"TL-1960-10-18-ilwu-pma-mm","date_ns":"1960-10-18","date_os":null,"precision":"day","level":1,"era":"E04","title":"美国西海岸 ILWU 与 PMA 签订 M&M 协议","summary":"工会与雇主以放宽机械化工作规则换取对既有注册劳动力的保障和分享部分节省。长期工伤和用工分层另按独立资料核查。","actors":[],"cards":["CON-deskilling-labor-process"],"debates":["DEB-automation-productivity-bandwagon"],"sources":["https://fraser.stlouisfed.org/title/improving-productivity-labor-management-approaches-4747/fulltext — BLS Bulletin 1715","https://www.govinfo.gov/content/pkg/USREPORTS-390/pdf/USREPORTS-390-261.pdf — 390 U.S. 261, pp. 264–266"]}
 ```
 
-[timeline/L1_milestones/L1_1750_2030_milestones.md:40](<C:/Users/lsaax/.t3/projects/luddite/timeline/L1_milestones/L1_1750_2030_milestones.md:40>)
+[timeline/L1_milestones/L1_1750_2030_milestones.md:40](<C:/Users/lsaax/workspace/luddite/timeline/L1_milestones/L1_1750_2030_milestones.md:40>)
 
 **Target**
 
@@ -2015,7 +2015,7 @@ Navickas `CLM-navickas-2009-1808-minimum-wage-crisis-and-ritual-subversion` 将 
 
 L2 和修订后 Rawfolds 卡已保留 4 月 30 日死亡。L1 与台账目前只有 28 日受袭和概括性文句。可沿用同一事件 ID 补足死亡时点，避免把事件重复计数。
 
-[timeline/events_ledger.jsonl:24](<C:/Users/lsaax/.t3/projects/luddite/timeline/events_ledger.jsonl:24>)
+[timeline/events_ledger.jsonl:24](<C:/Users/lsaax/workspace/luddite/timeline/events_ledger.jsonl:24>)
 
 **Target**
 
@@ -2029,7 +2029,7 @@ L2 和修订后 Rawfolds 卡已保留 4 月 30 日死亡。L1 与台账目前只
 4月28日为受袭日。上院秘密委员会报告记其4月30日伤重去世。
 ```
 
-[timeline/L1_milestones/L1_1750_2030_milestones.md:22](<C:/Users/lsaax/.t3/projects/luddite/timeline/L1_milestones/L1_1750_2030_milestones.md:22>)
+[timeline/L1_milestones/L1_1750_2030_milestones.md:22](<C:/Users/lsaax/workspace/luddite/timeline/L1_milestones/L1_1750_2030_milestones.md:22>)
 
 **Target**
 
@@ -2047,7 +2047,7 @@ L2 和修订后 Rawfolds 卡已保留 4 月 30 日死亡。L1 与台账目前只
 
 斯特灵大学把他列为荣休教授，履历列斯克莱德大学组织分析教授及更早爱丁堡大学职务。[斯特灵大学人员档案](https://www.stir.ac.uk/people/257502)
 
-[historiography/scholars/SCH-thompson-paul.md:12](<C:/Users/lsaax/.t3/projects/luddite/historiography/scholars/SCH-thompson-paul.md:12>)
+[historiography/scholars/SCH-thompson-paul.md:12](<C:/Users/lsaax/workspace/luddite/historiography/scholars/SCH-thompson-paul.md:12>)
 
 **Target**
 
@@ -2065,7 +2065,7 @@ L2 和修订后 Rawfolds 卡已保留 4 月 30 日死亡。L1 与台账目前只
 
 表 2 的 1770–1833 四组增幅可从论文的脚注逐一定位。该来源补上后，读者不必在棉纺段落里找全经济的对照值。
 
-[data/DATA-01-luddism-wages-and-automation-series.md:35](<C:/Users/lsaax/.t3/projects/luddite/data/DATA-01-luddism-wages-and-automation-series.md:35>)
+[data/DATA-01-luddism-wages-and-automation-series.md:35](<C:/Users/lsaax/workspace/luddite/data/DATA-01-luddism-wages-and-automation-series.md:35>)
 
 **Target**
 

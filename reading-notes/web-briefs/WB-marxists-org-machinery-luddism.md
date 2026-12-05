@@ -29,13 +29,13 @@ note: >
 | `sources/web-archive/marxists-org/byron_1812_frame_breaking_bill_speech.md` | 36797 | S级 | full_text |
 | `sources/web-archive/marxists-org/glendinning_1990_neo_luddite_manifesto.md` | 3245 | S级 | research_dossier_copyright |
 
-路径相对于仓库根目录 `C:\Users\lsaax\.t3\projects\luddite`。
+路径相对于仓库根目录 `C:\Users\lsaax\workspace\luddite`。
 
 ## 逐篇
 
 ### 1. 马克思，《资本论》第一卷，第 15 章第 5 节
 
-- 路径：`C:\Users\lsaax\.t3\projects\luddite\sources\web-archive\marxists-org\marx_1867_capital_v1_ch15_sec5_strife_workman_machine.md`
+- 路径：`C:\Users\lsaax\workspace\luddite\sources\web-archive\marxists-org\marx_1867_capital_v1_ch15_sec5_strife_workman_machine.md`
 - URL：<https://www.marxists.org/archive/marx/works/1867-c1/ch15.htm#S5>
 - 29743 字。S级。全文。Moore / Aveling 1887 年英译，恩格斯编定，公有领域。
 - 英文章次是第 15 章，德文与中文章次是第 13 章。中文对照只记指针，未转入：<https://www.marxists.org/chinese/marx/capital/13.htm> 与 <https://www.marxists.org/chinese/marx-engels/23/023.htm>。中译仍在版权期内。
@@ -48,7 +48,7 @@ note: >
 
 ### 2. 马克思，《大纲》，机器论片段
 
-- 路径：`C:\Users\lsaax\.t3\projects\luddite\sources\web-archive\marxists-org\marx_1858_grundrisse_fragment_on_machines.md`
+- 路径：`C:\Users\lsaax\workspace\luddite\sources\web-archive\marxists-org\marx_1858_grundrisse_fragment_on_machines.md`
 - URL：<https://www.marxists.org/archive/marx/works/1857/grundrisse/ch13.htm#p690> ，续页 <https://www.marxists.org/archive/marx/works/1857/grundrisse/ch14.htm>
 - 4570 字。S级。研究档案。尼古劳斯 1973 年英译仍在版权期内，正文未转入。
 - 文库没有 “Fragment on Machines” 这个标题。核心页锚是 p690–p712，目录标题已核对。p713–p716 是周转问题的紧邻上下文。页内日期为 1858 年 2 月底至 6 月初。已核对的定位语：conscious linkages、automatic system、does not lose its use value、Nature builds no machines、general intellect。没有出现《资本论》里的 conscious organs。
@@ -62,7 +62,7 @@ note: >
 
 ### 3. 马克思，《哲学的贫困》，第二部第二节
 
-- 路径：`C:\Users\lsaax\.t3\projects\luddite\sources\web-archive\marxists-org\marx_1847_poverty_of_philosophy_ch2_sec2_division_labour_machinery.md`
+- 路径：`C:\Users\lsaax\workspace\luddite\sources\web-archive\marxists-org\marx_1847_poverty_of_philosophy_ch2_sec2_division_labour_machinery.md`
 - URL：<https://www.marxists.org/francais/marx/works/1847/06/km18470615h.htm>
 - 35998 字。S级。全文，法文原典，1847 年，公有领域。文库与魁北克大学 Classiques 的转录。
 - 1955 年英译（<https://www.marxists.org/archive/marx/works/1847/poverty-philosophy/ch02b.htm>）仍在版权期内，未转入。下一节论罢工与工人联合在 `km18470615k.htm`，不在本文件。文件止于脚注 [8] Ure。脚注把 Paris 印成 Parts，已照录。斜体粘连如 `des*évolutions*` 未改。
@@ -75,7 +75,7 @@ note: >
 
 ### 4. 恩格斯，《英国工人阶级状况》，「工人运动」
 
-- 路径：`C:\Users\lsaax\.t3\projects\luddite\sources\web-archive\marxists-org\engels_1845_condition_working_class_labour_movements.md`
+- 路径：`C:\Users\lsaax\workspace\luddite\sources\web-archive\marxists-org\engels_1845_condition_working_class_labour_movements.md`
 - URL：<https://www.marxists.org/archive/marx/works/1845/condition-working-class/ch10.htm>
 - 65599 字。S级。全文。佛罗伦萨·凯利的英译，恩格斯审定，1887 年纽约、1892 年伦敦，公有领域。文库注明底本为 1969 年 Panther 版；1969 年编辑前言未转入，正文与恩格斯本人的一条注保留。
 - 章内顺序已看到：犯罪、毁机（阿克莱特，1844 年波希米亚印刷工）、1824 年废除反结社法、格拉斯哥织工、苏格兰矿工、工会、knobsticks、尤尔的铁人、针对新机器的罢工、*Northern Star*、宪章运动、斯蒂芬斯在 Kersall Moor 的刀叉问题、新济贫法与十小时法案、1839 年、1840 年谢菲尔德与布拉德福德的密探。源页痕迹 `industrial .period` 未改。
@@ -87,7 +87,7 @@ note: >
 
 ### 5. 潘齐耶里，1961
 
-- 路径：`C:\Users\lsaax\.t3\projects\luddite\sources\web-archive\marxists-org\panzieri_1961_capitalist_use_of_machinery.md`
+- 路径：`C:\Users\lsaax\workspace\luddite\sources\web-archive\marxists-org\panzieri_1961_capitalist_use_of_machinery.md`
 - URL：<https://libcom.org/library/capalist-use-machinery-raniero-panzieri> （slug 中的 capalist 是站点拼法，HTTP 200）
 - 3794 字。A级。研究档案。意文与斯莱特英译均未转入。
 - 页面先是斯莱特导言（形式吸纳 / 实际吸纳、1964 年去世、《红色笔记》创刊号），然后才是论文。论文从简单协作写到工场手工业、大工业和自动工厂。已核对的短定位：automaton 是主体，工人是 conscious organs；the class level expresses itself not as progress, but as rupture。文末写明英译取自 Slater 编 *Outlines of a Critique of Technology*，未印年份。意文原题与第 53–72 页是通行书目，本页未印，不算已核。
@@ -99,7 +99,7 @@ note: >
 
 ### 6. 霍布斯鲍姆，1952
 
-- 路径：`C:\Users\lsaax\.t3\projects\luddite\sources\web-archive\marxists-org\hobsbawm_1952_machine_breakers.md`
+- 路径：`C:\Users\lsaax\workspace\luddite\sources\web-archive\marxists-org\hobsbawm_1952_machine_breakers.md`
 - URL：<https://libcom.org/article/machine-breakers-eric-hobsbawm>
 - 3217 字。A级。研究档案。1952 年原文未转入。
 - libcom 导语写明首刊于 1952 年 *Past & Present* 创刊号，并把目的说成反对汤普森后来所说的 the enormous condescension of posterity。后一短语属于导语的框架。论文开篇是否定 machine-wrecker 与 Luddite 的等同，并分出至少两种破坏。短定位 collective bargaining by riot 已在页面上看到。例证开口包括 1718 与 1724 年西英格兰呢绒商、煤矿、东米德兰织机、1814 年诺丁汉镇书记的信。有效性问题的开口是 how effective was machine-breaking：作为压力可以有效，挡不住技术的推进。农场工人捣毁脱粒机被单列。页面检索未见 Swing。
@@ -111,7 +111,7 @@ note: >
 
 ### 7. 阿尔夸蒂，1961 / Viewpoint 2013
 
-- 路径：`C:\Users\lsaax\.t3\projects\luddite\sources\web-archive\marxists-org\alquati_1961_olivetti_organic_composition.md`
+- 路径：`C:\Users\lsaax\workspace\luddite\sources\web-archive\marxists-org\alquati_1961_olivetti_organic_composition.md`
 - URL：<https://viewpointmag.com/2013/09/27/organic-composition-of-capital-and-labor-power-at-olivetti-1961/>
 - 3378 字。A级。研究档案。部分英译未转入。编者注明底本为 *Sulla Fiat e altri scritti*（Feltrinelli，1975），第 81–103 页。
 - 1975 年导言：标题不是他拟的；写于 1961 年冬，在 1962 年金属工人合同罢工之前。正文标题六个：1975 年导言；Olivetti 的有机构成与劳动力；大企业中斗争的政治残余；工作的政治性质与权力替代；Ivrea、S. Bernardo、Aglie 三个厂区；寡头结构中的 boite。libcom 猜测 slug 返回 404。斯蒂夫·赖特的 libcom 评论不是这篇，未归档。
@@ -124,7 +124,7 @@ note: >
 
 ### 8. 拜伦，1812 年 2 月 27 日
 
-- 路径：`C:\Users\lsaax\.t3\projects\luddite\sources\web-archive\marxists-org\byron_1812_frame_breaking_bill_speech.md`
+- 路径：`C:\Users\lsaax\workspace\luddite\sources\web-archive\marxists-org\byron_1812_frame_breaking_bill_speech.md`
 - URL：<https://api.parliament.uk/historic-hansard/lords/1812/feb/27/frame-work-bill>
 - 36797 字。S级。全文。Historic Hansard，HL Deb 27 February 1812 vol 21 cc964–79。Open Parliament Licence v3.0。
 - 这是二读辩论的议会记录，不是拜伦后来修订的小册子，也不是 3 月 2 日《晨报纪事》上的颂诗。发言顺序：利物浦、拜伦、霍兰、大法官、劳德代尔、哈罗比、格罗夫纳、格伦维尔，随后格雷与利物浦的短交换。分组：延期动议 Contents 17，Not-Contents 32，多数 15。法案二读通过，交付委员会，星期一继续。劳德代尔要求法官出席，被否决。
@@ -137,7 +137,7 @@ note: >
 
 ### 9. 格伦丁宁，1990
 
-- 路径：`C:\Users\lsaax\.t3\projects\luddite\sources\web-archive\marxists-org\glendinning_1990_neo_luddite_manifesto.md`
+- 路径：`C:\Users\lsaax\workspace\luddite\sources\web-archive\marxists-org\glendinning_1990_neo_luddite_manifesto.md`
 - URL：<https://theanarchistlibrary.org/library/chellis-glendinning-notes-toward-a-neo-luddite-manifesto>
 - 3245 字。S级，因为任务把这篇宣言定为一手宣言；文件状态仍是研究档案。正文、三条原则的完整英文和纲领名单都未转入。
 - 页面小标题：Barraged by Technologies；Desperate Neo-Luddites；What is Technology?；Principles of Neo-Luddism；Critiquing Technology；Program for the Future；Technology by and for the People。已核对的短定位：Neo-Luddites are not anti-technology；All technologies are political。技术一节依赖芒福德（机器、技艺、社会组织，技术反映世界观）。原则第二条点名 Mander 与 Winner。纲领节点到 *Autonomous Technology*，并有一套由使用者制作的技术形式。破坏性技术的枚举故意没有抄入档案。

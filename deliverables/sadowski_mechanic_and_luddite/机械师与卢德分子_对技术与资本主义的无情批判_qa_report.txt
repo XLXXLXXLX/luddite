@@ -1,0 +1,86 @@
+Academic-book PDF build QA report
+====================================
+PDF: 机械师与卢德分子_对技术与资本主义的无情批判.pdf
+Source SHA-256: d91dd80175f8bb38a9e572d1317ce76c1486b58ea14a946f1ffc09d5a7eb9fc8
+Pages: 179
+Outline items: 10
+Outline:
+  - L1 p.4: 致谢
+  - L1 p.7: 第一章　两大体系
+  - L1 p.24: 第二章　两种典范
+  - L1 p.38: 第三章　创新
+  - L1 p.55: 第四章　数据
+  - L1 p.74: 第五章　劳动
+  - L1 p.91: 第六章　地主
+  - L1 p.108: 第七章　风险
+  - L1 p.128: 第八章　未来
+  - L1 p.145: 注释
+
+Page labels: [{"startpage": 0, "prefix": "", "firstpagenum": 1, "style": "r"}, {"startpage": 6, "prefix": "", "firstpagenum": 1, "style": "D"}]
+Main-matter physical page: 7
+Main-matter logical label: 1
+Main-matter printed footer verified as 1: True
+Cover image verified on first physical page: True
+
+Fonts (all must be embedded):
+  - BESMOO+CMMI10 [cff] embedded=True
+  - CXITGQ+LMRoman7-Regular-Identity-H [cid] embedded=True
+  - DPOXJI+LMRoman9-Italic-Identity-H [cid] embedded=True
+  - FDEYZF+LMRoman9-Regular-Identity-H [cid] embedded=True
+  - GMRTIB+CMSY7 [cff] embedded=True
+  - JDHGEZ+LMSans10-Bold-Identity-H [cid] embedded=True
+  - JHILGS+LMRoman10-Regular-Identity-H [cid] embedded=True
+  - JWWBZO+LMMono10-Regular-Identity-H [cid] embedded=True
+  - LIYZGH+CMMI6 [cff] embedded=True
+  - LLIVBK+CMSY6 [cff] embedded=True
+  - ORZGJM+FandolSong-Regular-Identity-H [cid] embedded=True
+  - PAPIIZ+FandolKai-Regular-Identity-H [cid] embedded=True
+  - RNROTF+LMRoman10-Bold-Identity-H [cid] embedded=True
+  - UXNNDE+LMMono9-Regular-Identity-H [cid] embedded=True
+  - VSJERK+FandolHei-Bold-Identity-H [cid] embedded=True
+  - XJRONG+LMRoman10-Italic-Identity-H [cid] embedded=True
+  - XUXUYM+LMRoman6-Regular-Identity-H [cid] embedded=True
+  - YLOQEN+FandolSong-Bold-Identity-H [cid] embedded=True
+
+Markdown image references: 0
+PDF image occurrences: 1
+PDF unique image xrefs: 1
+Image captions deduplicated in temporary input: 0
+Duplicate caption pattern found: False
+PDF annotation/link count: 1112
+TOC clickable annotations: 20
+TOC unique resolved targets: 10
+
+Note QA:
+  source references: 414
+  source definitions: 414
+  unique definitions: 414
+  repeated-reference IDs: 0
+  forward links emitted: 414
+  note anchors emitted: 414
+  backlinks emitted: 414
+  orphan notes: 0
+  missing definitions: 0
+  duplicate anchors: 0
+  missing forward targets: 0
+  missing backlink targets: 0
+
+ATX headings normalized: 66
+Boundary blank lines inserted/coalesced in temporary input: 66
+Named note references annotated: 414
+Temporary TeX control-sequence repairs: 0
+Tagged display-math blocks normalized in temporary TeX: 0
+Display-math blocks conditionally width-capped (no enlargement): 0
+
+LaTeX log:
+  fatal errors: 0
+  missing glyphs: 0
+  duplicate destinations: 0
+  overfull hboxes: 0 (max 0.00pt)
+  underfull boxes: 0
+
+Warnings requiring attention:
+  - None
+
+Automated QA status: PASS
+Visual QA status: pending manual review of rendered representative pages

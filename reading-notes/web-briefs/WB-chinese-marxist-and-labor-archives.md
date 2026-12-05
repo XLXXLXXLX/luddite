@@ -37,7 +37,7 @@ note: >
 
 上表与文末「字数」是同一次统计（2026-11-23）。十二份档案合计 28679。档案文件在统计之后没有再改。
 
-路径相对于仓库根目录 `C:\Users\lsaax\.t3\projects\luddite`。
+路径相对于仓库根目录 `C:\Users\lsaax\workspace\luddite`。
 
 ## 术语译法
 
@@ -63,7 +63,7 @@ note: >
 
 ### 1. 《资本论》第十三章第五节
 
-- 路径：`C:\Users\lsaax\.t3\projects\luddite\sources\web-archive\chinese-marxist-and-labor\marx_1867_capital_v1_ch13_sec5_zh.md`
+- 路径：`C:\Users\lsaax\workspace\luddite\sources\web-archive\chinese-marxist-and-labor\marx_1867_capital_v1_ch13_sec5_zh.md`
 - URL：<https://www.marxists.org/chinese/marx-engels/23/023.htm>
 - S级。研究档案。英文第15章第5节的全文档已存在，中文不重复转入。
 - 已核对：标题「工人和机器之间的斗争」；织带机；埃弗雷特水力剪毛机与「第一合」这一源页用字；10万名失业者；5万名梳毛工人请愿；鲁德运动、西德默思、卡斯尔里；「机器的资本主义应用」；80万织工；尤尔《工厂哲学》第19、20、23、321、367—370页；盖斯克尔的「人力」；机器作为镇压罢工的武器；[172] 自动工具机。拜比吉不在这一节已读原注里。
@@ -73,7 +73,7 @@ note: >
 
 ### 2. 《大纲》机器论片段
 
-- 路径：`C:\Users\lsaax\.t3\projects\luddite\sources\web-archive\chinese-marxist-and-labor\marx_1858_grundrisse_fragment_machines_zh.md`
+- 路径：`C:\Users\lsaax\workspace\luddite\sources\web-archive\chinese-marxist-and-labor\marx_1858_grundrisse_fragment_machines_zh.md`
 - URL：<https://www.marxists.org/chinese/marx-engels2/08/14.htm>
 - S级。研究档案。页题是［机器体系和科学发展以及资本主义劳动过程的变化］〔106〕，不是「机器论片段」。开篇引拜比吉与尤尔。
 - 已核对：有意识的肢体；科学作为异己力量；科学在工艺上的应用；机器体系不再是资本时也不失去使用价值；工人反对机器体系的斗争；一般智力。使用价值句必须与「资本才获得了充分的发展」对读。
@@ -82,42 +82,42 @@ note: >
 
 ### 3. 恩格斯，1845
 
-- 路径：`C:\Users\lsaax\.t3\projects\luddite\sources\web-archive\chinese-marxist-and-labor\engels_1845_working_class_machine_breaking_zh.md`
+- 路径：`C:\Users\lsaax\workspace\luddite\sources\web-archive\chinese-marxist-and-labor\engels_1845_working_class_machine_breaking_zh.md`
 - URL：<https://www.marxists.org/chinese/engels/1844-1845/11.htm> ，杠杆句在 <https://www.marxists.org/chinese/engels/1844-1845/04.htm>
 - S级。研究档案。三个杠杆：分工、水力特别是蒸气力、机器的应用。反抗顺序：犯罪，砸机器（阿克莱，1844年波希米亚印花布工），1824年结社，工会，针对新机器的罢工，尤尔的铁人，然后才是宪章与1842年。
 - `DEB-luddism-economic-vs-political`：这是阶段梯子，与霍布斯鲍姆「以骚动进行集体谈判」对着，不能互相改写。
 
 ### 4. 列宁，1914，全文页可读
 
-- 路径：`C:\Users\lsaax\.t3\projects\luddite\sources\web-archive\chinese-marxist-and-labor\lenin_1914_taylorism_machine_enslavement_zh.md`
+- 路径：`C:\Users\lsaax\workspace\luddite\sources\web-archive\chinese-marxist-and-labor\lenin_1914_taylorism_machine_enslavement_zh.md`
 - URL：<https://www.marxists.org/chinese/lenin-cworks/24/089.htm>
 - S级。研究档案。页题「泰罗制就是用机器奴役人」。灯泡、影片、标准操作、装配时间变为四分之一而工资不同步、工人委员会的结尾，都在当日整页上。1918年采用泰罗制技术成果的那段不在此页。
 - `DEB-automation-productivity-bandwagon`：主接口。
 
 ### 5. 卢卡奇，1922 / 1923，补充
 
-- 路径：`C:\Users\lsaax\.t3\projects\luddite\sources\web-archive\chinese-marxist-and-labor\lukacs_1922_reification_taylorism_zh.md`
+- 路径：`C:\Users\lsaax\workspace\luddite\sources\web-archive\chinese-marxist-and-labor\lukacs_1922_reification_taylorism_zh.md`
 - URL：<https://www.marxists.org/chinese/georg-lukacs/1922/06.htm>
 - S级。研究档案。机器工业之后，泰勒制把合理的机械化推进到「灵魂」。原则被命名为可计算性，并与传统劳动经验决裂。
 - 对接去技能化时用局部操作和可计算性，不要写成升技能失败的实证。
 
 ### 6. 陈龙，2020，提要
 
-- 路径：`C:\Users\lsaax\.t3\projects\luddite\sources\web-archive\chinese-marxist-and-labor\chen_long_2020_digital_control_riders.md`
+- 路径：`C:\Users\lsaax\workspace\luddite\sources\web-archive\chinese-marxist-and-labor\chen_long_2020_digital_control_riders.md`
 - 北大提要页与《社会学研究》官网题录。B级。期刊 PDF 未下载。
 - 提要：控制权转到系统和消费者，雇主责任被淡化；数字控制从实体机器升到软件和数据，并使人参与自我管理。从专制到霸权，从实体到虚拟。
 - 与孙萍开放页的张力：陈龙提要强调反抗意愿被削弱；孙萍转载强调逆算法仍然存在。没有全文对读之前，不合成共同结论。
 
 ### 7. 孙萍，开放转载与讲座纪要
 
-- 路径：`C:\Users\lsaax\.t3\projects\luddite\sources\web-archive\chinese-marxist-and-labor\sun_ping_algorithm_labor_open_pages.md`
+- 路径：`C:\Users\lsaax\workspace\luddite\sources\web-archive\chinese-marxist-and-labor\sun_ping_algorithm_labor_open_pages.md`
 - 主 URL：<https://www.szhgh.com/Article/opinion/zatan/2021-09-30/280610.html>
 - B级，带转载层。术语是逆算法、劳动算法、逆向工程。反向驯化未核。微信与2019年 *Chinese Journal of Communication* 全文未取。2024年《过渡劳动》只登记书目。访谈中「砸不烂的算法」是媒体引语，不是1811年的延续证明。
 - `CON-algorithmic-management` 与 `DEB-automation-productivity-bandwagon`。时间压缩的「55分钟」例子只出现在2024年媒体稿，不回写成2021年论文原句。
 
 ### 8. 许怡，机器霸权与《技术陷阱》书评题录
 
-- 路径：`C:\Users\lsaax\.t3\projects\luddite\sources\web-archive\chinese-marxist-and-labor\xu_yi_machine_hegemony_open_pages.md`
+- 路径：`C:\Users\lsaax\workspace\luddite\sources\web-archive\chinese-marxist-and-labor\xu_yi_machine_hegemony_open_pages.md`
 - 南风窗2026年10月27日访谈是开放正文。B级。机器霸权：机器被当成科学和先进，人工被当成落后。她把工业机器人与早期纺织机器都放在劳动力替代型技术下，同时把概念接到葛兰西和布洛维。
 - 《科学与社会》2022年第2期书评提要：Frey 的大停滞、大分流、大调平、大反转；替代型对赋能型。知乎长文未整页抓取，其中的卢德事件数字不入库。
 - 黄斌欢未定位。黄瑜讲座不是替代。
@@ -125,7 +125,7 @@ note: >
 
 ### 9. 继昌隆 / 1881
 
-- 路径：`C:\Users\lsaax\.t3\projects\luddite\sources\web-archive\chinese-marxist-and-labor\jichanglong_1881_silk_filature_open_pages.md`
+- 路径：`C:\Users\lsaax\workspace\luddite\sources\web-archive\chinese-marxist-and-labor\jichanglong_1881_silk_filature_open_pages.md`
 - URL：<https://www.aisixiang.com/data/101573.html>
 - B级二手论文，不是档案。已核的论文句子：1873年陈启沅在南海简村办厂；乡绅以风水和礼教排斥；徐赓陛以一工抵十工主张勒停；1881年因丝织业工人和丝商的强烈反对与暴力对抗，丝厂暂时关闭；1883年后中心转到顺德。刘锡鸿1881年奏折里的车夫、水手失业是政策忧虑，不是暴动记录。
 - 绵纶堂、学堂乡裕厚昌、十月初五、一千多人，只在地方网站综述里见到，C级待核。
@@ -134,7 +134,7 @@ note: >
 
 ### 10. 新卢德主义课题简介
 
-- 路径：`C:\Users\lsaax\.t3\projects\luddite\sources\web-archive\chinese-marxist-and-labor\chinese_neo_luddism_reviews_open_pages.md`
+- 路径：`C:\Users\lsaax\workspace\luddite\sources\web-archive\chinese-marxist-and-labor\chinese_neo_luddism_reviews_open_pages.md`
 - URL：<http://www.nopss.gov.cn/n1/2024/0223/c373410-40182366.html>
 - B级简介，不是陈红兵2008年书的正文。简介既把新卢德写成对技术化文化的批判，又自承其技术决定论、浪漫主义和忽略生产力功能。
 - `DEB-luddism-to-neo-luddism-continuity`：这是中文技术哲学的一种批评，与 Noble、Mueller 的车间路径不同。

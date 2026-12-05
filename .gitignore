@@ -29,3 +29,18 @@ benchmarks/results/
 .DS_Store
 Thumbs.db
 .vercel
+
+# Binary media, slides, and deliverable binaries
+talks/luddite-talk/assets/08_machine_videos/**/*.mp4
+talks/luddite-talk/*.mp3
+assets/**/*.jpg
+assets/**/*.jpeg
+assets/**/*.png
+talks/**/*.jpg
+talks/**/*.jpeg
+talks/**/*.png
+talks/**/*.pptx
+deliverables/**/*.docx
+deliverables/**/*.epub
+deliverables/**/*.pdf
+deliverables/**/*.zip

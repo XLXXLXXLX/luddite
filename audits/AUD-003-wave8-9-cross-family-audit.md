@@ -15,7 +15,7 @@
 
 `ch19` 注 24 只说这组数字 considerably higher than those usually quoted（举例为 Hammonds, II, 111），因为通常估算漏计主要骚乱郡以外的审判，以及肯特、苏塞克斯、威尔特、汉普、伯克、白金汉、诺福克、埃塞克斯的后期审判。`ch06#L24` 没有“三分之一”，也没有说哈蒙德夫妇只靠特别法庭。
 
-[historiography/claims/CLM-hobsbawm-rude-1969-swing-social-composition-and-repression.md:29](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-hobsbawm-rude-1969-swing-social-composition-and-repression.md:29>)
+[historiography/claims/CLM-hobsbawm-rude-1969-swing-social-composition-and-repression.md:29](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-hobsbawm-rude-1969-swing-social-composition-and-repression.md:29>)
 
 **Target**
 
@@ -29,7 +29,7 @@
 高于通常引用的数字（如哈蒙德夫妇第 2 卷第 111 页）。注 24 未给“三分之一”，也未说哈蒙德夫妇只用特别法庭；通常估算漏计主要骚乱郡以外的审判，以及肯特、苏塞克斯、威尔特、汉普、伯克、白金汉、诺福克与埃塞克斯的后期审判
 ```
 
-[reading-notes/RN-hobsbawm-rude-1969-captain-swing.md:41](<C:/Users/lsaax/.t3/projects/luddite/reading-notes/RN-hobsbawm-rude-1969-captain-swing.md:41>)
+[reading-notes/RN-hobsbawm-rude-1969-captain-swing.md:41](<C:/Users/lsaax/workspace/luddite/reading-notes/RN-hobsbawm-rude-1969-captain-swing.md:41>)
 
 **Target**
 
@@ -47,7 +47,7 @@
 
 `ch15`：Ralph Cross（1957）说当时多数金属加工是直线简单运动，因此满足行业约 90% 需求的数控机床将比较简单；控制厂商估计点位系统占数控销量 80%–90%。同页另有“1971 年约 5,000 台连续轨迹机床中远超 90% 在航空及相关企业”。`ch12#L207` 的 1972 年日本 90% 是开环步进设计。`ch12#L145` 里 Diebold 对录放式适合小批量厂是定性判断。`ch12#L310` 的“成本 20%、时间四分之一”是 Kuhn 的车间点位编程对 FORSUR，不是录放实验；10 分钟是 1972 年 2 月 DEA 探针为车窗调节器制带。
 
-[historiography/claims/CLM-noble-1984-nc-vs-record-playback-road-not-taken.md:32](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-noble-1984-nc-vs-record-playback-road-not-taken.md:32>)
+[historiography/claims/CLM-noble-1984-nc-vs-record-playback-road-not-taken.md:32](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-noble-1984-nc-vs-record-playback-road-not-taken.md:32>)
 
 **Target**
 
@@ -61,7 +61,7 @@
 被 Diebold 评为适合小批量厂。Ralph Cross（1957）的约 90% 指直线简单加工所需的较简单数控，点位系统或占数控销量 80%–90%，不是录放式的适用份额
 ```
 
-[historiography/claims/CLM-noble-1984-nc-vs-record-playback-road-not-taken.md:53](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-noble-1984-nc-vs-record-playback-road-not-taken.md:53>)
+[historiography/claims/CLM-noble-1984-nc-vs-record-playback-road-not-taken.md:53](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-noble-1984-nc-vs-record-playback-road-not-taken.md:53>)
 
 **Target**
 
@@ -75,7 +75,7 @@
 对于 Cross（1957）所说约占行业需求 90% 的直线简单加工（不是录放式的市场份额）
 ```
 
-[historiography/scholars/SCH-noble-david.md:23](<C:/Users/lsaax/.t3/projects/luddite/historiography/scholars/SCH-noble-david.md:23>)
+[historiography/scholars/SCH-noble-david.md:23](<C:/Users/lsaax/workspace/luddite/historiography/scholars/SCH-noble-david.md:23>)
 
 **Target**
 
@@ -89,7 +89,7 @@
 亲技能 R/P 路线（Diebold 称其适合小批量厂；Cross 1957 的约 90% 指较简单的直线加工数控，不是 R/P 份额）
 ```
 
-[historiography/debates/DEB-automation-productivity-bandwagon.md:45](<C:/Users/lsaax/.t3/projects/luddite/historiography/debates/DEB-automation-productivity-bandwagon.md:45>)
+[historiography/debates/DEB-automation-productivity-bandwagon.md:45](<C:/Users/lsaax/workspace/luddite/historiography/debates/DEB-automation-productivity-bandwagon.md:45>)
 
 **Target**
 
@@ -103,7 +103,7 @@
 扼杀录放式（R/P；Diebold 称其适合小批量厂）。Cross（1957）的 90% 指直线简单加工所需的较简单数控，点位系统或占数控销量 80%–90%。福特 Kuhn 相对 FORSUR 省下约 80% 成本的是车间点位编程，不是录放实验
 ```
 
-[historiography/debates/DEB-automation-productivity-bandwagon.md:69](<C:/Users/lsaax/.t3/projects/luddite/historiography/debates/DEB-automation-productivity-bandwagon.md:69>)
+[historiography/debates/DEB-automation-productivity-bandwagon.md:69](<C:/Users/lsaax/workspace/luddite/historiography/debates/DEB-automation-productivity-bandwagon.md:69>)
 
 **Target**
 
@@ -121,7 +121,7 @@ GE 1947 录放精度达 0.001 英寸。Cross（1957）的“90%”指直线简�
 
 `ch07` 注 11：1902 年莫斯科成衣业工人中只有一小部分（about 3 percent）被归为工厂就业。同书 `ch06` 注给出普查：工厂工人 1,823，全部类别合计 53,397。1897 年 6 月 2 日法一般不及不具备机器动力或不足 16 人的铺户。3% 的分母是工人，不是作坊，也不是单指外包工。
 
-[glossary/CONCEPT_GENEALOGY_INDEX.md:76](<C:/Users/lsaax/.t3/projects/luddite/glossary/CONCEPT_GENEALOGY_INDEX.md:76>)
+[glossary/CONCEPT_GENEALOGY_INDEX.md:76](<C:/Users/lsaax/workspace/luddite/glossary/CONCEPT_GENEALOGY_INDEX.md:76>)
 
 **Target**
 
@@ -135,7 +135,7 @@ GE 1947 录放精度达 0.001 英寸。Cross（1957）的“90%”指直线简�
 1897 年工厂工时法覆盖不到多数成衣铺；1902 年莫斯科成衣业工人中仅约 3%（1,823/53,397）被归为工厂就业
 ```
 
-[historiography/debates/DEB-luddism-economic-vs-political.md:47](<C:/Users/lsaax/.t3/projects/luddite/historiography/debates/DEB-luddism-economic-vs-political.md:47>)
+[historiography/debates/DEB-luddism-economic-vs-political.md:47](<C:/Users/lsaax/workspace/luddite/historiography/debates/DEB-luddism-economic-vs-political.md:47>)
 
 **Target**
 
@@ -149,7 +149,7 @@ GE 1947 录放精度达 0.001 英寸。Cross（1957）的“90%”指直线简�
 1897 年工厂工时法覆盖不到多数成衣铺；1902 年莫斯科成衣业工人中仅约 3%（1,823/53,397）被归为工厂就业
 ```
 
-[historiography/debates/DEB-luddism-economic-vs-political.md:66](<C:/Users/lsaax/.t3/projects/luddite/historiography/debates/DEB-luddism-economic-vs-political.md:66>)
+[historiography/debates/DEB-luddism-economic-vs-political.md:66](<C:/Users/lsaax/workspace/luddite/historiography/debates/DEB-luddism-economic-vs-political.md:66>)
 
 **Target**
 
@@ -163,7 +163,7 @@ GE 1947 录放精度达 0.001 英寸。Cross（1957）的“90%”指直线简�
 1897 年工厂工时法覆盖不到多数成衣铺，1902 年莫斯科成衣业工人中仅约 3%（1,823/53,397）被归为工厂就业
 ```
 
-[cards/policies/POL-1799-1800-combination-acts.md:27](<C:/Users/lsaax/.t3/projects/luddite/cards/policies/POL-1799-1800-combination-acts.md:27>)
+[cards/policies/POL-1799-1800-combination-acts.md:27](<C:/Users/lsaax/workspace/luddite/cards/policies/POL-1799-1800-combination-acts.md:27>)
 
 **Target**
 
@@ -177,7 +177,7 @@ GE 1947 录放精度达 0.001 英寸。Cross（1957）的“90%”指直线简�
 1897 年 6 月 2 日工厂工时法既覆盖不到无机器动力或不足 16 人的多数成衣铺（1902 年莫斯科成衣业工人中仅约 3%，即 1,823/53,397，被归为工厂就业）
 ```
 
-[historiography/scholars/SCH-bonnell-victoria.md:20](<C:/Users/lsaax/.t3/projects/luddite/historiography/scholars/SCH-bonnell-victoria.md:20>)
+[historiography/scholars/SCH-bonnell-victoria.md:20](<C:/Users/lsaax/workspace/luddite/historiography/scholars/SCH-bonnell-victoria.md:20>)
 
 **Target**
 
@@ -191,7 +191,7 @@ GE 1947 录放精度达 0.001 英寸。Cross（1957）的“90%”指直线简�
 1897 年工厂工时法覆盖不到多数不成其为工厂的成衣铺；1902 年莫斯科成衣业全部工人中仅约 3%（1,823/53,397）被归为工厂就业
 ```
 
-[historiography/claims/CLM-bonnell-1983-artisans-vs-factory-workers-organization.md:22](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-bonnell-1983-artisans-vs-factory-workers-organization.md:22>)
+[historiography/claims/CLM-bonnell-1983-artisans-vs-factory-workers-organization.md:22](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-bonnell-1983-artisans-vs-factory-workers-organization.md:22>)
 
 **Target**
 
@@ -209,7 +209,7 @@ GE 1947 录放精度达 0.001 英寸。Cross（1957）的“90%”指直线简�
 
 AUD-002 已把基准模型的 36 年净 TFP 增益 +0.304% 与观测 TFP（注 32 约 30%，Table 1 对照 35%）拆开。争鸣表第 39 行与词条第 70 行仍保持该拆分。新增综合段与两张实体卡把“仅 +0.30%”放回净 TFP 本身。下列替换保留 +0.304%、萨尔特舍巴登、1958–1967、赔偿案件与 92.3%，也不引入 `36 年净 TFP 仅` 或“盐湖巴登”。
 
-[historiography/debates/DEB-automation-productivity-bandwagon.md:66](<C:/Users/lsaax/.t3/projects/luddite/historiography/debates/DEB-automation-productivity-bandwagon.md:66>)
+[historiography/debates/DEB-automation-productivity-bandwagon.md:66](<C:/Users/lsaax/workspace/luddite/historiography/debates/DEB-automation-productivity-bandwagon.md:66>)
 
 **Target**
 
@@ -223,7 +223,7 @@ AUD-002 已把基准模型的 36 年净 TFP 增益 +0.304% 与观测 TFP（注 3
 令基准模型归因于自动化的 36 年净 TFP 增益仅为 +0.304%、总消费增益仅为 +0.46%（同期美国 TFP 观测值约为 30%–35%，不是 +0.30%）
 ```
 
-[cards/concepts/CON-deskilling-labor-process.md:34](<C:/Users/lsaax/.t3/projects/luddite/cards/concepts/CON-deskilling-labor-process.md:34>)
+[cards/concepts/CON-deskilling-labor-process.md:34](<C:/Users/lsaax/workspace/luddite/cards/concepts/CON-deskilling-labor-process.md:34>)
 
 **Target**
 
@@ -237,7 +237,7 @@ AUD-002 已把基准模型的 36 年净 TFP 增益 +0.304% 与观测 TFP（注 3
 使基准模型归因于自动化的 36 年净 TFP 增益仅为 +0.304%
 ```
 
-[cards/concepts/CON-deskilling-labor-process.md:68](<C:/Users/lsaax/.t3/projects/luddite/cards/concepts/CON-deskilling-labor-process.md:68>)
+[cards/concepts/CON-deskilling-labor-process.md:68](<C:/Users/lsaax/workspace/luddite/cards/concepts/CON-deskilling-labor-process.md:68>)
 
 **Target**
 
@@ -251,7 +251,7 @@ AUD-002 已把基准模型的 36 年净 TFP 增益 +0.304% 与观测 TFP（注 3
 基准模型净 TFP 增益仅 +0.304%
 ```
 
-[cards/concepts/CON-technological-determinism.md:65](<C:/Users/lsaax/.t3/projects/luddite/cards/concepts/CON-technological-determinism.md:65>)
+[cards/concepts/CON-technological-determinism.md:65](<C:/Users/lsaax/workspace/luddite/cards/concepts/CON-technological-determinism.md:65>)
 
 **Target**
 
@@ -269,7 +269,7 @@ AUD-002 已把基准模型的 36 年净 TFP 增益 +0.304% 与观测 TFP（注 3
 
 `ch04`：twelve thousand troops 针对 1811–16 年机器骚动，并与威灵顿 1808 年半岛军比较。同句没有斯温。斯温的兵力不要借用这个数。
 
-[historiography/scholars/SCH-frey-carl.md:20](<C:/Users/lsaax/.t3/projects/luddite/historiography/scholars/SCH-frey-carl.md:20>)
+[historiography/scholars/SCH-frey-carl.md:20](<C:/Users/lsaax/workspace/luddite/historiography/scholars/SCH-frey-carl.md:20>)
 
 **Target**
 
@@ -289,7 +289,7 @@ AUD-002 已把基准模型的 36 年净 TFP 增益 +0.304% 与观测 TFP（注 3
 
 主回归的观测单位是教区截面。教区×十年面板只用于重土占比的事前趋势。样本含英格兰与威尔士。区域固定效应是英格兰四个农业区加威尔士，见 P2-01。
 
-[historiography/claims/CLM-caprettini-voth-2020-threshing-machines-and-swing-riots.md:29](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-caprettini-voth-2020-threshing-machines-and-swing-riots.md:29>)
+[historiography/claims/CLM-caprettini-voth-2020-threshing-machines-and-swing-riots.md:29](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-caprettini-voth-2020-threshing-machines-and-swing-riots.md:29>)
 
 **Target**
 
@@ -303,7 +303,7 @@ AUD-002 已把基准模型的 36 年净 TFP 增益 +0.304% 与观测 TFP（注 3
 9,674 个教区的截面样本（主回归以教区为观测；教区×十年面板只用于重土占比的事前趋势）
 ```
 
-[glossary/CONCEPT_GENEALOGY_INDEX.md:78](<C:/Users/lsaax/.t3/projects/luddite/glossary/CONCEPT_GENEALOGY_INDEX.md:78>)
+[glossary/CONCEPT_GENEALOGY_INDEX.md:78](<C:/Users/lsaax/workspace/luddite/glossary/CONCEPT_GENEALOGY_INDEX.md:78>)
 
 **Target**
 
@@ -317,7 +317,7 @@ AUD-002 已把基准模型的 36 年净 TFP 增益 +0.304% 与观测 TFP（注 3
 英格兰与威尔士 9,674 教区截面（主回归以教区为观测；教区×十年面板只用于事前趋势）
 ```
 
-[historiography/scholars/SCH-caprettini-bruno.md:13](<C:/Users/lsaax/.t3/projects/luddite/historiography/scholars/SCH-caprettini-bruno.md:13>)
+[historiography/scholars/SCH-caprettini-bruno.md:13](<C:/Users/lsaax/workspace/luddite/historiography/scholars/SCH-caprettini-bruno.md:13>)
 
 **Target**
 
@@ -333,7 +333,7 @@ AUD-002 已把基准模型的 36 年净 TFP 增益 +0.304% 与观测 TFP（注 3
 
 替换后该 `[T1]` 非空白字符为 131。
 
-[historiography/debates/DEB-rural-vs-industrial-luddism.md:42](<C:/Users/lsaax/.t3/projects/luddite/historiography/debates/DEB-rural-vs-industrial-luddism.md:42>)
+[historiography/debates/DEB-rural-vs-industrial-luddism.md:42](<C:/Users/lsaax/workspace/luddite/historiography/debates/DEB-rural-vs-industrial-luddism.md:42>)
 
 **Target**
 
@@ -347,7 +347,7 @@ AUD-002 已把基准模型的 36 年净 TFP 增益 +0.304% 与观测 TFP（注 3
 建构英格兰与威尔士 9,674 教区截面（主回归以教区为观测；教区×十年面板只用于事前趋势）
 ```
 
-[historiography/debates/DEB-rural-vs-industrial-luddism.md:62](<C:/Users/lsaax/.t3/projects/luddite/historiography/debates/DEB-rural-vs-industrial-luddism.md:62>)
+[historiography/debates/DEB-rural-vs-industrial-luddism.md:62](<C:/Users/lsaax/workspace/luddite/historiography/debates/DEB-rural-vs-industrial-luddism.md:62>)
 
 **Target**
 
@@ -365,7 +365,7 @@ AUD-002 已把基准模型的 36 年净 TFP 增益 +0.304% 与观测 TFP（注 3
 
 `ch05` 把分配效应写成对文献的解释：脱粒机节省劳动，地主利润上升，劳动所得份额下降。文中没有估计教区劳动收入份额。2SLS 识别的是重土占比到骚乱次数。近工业城镇“系数约为远离组的三分之一”仍是作者的 OLS 分组结果，不要改掉。
 
-[historiography/claims/CLM-caprettini-voth-2020-threshing-machines-and-swing-riots.md:29](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-caprettini-voth-2020-threshing-machines-and-swing-riots.md:29>)
+[historiography/claims/CLM-caprettini-voth-2020-threshing-machines-and-swing-riots.md:29](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-caprettini-voth-2020-threshing-machines-and-swing-riots.md:29>)
 
 **Target**
 
@@ -379,7 +379,7 @@ AUD-002 已把基准模型的 36 年净 TFP 增益 +0.304% 与观测 TFP（注 3
 被作者解释为省力技术提高地主利润、降低劳动所得份额后可能激化抗争；正文并未估计教区劳动收入份额
 ```
 
-[glossary/CONCEPT_GENEALOGY_INDEX.md:78](<C:/Users/lsaax/.t3/projects/luddite/glossary/CONCEPT_GENEALOGY_INDEX.md:78>)
+[glossary/CONCEPT_GENEALOGY_INDEX.md:78](<C:/Users/lsaax/workspace/luddite/glossary/CONCEPT_GENEALOGY_INDEX.md:78>)
 
 **Target**
 
@@ -393,7 +393,7 @@ AUD-002 已把基准模型的 36 年净 TFP 增益 +0.304% 与观测 TFP（注 3
 作者将正向省力技术冲击解释为可能降低劳动所得份额并伴随暴动；该文未估计教区劳动份额
 ```
 
-[historiography/scholars/SCH-caprettini-bruno.md:19](<C:/Users/lsaax/.t3/projects/luddite/historiography/scholars/SCH-caprettini-bruno.md:19>)
+[historiography/scholars/SCH-caprettini-bruno.md:19](<C:/Users/lsaax/workspace/luddite/historiography/scholars/SCH-caprettini-bruno.md:19>)
 
 **Target**
 
@@ -407,7 +407,7 @@ AUD-002 已把基准模型的 36 年净 TFP 增益 +0.304% 与观测 TFP（注 3
 作者将正向省力技术冲击解释为可能降低劳动所得份额并伴随社会动荡；该文未估计教区劳动份额
 ```
 
-[historiography/debates/DEB-rural-vs-industrial-luddism.md:42](<C:/Users/lsaax/.t3/projects/luddite/historiography/debates/DEB-rural-vs-industrial-luddism.md:42>)
+[historiography/debates/DEB-rural-vs-industrial-luddism.md:42](<C:/Users/lsaax/workspace/luddite/historiography/debates/DEB-rural-vs-industrial-luddism.md:42>)
 
 **Target**
 
@@ -425,7 +425,7 @@ AUD-002 已把基准模型的 36 年净 TFP 增益 +0.304% 与观测 TFP（注 3
 
 `ch16#L103-L105`：全过程中没有农场主、地主、监督官、牧师或治安人员（含 specials）丧生。同章写了殴打与拉夫。论断卡的证据条已保住这个范围，命题句和下游摘要没有。南部脱粒机退场近二十年、直至 1850 年代，与 `ch21` 相符，不要删。
 
-[historiography/claims/CLM-hobsbawm-rude-1969-swing-pattern-and-rural-machine-breaking.md:19](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-hobsbawm-rude-1969-swing-pattern-and-rural-machine-breaking.md:19>)
+[historiography/claims/CLM-hobsbawm-rude-1969-swing-pattern-and-rural-machine-breaking.md:19](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-hobsbawm-rude-1969-swing-pattern-and-rural-machine-breaking.md:19>)
 
 **Target**
 
@@ -439,7 +439,7 @@ AUD-002 已把基准模型的 36 年净 TFP 增益 +0.304% 与观测 TFP（注 3
 高度克制（Denman：无农场主、地主、牧师、监督官或治安人员丧生，并非没有任何人身伤害）
 ```
 
-[glossary/CONCEPT_GENEALOGY_INDEX.md:78](<C:/Users/lsaax/.t3/projects/luddite/glossary/CONCEPT_GENEALOGY_INDEX.md:78>)
+[glossary/CONCEPT_GENEALOGY_INDEX.md:78](<C:/Users/lsaax/workspace/luddite/glossary/CONCEPT_GENEALOGY_INDEX.md:78>)
 
 **Target**
 
@@ -453,7 +453,7 @@ AUD-002 已把基准模型的 36 年净 TFP 增益 +0.304% 与观测 TFP（注 3
 呈白昼盛装仪典，且无农场主、地主、牧师、济贫监督官或治安人员丧生
 ```
 
-[historiography/scholars/SCH-hobsbawm-eric.md:25](<C:/Users/lsaax/.t3/projects/luddite/historiography/scholars/SCH-hobsbawm-eric.md:25>)
+[historiography/scholars/SCH-hobsbawm-eric.md:25](<C:/Users/lsaax/workspace/luddite/historiography/scholars/SCH-hobsbawm-eric.md:25>)
 
 **Target**
 
@@ -467,7 +467,7 @@ AUD-002 已把基准模型的 36 年净 TFP 增益 +0.304% 与观测 TFP（注 3
 强征扩散为核心，且无农场主、地主、牧师、监督官或治安人员丧生
 ```
 
-[historiography/debates/DEB-rural-vs-industrial-luddism.md:41](<C:/Users/lsaax/.t3/projects/luddite/historiography/debates/DEB-rural-vs-industrial-luddism.md:41>)
+[historiography/debates/DEB-rural-vs-industrial-luddism.md:41](<C:/Users/lsaax/workspace/luddite/historiography/debates/DEB-rural-vs-industrial-luddism.md:41>)
 
 **Target**
 
@@ -481,7 +481,7 @@ AUD-002 已把基准模型的 36 年净 TFP 增益 +0.304% 与观测 TFP（注 3
 强征扩散为核心，且无农场主、地主、牧师、监督官或治安人员丧生（纵火边缘反相，“Captain Swing”系城市新闻建构）
 ```
 
-[historiography/debates/DEB-rural-vs-industrial-luddism.md:61](<C:/Users/lsaax/.t3/projects/luddite/historiography/debates/DEB-rural-vs-industrial-luddism.md:61>)
+[historiography/debates/DEB-rural-vs-industrial-luddism.md:61](<C:/Users/lsaax/workspace/luddite/historiography/debates/DEB-rural-vs-industrial-luddism.md:61>)
 
 **Target**
 
@@ -495,7 +495,7 @@ AUD-002 已把基准模型的 36 年净 TFP 增益 +0.304% 与观测 TFP（注 3
 强征扩散为核心，且无农场主、地主、牧师、监督官或治安人员丧生（纵火边缘反相，“Captain Swing”系城市报刊建构
 ```
 
-[cards/concepts/CON-machine-breaking.md:34](<C:/Users/lsaax/.t3/projects/luddite/cards/concepts/CON-machine-breaking.md:34>)
+[cards/concepts/CON-machine-breaking.md:34](<C:/Users/lsaax/workspace/luddite/cards/concepts/CON-machine-breaking.md:34>)
 
 **Target**
 
@@ -513,7 +513,7 @@ AUD-002 已把基准模型的 36 年净 TFP 增益 +0.304% 与观测 TFP（注 3
 
 附录里 15%–20%、3–4 周是 1820–1823 年 12 个沿海地区的举例。支撑“用机抢卖”的序列是 1827–1830 年从高点到秋收后稳定不足 6 周，1831–1834 年则超过 9 周。后果论断卡已写清 1820–1823，不要改那一句。
 
-[glossary/CONCEPT_GENEALOGY_INDEX.md:78](<C:/Users/lsaax/.t3/projects/luddite/glossary/CONCEPT_GENEALOGY_INDEX.md:78>)
+[glossary/CONCEPT_GENEALOGY_INDEX.md:78](<C:/Users/lsaax/workspace/luddite/glossary/CONCEPT_GENEALOGY_INDEX.md:78>)
 
 **Target**
 
@@ -527,7 +527,7 @@ AUD-002 已把基准模型的 36 年净 TFP 增益 +0.304% 与观测 TFP（注 3
 1820–1823 年 12 个沿海地区的小麦在秋收后约 3–4 周内下跌 15%–20%（附录举例，不是 1827–1834 的一般序列）
 ```
 
-[historiography/scholars/SCH-hobsbawm-eric.md:25](<C:/Users/lsaax/.t3/projects/luddite/historiography/scholars/SCH-hobsbawm-eric.md:25>)
+[historiography/scholars/SCH-hobsbawm-eric.md:25](<C:/Users/lsaax/workspace/luddite/historiography/scholars/SCH-hobsbawm-eric.md:25>)
 
 **Target**
 
@@ -541,7 +541,7 @@ AUD-002 已把基准模型的 36 年净 TFP 增益 +0.304% 与观测 TFP（注 3
 1820–1823 年 12 个沿海地区的小麦在秋收后约 3–4 周内下跌 15%–20%（附录举例，不是 1827–1834 的一般序列）
 ```
 
-[historiography/debates/DEB-rural-vs-industrial-luddism.md:41](<C:/Users/lsaax/.t3/projects/luddite/historiography/debates/DEB-rural-vs-industrial-luddism.md:41>)
+[historiography/debates/DEB-rural-vs-industrial-luddism.md:41](<C:/Users/lsaax/workspace/luddite/historiography/debates/DEB-rural-vs-industrial-luddism.md:41>)
 
 **Target**
 
@@ -555,7 +555,7 @@ AUD-002 已把基准模型的 36 年净 TFP 增益 +0.304% 与观测 TFP（注 3
 附录 IV 破解“卢德国王真名实为斯温”悖论——1820–1823 年 12 个沿海地区的小麦在秋收后约 3–4 周内下跌 15%–20%（举例，不是 1827–1834 的一般序列）
 ```
 
-[historiography/debates/DEB-rural-vs-industrial-luddism.md:61](<C:/Users/lsaax/.t3/projects/luddite/historiography/debates/DEB-rural-vs-industrial-luddism.md:61>)
+[historiography/debates/DEB-rural-vs-industrial-luddism.md:61](<C:/Users/lsaax/workspace/luddite/historiography/debates/DEB-rural-vs-industrial-luddism.md:61>)
 
 **Target**
 
@@ -573,7 +573,7 @@ AUD-002 已把基准模型的 36 年净 TFP 增益 +0.304% 与观测 TFP（注 3
 
 Randall：入侵威胁从 1797 年起打破对大规模武装的顾虑；Colley 的约 50 万是 1803 年的存量。`INS-british-army` 已写成“至 1803 年”，这两处没有。
 
-[glossary/CONCEPT_GENEALOGY_INDEX.md:75](<C:/Users/lsaax/.t3/projects/luddite/glossary/CONCEPT_GENEALOGY_INDEX.md:75>)
+[glossary/CONCEPT_GENEALOGY_INDEX.md:75](<C:/Users/lsaax/workspace/luddite/glossary/CONCEPT_GENEALOGY_INDEX.md:75>)
 
 **Target**
 
@@ -587,7 +587,7 @@ Randall：入侵威胁从 1797 年起打破对大规模武装的顾虑；Colley 
 至 1803 年约 50 万公民被武装（1797 年是入侵威胁迫使扩军的起点，不是 50 万的存量年份）
 ```
 
-[cards/concepts/CON-moral-economy.md:34](<C:/Users/lsaax/.t3/projects/luddite/cards/concepts/CON-moral-economy.md:34>)
+[cards/concepts/CON-moral-economy.md:34](<C:/Users/lsaax/workspace/luddite/cards/concepts/CON-moral-economy.md:34>)
 
 **Target**
 
@@ -605,7 +605,7 @@ Randall：入侵威胁从 1797 年起打破对大规模武装的顾虑；Colley 
 
 `ch19`：若 2012 年后工厂机器人数量不增加，密歇根、宾夕法尼亚、威斯康星本会倒向克林顿；作者写明 counterfactuals must always be taken with a grain of salt。机器人较大衰退以来增加 50% 仍可保留。论断卡已用反事实句式，学者卡没有。
 
-[historiography/scholars/SCH-frey-carl.md:21](<C:/Users/lsaax/.t3/projects/luddite/historiography/scholars/SCH-frey-carl.md:21>)
+[historiography/scholars/SCH-frey-carl.md:21](<C:/Users/lsaax/workspace/luddite/historiography/scholars/SCH-frey-carl.md:21>)
 
 **Target**
 
@@ -623,7 +623,7 @@ Randall：入侵威胁从 1797 年起打破对大规模武装的顾虑；Colley 
 
 本地《Forces of Production》正文没有这段履历。把 MIT 与史密森尼学会写成初版当年、且都因为这本书，超出可核文本。
 
-[historiography/scholars/SCH-noble-david.md:17](<C:/Users/lsaax/.t3/projects/luddite/historiography/scholars/SCH-noble-david.md:17>)
+[historiography/scholars/SCH-noble-david.md:17](<C:/Users/lsaax/workspace/luddite/historiography/scholars/SCH-noble-david.md:17>)
 
 **Target**
 
@@ -643,7 +643,7 @@ Randall：入侵威胁从 1797 年起打破对大规模武装的顾虑；Colley 
 
 `ch03` 注 9：固定效应是 four regions of England plus Wales，区域按 Caird（1852）的农作相似性划分。组数是 5，其中一组是威尔士。
 
-[historiography/claims/CLM-caprettini-voth-2020-threshing-machines-and-swing-riots.md:34](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-caprettini-voth-2020-threshing-machines-and-swing-riots.md:34>)
+[historiography/claims/CLM-caprettini-voth-2020-threshing-machines-and-swing-riots.md:34](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-caprettini-voth-2020-threshing-machines-and-swing-riots.md:34>)
 
 **Target**
 
@@ -657,7 +657,7 @@ Randall：入侵威胁从 1797 年起打破对大规模武装的顾虑；Colley 
 及英格兰四农业区加威尔士的区域固定效应
 ```
 
-[reading-notes/RN-caprettini-voth-2020-rage-against-the-machines.md:32](<C:/Users/lsaax/.t3/projects/luddite/reading-notes/RN-caprettini-voth-2020-rage-against-the-machines.md:32>)
+[reading-notes/RN-caprettini-voth-2020-rage-against-the-machines.md:32](<C:/Users/lsaax/workspace/luddite/reading-notes/RN-caprettini-voth-2020-rage-against-the-machines.md:32>)
 
 **Target**
 
@@ -671,7 +671,7 @@ Randall：入侵威胁从 1797 年起打破对大规模武装的顾虑；Colley 
 及英格兰四农业区加威尔士的区域固定效应
 ```
 
-[reading-notes/RN-caprettini-voth-2020-rage-against-the-machines.md:66](<C:/Users/lsaax/.t3/projects/luddite/reading-notes/RN-caprettini-voth-2020-rage-against-the-machines.md:66>)
+[reading-notes/RN-caprettini-voth-2020-rage-against-the-machines.md:66](<C:/Users/lsaax/workspace/luddite/reading-notes/RN-caprettini-voth-2020-rage-against-the-machines.md:66>)
 
 **Target**
 

@@ -25,7 +25,7 @@ from pptx.oxml.ns import nsdecls, qn
 from pptx.util import Inches, Pt
 from PIL import Image
 
-TALK_DIR = pathlib.Path(r"C:\Users\lsaax\.t3\projects\luddite\talks\luddite-talk")
+TALK_DIR = pathlib.Path(__file__).resolve().parent
 ASSETS = TALK_DIR / "assets"
 V1_PPTX = TALK_DIR / "20261124-AI时代与卢德运动-完整版_v1.pptx"
 V2_PPTX = TALK_DIR / "20261124-AI时代与卢德运动-完整版_v2.pptx"

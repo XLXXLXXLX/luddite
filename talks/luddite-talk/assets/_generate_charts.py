@@ -11,7 +11,7 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch
 import numpy as np
 
-OUT_DIR = r"C:\Users\lsaax\.t3\projects\luddite\talks\luddite-talk\assets\07_unexpected_angles_and_charts"
+OUT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "07_unexpected_angles_and_charts")
 os.makedirs(OUT_DIR, exist_ok=True)
 
 plt.rcParams["font.sans-serif"] = ["Microsoft YaHei", "SimHei", "DejaVu Sans"]

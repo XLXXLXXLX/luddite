@@ -701,4 +701,4 @@ def build_deck(out_path):
 
 
 if __name__ == "__main__":
-    build_deck(r"C:\Users\lsaax\.t3\projects\luddite\talks\luddite-talk\卢德运动与新卢德主义_v4_文字墙.pptx")
+    build_deck(os.path.join(os.path.dirname(os.path.abspath(__file__)), "卢德运动与新卢德主义_v4_文字墙.pptx"))

@@ -9,7 +9,9 @@ import pathlib
 import re
 from PIL import Image
 
-BASE = pathlib.Path(r"C:\Users\lsaax\.t3\projects\luddite\talks\luddite-talk\assets")
+BASE = pathlib.Path(__file__).resolve().parent
+BASE_URI = BASE.as_uri()
+TALK_URI = BASE.parent.as_uri()
 
 FOLDER_META = [
     ("01_local_and_primary_docs", "01｜原版 PPT 提取、本地电子书插图与 1811—1817 一手历史档案",
@@ -136,9 +138,9 @@ def main():
     lines = []
     lines.append("# 《卢德运动与新卢德主义》全量视觉素材总目录（共 230 张无水印核验图）\n")
     lines.append(
-        "> **使用说明**：本图库专为《卢德运动与新卢德主义》分享讲稿（对标 [`17_终版讲稿_v6.md`](file:///C:/Users/lsaax/.t3/projects/luddite/talks/luddite-talk/17_终版讲稿_v6.md)）搜集与精修。\n"
+        f"> **使用说明**：本图库专为《卢德运动与新卢德主义》分享讲稿（对标 [`17_终版讲稿_v6.md`]({TALK_URI}/17_终版讲稿_v6.md)）搜集与精修。\n"
         "> - **全量无损落盘**：7 个分类子目录共 **230 张** `.jpg`/`.png` 图像（零 `.webp` 兼容隐患、零全目录 MD5 重复、全部通过分辨率与视觉验片），每目录均附带结构化 `manifest.json`。\n"
-        "> - **双重检索结构**：**第一部分**按讲稿「开场 → 第一至五章」顺序列出 **32 张精选镇场图缩略预览**，方便快速定调；**第二部分**提供全部 **230 张素材的完整分目录明细表**（含像素尺寸、内容说明、适配章节与馆藏出处），点击任意文件名即可在 T3 Code 中直接预览原图。\n"
+        "> - **双重检索结构**：**第一部分**按讲稿「开场 → 第一至五章」顺序列出 **32 张精选镇场图缩略预览**，方便快速定调；**第二部分**提供全部 **230 张素材的完整分目录明细表**（含像素尺寸、内容说明、适配章节与馆藏出处），点击任意文件名即可直接预览原图。\n"
     )
 
     lines.append("\n## 目录速览与统计\n")
@@ -146,7 +148,7 @@ def main():
     lines.append("| :--- | :--- | :---: | :--- |")
     for folder_key, folder_title, _ in FOLDER_META:
         cnt = len(folder_items[folder_key])
-        m_url = f"file:///C:/Users/lsaax/.t3/projects/luddite/talks/luddite-talk/assets/{folder_key}/manifest.json"
+        m_url = f"{BASE_URI}/{folder_key}/manifest.json"
         lines.append(f"| `{folder_key}` | **{folder_title.split('｜')[1]}** | **{cnt} 张** | [manifest.json]({m_url}) |")
     lines.append(f"| **合计** | **全库 7 大视觉模块（零精确重复）** | **{all_counts} 张** | — |\n")
 
@@ -176,7 +178,7 @@ def main():
         lines.append("| :---: | :--- | :---: | :--- | :--- | :--- |")
         for idx, it in enumerate(items, 1):
             fn = it["file"]
-            f_url = f"file:///C:/Users/lsaax/.t3/projects/luddite/talks/luddite-talk/assets/{folder_key}/{fn}"
+            f_url = f"{BASE_URI}/{folder_key}/{fn}"
             dim = f"`{it['width']}×{it['height']}`"
             extra_note = f" *（{UPGRADE_NOTES[fn]}）*" if fn in UPGRADE_NOTES else ""
             desc = f"**{it['title_zh']}** — {it['description_zh']}{extra_note}".replace("|", "\\|").replace("\n", " ")

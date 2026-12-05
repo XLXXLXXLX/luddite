@@ -36,7 +36,7 @@ note: >
 | `sources/web-archive/radical-tech-and-labor-archives/tuc_ai_employment_rights_2021_2026.md` | 4320 | B级 | research_dossier_copyright |
 | `sources/web-archive/radical-tech-and-labor-archives/ainow_2025_artificial_power_landscape.md` | 1692 | A级 | research_dossier_copyright |
 
-路径相对于仓库根目录 `C:\Users\lsaax\.t3\projects\luddite`。
+路径相对于仓库根目录 `C:\Users\lsaax\workspace\luddite`。
 
 ## 谱系
 
@@ -96,22 +96,22 @@ AI Now《Artificial Power》（Brennan、Kak、West，2025-06-03）的 HTML 与�
 
 公有领域或 OGL：
 
-- `C:\Users\lsaax\.t3\projects\luddite\sources\web-archive\radical-tech-and-labor-archives\tna_1812_ogl_transcripts.md`
-- `C:\Users\lsaax\.t3\projects\luddite\sources\web-archive\radical-tech-and-labor-archives\peel_1880_ballad_fragments_and_york_calendar.md`
-- `C:\Users\lsaax\.t3\projects\luddite\sources\web-archive\radical-tech-and-labor-archives\butler_1863_darwin_among_the_machines.md`
-- `C:\Users\lsaax\.t3\projects\luddite\sources\web-archive\radical-tech-and-labor-archives\morris_1884_useful_work_versus_useless_toil.md`
-- `C:\Users\lsaax\.t3\projects\luddite\sources\web-archive\radical-tech-and-labor-archives\lafargue_1883_right_to_be_lazy.md`
-- `C:\Users\lsaax\.t3\projects\luddite\sources\web-archive\radical-tech-and-labor-archives\flynn_1917_sabotage.md`
+- `C:\Users\lsaax\workspace\luddite\sources\web-archive\radical-tech-and-labor-archives\tna_1812_ogl_transcripts.md`
+- `C:\Users\lsaax\workspace\luddite\sources\web-archive\radical-tech-and-labor-archives\peel_1880_ballad_fragments_and_york_calendar.md`
+- `C:\Users\lsaax\workspace\luddite\sources\web-archive\radical-tech-and-labor-archives\butler_1863_darwin_among_the_machines.md`
+- `C:\Users\lsaax\workspace\luddite\sources\web-archive\radical-tech-and-labor-archives\morris_1884_useful_work_versus_useless_toil.md`
+- `C:\Users\lsaax\workspace\luddite\sources\web-archive\radical-tech-and-labor-archives\lafargue_1883_right_to_be_lazy.md`
+- `C:\Users\lsaax\workspace\luddite\sources\web-archive\radical-tech-and-labor-archives\flynn_1917_sabotage.md`
 
 版权研究档案：
 
-- `C:\Users\lsaax\.t3\projects\luddite\sources\web-archive\radical-tech-and-labor-archives\ludditelink_wayback_2016_west_riding_dossier.md`
-- `C:\Users\lsaax\.t3\projects\luddite\sources\web-archive\radical-tech-and-labor-archives\romano_stone_1947_american_worker.md`
-- `C:\Users\lsaax\.t3\projects\luddite\sources\web-archive\radical-tech-and-labor-archives\uni_2017_ethical_ai_ten_principles.md`
-- `C:\Users\lsaax\.t3\projects\luddite\sources\web-archive\radical-tech-and-labor-archives\fairwork_ai_principles.md`
-- `C:\Users\lsaax\.t3\projects\luddite\sources\web-archive\radical-tech-and-labor-archives\dair_data_workers_inquiry.md`
-- `C:\Users\lsaax\.t3\projects\luddite\sources\web-archive\radical-tech-and-labor-archives\tuc_ai_employment_rights_2021_2026.md`
-- `C:\Users\lsaax\.t3\projects\luddite\sources\web-archive\radical-tech-and-labor-archives\ainow_2025_artificial_power_landscape.md`
+- `C:\Users\lsaax\workspace\luddite\sources\web-archive\radical-tech-and-labor-archives\ludditelink_wayback_2016_west_riding_dossier.md`
+- `C:\Users\lsaax\workspace\luddite\sources\web-archive\radical-tech-and-labor-archives\romano_stone_1947_american_worker.md`
+- `C:\Users\lsaax\workspace\luddite\sources\web-archive\radical-tech-and-labor-archives\uni_2017_ethical_ai_ten_principles.md`
+- `C:\Users\lsaax\workspace\luddite\sources\web-archive\radical-tech-and-labor-archives\fairwork_ai_principles.md`
+- `C:\Users\lsaax\workspace\luddite\sources\web-archive\radical-tech-and-labor-archives\dair_data_workers_inquiry.md`
+- `C:\Users\lsaax\workspace\luddite\sources\web-archive\radical-tech-and-labor-archives\tuc_ai_employment_rights_2021_2026.md`
+- `C:\Users\lsaax\workspace\luddite\sources\web-archive\radical-tech-and-labor-archives\ainow_2025_artificial_power_landscape.md`
 
 ## 未取得
 

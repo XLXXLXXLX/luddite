@@ -32,7 +32,7 @@
 
 Caprettini 与 Voth 的圈地调节只赋值到登记区（N=6,715），高圈地子样本一阶段 F=2.6，所以只报告 OLS 分组，作者自己称为启发性证据。Hobsbawm 与 Rudé 还明确批评过 Hammond 夫妇的圈地单因解释。边表现在用肯定句写因果，口径超出了证据。
 
-[cards/events/EVT-1830-1832-captain-swing-riots.md:37](<C:/Users/lsaax/.t3/projects/luddite/cards/events/EVT-1830-1832-captain-swing-riots.md:37>)
+[cards/events/EVT-1830-1832-captain-swing-riots.md:37](<C:/Users/lsaax/workspace/luddite/cards/events/EVT-1830-1832-captain-swing-riots.md:37>)
 
 **Target**
 
@@ -50,7 +50,7 @@ Caprettini 与 Voth 在登记区层级（N=6,715）观察到高圈地地区机�
 
 `RN-wga-sagaftra-2023-2026-ai-collective-bargaining.md` 第 27 行写明，WGA West 权益页是 B 级会员指引，`2023_mba_moa.pdf` 与 `2026_mba_moa.pdf` 原件没有下载入库；`sources/` 中也检索不到 `72.G`。事件卡和编年逐项列出许可条件，还声称“据合同正文”，来源层级被写高了。条件内容本身不必删除，但应标明是转述。
 
-[cards/events/EVT-2023-hollywood-wga-sag-aftra-strikes.md:29](<C:/Users/lsaax/.t3/projects/luddite/cards/events/EVT-2023-hollywood-wga-sag-aftra-strikes.md:29>)
+[cards/events/EVT-2023-hollywood-wga-sag-aftra-strikes.md:29](<C:/Users/lsaax/workspace/luddite/cards/events/EVT-2023-hollywood-wga-sag-aftra-strikes.md:29>)
 
 **Target**
 
@@ -64,7 +64,7 @@ Caprettini 与 Voth 在登记区层级（N=6,715）观察到高圈地地区机�
 据该说明及其链接的 2026 年 MOA（原件未入本地档案，本库现有依据为 B 级会员指引），MOA 第 15 项修订第 72.G.2 条，所述许可须
 ```
 
-[cards/events/EVT-2023-hollywood-wga-sag-aftra-strikes.md:55](<C:/Users/lsaax/.t3/projects/luddite/cards/events/EVT-2023-hollywood-wga-sag-aftra-strikes.md:55>)
+[cards/events/EVT-2023-hollywood-wga-sag-aftra-strikes.md:55](<C:/Users/lsaax/workspace/luddite/cards/events/EVT-2023-hollywood-wga-sag-aftra-strikes.md:55>)
 
 **Target**
 
@@ -78,7 +78,7 @@ Caprettini 与 Voth 在登记区层级（N=6,715）观察到高圈地地区机�
 通知的触发条件与报酬讨论程序按官方 MOA 链接转述，MOA 原件尚未下载入库，入库前不作合同原文逐字核验。
 ```
 
-[timeline/L2_chronicles/L2_2023_2026_hollywood_collective_bargaining.md:15](<C:/Users/lsaax/.t3/projects/luddite/timeline/L2_chronicles/L2_2023_2026_hollywood_collective_bargaining.md:15>)
+[timeline/L2_chronicles/L2_2023_2026_hollywood_collective_bargaining.md:15](<C:/Users/lsaax/workspace/luddite/timeline/L2_chronicles/L2_2023_2026_hollywood_collective_bargaining.md:15>)
 
 **Target**
 
@@ -96,7 +96,7 @@ Caprettini 与 Voth 在登记区层级（N=6,715）观察到高圈地地区机�
 
 ### P2-01 斯温事件卡的 2SLS 行没有给出 F 值和 11% 广告覆盖，“一阶段偏弱”说不清强弱
 
-[cards/events/EVT-1830-1832-captain-swing-riots.md:54](<C:/Users/lsaax/.t3/projects/luddite/cards/events/EVT-1830-1832-captain-swing-riots.md:54>)
+[cards/events/EVT-1830-1832-captain-swing-riots.md:54](<C:/Users/lsaax/workspace/luddite/cards/events/EVT-1830-1832-captain-swing-riots.md:54>)
 
 **Target**
 
@@ -114,7 +114,7 @@ Caprettini 与 Voth 在登记区层级（N=6,715）观察到高圈地地区机�
 
 v1 的数字没有存入本地，所以要注明出处。
 
-[historiography/claims/CLM-brynjolfsson-2024-genai-skill-compression-novice-gains.md:42](<C:/Users/lsaax/.t3/projects/luddite/historiography/claims/CLM-brynjolfsson-2024-genai-skill-compression-novice-gains.md:42>)
+[historiography/claims/CLM-brynjolfsson-2024-genai-skill-compression-novice-gains.md:42](<C:/Users/lsaax/workspace/luddite/historiography/claims/CLM-brynjolfsson-2024-genai-skill-compression-novice-gains.md:42>)
 
 **Target**
 
@@ -132,7 +132,7 @@ v1 的数字没有存入本地，所以要注明出处。
 
 事件卡已经写明 Bradshaw 厂的冲突说明资方反应并不一致，编年的写法比事件卡和 Reid 与 Reid 的原意更绝对。
 
-[timeline/L2_chronicles/L2_1830_1844_european_labor_conflicts.md:15](<C:/Users/lsaax/.t3/projects/luddite/timeline/L2_chronicles/L2_1830_1844_european_labor_conflicts.md:15>)
+[timeline/L2_chronicles/L2_1830_1844_european_labor_conflicts.md:15](<C:/Users/lsaax/workspace/luddite/timeline/L2_chronicles/L2_1830_1844_european_labor_conflicts.md:15>)
 
 **Target**
 
@@ -148,7 +148,7 @@ Reid 与 Reid 认为订单萎缩使多家厂主接受短暂停工，Bradshaw 厂
 
 ### P2-04 里昂事件卡用“据此”虚构了市档案馆和 Delpech 之间的依据关系
 
-[cards/events/EVT-1831-1834-lyon-canut-revolts.md:43](<C:/Users/lsaax/.t3/projects/luddite/cards/events/EVT-1831-1834-lyon-canut-revolts.md:43>)
+[cards/events/EVT-1831-1834-lyon-canut-revolts.md:43](<C:/Users/lsaax/workspace/luddite/cards/events/EVT-1831-1834-lyon-canut-revolts.md:43>)
 
 **Target**
 

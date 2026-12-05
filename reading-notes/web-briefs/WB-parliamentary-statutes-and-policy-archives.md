@@ -38,7 +38,7 @@ Historic Hansard 的栏锚已从本地 HTML 重写进辩论档案。顶层 `<p c
 | `ilo-generative-ai-and-jobs-publication-page.md` | 1729 | 1686 | S级目录 | 不是工作论文正文 |
 | `nyc-dcwp-automated-employment-decision-tools.md` | 2477 | 2409 | S级机关说明 | 不是地方制定法 |
 
-路径相对于 `C:\Users\lsaax\.t3\projects\luddite\sources\web-archive\parliament-and-law\`。绝对路径即该目录加文件名。
+路径相对于 `C:\Users\lsaax\workspace\luddite\sources\web-archive\parliament-and-law\`。绝对路径即该目录加文件名。
 
 ## 未取得
 
@@ -66,7 +66,7 @@ Sir Francis Burdett 没有在这批 1812 年 2 月下议院档案里发言。2 �
 
 ### 2 月 14 日，下议院，HC Deb vol 21 cc807–24
 
-Ryder 把死刑升级直接接在 1788 年法之后。印刷文本把年份印成 `28t of the King, c. 55`，与后来制定法序言里的 28 Geo. 3 是同一部法。他的原句是：breaking of frames was made a minor felony, punishable with transportation for 14 years；That enactment had proved completely insufficient；the offence should now be made capital（[col. 811](C:\Users\lsaax\.t3\projects\luddite\sources\web-archive\parliament-and-law\1812-02-14-hc-frame-breaking-and-nottingham-peace-bills.md) 前后）。他接着说自己并不赞成增加死刑，并点名 Romilly。量刑理由不是犯罪次数，也不是缉捕困难：if the offence were permitted to be perpetrated as it had been, it would threaten serious danger to the state。他引 Hale：where offences grow enormous, frequent, and dangerous to a state … severe punishments, and even death itself, is sometimes necessary。近 1,000 架织机被毁，是他用来套这句的事实。
+Ryder 把死刑升级直接接在 1788 年法之后。印刷文本把年份印成 `28t of the King, c. 55`，与后来制定法序言里的 28 Geo. 3 是同一部法。他的原句是：breaking of frames was made a minor felony, punishable with transportation for 14 years；That enactment had proved completely insufficient；the offence should now be made capital（[col. 811](C:\Users\lsaax\workspace\luddite\sources\web-archive\parliament-and-law\1812-02-14-hc-frame-breaking-and-nottingham-peace-bills.md) 前后）。他接着说自己并不赞成增加死刑，并点名 Romilly。量刑理由不是犯罪次数，也不是缉捕困难：if the offence were permitted to be perpetrated as it had been, it would threaten serious danger to the state。他引 Hale：where offences grow enormous, frequent, and dangerous to a state … severe punishments, and even death itself, is sometimes necessary。近 1,000 架织机被毁，是他用来套这句的事实。
 
 同篇还记下：11 月 14 日首次得到情报；11 月 14 日至 12 月 9 日向 Nottingham 派出 900 cavalry and 1,000 infantry；12 月 18 日悬赏，自 1776 年以来第一次；织机常被出租，机主有利害不去告发；孤立房屋；约五十人一伙。第二项动议是郡守、sheriff 或五名治安法官可以建立 21 岁以上男性居民的 watch and ward，费用由郡承担。
 
@@ -78,13 +78,13 @@ Sheridan：不应 without serious antecedent examination of the necessity of mak
 
 财政大臣（Perceval）：Could a committee open the continent and send the goods as formerly to the foreign European markets? 他看不到调查有什么好处。
 
-Whitbread：希望有一项 standing order，凡含死刑的制定都先经委员会。死刑 so far from its operating as a check upon crimes … had rather increased than diminished them。39th of Elizabeth 关于士兵水手乞讨的法起初是临时法，后来变成永久法。No frames had been broken in that town for the last month。他 not inclined to oppose the first reading，并说自己是第一个把这些骚乱提到议院的人（[col. 823](C:\Users\lsaax\.t3\projects\luddite\sources\web-archive\parliament-and-law\1812-02-14-hc-frame-breaking-and-nottingham-peace-bills.md)）。
+Whitbread：希望有一项 standing order，凡含死刑的制定都先经委员会。死刑 so far from its operating as a check upon crimes … had rather increased than diminished them。39th of Elizabeth 关于士兵水手乞讨的法起初是临时法，后来变成永久法。No frames had been broken in that town for the last month。他 not inclined to oppose the first reading，并说自己是第一个把这些骚乱提到议院的人（[col. 823](C:\Users\lsaax\workspace\luddite\sources\web-archive\parliament-and-law\1812-02-14-hc-frame-breaking-and-nottingham-peace-bills.md)）。
 
 ### 2 月 17 日二读，2 月 18 日委员会，2 月 20 日三读
 
 Romilly，2 月 17 日：全院同意两点，死刑只在其他刑罚都无效之后才用，以及眼前有必须尽快处理的恶。他认为所提办法 no remedy whatsoever。
 
-2 月 18 日委员会进入对 maliciously breaking the frames, machinery, &c. used in making lace 处死刑的条款（[col. 851](C:\Users\lsaax\.t3\projects\luddite\sources\web-archive\parliament-and-law\1812-02-18-hc-frame-work-bill.md)）。Wynn 问：按条文，把老妇的 lace cushion 扔进火里是否构成死罪。总检察长引用 6 Geo. 3 对毛织与丝绒工场的先例，称没有那种例外。允许被告律师的条款，档案写明 The clause was rejected。Ryder 提议修改序言，以表明法案针对一次特定事态。同日另有较短的 Nottingham Peace Bill，是看守同伴，不是死刑法。
+2 月 18 日委员会进入对 maliciously breaking the frames, machinery, &c. used in making lace 处死刑的条款（[col. 851](C:\Users\lsaax\workspace\luddite\sources\web-archive\parliament-and-law\1812-02-18-hc-frame-work-bill.md)）。Wynn 问：按条文，把老妇的 lace cushion 扔进火里是否构成死罪。总检察长引用 6 Geo. 3 对毛织与丝绒工场的先例，称没有那种例外。允许被告律师的条款，档案写明 The clause was rejected。Ryder 提议修改序言，以表明法案针对一次特定事态。同日另有较短的 Nottingham Peace Bill，是看守同伴，不是死刑法。
 
 2 月 20 日三读，HC Deb vol 21 cc859–66。Sinclair 把 Bedford 议员（Whitbread）的话引为对照：nothing had been left untried。这句在 Sinclair 名下，不在 Hutchinson 名下。Hutchinson 反对的是：在成为法律之前，先要弄清它能否停止暴行，而他认为不能。
 
